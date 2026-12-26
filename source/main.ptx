@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: H. G. Zeuthen, Die Lehre von den Kegelschnitten im Altertum, Kopenhagen, Andr. Fred. Höst &amp; Sohn, 1886. -->
+<!-- Catalog record: books/zeuthen-lehre-von-den-1886.yml.  Scan: internet-archive dielehrevondenk01zeutgoog. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-zeuthen-lehre-von-den-1886">
+        <title>Die Lehre von den Kegelschnitten im Altertum</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Vorrede, printed pages VII-XIV -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: 1. Voraussetzungen und Hülfsmittel; Proportionen und geometrische Algebra, printed pages 1-38 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: 2. Planimetrische Definition der Kegelschnitte; Form dieser Definition bei Archimedes, printed pages 39-63 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: 3. Apollonius' erstes Buch über die Kegelschnitte, printed pages 63-85 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: 4. Umformung der Gleichungen der Kegelschnitte; Transformation der Koordinaten, printed pages 86-104 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: 5. Apollonius' zweites Buch, printed pages 104-114 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: 6. Apollonius' drittes Buch, 1—40, 44 und 53—56, printed pages 114-126 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: 7. „Der Ort zu drei oder vier Geraden“, printed pages 126-150 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: 8. Der Ort zu vier Geraden (Fortsetzung); Zusammenhang mit Euklids Porismen, printed pages 150-184 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: 9. Bestimmung von Kegelschnitten durch fünf Punkte; Apollonius' viertes Buch über die Kegelschnitte; seine „sectio determinata“, printed pages 184-202 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: 10. Über die Bestimmung körperlicher Örter, printed pages 202-226 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: 11. „Körperliche Aufgaben“, printed pages 226-257 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: 12. Körperliche Aufgaben (Fortsetzung); Einschiebungen (νεύσεις), printed pages 258-283 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: 13. Körperliche Aufgaben (Fortsetzung); Apollonius' fünftes Buch, printed pages 284-309 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: 14. Über verlorene Untersuchungen; eine Vermutung über Eratosthenes' Schrift über Mittelgrößen, printed pages 309-343 -->
+        <xi:include href="entries/ch14.ptx"/>
+        <!-- Original: 15. Erzeugung der Kegelschnitte durch eine bewegte Gerade (durch Tangenten); Apollonius' Kegelschnitte, 3tes Buch, 41—43; die Bücher über den Verhältnisschnitt und den Flächenschnitt, printed pages 343-365 -->
+        <xi:include href="entries/ch15.ptx"/>
+        <!-- Original: 16. Brennpunktseigenschaften; Apollonius' drittes Buch 45—52; Apollonius' zwei Bücher über Berührungen, printed pages 365-383 -->
+        <xi:include href="entries/ch16.ptx"/>
+        <!-- Original: 17. Ähnliche Kegelschnitte; Apollonius' sechstes Buch, printed pages 384-393 -->
+        <xi:include href="entries/ch17.ptx"/>
+        <!-- Original: 18. Apollonius' siebentes und achtes Buch; die Längen konjugierter Durchmesser, printed pages 393-407 -->
+        <xi:include href="entries/ch18.ptx"/>
+        <!-- Original: 19. Kegelflächen und Umdrehungsflächen zweiter Ordnung; Archimedes' Buch über Konoide und Sphäroide; Euklids beide Bücher über Oberflächenörter, printed pages 408-432 -->
+        <xi:include href="entries/ch19.ptx"/>
+        <!-- Original: 20. Archimedes' Bestimmungen von Flächen, Rauminhalten und Schwerpunkten, printed pages 432-455 -->
+        <xi:include href="entries/ch20.ptx"/>
+        <!-- Original: 21. Erster Ursprung der Lehre von den Kegelschnitten, printed pages 455-469 -->
+        <xi:include href="entries/ch21.ptx"/>
+        <!-- Original: 22. Verfall der griechischen Geometrie; Ausblick auf die spätere Entwickelung und Bedeutung der Lehre von den Kegelschnitten, printed pages 469-498 -->
+        <xi:include href="entries/ch22.ptx"/>
+
+        <backmatter>
+            <!-- Original: I. Apollonius' Vorreden zur Schrift über die Kegelschnitte, printed pages 499-506 -->
+            <xi:include href="entries/appendix-1.ptx"/>
+            <!-- Original: II. Pappus' Mitteilungen über Apollonius' acht Bücher über die Kegelschnitte, printed pages 506-507 -->
+            <xi:include href="entries/appendix-2.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
