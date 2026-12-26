@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: zeuthen-lehre-von-den-1886
+scan: {provider: internet-archive, provider_id: "dielehrevondenk01zeutgoog", sha256: 671a7a4b3516464d31ec3c14bd22a85ee3f822f9f31194e5ff1e28282234d8ce}
