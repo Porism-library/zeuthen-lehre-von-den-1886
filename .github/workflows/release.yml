@@ -1,0 +1,52 @@
+# When a version tag is made (v1, v2, ...: the catalog tags the reviewed commit at each listing),
+# build the PDF and attach it to a GitHub Release of that tag.  That file never changes, so it
+# is the one to cite.  Run by hand, or by the catalog, it builds an existing tag that has no PDF
+# yet with the tools named here, which may be newer than the tag's own.
+name: Release
+run-name: Release ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "An existing tag, such as v1"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag || github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the PreTeXt CLI, PreFigure and TeX Live
+        run: |
+          pip install "pretext==2.59.0" "prefig==0.8.0"
+          prefig init
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends texlive-xetex texlive-latex-extra \
+            texlive-latex-recommended texlive-fonts-recommended texlive-science texlive-pictures lmodern fonts-lmodern \
+            fonts-cmu fonts-stix librsvg2-bin
+      - name: Build the PDF
+        run: |
+          pretext build print
+          cp output/print/main.pdf "zeuthen-lehre-von-den-1886-${TAG}.pdf"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" "zeuthen-lehre-von-den-1886-${TAG}.pdf"
+          else
+            gh release create "$TAG" "zeuthen-lehre-von-den-1886-${TAG}.pdf" --title "$TAG" --notes "Reviewed release $TAG. The catalog record says what review it has had." --verify-tag
+          fi
