@@ -1,8 +1,1710 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 1. Voraussetzungen und Hülfsmittel; Proportionen und geometrische Algebra -->
+<!-- Printed heading: "Erster Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout  -->
+<!-- (conventions.md, not yet settled by a reviewer: every ß in this file stands for that printed ligature). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("17ten") are written on the line. -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Voraussetzungen und Hülfsmittel; Proportionen und geometrische Algebra</title>
+
+    <!-- page 1 (PDF 18) -->
     <p>
-        Not yet transcribed (printed pages 1-38).
+        Die antike Lehre von den Kegelschnitten, welche von <em>Apollonius</em><!-- Original: footnote 1 --><fn>
+        <em>Euklid</em> lebte etwa 300 v. Chr., <em>Archimedes</em> 287<ndash/>212, <em>Apollonius</em>
+        etwa 200.  Wo nicht ausdrücklich das Gegenteil bemerkt ist, gebe
+        ich die Jahrszahlen an nach <em>Cantor</em>, <pubtitle>Vorlesungen über die Geschichte
+        der Mathematik</pubtitle>, Bd. I.  Leipzig, 1880.</fn> in vollständigem Zusammenhange entwickelt ist, ist
+        ausschließlich auf solchen Voraussetzungen aufgebaut, welche
+        sich in Euklids Elementen finden, also im wesentlichen auf
+        ganz denselben, welche auch der jetzigen elementaren Geometrie
+        angehören.  Jeder, der mit dieser vertraut ist und demnächst
+        das festhält, was er nach und nach während des Lesens lernt,
+        wird also jedes einzelne Argument verstehen können, dessen
+        sich Apollonius bedient.  Aber um sich vollständig in den
+        ganzen Gedankengang hinein zu versetzen und den Plan zu
+        erfassen, dem der Verfasser folgt, hat man zu beachten, daß
+        unter den Voraussetzungen, welche auch wir kennen, einige
+        sind, welche er sowohl wie seine Vorgänger weit häufiger
+        gebraucht haben als wir, und mit denen er und seine antiken
+        Leser deshalb auch viel vertrauter gewesen sind.
     </p>
+    <p>
+        Welches diese sind, und wie groß das Bedürfnis der
+        griechischen Geometer für dieselben gewesen ist, versteht man
+        leicht, wenn man beachtet, welche besonderen Hülfsmittel
+        eben in dem erwähnten Werke zur Benutzung beim Studium
+        der Kegelschnitte eingeführt werden.  Dies sind, wenn auch
+        <!-- page 2 (PDF 19) -->
+        <em>der Begriff</em> Koordinatensystem nicht aufgestellt wird, dieselben,
+        welche wir benutzen, nämlich <em>rechtwinklige und
+        schiefwinklige Koordinaten</em>, welche die Griechen überdies
+        <mdash/> eben auf Grund der geometrischen Form für ihre
+        Anwendung <mdash/> mit größerer Freiheit anzuwenden verstanden,
+        als es im 17ten und 18ten Jahrhundert der Fall war.  Die
+        Koordinaten gebrauchen wir aber in Verbindung mit der
+        Algebra, welche die Griechen nicht kannten.  Wir haben also
+        zu untersuchen, was bei ihnen beim Gebrauche der Koordinaten
+        wie auch bei anderen Untersuchungen, wo man sich
+        jetzt gewöhnlich der Algebra bedient, an Stelle der Algebra tritt.
+    </p>
+    <p>
+        Zuerst läßt sich nun ein Hülfsmittel anführen, welches man
+        auch jetzt bei geometrischen Untersuchungen auf ganz dieselbe
+        Weise wie die Griechen, wenn auch in geringerem Umfange
+        und nur wenig innerhalb der eigentlichen analytischen Geometrie
+        anwendet, nämlich <em>Proportionen</em>, eingeführt durch ähnliche
+        Figuren.
+    </p>
+    <p>
+        Man hat bisweilen geltend machen wollen, daß die Proportionen
+        der Alten eine von den unsrigen abweichende Bedeutung
+        dadurch hätten, daß diese letzteren Gleichungen sind,
+        während die der Alten in einer gewissen Verbindung zwischen
+        Verhältnissen bestehen, welche allerdings, wenn die Glieder der
+        Verhältnisse kommensurabel sind, zu einer Gleichung wird,
+        sonst aber durch eine eigentümliche Definition im fünften
+        Buche Euklids bestimmt wird.  Diese Definition, welche aussagt,
+        daß <m>a</m> in demselben Verhältnis zu <m>b</m> steht wie <m>c</m> zu <m>d</m>,
+        sobald alle ganzen Zahlen <m>M</m> und <m>N</m>, welche <m>M\cdot a \gtreqless N\cdot b</m> machen,
+        auch <m>M\cdot c \gtreqless N\cdot d</m> machen, ist indessen nichts anderes als eine
+        allgemeingültige Definition von der Gleichheit der Verhältnisse
+        und fällt sehr nahe zusammen mit derjenigen, welche <em>Weierstrass</em>
+        in unseren Tagen anwendet, um den Wert irrationaler
+        Größen zu definieren.  Daß hier, wenn auch Euklid die Verhältnisse
+        nicht gleich nennt, in der That die Gleichheit definiert
+        wird, geht daraus hervor, daß einer der ersten Sätze, welcher
+        auf Grundlage dieser Definition bewiesen wird, der ist, daß
+        wenn <m>a:b::c:d</m> <mdash/> wo wir uns vorläufig des Zeichens bedienen,
+        <!-- page 3 (PDF 20) -->
+        welches man bei der modernen Art antike Proportionen zu
+        schreiben an Stelle des Gleichheitszeichens gesetzt hat <mdash/> und
+        gleichzeitig <m>c:d::e:f</m>, auch <m>a:b::e:f</m> ist.<!-- Original: footnote 1 --><fn>
+        Von den Grundzügen der Euklidischen Proportionslehre findet sich eine
+        sehr hübsche ausführlichere Darstellung in einem Bruchstück über
+        Euklid am Schlusse von <em>Hankel</em>, <pubtitle>Zur Geschichte der Mathematik im
+        Altertum und Mittelalter</pubtitle>, Leipzig 1874.</fn>
+    </p>
+    <p>
+        Die Sache liegt also in Wirklichkeit so, daß während man
+        in der modernen elementaren Algebra gewöhnlich das Gleichheitszeichen
+        gebraucht ohne eine auch für inkommensurable Größen
+        geltende Erklärung von dem zu geben, was die Werte der Verhältnisse
+        sind, welche man gleich setzt, man im Altertum, ohne
+        das Gleichheitszeichen oder das Wort Gleichheit zu benutzen,
+        eine solche bestimmt definierte Bedeutung in die aufgestellte
+        Verbindung zwischen Verhältnissen hineinlegte, daß diese Verbindung
+        eben die ist, welche wir Gleichheit nennen.<!-- Original: footnote 2 --><fn>
+        <em>Maximilien Marie</em> scheint in <q>Histoire des Sciences Mathématiques et
+        Physiques</q>, T. I. S. 5 einen Unterschied darin zu finden, daß in einer modernen
+        Proportion <m>\frac{a}{b} = \frac{c}{d}</m> zwischen vier Strecken <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> diese
+        Größen die Zahlenwerte (Maßzahlen) der Strecken oder ihre Verhältnisse
+        zu einer bestimmten Einheit bezeichnen.  Das wird dann eine verwickeltere
+        Relation, die man, wenn die Einheit <m>e</m> genannt wird, <m>\frac{a}{e}:\frac{b}{e} = \frac{c}{e}:\frac{d}{e}</m>
+        würde schreiben können, und für die die Alten auch einen Ausdruck
+        hätten finden können.  Für die geometrische Untersuchung ist dieselbe
+        nicht so bequem wie die, in welche keine Einheit eingeführt ist, was
+        man ja heutigen Tages auch bei allgemeinen Untersuchungen unterläßt.
+        Im übrigen ist, wie bald berührt werden wird, Grund zu der
+        Annahme vorhanden, daß Proportionalität zwischen Zahlenwerten benutzt
+        worden ist, bevor man die Euklidischen Definitionen aufstellte.</fn>  Mit der
+        Definition der Gleichheit von Verhältnissen war die entsprechende
+        der Ungleichheit verbunden.
+    </p>
+    <p>
+        Auf solche Weise waren diese Definitionen von <em>der Größe
+        eines Verhältnisses</em> in seinen Verbindungen mit anderen
+        dieselben, welche <em>die allgemeine Größe</em> charakterisieren,
+        die der jetzigen Algebra zu Grunde liegt und kontinuierlich alle
+        Werte annimmt, nicht bloß solche, welche in einem rationalen
+        Verhältnis zu einer gewissen Einheit stehen.  Die darauf gebaute
+        <!-- page 4 (PDF 21) -->
+        Proportionslehre enthielt Sätze, welche es ermöglichten die
+        wichtigsten algebraischen Operationen mit dieser Größe auszuführen.
+        Namentlich besaß man in der Zusammensetzung von
+        Verhältnissen ein Mittel zur faktischen Ausführung der algebraischen
+        Multiplikation von beliebigen solchen Größen.  In einer
+        stetigen Proportion wie
+        <md>
+            \frac{a_0}{a_1} = \frac{a_1}{a_2} = \frac{a_2}{a_3} = \;....\; \frac{a_{n-1}}{a_n}
+        </md>
+        wird <m>\frac{a_n}{a_0} = \left(\frac{a_1}{a_0}\right)^n</m> und wird in Wirklichkeit wie eine Potenz benutzt,
+        während umgekehrt <m>\frac{a_1}{a_0} = \sqrt[n]{\frac{a_n}{a_0}}</m> ist.  Man kannte sogar
+        die Summation der auf diesem Wege gebildeten geometrischen
+        Reihe<!-- Original: footnote 1 --><fn>
+        Vergl. Euklid IX, 35.  Das 9. Buch ist allerdings eins von den arithmetischen
+        Büchern, wo die behandelten Größen ganze Zahlen sind.
+        Der Satz hat hier seinen Platz erhalten als Hülfssatz für den arithmetischen
+        Satz 36; aber der Beweis des Satzes selbst ist allgemeingültig.</fn>.
+        Durch Benutzung umgekehrter Verhältnisse konnte man
+        auch Divisionen ausführen.  Da man durch diese Mittel Verhältnisse
+        zu dem machen kann, was wir gleichnamig nennen, so
+        ließen sich auch Additionen und Subtraktionen ausführen.
+    </p>
+    <p>
+        Auf diese Weise hat man einen Apparat, mit Hülfe dessen
+        man die Zusammensetzung algebraischer Größen ausdrücken
+        kann.  Aber für den praktischen Gebrauch ist die Ausdrucksweise
+        in Worten äußerst beschwerlich.  Selbst wenn man die
+        Operationen in einer Zeichensprache darstellt, fallen die Übelstände
+        nicht ganz fort.  Sie hängen nämlich damit zusammen,
+        daß, wenn die Proportionslehre auch in ihren Sätzen faktisch
+        Resultate der elementaren Rechenoperationen ausdrückt, sie
+        dies doch nicht der Form nach thut.  Der Satzbau der Proportionslehre
+        hat und muß eine künstlichere Form haben als
+        eine Sammlung von einfachen Rechenregeln, welche den bekannten
+        Rechenregeln für ganze Zahlen parallel laufen.
+    </p>
+    <p>
+        Will man sich nun aber klar machen, wie die Griechen
+        diesen Apparat nicht nur bei der Darstellung und dem strengen
+        Beweise gefundener Sätze, sondern auch bei der Entdeckung
+        <!-- page 5 (PDF 22) -->
+        der Sätze selbst haben benutzen können, so weist, wie wir nun
+        sehen werden, eben seine Künstlichkeit auf die Erklärung hin<!-- Original: footnote 1 --><fn>
+        Bei dieser Erklärung wie bei vielem anderen vom Inhalt dieses Abschnittes
+        schließe ich mich einer ebenso scharfsinnigen wie geistvollen
+        Abhandlung an von <em>P. Tannery</em>, <pubtitle>De la solution géométrique des
+        problèmes du second degré avant Euclide</pubtitle> (<pubtitle>Mémoires de la Société de
+        Bordeaux</pubtitle>, 2me série, t. IV).</fn>.
+    </p>
+    <p>
+        Geometrische wie alle möglichen konkreten Größen durch
+        Zahlen darzustellen und mit diesen Zahlen zu rechnen ist
+        ebenso alt wie die Einführung von Maß und Rechnen, und
+        Verhältnisse und Proportionen müssen, wenn auch in rudimentären
+        Formen, ebenso alt sein wie die erste Auffassung von
+        ähnlichen Figuren, also wahrscheinlich so alt wie die Geometrie
+        überhaupt; denn man wird kaum darauf verfallen sein mit
+        seinen eigenen kleinen Figuren zu operieren ohne sich dieselben
+        im Größeren auf die ihnen ähnlichen Figuren angewandt zu
+        denken, welche sich beim Landmessen und in der Baukunst
+        darboten<!-- Original: footnote 2 --><fn>
+        Vergl. die Bemerkungen von Dr. <em>Allmann</em>, S. 172 der <pubtitle>Hermathena</pubtitle>,
+        Vol. III, Nr. V.</fn>.
+    </p>
+    <p>
+        Als jedoch <em>Pythagoras</em> (580<ndash/>500) oder vielleicht einer
+        seiner nächsten Schüler entdeckte, daß nicht alle Größen
+        derselben Art kommensurabel sind, wurde der unmittelbaren
+        Anwendung von Zahlen und daran geknüpften Proportionen in
+        der Geometrie, welche Anspruch auf Stringenz sollte erheben
+        dürfen, ein Halt geboten.  Indem man dann versuchte sich
+        durch rein geometrische Operationen zu helfen, ergab sich als
+        nützliche Folge die weitere Entwicklung dieser letzteren.  Die
+        Lehre von Rechnungsarten und Zahlenverhältnissen entwickelte
+        sich wohl gleichzeitig, aber als wissenschaftlich wurde dieselbe
+        nur in ihrer Anwendung auf Verhältnisse zwischen rationalen
+        Größen anerkannt, so wie sie in den arithmetischen Büchern
+        Euklids (VII<ndash/>IX) auftritt.  Indessen konnte es nicht fehlen,
+        daß man <em>praktisch</em> Zahlen und Proportionen auch auf die
+        Geometrie anwandte, wenn auch mit dem Bewußtsein, daß
+        man, um die gewonnenen Resultate anerkannt zu sehen, dieselben
+        hinterher auf einem anderen Wege beweisen müsse.
+    </p>
+    <!-- page 6 (PDF 23) -->
+    <p>
+        Als endlich <mdash/> wie allgemeinn angenommen wird <mdash/> <em>Eudoxus</em>
+        von Knidus (408<ndash/>355) die neue und allgemeingültige
+        Grundlage für die Proportionslehre fand, welche wir angegeben
+        haben, und welche Euklid in seine Geometrie aufgenommen
+        und auf die Lehre von den ähnlichen Figuren angewandt hat,
+        hat man notwendigerweise einsehen müssen, daß diese neue
+        Proportionslehre vollständig mit der alten übereinstimmte, oder
+        richtiger, die alte arithmetische hat Schritt für Schritt als Wegweiser
+        bei Entwicklung der neuen gedient.  Wenn auch Euklid
+        es nicht für richtig gehalten hat die arithmetische Proportionslehre
+        im 7ten bis 9ten Buch auf den allgemeingültigen Beweisen
+        des 5ten aufzubauen, sondern die alten arithmetischen Beweise
+        beibehalten hat, so wird es doch durch die Übereinstimmung
+        in den Benennungen und Sätzen vollkommen deutlich, daß
+        man die Verbindung erkannte.  Hieraus folgt aber, daß die
+        Alten auch während der Anwendung des Satzapparates der
+        Proportionslehre <mdash/> ebenso wie wir, wenn wir unsere algebraischen
+        Operationen durch Proportionen ausdrücken <mdash/> imstande
+        waren den Gedanken an die Rechenoperationen, welche den
+        Sätzen praktisch zu Grunde liegen, als persönliche Anleitung
+        zu benutzen.
+    </p>
+    <p>
+        Trotzdem ist für die jetzige Auffassung eine Anwendung von
+        Proportionen, die sich einigermaßen bewältigen läßt, untrennbar
+        vom Gebrauch einer Zeichensprache, die ihre Verbindungen und
+        die Umformungen, welche bekannten Sätzen zufolge möglich sind,
+        deutlich hervortreten und sich dem Gedächtnisse fest einprägen
+        läßt.  Das Altertum hatte allerdings keine Zeichensprache,
+        aber ein Hülfsmittel zur <em>Veranschaulichung dieser sowie
+        anderer Operationen besaß man in der geometrischen
+        Darstellung und Behandlung allgemeiner
+        Größen und der mit ihnen vorzunehmenden Operationen</em>.
+    </p>
+    <p>
+        Dieses Verfahren beruht darauf, daß man in einer Figur
+        eine Strecke (oder, was man ferner daneben gebrauchte, eine
+        Fläche) abtrug, welche allerdings unmittelbar eine durchaus
+        bestimmte Größe hat, aber doch innerhalb gewisser Grenzen
+        eine vollkommen allgemeine Größe darstellen kann; die geometrischen
+        <!-- page 7 (PDF 24) -->
+        Sätze, welche angewandt werden, können nämlich
+        keine anderen Resultate geben als diejenigen, welche in
+        den ausdrücklich angenommenen Voraussetzungen niedergelegt
+        sind, und die Resultate werden also unabhängig von der zufälligen
+        Größe, welche eingeführte Strecken (oder Flächen) in
+        der gezeichneten Figur erhalten haben<!-- Original: footnote 1 --><fn>
+        Dieses Hülfsmittel steht an wissenschaftlichem Umfang sowie an praktischer
+        Anwendbarkeit auf algebraische Untersuchungen weit über einem
+        entsprechenden arithmetischen Hülfsmittel bei <em>Diophantus</em>, der oft
+        allgemeine Rechenoperationen durch Einführung bestimmer statt beliebiger
+        Zahlen darstellt.  Da die eingeführten Zahlen rational sind,
+        haben die Operationen mit denselben für die Alten nur Operationen
+        mit rationalen Größen dargestellt, und wenn die Rechnungen ausgeführt
+        werden, <em>verdeckt</em> das Resultat die Operationen, welche es eben zu
+        erläutern galt, und welche man bei Diophantus <em>neben</em> den Rechnungsresultaten
+        im Gedächtnis behalten muß.  Wenn dagegen ein Produkt
+        durch ein Rechteck dargestellt wird, dessen Seiten die Faktoren sind,
+        so bleibt die Entstehungsart eben so klar, als wenn wir ein Produkt
+        <m>a\cdot b</m> schreiben.</fn>.  In der Anwendung
+        dieses Hülfsmittels konnte man fortfahren, unabhängig von der
+        Entdeckung irrationaler Größen.  Diese Entdeckung, welche die
+        Benutzung der arithmetischen Hülfsmittel hemmte, mußte eben
+        dadurch besonders günstig für die Entwicklung jenes geometrischen
+        Hülfsmittels werden.
+    </p>
+    <p>
+        In dieser Weise entwickelte sich eine <em>geometrische
+        Algebra</em>, wie man sie nennen kann, da dieselbe als Algebra
+        teils allgemeine Größen, irrationale sowohl wie rationale, behandelt,
+        teils andere Mittel als die gewöhnliche Sprache benutzt
+        um ihr Verfahren anschaulich zu machen und dem Gedächtnisse
+        einzuprägen.  Diese geometrische Algebra hatte zu Euklids
+        Zeiten eine solche Entwicklung erreicht, daß sie dieselben Aufgaben
+        bewältigen konnte <em>wie unsere Algebra, solange
+        diese nicht über die Behandlung von Ausdrücken
+        zweiten Grades hinausgeht</em>, ein Gebiet, welches sie auch,
+        wie sich eben zeigen wird, in ihrer Anwendung auf die Lehre
+        von den Kegelschnitten ausgefüllt hat.  Eine solche Anwendung
+        entspricht der Anwendung unserer Algebra in der analytischen
+        Geometrie.
+    </p>
+    <!-- page 8 (PDF 25) -->
+    <p>
+        Ein Vorbehalt muß hier jedoch gemacht werden, insofern,
+        als man im Altertum <em>keine negativen Größen</em>
+        oder ein irgendwie entsprechendes Hülfsmittel kannte.  Man
+        mußte deshalb das, was wir in einer gemeinsamen algebraischen
+        Entwicklung vereinigen können, in verschiedene Sätze mit den
+        zugehörigen Beweisen zerlegen, oder wenigstens verschiedene
+        Figuren zu demselben Satze und Beweise herstellen.  Da es
+        indessen unter solchen Umständen im wesentlichen derselbe
+        Satz ist, der überall bewiesen werden soll, so bot die Behandlung
+        der verschiedenen Fälle nicht mehr Veranlassung zu wirklichen
+        Schwierigkeiten, als die zusammenfassende Behandlung
+        geboten haben würde.  Nur eine beschwerliche Weitläufigkeit
+        der Darstellung wurde die Folge.
+    </p>
+    <p>
+        Was im übrigen die <em>Leichtigkeit</em> betrifft, mit der das
+        Hülfsmittel gebraucht wurde, so glaube ich, nachdem ich zum
+        Teil selbst Versuche angestellt habe, <em>daß es für den daran
+        Gewöhnten nicht hinter unserer Algebra zurückstand</em>,
+        sobald nach der <em>persönlichen Arbeit und mündlichen
+        Darstellung</em>, während der man auf die Figur zeigen
+        kann, gefragt wird.  Dagegen war es als <em>Mittel der schriftlichen
+        Mitteilung beschwerlich anzuwenden</em> und stand
+        in dieser Beziehung weit hinter unserer Algebra zurück, deren
+        Formeln ebenso leicht zu lesen wie zu schreiben sind.  In der
+        schriftlichen Darstellung wurde nämlich nicht nur eine Zeichnung
+        der Figur verlangt, sondern auch eine Beschreibung derselben
+        und ein beständiges Hinweisen vom Text auf die Figur.
+    </p>
+    <p>
+        Da wir gerade <em>die Proportionslehre</em> berührt haben,
+        so wollen wir unsere genauere Beschreibung der geometrischen
+        Algebra mit der Bemerkung beginnen, daß die verschiedenen
+        Sätze über die einfachsten Umformungen einer
+        Proportion eben so anschaulich werden, wenn die Glieder der
+        beiden Verhältnisse entweder von vornherein <mdash/> was bei den
+        Anwendungen gewöhnlich der Fall ist <mdash/> Stücke von zwei
+        geraden Linien sind oder als solche dargestellt werden, so daß
+        man auf diese zeigen kann, als wenn dieselben in unserer
+        Zeichensprache dargestellt werden.  Solche Veranschaulichungen
+        der proportionalen Größen durch gerade Linien finden sich
+        <!-- page 9 (PDF 26) -->
+        durchgehends im fünften Buch Euklids, wo dieselben wohl nur
+        dann einen direkten Nutzen gewähren, wenn von einer Addition
+        oder Subtraktion oder Multiplikation mit einer ganzen Zahl die
+        Rede ist, aber wo sie überall die Bedeutung erhalten, daß jede
+        einzelne Größe der Anschauung und dem Gedächtnis eingeprägt
+        wird, so wie wir es machen, wenn wir sie durch einzelne Buchstaben
+        darstellen, deren Verbindungen in den Gleichungen zu
+        suchen sind.  Selbst die ganzen Zahlen im 7ten bis 9ten Buch
+        werden auf solche Weise veranschaulicht.
+    </p>
+    <p>
+        Dasselbe Anschauungsmittel läßt sich überhaupt anwenden,
+        wo von Additionen und Subtraktionen die Rede ist.  Sind die
+        Größen, welche addiert oder subtrahiert werden sollen, nicht
+        Strecken, sondern z. B. ganze Zahlen oder Flächen, so werden
+        diese durch Strecken dargestellt, wenn nötig nach einer Umformung
+        (beispielsweise werden Flächen in Dreiecke oder Parallelogramme
+        von derselben Höhe verwandelt, die sich dann
+        durch ihre Grundlinien darstellen lassen), und die Strecken
+        werden neben einander auf derselben Geraden oder auf einander
+        abgetragen; das ist selbsverständlich, wenn die Operation
+        wirklich geometrisch ausgeführt werden soll.  Wenn dagegen
+        nur von einer theoretischen Untersuchung die Rede ist, oder
+        wenn in einer Analysis einige der Linien unbekannt sind, so
+        gewährt diese Darstellung einen ähnlichen Nutzen wie die Darstellung
+        eines in Worten ausgedrückten algebraischen Ausdrucks
+        oder einer Gleichung in der Zeichensprache der Algebra uns
+        gewährt.
+    </p>
+    <p>
+        Die Gleichung<!-- Original: footnote 1 --><fn>
+        Wenn wir Gleichungen in unserer algebraischen Sprache ausdrücken,
+        welche bei den Alten in Worten und an einer Figur dargestellt sind,
+        so werden wir durch kleine griechische Buchstaben Verhältnisse bezeichnen,
+        durch kleine lateinische Strecken, durch große lateinische
+        Flächen und durch große griechische Volumina.</fn>
+        <!-- The first coefficient is read as Greek alpha: the footnote says ratios are small Greek letters, and the glyph has the open tail of alpha. -->
+        <md>
+            \alpha x + \beta y + \gamma z + \;....\; = d
+        </md>
+        würde sich, wenn <m>\alpha</m>, <m>\beta</m>, <m>\gamma\ldots</m> als Verhältnisse zwischen vorgelegten
+        geraden Linien, aber <m>x</m>, <m>y</m>, <m>z\ldots d</m> selbst als gerade
+        Linien dargestellt werden, von den Alten dadurch darstellen
+        <!-- page 10 (PDF 27) -->
+        lassen, daß auf einer Geraden neben einander Stücke abgetragen
+        würden, die in den Verhältnissen <m>\alpha</m>, <m>\beta</m>, <m>\gamma\ldots</m> zu <m>x</m>, <m>y</m>, <m>z\ldots</m>
+        stehen.  Der Abstand zwischen dem Anfangspunkt und dem
+        Punkt, den man durch successives Abtragen der Stücke erreicht,
+        wird dann <m>d</m> sein.  Auf ähnliche Weise kann man verfahren,
+        wenn andere Vorzeichen in der Gleichung vorkommen.  Ebenso
+        wie wir bei der jetzt gebräuchlichen Darstellung im Gedächtnis
+        behalten müssen, was jeder einzelne von unseren Buchstaben
+        bedeutet, ebenso mußten die Alten behalten, was das für Stücke
+        waren, die man abgetragen hatte; dann aber hatten die Alten
+        ebenso wie wir eine Darstellung der Gleichung.  Bei den Alten
+        kann die notwendige Gedächtnisarbeit bisweilen dadurch etwas
+        unterstützt worden sein, daß die Hülfsfigur in direkte konstruktive
+        Verbindung mit der Hauptfigur gebracht wurde; oft dagegen,
+        und so häufig bei <em>Archimedes</em>, ist sie daneben gezeichnet.
+    </p>
+    <p>
+        Mit Hülfe einer solchen Darstellung werden Gleichungen
+        ersten Grades auf Wegen gelöst, welche viel mit unserer algebraischen
+        Behandlung gemeinsam haben.  Doch ist die unbekannte
+        Größe mit einem unbekannten Punkt vertauscht, der
+        nicht durch seinen Abstand von einem im voraus gewählten
+        Anfangspunkt bestimmt wird, sondern dessen Abstände von
+        gegebenen Punkten ohne Unterschied benutzt werden.  Die
+        Umformungen der Gleichung werden oft durch Einführung neuer
+        bekannter Punkte dargestellt.  Beispiele für diese Operationen
+        finden sich in der Schrift des <em>Archimedes</em> über das Gleichgewicht
+        ebener Figuren II, nach der wir im <xref ref="ch20" text="custom">20sten Abschnitt</xref>
+        eine Lösung einer Gleichung wiedergeben, sowie in seiner Schrift
+        über schwimmende Körper II<!-- Original: footnote 1 --><fn>
+        Man vergl. das historische Werk von <em>Maximilien Marie</em>, I, S.
+        117<ndash/>127.</fn>.
+    </p>
+    <p>
+        Das hier beschriebene Hülfsmittel würde indessen nicht
+        sonderlich weit gereicht haben, wenn man sich damit begnügt
+        hätte auf diese Weise die eine Dimension der geraden Linie zu
+        benutzen.  Es hat seine Hauptbedeutung dadurch erhalten, <em>daß
+        man um Produkte darzustellen in den Flächen ein
+        Mittel besaß</em>, welches teils in der Anwendung viel bequemer
+        <!-- page 11 (PDF 28) -->
+        war als zusammengesetzte Verhältnisse, teils es ermöglichte aus
+        der mannigfaltigen Art, wie Flächen sich in der Ebene umlegen
+        lassen, ja aus den eigentlichen planimetrischen Sätzen Nutzen
+        zu ziehen.
+    </p>
+    <p>
+        Wenn wir sagen, daß eine Fläche, vorläufig die eines
+        Rechtecks, ein Produkt darstellte, nämlich das der beiden
+        Seiten, so müssen wir uns allerdings beeilen hinzuzufügen, daß
+        wir damit meinen, daß es in den Untersuchungen der Alten
+        <em>dieselbe</em> Rolle spielte wie ein Produkt von zwei allgemeinen
+        Zahlen in den unsrigen.  Für die Alten indessen, welche nur
+        Produkte aus ganzen oder wenigstens rationalen Zahlen anerkannten,
+        konnte es nur zur Darstellung eines Produktes dienen,
+        wenn die Seiten ein gemeinschaftliches Maß hatten, welches als
+        Einheit genommen werden konnte.  Daß es im letzteren Falle
+        wirklich benutzt wurde um Zahlenprodukte darzustellen, geht
+        unter anderem hervor aus Namen wie <em>ebene Zahlen</em>, d. h.
+        solche, welche aus zwei Faktoren zusammengesetzt sind, und
+        <em>quadratische Zahlen</em>, und daraus, daß zwei Zahlen <em>ähnlich</em>
+        heißen, wenn sie sich wie zwei Quadratzahlen verhalten,
+        weil sie sich dann durch ähnliche Rechtecke mit kommensurablen
+        Seiten darstellen lassen.  Daß die allgemeingültige
+        Verbindung zwischen zwei Größen, welche durch das Rechteck
+        mit diesen Größen als Seiten dargestellt wird, ganz übereinstimmt
+        mit der bereits erwähnten <mdash/> aber später erfundenen <mdash/>
+        Bildung von Produkten, welche auf <em>Euklids</em> (Eudoxus') Proportionslehre
+        gegründet wurde, sieht man aus Satz 23 im
+        sechsten Buche Euklids, der aussagt, daß zwei Parallelogramme
+        mit demselben Winkel im zusammengesetzten Verhältnis der
+        Seiten stehen.
+    </p>
+    <p>
+        Nach diesen Bemerkungen können wir ohne mißverstanden
+        zu werden im Folgenden <em>durh</em> <m>a\cdot b</m> <em>das Rechteck mit den
+        Seiten</em> <m>a</m> <em>und</em> <m>b</m> <em>bezeichnen</em> und durch <m>a^2</m> das Quadrat mit
+        der Seite <m>a</m>.  Diese Bedeutung muß aber in der That festgehalten
+        werden, und ich werde oft Grund haben daran zu
+        erinnern, daß mit Figuren operiert wird.  Ich muß das thun,
+        nicht nur mit Rücksicht auf die Gefahr der Versuchung, den Alten
+        Erleichterungen modernen Ursprungs zuzuschreiben.  Die Gefahr
+        <!-- page 12 (PDF 29) -->
+        hierfür dürfte von geringerer Bedeutung sein, weil die Verbindung
+        zwischen Rechteck und Produkt, wie oben bemerkt,
+        den Alten nicht fremd war, wenn dieselbe auch nicht in
+        allgemeingültigen Beweisen anerkannt wurde.  Es ist gerade so
+        große Gefahr dafür vorhanden, daß man, wenn man vergißt,
+        daß die Alten mit Figuren operierten, die damit verbundenen
+        eigentümlichen Erleichterungen übersieht, welche die Alten ihrerseits
+        vor uns voraus haben konnten.
+    </p>
+    <p>
+        Die hierher gehörenden Operationen sind so einfach, daß
+        sie unmittelbar verstanden werden, wo man bei den Beweisen
+        der Alten auf sie stößt, und bedürfen insofern keiner Erklärung.
+        Hier kommt es uns aber darauf an klar zu legen, daß sie eine
+        wirkliche Methode bildeten, die vor Euklids Zeit entwickelt sein
+        muß, und welche die Alten mit so großer Fertigkeit anwendeten,
+        daß die Einübung derselben sicher mit zu einer guten mathematischen
+        Ausbildung gehört haben muß.  Um das nachzuweisen
+        müssen wir das erste uns bekannte Auftreten dieser
+        Operationen untersuchen, nämlich in <em>Euklids zweitem Buch</em>,
+        das durch und durch auf dieser Methode aufgebaut ist.
+    </p>
+    <p>
+        Die 10 ersten Sätze im zweiten Buche Euklids lassen sich
+        folgendermaßen schreiben:
+        <!-- The numbers 1. to 10. stand at the left of the lines, as printed; they are Euclid's proposition numbers, not equation numbers. -->
+        <md>
+            <mrow>\text{1.}\amp\quad a(b + c + d + \ldots) = ab + ac + ad + \ldots,</mrow>
+            <mrow>\text{2.}\amp\quad (a + b)^2 = (a + b)a + (a + b)b,</mrow>
+            <mrow>\text{3.}\amp\quad (a + b)a = a^2 + ab,</mrow>
+            <mrow>\text{4.}\amp\quad (a + b)^2 = a^2 + b^2 + 2ab,</mrow>
+            <mrow>\text{5.}\amp\quad (a - b)b + (\tfrac{1}{2}a - b)^2 = (\tfrac{1}{2}a)^2 \text{ oder}</mrow>
+            <mrow>\amp\quad (a - b)b + (b - \tfrac{1}{2}a)^2 = (\tfrac{1}{2}a)^2,</mrow>
+            <mrow>\text{6.}\amp\quad (a + b)b + (\tfrac{1}{2}a)^2 = (\tfrac{1}{2}a + b)^2 \text{ oder}</mrow>
+            <mrow>\amp\quad b(b - a) + (\tfrac{1}{2}a)^2 = (b - \tfrac{1}{2}a)^2,</mrow>
+            <mrow>\text{7.}\amp\quad a^2 + b^2 = 2ab + (a - b)^2,</mrow>
+            <mrow>\text{8.}\amp\quad 4ab + (a - b)^2 = (a + b)^2,</mrow>
+            <mrow>\text{9.}\amp\quad (a - b)^2 + b^2 = 2(\tfrac{1}{2}a)^2 + 2(\tfrac{1}{2}a - b)^2 \text{ oder}</mrow>
+            <mrow>\amp\quad (a - b)^2 + b^2 = 2(\tfrac{1}{2}a)^2 + 2(b - \tfrac{1}{2}a)^2,</mrow>
+            <mrow>\text{10.}\amp\quad b^2 + (a + b)^2 = 2(\tfrac{1}{2}a)^2 + 2(\tfrac{1}{2}a + b)^2 \text{ oder}</mrow>
+            <mrow>\amp\quad (b - a)^2 + b^2 = 2(\tfrac{1}{2}a)^2 + 2(b - \tfrac{1}{2}a)^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Diese algebraischen Darstellungen lassen sich übrigens
+        etwas verändern durch Änderung der Bedeutung der Bezeichnungen,
+        <!-- page 13 (PDF 30) -->
+        welche wir den Abständen zwischen den Punkten
+        einer Linie geben.
+    </p>
+    <p>
+        Unsere erste Gleichung ist nur ein Ausdruck dafür, daß
+        ein Rechteck durch Parallelen zu der einen Seite (der Höhe)
+        in neue Rechtecke geteilt wird, deren Grundlinien zusammen
+        die des gegebenen ausmachen.  Die Sätze 2 und 3 sind solche
+        specielle Fälle von 1, in welchen ein Rechteck mit einem Quadrat
+        vertauscht ist.  Die Gleichung 4 muß aufgefaßt werden
+        als Ausdruck für die in <xref ref="ch1-figure-1" text="custom">Fig. 1</xref> dargestellte Zerlegung eines
+        Quadrates mit der Seite <m>a + b</m>.  Die Gleichungen 5 und 6, von
+        deren weiterer Bedeutung wir bald reden werden, drücken auf
+        dieselbe Weise die auf 4 gegründeten Eigenschaften bei den
+        <xref ref="ch1-figure-2" text="custom">Figuren 2</xref> und <xref ref="ch1-figure-3" text="custom">3</xref> aus, wo <m>C</m> die Mitte der Strecke <m>AB</m>, die wir
+        gleich <m>a</m> gesetzt haben, ist, während <m>DB</m> oder <m>AD</m> <m>b</m> genannt ist,
+        und auf ähnliche Weise drücken 7 und 8 Sätze aus, deren
+        Richtigkeit unmittelbar an den Figuren hervortritt, deren Eigenschaften
+        sie darstellen.
+    </p>
+    <!-- Original: Fig. 1 -->
+    <figure xml:id="ch1-figure-1">
+        <caption/>
+        <image source="ch1-figure-1" width="35%">
+            <description>
+                <p>
+                    A square divided by one vertical and one horizontal line into four parts: a large square
+                    labelled <m>a^2</m> at the lower left, a small square labelled <m>b^2</m> at the upper right,
+                    and two rectangles labelled <m>ab</m>, one across the top and one down the right side.
+                    A dashed diagonal runs from the lower left corner to the upper right corner through the
+                    common corner of the two squares.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 2 -->
+    <figure xml:id="ch1-figure-2">
+        <caption/>
+        <image source="ch1-figure-2" width="48%">
+            <description>
+                <p>
+                    A segment <m>AB</m> with points <m>C</m> and <m>D</m> on it, in the order <m>A</m>, <m>C</m>,
+                    <m>D</m>, <m>B</m>.  A long narrow rectangle stands below <m>AB</m>, with lower left corner
+                    <m>K</m>; below <m>CB</m> a square <m>CB E N</m> is drawn, with <m>N</m> under <m>C</m> and
+                    <m>E</m> under <m>B</m>.  The lower side of the narrow rectangle meets the vertical through
+                    <m>D</m> at <m>M</m>; a dashed diagonal runs from <m>N</m> through <m>M</m> to <m>B</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 3 -->
+    <figure xml:id="ch1-figure-3">
+        <caption/>
+        <image source="ch1-figure-3" width="56%">
+            <description>
+                <p>
+                    A segment <m>AD</m> with points <m>C</m> and <m>B</m> on it, in the order <m>A</m>, <m>C</m>,
+                    <m>B</m>, <m>D</m>.  A long narrow rectangle stands below <m>AD</m>, from <m>A</m> to the
+                    corner <m>K</m> on the left and to <m>M</m> on the right, under <m>D</m>.  Below <m>CD</m> a
+                    square is drawn; the vertical through <m>B</m> ends at its lower side at <m>g</m>.  A dashed
+                    diagonal runs from the lower left corner of the square, under <m>C</m>, through the point
+                    under <m>B</m> on the lower side of the narrow rectangle, to <m>D</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <!-- page 14 (PDF 31) -->
+    <p>
+        Das in diesen Sätzen angewandte Verfahren läßt sich im
+        allgemeinen benutzen um den geometrischen Satz zu beweisen,
+        welcher dem algebraischen entspricht, daß mehrgliedrige Größen
+        multipliciert werden, indem man alle Glieder der einen mit
+        allen Gliedern der anderen Größe multipliciert.  Die beiden
+        letzten Identitäten 9 und 10 lassen sich entweder auf dieselbe
+        Weise oder aus den vorhergehenden Sätzen ableiten, aber
+        <em>Euklid</em> zieht es vor, den schon im ersten Buche bewiesenen
+        <em>Pythagoreischen</em> Lehrsatz zu benutzen.
+    </p>
+    <p>
+        Da sich für die entwickelten Sätze, wie wir sehen werden,
+        bestimmte Anwendungen nachweisen lassen, und da die entsprechenden
+        algebraischen Sätze zum Teil auch in unsern
+        Lehrbüchern der Algebra ausdrücklich hervorgehoben werden,
+        so bietet der Umstand, daß Euklid nur diese nennt, keineswegs
+        Veranlassung zu dem Glauben, daß dies die einzigen
+        Anwendungen sind, welche er und seine Vorgänger von dem
+        benutzten Verfahren machen konnten.  Man kann im Gegenteil
+        sagen, daß die Anwendungen zahlreich genug sind um Anleitung
+        zu geben dasselbe Verfahren überall anzuwenden, wo
+        es anwendbar ist.
+    </p>
+    <p>
+        Außer der hier benutzten <em>Multiplikation</em> mehrgliedriger
+        Größen, verbunden mit einer Vereinigung durch Addition und
+        Subtraktion, trifft man bereits im ersten Buche Euklids die
+        geometrische Operation, welche der <em>Division</em> eines Produktes
+        von zwei Größen durch eine dritte entspricht.  Diese besteht
+        darin, die aus den beiden ersten gebildete Fläche an die dritte
+        anzulegen (<foreign xml:lang="el">παραβάλλειν</foreign>), d. h. dasselbe in ein Rechteck mit
+        der dritten als Seite zu verwandeln.  Dadurch wird man auch
+        in den Stand gesetzt, die <em>Summe</em> oder <em>Differenz</em> solcher
+        Rechtecke, welche keine Seite gemeinschaftlich haben, zu einem
+        einzigen Rechteck zu vereinigen.
+    </p>
+    <p>
+        <em>Radicierung</em> oder Lösung <em>rein quadratischer</em> Gleichungen
+        haben wir in der Aufgabe ein Rechteck in ein Quadrat
+        zu verwandeln, wozu Euklid (II, 14) unsere Konstruktion der
+        mittleren Proportionale benutzt; da er aber noch nicht zur
+        Proportionslehre gelangt ist, so beweist er die Richtigkeit der
+        <!-- page 15 (PDF 32) -->
+        Konstruktion durch den pythagoreischen Lehrsatz.  Sein Beweis,
+        der am nächsten der algebraischen Umformung
+        <md>
+            x^2 = ab = \left(\frac{a + b}{2}\right)^2 - \left(\frac{a - b}{2}\right)^2
+        </md>
+        entspricht, ist im übrigen auf den vorhergehenden Satz 5 gestützt,
+        hätte sich aber ebenso leicht auf den Satz 6 gründen
+        lassen.  Ob man den einen oder den anderen zu benutzen hat,
+        beruht darauf, ob man <mdash/> beim Beweise oder der Herleitung,
+        denn die Konstruktion ist dieselbe <mdash/> damit beginnt eine der
+        Strecken <m>a</m> und <m>b</m> entweder auf der anderen oder auf der Verlängerung
+        der anderen abzutragen<!-- Original: footnote 1 --><fn>
+        Wenn Euklid statt 5 den Satz 6 benutzt und den Beweis für diesen
+        Hülfssatz in den Beweis für die Konstruktion hineingezogen hätte, so
+        würde diese Begründung vollkommen übereinstimmen mit einer Herleitung
+        derselben Konstruktion, welche sich bei dem indischen Mathetiker
+        <em>Baudhâyana</em> findet (vergl. Cantor, <pubtitle>Vorlesungen</pubtitle> S. 545).  Ich bin
+        deshalb mit <em>Cantor</em> vollkommen darin einig, diese Herleitung für
+        übereinstimmend mit der griechischen Geometrie zu halten, während
+        <em>Hankel</em> durchgehends geneigt ist die Anwendungen von Flächenoperationen
+        für der indischen Geometrie eigentümlich und der griechischen
+        fremd zu betrachten.  Diese Auffassung wird widerlegt werden
+        durch unsere Darlegung der Rolle, welche Flächenoperationen sowohl
+        in der elementaren Geometrie der Griechen wie in ihrer Lehre von
+        den Kegelschnitten gespielt haben, wenn dieselben auch an beiden
+        Orten in das strenge Gewand griechischer Darstellungskunst gekleidet
+        sind.</fn>.
+    </p>
+    <p>
+        Um demnächst zu erfahren, wie weit die Bekanntschaft
+        der Alten mit <em>gemischten quadratischen Gleichungen</em>
+        und deren Lösung oder Reduktion auf rein quadratische Gleichungen
+        sich erstreckte, wird es zweckmäßig sein zu prüfen,
+        welche <em>Gestalt</em> die quadratische Gleichung in der Sprache der
+        geometrischen Algebra annehmen mußte, und welche Hülfsmittel
+        diese demnächst darbot um die Lösung zu finden.
+    </p>
+    <p>
+        Wir wollen zuerst die Gleichung
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch1-eq-1" number="yes">x^2 + ax = b^2,</mrow>
+        </md>
+        betrachten, wo wir uns denken, daß das konstante Glied,
+        welches jedenfalls eine Fläche darstellen muß, in ein Quadrat
+        verwandelt ist, eine Verwandlung, welche, wenn die Fläche erst
+        <!-- page 16 (PDF 33) -->
+        zu einem Rechteck gemacht ist, durch den eben erwähnten
+        Satz II, 14 vorgenommen wird.  Dieses Quadrat soll gleich der
+        Summe aus dem Rechteck <m>ax</m> mit der gegebenen Seite <m>a</m> und
+        der unbekannten Seite <m>x</m> und aus dem Quadrat über
+        dieser letzteren Seite sein.  Die Aufgabe besteht also
+        darin, an eine gegebene Linie <m>AB = a</m> ein Rechteck
+        <m>(AM)</m> von gegebener Größe <m>b^2</m> anzulegen, so daß ein
+        Quadrat <m>(BM) = x^2</m> übrig bleibt.  Diese Aufgabe ist
+        sogar ihrem Wortlaute nach als specieller Fall miteinbegriffen
+        in Eukl. VI, 29, wo nur das Rechteck vertauscht ist mit einem
+        Parallelogramm mit gegebenem Winkel, das überschießende
+        Quadrat mit einem Parallelogramm (<foreign xml:lang="el">παραλληλόγραμμον ὑπερβάλλον</foreign>)
+        von gegebener Form.
+    </p>
+    <!-- Original: Fig. 4 (set at the left of the paragraph above, with the text running round it) -->
+    <figure xml:id="ch1-figure-4">
+        <caption/>
+        <image source="ch1-figure-4" width="54%">
+            <description>
+                <p>
+                    A segment <m>AD</m> with points <m>C</m> and <m>B</m> on it, in the order <m>A</m>, <m>C</m>,
+                    <m>B</m>, <m>D</m>.  A long narrow rectangle stands below <m>AD</m>, with lower left corner
+                    <m>K</m> and lower right corner <m>M</m>, under <m>D</m>.  Below <m>CD</m> a square is drawn
+                    in dashed lines, and a dashed vertical runs down from <m>B</m> to its lower side.  There is
+                    no diagonal.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wenn wir uns nun an die Lösung der gestellten Aufgabe
+        machen, so setzen wir von den früher erwähnten Sätzen den
+        Satz 4 und die dazu gehörende <xref ref="ch1-figure-1" text="custom">Fig. 1</xref> als bekannt voraus.
+        Indem wir dann, um eine <em>Analysis</em> von derselben Art zu bekommen,
+        wie die Alten sie benutzten<!-- Original: footnote 1 (it runs on to the foot of page 17; three paragraphs in the original, joined here because a footnote holds no paragraphs) --><fn>
+        <em>Euklid</em> bedient sich in den Elementen und <em>Apollonius</em> fast überall
+        in seiner Lehre von den Kegelschnitten der <em>synthetischen</em> Darstellungsart,
+        welche darin besteht, zuerst den Satz oder die Aufgabe,
+        welche bewiesen oder gelöst werden sollen, anzugeben, im
+        letzteren Falle demnächst die Lösung folgen zu lassen, und endlich
+        in beiden Fällen zuletzt den Beweis für den aufgestellten Satz oder
+        die Lösung zu geben.  Auf diesem Wege erfahren wir, daß dasjenige,
+        was ausgesagt ist, wahr ist, aber nicht wie man darauf gekommen
+        ist es zu sagen.  Etwas mehr erfährt man unmittelbar,
+        wenn die Alten auch die <em>Analysis</em> einer Aufgabe mitteilen, welche
+        darin besteht sich dieselbe gelöst zu denken und aus dieser Voraussetzung
+        solche neue Verbindungen abzuleiten, welche zur wirklichen
+        Lösung dienen können.  Dasselbe kann man in der Regel dadurch
+        erreichen, daß man selbst aus der vorliegenden synthetischen Darstellung
+        durch Umkehrung aller Operationen die Analysis bildet, welche
+        in jedem Falle angewandt sein konnte und in vielen Fällen von den
+        <!-- footnote continues on page 17 (PDF 34) -->
+        Alten wirklich angewandt worden ist.  In Betreff der Theoreme gilt
+        etwas ähnliches, da das, was sie aussagen, in der Regel als Antwort
+        auf eine Frage, also als Lösung einer gewissen Aufgabe betrachtet
+        werden kann.
+        <!-- second paragraph of the footnote -->
+        Bei <em>Hankel</em>, <pubtitle>Zur Geschichte der Mathematik</pubtitle> u. s. w. S. 137 ff.
+        findet sich eine sehr hübsche und durch Beispiele erläuterte Schilderung
+        der <em>Analysis</em> und <em>Synthesis</em> der Alten.  Ich will hier ein
+        Beispiel aus der neueren Mathematik anführen, welches vielleicht
+        am deutlichsten die rein logische Ausbeute der beiden Operationen
+        zeigen wird, daß nämlich die <em>Analysis</em> zu allen den Lösungen führt,
+        die eine Aufgabe überhaupt haben kann, so daß man <em>dagegen gesichert
+        wird irgend eine zu vergessen</em>, während man durch
+        einen <em>synthetischen Beweis</em> sich der <em>Richtigkeit</em> der Lösungen
+        versichert, zu denen man gelangt.  Das Beispiel ist die Behandlung einer
+        beliebigen Aufgabe in der Weise, daß man sie auf eine Gleichung
+        bringt, diese löst und die Lösungen einer Probe unterwirft.  Der oder
+        den Unbekannten eine Bezeichnung zu geben und dieselben in eine oder
+        mehrere Gleichungen einzuführen ist dasselbe, als wenn man sich diese
+        befriedigt, also die Aufgabe gelöst denkt.  Diese Operation, in Verbindung
+        mit der Lösung der Gleichungen, macht eine <em>Analysis</em> aus; das
+        Probieren der Wurzeln ist der <em>synthetische</em> Beweis für die Richtigkeit
+        der gefundenen Lösungen.  Diese Probe läßt sich entbehren, wenn in
+        der Analysis keine Operationen gebraucht sind, welche sich nicht umkehren
+        lassen, dagegen nicht, wenn man durch Potenzieren ein Wurzelzeichen
+        fortgeschafft hat, welches nach der Voraussetzung mit einem
+        gewissen Vorzeichen genommen war.  Auf diese Weise würden die
+        Alten in vielen Fällen ihre Synthesis haben entbehren können, nachdem
+        sie die Analysis aufgestellt hatten, <em>wenn</em> sie bestimmte Regeln
+        dafür gehabt hätten, welche von ihren Operationen umkehrbar waren.
+        In Ermanglung dessen versicherten sie sich in der Regel durch eine
+        Synthesis, welche in einer durchgeführten Umkehrung der einzelnen
+        Operationen der Analysis bestand, daß die aufgestellten Lösungen
+        richtig waren.  Wo sie die Analysis unterließen, erhielt man dagegen
+        keinen Beweis dafür, daß nicht andere Lösungen möglich waren.
+        <!-- third paragraph of the footnote -->
+        <em>Die Worte Analysis und Synthesis werden in der Folge
+        stets nur in ihren einfachen antiken Bedeutungen gebraucht
+        werden, und die Adjektive analytisch und synthetisch
+        in Übereinstimmung hiermit.</em>  Nur wenn wir von <q>der
+        analytischen Geometrie</q> sprechen, verstehen wir darunter im besonderen
+        die Cartesische, wenn nicht ausdrücklich etwas anderes bemerkt ist.</fn>,
+        damit beginnen uns
+        <!-- page 17 (PDF 34) -->
+        die Aufgabe in <xref ref="ch1-figure-4" text="custom">Fig. 4</xref> gelöst zu denken, so liegt es nahe, demnächst
+        durch Umformung der Figur zu versuchen ein Quadrat
+        von bekannter Größe zu bilden.  Das läßt sich erreichen, wenn
+        <!-- page 18 (PDF 35) -->
+        man das Rechteck <m>(KB)</m> in zwei Hälften teilt und darauf in
+        Übereinstimmung mit <xref ref="ch1-figure-1" text="custom">Fig. 1</xref> die eine Hälfte <m>(KC)</m> so umlegt,
+        daß die ganze gegebene Fläche
+        <md>
+            (KD) = 2\cdot\tfrac{1}{2}ax + x^2 = b^2
+        </md>
+        zu einem <q>Gnomon</q> wird, welcher in Verbindung mit dem bekannten
+        Quadrat <m>(\tfrac{1}{2}a)^2</m> ein Quadrat von dem bekannten Inhalt
+        <m>b^2 + (\tfrac{1}{2}a)^2</m> ausmacht.  Die Seite desselben <m>CD = x + \tfrac{1}{2}a</m> wird
+        demnächst durch den pythagoreischen Lehrsatz bestimmt, und
+        dadurch ist die Aufgabe gelöst, denn nun läßt sich der Punkt
+        <m>D</m> konstruieren.  <m>x = BD</m> wird dann auch gefunden sein.
+    </p>
+    <p>
+        Abgesehen von dem Unterschiede zwischen der geometrischen
+        und algebraischen Darstellungsform haben wir hier genau
+        dasselbe ausgeführt, als wenn wir jetzt die aufgestellte Gleichung
+        dadurch lösen, daß wir auf beiden Seiten des Gleichheitszeichens
+        <m>(\tfrac{1}{2}a)^2</m> addieren.  Und gleichzeitig zeigt es sich, daß unsere
+        Analysis vollkommen zu der <em>Synthesis</em> paßt, welche wir mit
+        Beziehung auf die verallgemeinerte Aufgabe bei Eukl. VI, 29
+        finden.
+    </p>
+    <p>
+        Daß man nun auch ohne diese auf Euklids (oder Eudoxus')
+        Proportionslehre gegründete Verallgemeinerung, und wahrscheinlich
+        früher, genau dieselbe Lösung auf die von uns behandelte
+        speciellere Aufgabe angewandt hat, geht daraus hervor, daß
+        Satz 6 des zweiten Buches eine vollständige Andeutung zu derselben
+        Lösung giebt, wie dies sowohl die mit <xref ref="ch1-figure-4" text="custom">Fig. 4</xref> ganz
+        übereinstimmende <xref ref="ch1-figure-3" text="custom">Fig. 3</xref> als auch unsere algebraische Darstellung
+        desselben (wenn man <m>b</m> mit <m>x</m> vertauscht) zeigen.
+    </p>
+    <p>
+        <xref ref="ch1-figure-3" text="custom">Fig. 3</xref> oder <xref ref="ch1-figure-4" text="custom">4</xref> zeigen ferner unmittelbar, daß dieselbe Aufgabe
+        auch in der Form gestellt sein kann, zwei Strecken <m>AD</m>
+        und <m>BD</m> zu bestimmen, deren Differenz <m>a</m> und Rechteck <m>b^2</m>
+        gegeben sind.  Das bemerkt Euklid auch ausdrücklich <pubtitle>Data</pubtitle> 84.
+        Die Strecke <m>AD</m> würde Wurzel der Gleichung
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch1-eq-2" number="yes">x^2 - ax = b^2</mrow>
+        </md>
+        sein, was wir auch durch unsere zweite algebraische Darstellung
+        des Satzes 6 angedeutet haben.  Eben deshalb braucht Euklid
+        nicht die geometrische Aufgabe, welche die unmittelbare Übersetzung
+        dieser Gleichung sein würde, besonders zu behandeln;
+        denn jede Frage, welche von dieser Gleichung abhängig ist,
+        <!-- page 19 (PDF 36) -->
+        läßt sich in Abhängigkeit von der sorgfältig behandelten Gleichung
+        <m>x^2 + ax = b^2</m> bringen.  Da negative Größen unbekannt
+        waren, so erhielt jede von diesen Gleichungen nur eine Wurzel.
+    </p>
+    <p>
+        Auf ganz ähnliche Weise ist die Gleichung
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch1-eq-3" number="yes">ax - x^2 = b^2</mrow>
+        </md>
+        bei Euklid behandelt.  Diese muß geometrisch folgendermaßen
+        ausgedrückt werden: an eine gegebene Strecke <m>a</m> ein Rechteck
+        von gegebenem Inhalt <m>b^2</m> so anzulegen, daß die fehlende Figur
+        ein Quadrat wird.  Diese Aufgabe, deren Lösung aus Euklid
+        II, 5 (vergl. <xref ref="ch1-figure-2" text="custom">Fig. 2</xref>, wo dann <m>AB = a</m>, <m>(KD) = b^2</m> und <m>BD = x</m>)
+        hervorgeht, findet sich verallgemeinert in VI, 28, so daß das
+        Rechteck mit einem Parallelogramm mit gegebenem Winkel
+        vertauscht wird, das Quadrat mit einem fehlenden Parallelogramm
+        (<foreign xml:lang="el">παραλληλόγραμμον ἐλλεῖπον</foreign>) von gegebener Form.  Die
+        Lösung ist auch hier in anderer Sprache dieselbe wie die der
+        jetzigen Algebra, indem sie darin besteht durch Subtraktion
+        beider Seiten der Gleichung von <m>\left(\frac{a}{2}\right)^2</m> ein Quadrat über der
+        <m>CD = \frac{a}{2} - x</m> mit bekanntem Inhalt <m>\left(\frac{a}{2}\right)^2 - b^2</m> zu bilden.
+    </p>
+    <p>
+        Der Lösung, welche in VI, 28 vollständig ausgeführt wird,
+        wird in VI, 27 eine Bedingung für die Möglichkeit vorausgeschickt,
+        welche für den hier behandelten Fall darauf hinauslaufen
+        würde, daß die Fläche <m>b^2</m> nicht größer als <m>\left(\frac{a}{2}\right)^2</m>
+        sein darf.
+    </p>
+    <p>
+        Indem Euklid im Beweise für die Unmöglichkeit, daß
+        <m>b^2 \gt \left(\frac{a}{2}\right)^2</m>, einmal <m>x \lt AC</m> (<xref ref="ch1-figure-2" text="custom">Fig. 2</xref>), und dann <m>x \gt AC</m> (was sich
+        an <xref ref="ch1-figure-2" text="custom">Fig. 2</xref> dadurch darstellen ließe, daß man <m>x = AD</m> setzt, wodurch
+        das Rechteck mit gegebenem Inhalt die Grundlinie <m>BD</m>
+        erhalten würde) zu nehmen versucht, giebt er zu erkennen, daß
+        er sehr wohl weiß, daß der Aufgabe, welche durch die Gleichung
+        ausgedrückt wird, ebensowohl genügt wird durch <m>x = AD</m>
+        wie durch <m>x = BD</m>.  Wenn er nichtsdestoweniger VI, 28 nur
+        éine Lösung angiebt, so muß das <em>entweder</em> darauf beruhen,
+        daß er meint, die gestellte Aufgabe enthalte nur die Forderung
+        ein Rechteck anzulegen, welches der gestellten Bedingung genügt,
+        <!-- page 20 (PDF 37) -->
+        nicht aber <em>alle</em> solche Rechtecke zu finden, <em>oder</em> darauf, daß
+        dasjenige, welches Euklid finden will, eben das Rechteck <m>AM</m>
+        ist, welches an <m>AB</m> angelegt wird, und dies bleibt dasselbe,
+        einerlei ob es an diese Linie mit der größeren Seite längs <m>AD</m>
+        oder mit der kleineren längs <m>DB</m> gelegt wird, wenn auch das
+        fehlende Quadrat verschieden wird<!-- Original: footnote 1 --><fn>
+        Vergl. Buch X, 43 ff., worin Euklid sagt, daß es <em>nur einen Punkt
+        giebt</em>, welcher eine Strecke auf eine gegebene Weise teilt, aber im
+        Beweise ausdrücklich bemerkt, daß er den zweiten Punkt ausschließt,
+        der die Strecke in <em>dieselben</em> beiden Abschnitte teilt.</fn>.
+    </p>
+    <p>
+        Diese letztere Erklärung erscheint namentlich natürlich,
+        wenn man beachtet, daß Euklid sowohl in Satz 85 der <pubtitle>Data</pubtitle>
+        wie im Hülfssatz zu den Elementen X, 18 die eben beschriebene
+        Flächenanlegung zur Bestimmung von Strecken benutzt, von
+        denen die Summe sowohl wie der Inhalt des daraus gebildeten
+        Rechtecks gegeben ist.  Diese symmetrische Aufgabe <em>hat</em> nur
+        éine Lösung, und daß Euklid auch nicht von mehr als éiner
+        Auflösung in der mit dieser Aufgabe wesentlich identischen
+        Flächenanlegung spricht, ist eigentlich nicht auffälliger, als wenn
+        ein Schriftsteller der Gegenwart den Gleichungen
+        <md>
+            <mrow>x + y \amp= a,</mrow>
+            <mrow>xy \amp= b^2</mrow>
+        </md>
+        nur die Lösungen
+        <md>
+            x = \frac{a + \sqrt{a^2 - b^2}}{2},\quad y = \frac{a - \sqrt{a^2 - b^2}}{2}
+        </md>
+        beilegt, im Vertrauen darauf, daß die Symmetrie zu augenfällig
+        ist, als daß es nötig sein sollte ausdrücklich hervorzuheben,
+        daß die beiden Werte sich auch vertauschen lassen<!-- Original: footnote 2 --><fn>
+        Man vergleiche die citierte Arbeit von Tannery.</fn>.
+    </p>
+    <p>
+        Jedenfalls ist es unrichtig aus dem Umstande, daß bei
+        Euklid eine ausdrückliche Erwähnung der einen Wurzel einer
+        quadratischen Gleichung in dem Falle fehlt, wo dieselbe wirklich
+        zwei (d. h. zwei positive) hat, und aus einem entsprechenden
+        Mangel bei <em>Diophantus</em> zu schließen, daß den Alten überhaupt
+        der Sinn fehlte für die Bedeutung einer Untersuchung
+        darüber, wie viele Lösungen eine Aufgabe haben könnte<!-- Original: footnote 3 --><fn>
+        <em>Hankel</em> hebt diesen Mangel a. a. O. S. 162 in sehr starken Ausdrücken
+        hervor.</fn>.
+    </p>
+    <!-- page 21 (PDF 38) -->
+    <p>
+        Daß dies nicht der Fall gewesen ist, geht deutlich aus
+        der Art und Weise hervor, wie <em>Apollonius</em> in der Vorrede
+        zum vierten Buch über die Kegelschnitte<!-- Original: footnote 1 --><fn>
+        Man vergl. unseren <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> den <em>Diorismus</em>
+        (Abgrenzung) einer Aufgabe bespricht.  Dieser besteht nach
+        dem Wortlaut des Namens vor allem in einer Angabe der
+        Grenzen, innerhalb deren eine Aufgabe überhaupt möglich
+        ist <mdash/> und eine solche giebt Euklid, wie wir gesehen haben,
+        für die quadratische Gleichung in VI, 27 <mdash/>; aber die Ausdrücke
+        des Apollonius zeigen, daß der Diorismus zugleich den
+        Zweck hat die Grenzen anzugeben, innerhalb deren eine Aufgabe
+        eine größere oder geringere Anzahl Lösungen haben
+        kann, und dann zu sagen, wie viele sich in jedem einzelnen
+        Fall ergeben.
+    </p>
+    <p>
+        In genauester Übereinstimmung hiermit steht außer vielem
+        anderen <em>Apollonius'</em> eigene Anwendung der Flächenanlegung
+        oder der quadratischen Gleichungen in der durch das Arabische
+        erhaltenen Schrift über <em>den Verhältnisschnitt</em><!-- Original: footnote 2 --><fn>
+        Lateinisch herausgegeben von <em>Halley</em> (<pubtitle>De sectione rationis</pubtitle> etc.).</fn>.  Der Inhalt
+        dieser Schrift, den wir im <xref ref="ch15" text="custom">15ten Abschnitt</xref> genauer besprechen
+        werden, besteht in einer Behandlung der geometrischen Aufgabe:
+        durch einen Punkt eine gerade Linie zu ziehen, welche
+        auf zwei gegebenen Geraden von gegebenen Punkten an Stücke
+        abschneidet, welche in einem gegebenen Verhältnis stehen.
+        Diese Aufgabe wird gelöst durch Zurückführung auf Flächenanlegung,
+        welche bis auf den Unterschied, der zwischen unserer
+        und der geometrischen Algebra besteht, mit einer modernen
+        algebraischen Behandlung und Zurückführung auf eine Gleichung
+        zweiten Grades übereinstimmt.  Die Aufgabe ist allerdings in
+        so viele Fälle geteilt, daß die Wurzeln, welche brauchbar sind,
+        jedesmal engen Grenzbedingungen unterworfen sind; aber sofern
+        zwei Lösungen innerhalb dieser Grenzen vorkommen können,
+        versäumt Apollonius nicht es anzuführen.  Dies geschieht überdies
+        in einer Form, welche eine vollkommene Vertrautheit mit
+        der Thatsache verrät, daß der Grenzfall, wo die Gleichung <xref ref="ch1-eq-3" text="custom">(3)</xref>
+        <!-- page 22 (PDF 39) -->
+        nur éine Lösung hat, den Übergang zwischen solchen bildet,
+        wo zwei oder wo gar keine vorhanden sind.
+    </p>
+    <!-- The original leaves an extra line of space here. -->
+    <p>
+        Bei Betrachtung der im sechsten Buch wirklich ausgeführten
+        Flächenanlegungen haben wir gesehen, daß das, was die Sätze
+        5 und 6 des zweiten Buchs angeben, eben dieselben Umformungen
+        sind, in denen die Ausführung der Flächenanlegung
+        in der von uns dargestellten Form besteht, oder daß sie die
+        Lösung der geometrischen Algebra von den Gleichungen
+        <md>
+            x^2 \pm ax \pm B = 0
+        </md>
+        angeben, wo <m>B</m> eine Fläche bedeutet, die in einer solchen Form
+        gegeben ist, daß sie sich in ein Quadrat verwandeln läßt.  Daß
+        Euklid es bis zum sechsten Buch aufschiebt eben diese Aufgaben
+        ausdrücklich zu stellen und zu lösen, hat seinen natürlichen
+        Grund darin, daß er dort erst mit Hülfe der Proportionslehre
+        denselben die Erweiterung geben kann, von der wir hier
+        abgesehen haben, deren algebraische Bedeutung wir aber bald
+        genauer untersuchen werden.
+    </p>
+    <p>
+        Wenn nun also die Ausführung der Flächenanlegung im
+        zweiten Buch auch nur in Form von Sätzen gegeben wird, so
+        bezeugt das Vorkommen an dieser Stelle doch, daß dieselbe
+        unabhängig von der neuen Proportionslehre ist und sicher vor
+        dieser bekannt war.  Das wird vollkommen bestätigt durch den
+        bei <em>Proklus</em><!-- Original: footnote 1 --><fn>
+        Friedleins Ausgabe von Proklus' Kommentar zum Euklid, S. 419.</fn> aufbewahrten Bericht des <em>Eudemus</em>, daß
+        man die Flächenanlegung den Pythagoreern verdanke.
+    </p>
+    <p>
+        Lange vor Euklids Zeit kannte man also die Lösung der
+        gemischten quadratischen Gleichung, wie sie hier dargestellt ist,
+        und hat dieselbe, wie sich aus der ausdrücklichen Hervorhebung
+        dieses Gegenstandes ergiebt, mit Fleiß behandelt.  Die Frage
+        wird also demnächst sein, bis zu welchem Umfange man
+        hieraus Nutzen zu ziehen verstand.  Die meisten Autoren
+        scheinen geneigt diesen Umfang ziemlich eng zu begrenzen;
+        sie nennen Euklids Lösungen geometrisch und scheinen damit
+        auch ausdrücken zu wollen, daß er dieselben nur wie ein in
+        vielen Fällen nützliches Hülfsmittel innerhalb der Geometrie
+        <!-- page 23 (PDF 40) -->
+        selbst angewendet habe, während sie die numerische Lösung
+        der Zeit nach nur bis zu den ersten Schriftstellern zurückführen,
+        bei denen sie ausdrückliche Beispiele für solche gefunden haben<!-- Original: footnote 1 --><fn>
+        Auf diesem Wege gelangt <em>Cantor</em> am weitesten rückwärts, indem er
+        (<pubtitle>Vorlesungen</pubtitle>, S. 341) eine numerische Lösung einer quadratischen
+        Gleichung bei <em>Heron</em> (etwa 100 v. Chr.) nachgewiesen hat.</fn>.
+        Die Auffassung, die ich hier festhalten werde, besteht dagegen
+        darin, daß die geometrische Darstellung für die Griechen die
+        Darstellung allgemeiner Größen war, und unter diesen auch
+        speciell derjenigen, welche sich durch Zahlen oder Zahlenverhältnisse
+        darstellen lassen, oder der rationalen Größen, daß
+        deshalb die geometrische Lösung von Gleichungen zweiten
+        Grades für sie die allgemeine Lösung darstellte, die im besonderen
+        die numerische mit enthalten mußte.  Der Grund,
+        weshalb man der Flächenanlegung eine so große Bedeutung
+        beilegte, würde dann der sein, daß diese den alten Griechen
+        das gewährte, was die Lösung der Gleichungen zweiten
+        Grades uns gewährt.  In diesen Anschauungen stimme ich,
+        soviel ich sehe, vollkommen mit <em>Tannery</em> überein, aus dessen
+        Schrift ich auch mehrere meiner Argumente für das hohe Alter
+        der Bekanntschaft mit der numerischen Lösung der quadratischen
+        Gleichungen entnehme.
+    </p>
+    <p>
+        Als einen Grund für die Annahme, daß man nicht ausschließlich
+        die geometrischen Anwendungen vor Augen hatte,
+        muß ich zuerst den Umstand berühren, daß die von Euklid
+        mitgeteilte Lösung, wie ich gezeigt habe, ganz mit unserer
+        <em>algebraischen</em> übereinstimmt, aber an geometrischer Einfachheit
+        hinter den Verfahrungsarten zurücksteht, deren man sich
+        jetzt gewöhnlich zur <em>geometrischen</em> Konstruktion der Wurzeln
+        einer Gleichung zweiten Grades bedient.  Hätte man eine solche
+        gewünscht, so würde man zu den Zeiten Euklids, wo die
+        Konstruktionslehre so hoch entwickelt war, sicherlich verstanden
+        haben Lösungen von Aufgaben, mit denen man sich so lange
+        beschäftigt hatte, auf eine möglichst große geometrische Einfachheit
+        zu bringen.
+    </p>
+    <p>
+        Die besten Argumente muß man indessen in den aufbewahrten
+        <!-- page 24 (PDF 41) -->
+        Anwendungen der Lösungen suchen.  Die am vollständigsten
+        durchgeführte Behandlung solcher Anwendungen
+        hat man in der eben angeführten kleinen Schrift des <em>Apollonius</em>
+        über <em>den Verhältnisschnitt</em>.  Hier wie an vielen
+        anderen Orten sind freilich die Aufgaben, welche auf Flächenanlegung
+        zurückgeführt werden, von vornherein geometrisch;
+        aber wir haben bereits ausgesprochen, daß die ganze Behandlungsweise
+        in dieser Schrift sehr nahe mit einer algebraischen
+        Behandlung derselben Aufgabe übereinsimmt.  Es wird so systematisch
+        zu Werke gegangen, daß es deutlich wird, daß
+        Flächenanlegung für die Alten kein Hülfsmittel war, welches
+        sich wohl oft aber doch ziemlich zufällig in der Geometrie anwenden
+        läßt, sondern daß es eine Form der Bestimmung war,
+        der man principmäßig zueilt, wo sich Aufgaben überhaupt
+        durch Gleichungen zweiten Grades lösen lassen.
+    </p>
+    <p>
+        Was nun Lösungen numerischer Gleichungen betrifft, so
+        durfte man, selbst wenn es überhaupt bei Euklid Gebrauch gewesen
+        wäre Beispiele zu geben, nicht erwarten, solche im zweiten
+        oder sechsten Buch zu finden.  Ein Zahlenbeispiel würde <mdash/> wenn
+        die Wurzeln nicht als negativ oder imaginär ganz außerhalb
+        des Auffassungsbereichs der Griechen lagen <mdash/> entweder zu
+        rationalen oder zu irrationalen Wurzeln führen.  Im ersteren
+        Falle würde ein solches Zahlenbeispiel als irreführend zu betrachten
+        sein, da es leicht die falsche Vorstellung erwecken
+        würde, daß die gefundene Lösung <em>nur</em> auf das engere Gebiet
+        der rationalen Größen anwendbar sei; es müßte jedenfalls in
+        das 7te<ndash/>9te Buch verwiesen werden, dessen Behandlung dieses
+        engeren Gebietes indessen durch und durch von einer zu theoretischen
+        Beschaffenheit ist, als daß man berechtigt sein könnte
+        daselbst Beispiele für praktisch durchgeführte Rechnungen zu
+        erwarten.
+    </p>
+    <p>
+        Wird die Lösung dagegen irrational, so ist dieselbe nach
+        dem Zahlenbegriff der Alten nicht mehr numerisch, sondern
+        eine solche, für welche die geometrische Darstellung als unentbehrlich
+        betrachtet wurde.  Die Untersuchungen darüber, ob
+        dies eintritt oder nicht, sind in das 10te Buch Euklids verwiesen,
+        welches also durch seine bloße Existenz bezeugt, daß man die
+        <!-- page 25 (PDF 42) -->
+        Lehre von der Lösung quadratischer Gleichungen auf numerische
+        Aufgaben angewandt hat.  Im besonderen kann auf den Satz 18
+        verwiesen werden, der sich ausdrücklich an unsere Gleichung
+        <xref ref="ch1-eq-3" text="custom">(3)</xref> (II, 5; VI, 28) oder noch unmittelbarer an die anschließt,
+        worin <m>b</m> mit <m>\frac{b}{2}</m> vertauscht ist, also
+        <md>
+            ax - x^2 = \frac{b^2}{4}.
+        </md>
+        Dieser Satz spricht aus, daß die notwendige und ausreichende
+        Bedingung dafür, daß man mittels dieser Gleichung <m>a</m> in kommensurable
+        Abschnitte teilt, die ist, daß die Seite des Quadrats,
+        welches die Differenz zwischen <m>a^2</m> und <m>b^2</m> ist, oder <m>\sqrt{a^2 - b^2}</m>,
+        mit <m>a</m> kommensurabel ist.  Wir finden mit anderen Worten
+        die Bedingung, unter welcher, wenn <m>a</m> als in Zahlen gegeben
+        (oder als Einheit) angenommen wird, das Verhältnis der Teile
+        zur Einheit sich durch Zahlen ausdrücken läßt, oder die Wurzeln
+        rational sind.  Der Beweis stützt sich auf den Satz II, 5, also
+        auf die geometrische Lösung der Gleichung.
+    </p>
+    <p>
+        Da nun die Frage nach Rationalität oder Irrationalität nur
+        Bedeutung hat, wenn man von kommensurablen Größen oder
+        solchen, welche sich durch Zahlen darstellen lassen, ausgeht
+        und dann untersucht, ob man auch zu kommensurablen Größen
+        gelangt, und ob die Lösung sich also auch nach der Auffassung
+        der Alten numerisch durchführen läßt, so liegt hier ein ganz
+        bestimmter Beweis dafür vor, daß <em>die Alten ihre Lösung
+        der quadratischen Gleichungen auch auf numerische
+        Aufgaben anwendeten</em>.
+    </p>
+    <p>
+        An diese Begründung schließt sich eine neue und bedeutungsvolle
+        Anwendung von Euklids 10tem Buche an.  Dieses
+        enthält eine Reihe von Sätzen darüber, daß verschiedene <mdash/> in
+        der geometrischen Form der Alten dargestellte <mdash/> Ausdrücke,
+        in denen mehrfach Quadratwurzeln vorkommen, irrational sind.
+        Aus diesen Sätzen darf man gewiß schließen, daß man die
+        Gleichungen, welche zu diesen Ausdrücken führen, gekannt und
+        behandelt hat.  Daß man versucht hat dieselben numerisch
+        (d. h. rational) in den Fällen zu lösen, wo dies möglich gewesen
+        ist, geht aus dem Nachweise der Unmöglichkeit solcher Lösungen
+        <!-- page 26 (PDF 43) -->
+        hervor.  Die Beweise dafür, daß etwas unmöglich ist, sind bekanntlich
+        nicht leicht zu führen, und die Aufstellung so vieler
+        hierher gehöriger Sätze zeugt also von einer sehr eingehenden
+        Beschäftigung.
+    </p>
+    <p>
+        <em>Tannery</em> hat in der citierten kleinen Schrift gezeigt,
+        daß die Gleichungen höheren Grades, deren Wurzeln Euklid
+        im 10ten Buch mit Beziehung auf ihre Irrationalität untersucht,
+        Gleichungen zweiten Grades in <m>x^2</m> und <m>x^4</m> waren.  Indem er
+        das 10te Buch in seinem Beweise für die frühere Bekanntschaft
+        auch mit der <em>numerischen</em> Lösung quadratischer Gleichungen
+        benutzt, hat er also dargethan, daß man zu und vor
+        Euklids Zeit nicht nur eben diese Gleichungen behandelt hat,
+        sondern die Behandlung auch auf solche ausgedehnt hat, die
+        sich auf diese zurückführen lassen.  Die Umformungen irrationaler
+        Größen, welche Euklid in den Beweisen benutzt, stimmen
+        zum Teil überein mit unserer Verwandlung doppelt irrationaler
+        Größen in einfach irrationale.
+    </p>
+    <p>
+        Wenn wir auf diese Weise sehen, daß Euklids Elementen
+        eine ältere Bekanntschaft mit der numerischen Lösung quadratischer
+        Gleichungen, so wie sicher auch mit der numerischen
+        Behandlung anderer mehr elementarer Aufgaben, zu Grunde
+        lag, so wird uns die ganze Bedeutung des zweiten Buches
+        wesentlich klarer.  Es wurde vorausgesetzt, daß solche es lesen
+        würden, die sich vorher oder gleichzeitig praktische Bekanntschaft
+        mit derartigen Rechenregeln erworben hatten, und es
+        sollte diese durch die stringenten Beweise ergänzen, deren
+        Allgemeingültigkeit sie nicht nur auf numerische Aufgaben
+        anwendbar machte, sondern auch auf die geometrischen Untersuchungen,
+        mit denen Euklid sich in der Folge beschäftigen
+        wollte.  So sind die Beweise [5 und 6] für die Lösungen der
+        quadratischen Gleichungen neben den Beweisen für Sätze angeführt,
+        die solche algebraische Formeln ausdrücken, wie man
+        sie auch in unseren Schulen auswendig lernt, nämlich der
+        Ausdruck für <m>(a + b)^2</m> [in 4], für <m>(a - b)^2</m> [in 7] und für
+        <m>(a + b)(a - b)</m> [in 8].  Die geometrische Bedeutung dieser verschiedenen
+        Sätze zeigt sich sofort durch ihre Anwendung auf
+        die Aufgabe des goldenen Schnitts [11]; auf die Relation zwischen
+        <!-- page 27 (PDF 44) -->
+        den Seiten eines Dreiecks und der Projektion der einen
+        auf die andere [12<ndash/>13], welche sicherlich auch schon vorher
+        zur numerischen Ausführung geometrischer Berechnungen angewandt
+        worden ist; ferner auf die Verwandlung eines Rechtecks
+        in ein Quadrat [14] oder auf das geometrische Ausziehen der
+        Quadratwurzel, das ein Hauptglied in der geometrischen Anwendung
+        der quadratischen Gleichungen ist, aber <em>keine</em> entsprechende
+        arithmetische Bedeutung hat.  Daß dies zuletzt
+        kommt, stimmt also durchaus mit unserer Auffassung dieses
+        Buches.
+    </p>
+    <p>
+        Während die drei ersten Sätze nur einleitend sind, müssen
+        wir indessen noch zur Aufrechterhaltung unserer Auffassung
+        den fehlenden Sätzen 9<ndash/>10, für welche man gegenwärtig keinen
+        sonderlichen Gebrauch zu haben scheint, eine bestimmte Bedeutung
+        anweisen können.  Dieselben stammen aus einer Zeit,
+        wo das numerische Ausziehen der Quadratwurzel größere
+        Schwierigkeiten bereitete als jetzt, und wo man deshalb Wert
+        darauf legte ein besonderes Mittel zu besitzen um eine Reihe
+        Näherungswerte von <m>\sqrt{2}</m> zu berechnen.  Ein solches Mittel bietet
+        sich in einem Satze, der sich, wie <em>Cantor</em><!-- Original: footnote 1 --><fn>
+        <pubtitle>Vorlesungen</pubtitle> S. 369.</fn> bemerkt hat, bei
+        einem arithmetischen Schriftsteller des späteren Altertums,
+        <em>Theon</em> von Smyrna, findet, der aber, wie <em>Tannery</em><!-- Original: footnote 2 --><fn>
+        <pubtitle>Revue philosophique</pubtitle>, t. XI, S. 291.</fn> gezeigt
+        hat, bereits vor <em>Platos</em> Zeit bekannt gewesen zu sein scheint.
+        Es ist <mdash/> was ich anderswo nicht bemerkt gefunden habe <mdash/> der
+        exakte und allgemeingültige Beweis für diesen Satz, welchen
+        Euklid in den Sätzen 9 und 10 des zweiten Buchs in derjenigen
+        Form giebt, welche derselbe an dieser Stelle annehmen mußte.
+        Euklid begründet also auch hier eine Rechenregel, die bei den
+        Lesern als bekannt vorausgesetzt werden konnte.
+    </p>
+    <p>
+        Bei dem Nachweise dieser Bedeutung der Sätze 9 und 10
+        wollen wir lieber statt der Umformungen, durch welche wir
+        früher den beiden Euklidischen Sätzen so nahe wie möglich zu
+        kommen gesucht haben, von den zugehörigen Figuren selbst
+        ausgehen.  Ist <m>C</m> (<xref ref="ch1-figure-5" text="custom">Fig. 5 a und b</xref>) die Mitte der Linie <m>AB</m>, <m>D</m>
+        <!-- page 28 (PDF 45) -->
+        ein anderer Punkt derselben (Satz 9) oder ihrer Verlängerung
+        (Satz 10), so ist<!-- Original: footnote 1 --><fn>
+        Der Satz gilt wie bekannt auch, wenn <m>D</m> nicht auf der Linie liegt.</fn>
+        <md>
+            <mrow>AD^2 + DB^2 = 2AC^2 + 2CD^2 \text{ oder}</mrow>
+            <mrow>AD^2 - 2AC^2 = 2CD^2 - DB^2.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 5 a and Fig. 5 b, two drawings one above the other, each with its own caption -->
+    <figure xml:id="ch1-figure-5">
+        <caption/>
+        <sidebyside widths="46.5% 53.5%" valign="bottom">
+            <!-- Original: Fig. 5 a -->
+            <figure xml:id="ch1-figure-5a">
+                <caption/>
+                <image source="ch1-figure-5a">
+                    <shortdescription>A segment AB with its midpoint C and a point D between C and B.</shortdescription>
+                </image>
+            </figure>
+            <!-- Original: Fig. 5 b -->
+            <figure xml:id="ch1-figure-5b">
+                <caption/>
+                <image source="ch1-figure-5b">
+                    <shortdescription>A segment AB with its midpoint C, extended beyond B to a point D.</shortdescription>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <p>
+        Setzt man (<xref ref="ch1-figure-5a" text="custom">Fig. 5 a</xref>) <m>CD = x</m>, <m>DB = y</m>, so wird <m>AD = 2x + y</m>,
+        <m>AC = x + y</m>.  Man sieht also, wenn <m>x</m> und <m>y</m> mit Zahlen vertauscht
+        werden, daß man aus einer Lösung <m>(x, y)</m> <em>der einen</em>
+        der beiden Gleichungen
+        <md>
+            2x^2 - y^2 = \pm 1
+        </md>
+        eine <em>der anderen</em> in höheren Zahlen ableiten kann, nämlich
+        <m>(x + y,\ 2x + y)</m>.  Dasselbe Resultat läßt sich aus Satz 10
+        (<xref ref="ch1-figure-5b" text="custom">Fig. 5 b</xref>) ableiten, wenn man demselben folgende Form giebt:
+        <md>
+            AD^2 - 2CD^2 = 2AC^2 - BD^2.
+        </md>
+        <!-- Original: footnote 2, its mark printed after the full stop of the display above -->
+        <fn>
+        In Übereinstimmung hiermit habe ich in <pubtitle>Tidsskrift for Mathematik</pubtitle> 1879
+        eine Erklärung der Archimedischen Näherungsbrüche für <m>\sqrt{3}</m>, welche
+        Näherungsbrüche aber <em>nicht successive</em> Näherungsbrüche eines
+        Kettenbruchs sind, durch eine auf Euklid II, 5 gegründete Behandlung
+        der Gleichungen
+        <!-- The two equations are printed as a display of two lines, one above the other; PreTeXt allows no display in a footnote, so they are set inline. -->
+        <m>x^2 - 3y^2 = 1</m>, <m>3y^2 - x^2 = 2</m>
+        versucht.  Da <em>Tannery</em> denselben Gedanken, unabhängig von meiner
+        Arbeit, weitergeführt hat, und da <em>Weissenborn</em> eine andere derartige
+        Lösung derselben Rätsel bei Archimedes gefunden hat, welche sich
+        auch auf andere antike Wurzelausziehungen erstreckt, so will ich mit
+        Beziehung auf eine Unklarheit, die mir <em>Günther</em> zuschreibt (<pubtitle>Die
+        quadratischen Irrationalitäten der Alten</pubtitle> S. 90), nur bemerken, daß
+        diese auf einem Mißverstehen meines dänisch geschriebenen Artikels
+        beruht.</fn>
+    </p>
+    <!-- page 29 (PDF 46) -->
+    <p>
+        Wir haben gesehen, daß die Bekanntschaft mit Gleichungen
+        des zweiten Grades, welche bereits vor <em>Euklids</em> Zeit vorhanden
+        war und welche namentlich in seinem zweiten Buche Ausdruck
+        fand, nicht oberflächlich und zufällig, sondern mit einer vollständigen
+        Kenntnis dessen verbunden war, wozu sich diese
+        Gleichungen in der Geometrie und bei numerischen Rechnungen
+        gebrauchen ließen.  Euklid und seine Vorgänger in der Abfassung
+        von Elementen haben also die Sätze dieses Buches
+        aufgestellt und bewiesen in dem vollen Bewußtsein, daß sie
+        auf dieselbe Weise benutzt werden konnten, wie es über ein
+        Jahrtausend später von arabischen Schriftstellern, die sich eben
+        auf <em>Euklid</em> stützen, geschah, entweder im Anschluß an uns
+        unbekannte Überlieferungen, oder mit einem richtigen Blick für
+        das, wozu Euklids Sätze überhaupt nützlich sind<!-- Original: footnote 1 --><fn>
+        Diese Anwendungen sind dargestellt bei <em>Matthiessen</em>, <pubtitle>Grundzüge der
+        antiken und modernen Algebra der litteralen Gleichungen</pubtitle>, S. 293<ndash/>311.</fn>.
+    </p>
+    <p>
+        Nachdem wir so mit der wirklichen Bedeutung der antiken
+        geometrisch-algebraischen Lösung der quadratischen Gleichungen
+        ins Reine gekommen sind, wollen wir uns dem sechsten Buche
+        Euklids zuwenden und die algebraische Bedeutung der in diesem
+        enthaltenen Verallgemeinerungen der Flächenanlegung untersuchen.
+        Hierbei ist es vollkommen gleichgültig, ob Rechtecke
+        und Quadrate mit Parallelogrammen von gleichen Winkeln vertauscht
+        werden.  Wir wollen deshalb hiervon absehen und uns
+        dauernd an rechte Winkel halten, wodurch die Erweiterung
+        darauf beschränkt wird, daß bei der Anlegung der gegebenen
+        Fläche <m>B</m> als Rechteck an die gegebene Linie <m>a</m> <em>das fehlende
+        oder überschießende Rechteck</em> statt ein Quadrat zu
+        werden <em>einem gegebenen Rechteck ähnlich sein soll</em>.
+    </p>
+    <p>
+        Unsere Erklärung der Bedeutung dieses Verfahrens läßt
+        sich am leichtesten an die bereits benutzten <xref ref="ch1-figure-4" text="custom">Figuren 4</xref> oder <xref ref="ch1-figure-3" text="custom">3</xref>
+        und <xref ref="ch1-figure-2" text="custom">2</xref> anschließen.  Das Quadrat über <m>BD</m> wird mit einem
+        Rechteck vertauscht, welches einem anderen mit den gegebenen
+        Seiten <m>c</m> und <m>d</m>, von denen <m>c</m> als die der <m>BD</m> homologe angenommen
+        werden mag, ähnlich ist.  Das überschießende oder
+        fehlende Rechteck wird dann, wenn wir wie früher die unbekannte
+        <!-- page 30 (PDF 47); the page opens with the repeated Figs. 3 and 2, placed after this paragraph -->
+        Höhe <m>AK</m> des angelegten Rechtecks <m>x</m> nennen, den
+        Inhalt <m>\frac{x^2}{d^2}\cdot cd = \frac{c}{d}x^2</m> haben.  Die durch die beiden Flächenanlegungen
+        gelösten Gleichungen sind also folgende:
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch1-eq-4" number="yes">ax \pm \frac{c}{d}x^2 = B.</mrow>
+        </md>
+    </p>
+    <!-- Figs. 3 and 2 printed again side by side at the head of page 30 (PDF 47), with their captions "Fig. 3." and "Fig. 2.". -->
+    <!-- They are the woodcuts of PDF 30, so they are set here as images without a figure of their own, not numbered again. -->
+    <sidebyside widths="52% 46%" valign="top">
+        <image source="ch1-figure-3r">
+            <shortdescription>Fig. 3 printed again: the drawing of the rectangle on AD with the square below CD and its diagonal.</shortdescription>
+        </image>
+        <image source="ch1-figure-2r">
+            <shortdescription>Fig. 2 printed again: the drawing of the rectangle on AB with the square CBEN below CB and its diagonal.</shortdescription>
+        </image>
+    </sidebyside>
+    <p>
+        Durch Kombination der <em>Proportionslehre</em> mit den
+        früheren unmittelbaren Flächenoperationen hat das quadratische
+        Glied der quadratischen Gleichung also jetzt einen Koefficienten
+        erhalten.  Dieser Koefficient ist überdies eingeführt ohne daß
+        es sonderlich schwieriger geworden wäre die geometrische Darstellung
+        festzuhalten, da die Forderung der Ähnlichkeit mit
+        einem Rechteck (Parallelogramm), welches man über der Seite
+        <m>\frac{a}{2}</m> zu zeichnen begonnen hat, durch die beiden Rechtecken
+        gemeinsame Diagonale (<xref ref="ch1-figure-3" text="custom">Fig. 3</xref> und <xref ref="ch1-figure-2" text="custom">2</xref>) veranschaulicht oder dem
+        Gedächtnis eingeprägt wird.
+    </p>
+    <p>
+        Die algebraische Lösung der Gleichung <xref ref="ch1-eq-4" text="custom">(4)</xref>, welche man für
+        das obere Vorzeichen durch eine unmittelbare Übersetzung von
+        Euklid VI, 29 erhält, ist
+        <md>
+            \frac{c}{d}x = \sqrt{\left(\frac{a}{2}\right)^2 + \frac{c}{d}B} - \frac{a}{2},
+        </md>
+        indem der auf ähnliche Figuren ausgedehnte pythagoreische
+        Lehrsatz auf Rechtecke von der Form angewandt wird, welche
+        das überschießende Rechteck haben soll, so daß das Rechteck
+        der Hypotenuse über der Seite <m>CD = \frac{a}{2} + \frac{c}{d}x</m> und das der
+        <!-- page 31 (PDF 48) -->
+        einen Kathete über <m>CB = \frac{a}{2}</m> gezeichnet ist, während das letztere
+        den Inhalt <m>B</m> hat und folglich die der <m>c</m> homologe Seite gleich
+        <m>\sqrt{\frac{c}{d}B}</m> haben muß; dann erhält man
+        <md>
+            \left(\frac{a}{2} + \frac{c}{d}x\right)^2 = \left(\frac{a}{2}\right)^2 + \frac{c}{d}B.
+        </md>
+    </p>
+    <p>
+        Auf ähnliche Weise ist
+        <md>
+            \frac{c}{d}x = \frac{a}{2} - \sqrt{\left(\frac{a}{2}\right)^2 - \frac{c}{d}B}
+        </md>
+        die nächstliegende algebraische Übersetzung von Euklids Lösung
+        (VI, 28) der Gleichung <xref ref="ch1-eq-4" text="custom">(4)</xref>, wenn man das untere Vorzeichen
+        benutzt.  Was über die geringe Bedeutung des Umstandes gesagt
+        wurde, daß Euklid formell nur eine der beiden Lösungen giebt,
+        bleibt auch für die hier vorgenommene Erweiterung gültig, da
+        die Strecke <m>AB</m> bei beiden Lösungen in dieselben beiden Abschnitte
+        geteilt wird.  Die Erweiterung der Gleichung <xref ref="ch1-eq-2" text="custom">(2)</xref> (<xref ref="ch1-eq-2" text="custom">S. 18</xref>)
+        ist in der hier von <xref ref="ch1-eq-1" text="custom">(1)</xref> gegebenen mit einbegriffen.
+    </p>
+    <p>
+        Hier liegt also eine streng bewiesene Lösung der quadratischen
+        Gleichung mit drei Koefficienten vor.  Wenn sich gezeigt
+        hat, daß man bereits früher die numerische Auflösung numerischer
+        Gleichungen mit dem quadratischen Gliede <m>x^2</m> gekannt
+        hat, so ist anzunehmen, daß man auch früher verstanden habe
+        Gleichungen von der Form
+        <!-- The first coefficient here and in the lines below is Greek alpha (open tail, no stem), unlike the Latin a of "ax" in the same display. -->
+        <md>
+            \alpha x^2 \pm ax \pm B = 0
+        </md>
+        hierauf zurückzuführen (z. B. durch Multiplikation mit <m>\alpha</m>, wo
+        dann <m>\alpha x</m> als Unbekannte betrachtet wurde); aber auf eine
+        allgemeingültige, d. h. auch für irrationale Werte von <m>x</m> gültige
+        Weise hat man <mdash/> auf Grund der drei Faktoren in <m>\alpha x^2</m> <mdash/> diese
+        Gleichungen durch die geometrische Algebra mit zwei Dimensionen
+        nicht darstellen können ohne die Proportionslehre des
+        Eudoxus zu benutzen.
+    </p>
+    <p>
+        <em>Apollonius</em> verwendet in seiner Lehre von den Kegelschnitten
+        dieselben Hülfsmittel, aber in etwas abweichender
+        Form, zur Darstellung derselben Gleichungen.  Er zeichnet nämlich
+        das Rechteck, welchem das überschießende oder fehlende
+        ähnlich sein soll, über der Strecke <m>a</m> selbst <mdash/> oder denkt es sich
+        über dieser Strecke gezeichnet <mdash/> wodurch <m>c = a</m> wird.  Indem
+        <!-- page 32 (PDF 49) -->
+        ferner die Größen, welche wir hier <m>x</m> und <m>\sqrt{B}</m> genannt haben,
+        Abscisse und Ordinate eines beweglichen Punktes einer Ellipse
+        oder Hyperbel sind, die auf einen Durchmesser und die Tangente
+        in dessen Endpunkt als Koordinatenaxen bezogen sind,
+        so wollen wir die Bezeichnungen <m>\sqrt{B}</m>, <m>a</m> und <m>d</m> mit <m>y</m>, <m>p</m> und <m>a</m>
+        vertauschen, wo <m>a</m> und <m>p</m> den Durchmesser und den dazu gehörigen
+        Parameter bezeichnen<!-- Original: footnote 1 --><fn>
+        Da die griechischen Geometer gewöhnlich die ganzen Durchmesser,
+        Axen und Parameter betrachten, so ist es bequemer diese selbst, anstatt
+        wie es gewöhnlich in der analytischen Geometrie geschieht, ihre
+        Hälften durch einzelne Buchstaben zu bezeichnen.</fn>.  Die Gleichungen <xref ref="ch1-eq-4" text="custom">(4)</xref> werden
+        dann (in umgekehrter Ordnung) zu
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="ch1-eq-5" number="yes">y^2 = px \mp \frac{p}{a}x^2,</mrow>
+        </md>
+        welche durch <xref ref="ch1-figure-6" text="custom">Fig. 6</xref> und <xref ref="ch1-figure-7" text="custom">7</xref> dargestellt werden, in denen sich
+        zugleich die Bedeutung von <m>x = AC</m> und <m>y = CD</m> im Verhältnis
+        zum Kegelschnitt zeigt.  Das
+        Quadrat über <m>CD</m> soll gleich
+        dem Rechteck <m>(AF)</m> sein,
+        welches an <m>AE = p</m> angelegt
+        ist, so daß das fehlende
+        (<xref ref="ch1-figure-6" text="custom">Fig. 6</xref>) oder überschießende
+        (<xref ref="ch1-figure-7" text="custom">Fig. 7</xref>) Rechteck
+        dem aus <m>p</m> und <m>AB = a</m>
+        gebildeten ähnlich ist.  Das
+        wird dadurch erreicht, daß
+        die Diagonale <m>EF</m> durch <m>B</m>
+        geht.  Das Rechteck <m>EF</m> ist
+        also gleich <m>\frac{p}{a}x^2</m>, während
+        Rechteck <m>(CE) = px</m>, wodurch
+        <m>y^2 = px \mp \frac{p}{a}x^2</m>.
+    </p>
+    <!-- Original: Fig. 6 (set at the left of the paragraph above, with the text running round it) -->
+    <figure xml:id="ch1-figure-6">
+        <caption/>
+        <image source="ch1-figure-6" width="55%">
+            <description>
+                <p>
+                    An ellipse with a diameter <m>AB</m> drawn horizontally; <m>C</m> is a point of <m>AB</m> near
+                    <m>A</m>, and the ordinate <m>CD</m> runs obliquely from <m>C</m> up to the point <m>D</m> of the
+                    ellipse.  From <m>A</m> and <m>C</m> two lines run straight down, at right angles to <m>AB</m>,
+                    well below the ellipse; the one from <m>A</m> ends at <m>E</m>.  The line from <m>B</m> to <m>E</m>
+                    crosses the line from <m>C</m> at <m>F</m>, and a small rectangle with diagonal <m>EF</m> is
+                    drawn at the bottom between the two vertical lines.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Diese Relation drückt
+        Apollonius teils in Worten
+        aus, teils durch die unter
+        rechten Winkeln hinzugefügte Hülfsfigur.  Diese letztere geometrische
+        Darstellung erweist sich in doppelter Hinsicht als
+        <!-- page 33 (PDF 50); the page opens with Fig. 7, placed after this paragraph -->
+        nützlich.  Einmal läßt dieselbe sich unmittelbar auf geometrische
+        Konstruktionen anwenden, namentlich zur Bestimmung so vieler
+        Punkte der Kurve, wie man will, da die Relation <m>y^2 =</m> Rechteck
+        <m>(AF)</m> bedeutet, daß <m>y</m> <em>die mittlere Proportionale ist
+        zwischen</em> <m>x</m> <em>und der zugehörigen bis an die feste
+        Hülfslinie</em> <m>BE</m> <em>gezogenen rechtwinkligen Ordinate</em>
+        <m>Y = CF</m> (welche in dem rechtwinkligen Koordinatensystem die
+        Gleichung <m>Y = p \mp \frac{p}{a}x</m> hat).  Zweitens hat sie für theoretische
+        Untersuchungen eine ähnliche Bedeutung wie die algebraische
+        Darstellung durch eine kurze und übersichtliche Formel,
+        nämlich die, die Definition zu veranschaulichen und dadurch
+        dem Gedächtnis einzuprägen.  Diese letztere Bestimmung tritt
+        dadurch zu Tage, daß Apollonius fortfährt die Hülfsfigur auch
+        da zu zeichnen, wo dieselbe nicht unmittelbar benutzt wird,
+        oder wo die daran geknüpften Konstruktionen unter bekannte
+        Nebenkonstruktionen gehören würden, welche die griechischen
+        Schriftsteller sonst nicht anzugeben pflegen.  Ein anderes Zeichen
+        dafür, daß dieses geometrische Hülfsmittel wirklich eine
+        ähnliche Bestimmung hat wie die Anwendung der Algebra, und
+        daß dasselbe wie die algebraische Formel eine gewisse Unabhängigkeit
+        von der geometrischen Untersuchung, auf welche
+        es eben angewendet werden soll, besitzt, ist man vielleicht
+        berechtigt in dem Umstande zu erblicken, daß die Hülfsfigur
+        <!-- page 34 (PDF 51) -->
+        unter rechten Winkeln gezeichnet ist und nicht <mdash/> was am
+        nächsten liegen würde, wenn man nur einige Hülfslinien für die
+        vorliegende geometrische Figur zeichnen wollte <mdash/> unter demselben
+        Winkel, welchen die Ordinaten mit der Abscissenaxe
+        bilden.  Faktisch ist dieses Verfahren in jedem Falle ein Ausdruck
+        dafür, daß für alle Größen dieses Winkels <em>dieselbe</em>
+        Relation zwischen Abscissen und Ordinaten stattfindet.
+    </p>
+    <!-- Original: Fig. 7 -->
+    <figure xml:id="ch1-figure-7">
+        <caption/>
+        <image source="ch1-figure-7" width="78%">
+            <description>
+                <p>
+                    A branch of a hyperbola through <m>A</m>, opening to the right.  A horizontal line runs from
+                    <m>B</m>, far to the left, through <m>A</m> and on to <m>C</m> beyond <m>A</m>; the ordinate
+                    <m>CD</m> runs obliquely from <m>C</m> up to the point <m>D</m> of the curve.  From <m>A</m>
+                    and <m>C</m> two lines run straight down, at right angles to <m>AB</m>.  The line from <m>B</m>
+                    meets the line from <m>A</m> at <m>E</m> and, continued, the line from <m>C</m> at <m>F</m>; a
+                    small rectangle with diagonal <m>EF</m> is drawn at the bottom between the two vertical lines.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Ein Beispiel für die Anwendung der Hülfsfigur des Apollonius
+        als Konstruktionsmittel findet sich im 32sten Satze seines
+        ersten Buchs und wird in unserem <xref ref="ch3" text="custom">dritten Abschnitt</xref> (Fig. 15<!-- XREF: ch3, Fig. 15 -->)
+        genauer dargestellt werden; ein sehr hübsches Beispiel für die
+        Anwendung derselben als eines geometrisch-algebraischen Operationsmittels
+        findet sich im 15ten Satze desselben Buch und
+        wird in unserem <xref ref="ch4" text="custom">vierten Abschnitt</xref> (Fig. 17<!-- XREF: ch4, Fig. 17 -->) eine genauere Darstellung
+        finden.
+    </p>
+    <p>
+        Man wird sich nun eine Vorstellung davon machen können,
+        in wie hohem Grade sich die antike geometrische Algebra für
+        <em>die Untersuchung von Kegelschnitten</em> eignet.  Ein großer
+        Teil der wichtigsten Eigenschaften derselben ergiebt sich nämlich
+        aus einer analytisch-geometrischen Untersuchung, wenn man
+        den Kegelschnitt auf verschiedene Koordinatensysteme bezieht.
+        So finden z. B. die wichtigsten Eigenschaften mit Beziehung auf
+        konjugierte Durchmesser ihren Ausdruck dadurch, daß es unendlich
+        viele Koordinatensysteme giebt, für welche die Gleichung
+        eines Kegelschnitts die oben benutzten Formen <xref ref="ch1-eq-5" text="custom">(5)</xref> annimmt.
+        Wenn man nun durch Betrachtung des Kegelschnitts in seiner
+        Lage auf dem Kegel für denselben eine Gleichung in einem
+        bequem gewählten Koordinatensystem abgeleitet hat, z. B. die
+        auf eine <em>Axe</em> bezogene Scheitelgleichung, so geschieht der Übergang
+        zu neuen Koordinatensystemen durch lineare Substitutionen
+        in die zuerst gefundene Gleichung zweiten Grades.  Die hierzu
+        dienenden algebraischen Operationen zweiten Grades sind eben
+        diejenigen, mit deren geometrischer Form die Griechen, wie wir
+        aus dem zweiten Buche Euklids sehen, sehr vertraut waren.  In
+        den Gleichungen werden die Substitutionskoefficienten und die
+        Koefficienten der Glieder vom zweiten Grade nämlich nicht durch
+        Strecken ausgedrückt, denn dadurch würden die Gleichungen
+        <!-- page 35 (PDF 52) -->
+        in den durch Strecken dargestellten Größen von höherem als
+        dem zweiten Grade werden, sondern durch Verhältnisse, und
+        diese Verhältnisse werden in der Regel unter ebenso leicht
+        übersehbaren Formen wie in <xref ref="ch1-eq-5" text="custom">(5)</xref> eingeführt.  Zugleich wird alles
+        darauf angelegt so viele Glieder wie möglich zu vereinigen, so
+        daß die Gleichungen für die Kurven sehr oft nur ausdrücken,
+        daß, wie in den durch <xref ref="ch1-figure-6" text="custom">Fig. 6</xref> und <xref ref="ch1-figure-7" text="custom">7</xref> dargestellten Gleichungen
+        <xref ref="ch1-eq-5" text="custom">(5)</xref>, zwei veränderliche Flächen gleich groß sind, oder auch
+        daß eine veränderliche Fläche einen konstanten Wert behält.
+    </p>
+    <p>
+        In den Auflösungen der Gleichungen zweiten Grades hat
+        man ferner ein Mittel zur Bestimmung von Durchschnittspunkten
+        mit geraden Linien gehabt, und in dem zu den Gleichungen
+        zweiten Grades gehörenden Diorismus (Eukl. VI, 27) die Bedingung
+        für Berührung und dadurch ein Mittel zur Bestimmung
+        von Tangenten.  Unter welchen besonderen Formen dieses
+        Mittel angewandt und die erwähnten Transformationen der
+        Koordinaten vorgenommen wurden, wird sich aus dem Folgenden
+        ergeben.
+    </p>
+    <p>
+        Die Gleichungen für die Kegelschnitte sind stets als Gleichungen
+        ersten Grades zwischen Flächen aufzufassen.  Würde
+        man einem griechischen Mathematiker gegenüber statt dieser
+        überall die entsprechenden Produkte von Strecken einsetzen
+        wollen, so würde er dies sicher als ein Zeichen dafür ansehen,
+        daß man nicht wisse, daß nicht alle Größen von gleicher Art
+        ein gemeinschaftliches Maß haben; wo sie aber ein solches
+        haben, wo also die Größen, welche multipliciert werden, sich
+        durch rationale Zahlen darstellen lassen, würde er nach unserer
+        Meinung diese Vertauschung selbst kennen und zu benutzen
+        wissen.  Zugleich folgt hieraus, daß er wahrscheinlich auch
+        <em>praktisch</em> dasselbe gethan hat, wenn die Rationalität nicht
+        stattfand, und wenn es sich nur um ein angenähertes Resultat
+        handelte; aber das gehörte dann nicht mehr in das Gebiet
+        der exakten Geometrie.
+    </p>
+    <p>
+        Die Verbindung mit der geometrischen Algebra erklärt
+        auch, weshalb im Altertum nur die Lehre von den Kegelschnitten
+        vollständig entwickelt wurde, während Untersuchungen
+        über Kurven höherer Ordnung mehr vereinzelt geblieben sind.
+        <!-- page 36 (PDF 53) -->
+        Bei der Darstellung dieser genügte es nicht wie bei den Kegelschnitten
+        <em>die Konstanten</em> durch Verhältnisse auszudrücken
+        um die Gleichung in einer übersichtlichen und bequemen geometrischen
+        Form dargestellt zu erhalten.  Eine Kurve dritter Ordnung
+        konnte man allerdings noch durch eine Relation zwischen
+        Rauminhalten<!-- Original: footnote 1 --><fn>
+        Daß diese Darstellung, über welche später mehr folgen wird, auch auf
+        numerische Untersuchungen angewendet wurde, sieht man aus den
+        Benennungen <em>körperliche</em> und <em>kubische</em> Zahlen, und daraus, daß
+        die Bezeichnung <em>ähnlich</em> auch auf Zahlen angewandt wurde, die
+        sich wie Kubikzahlen verhielten.</fn> darstellen, aber mit diesen läßt sich nicht so
+        unmittelbar operieren wie mit Flächen.  Wurde die Kurve von
+        noch höherer Ordnung, so hatte man zur Darstellung der in
+        ihrer Gleichung vorkommenden Produkte von mehr als drei
+        variablen Größen kein anderes Mittel als die, in diesem Falle
+        ziemlich unhandlichen, zusammengesetzten Verhältnisse.
+    </p>
+    <p>
+        Hierfür hat man Beispiele in <em>Pappus'</em> Darstellungen<!-- Original: footnote 2 --><fn>
+        <pubtitle>Pappi Alexandrini Collectio</pubtitle>, ed. Hultsch, Berolini 1878, S. 640. <mdash/> Pappus
+        lebte etwa 300 n. Chr.</fn>
+        geometrischer Örter für Punkte, deren Abstände von zwei
+        Systemen gerader Linien Produkte bilden, welche in einem
+        gegebenen Verhältnis stehen.  Diesen Örtern, deren Darstellung
+        Pappus als eine Erweiterung einer im Altertum wohl bekannten
+        Bestimmung der Kegelschnitte anführt ohne damit irgendwelche
+        genauere Untersuchung zu verbinden, begegnen wir wieder in
+        <em>Descartes'</em> Geometrie, wo sie eben zeigen, in welcher Richtung
+        man die Überlegenheit seiner analytischen über die alte Geometrie
+        zu suchen habe.
+    </p>
+    <!-- The original leaves an extra line of space here. -->
+    <p>
+        Um der Rolle willen, welche die geometrische Algebra in
+        der antiken Lehre von den Kegelschnitten spielt, ist es mit
+        Rücksicht auf meine diesbezüglichen Untersuchungen für mich
+        von Wichtigkeit gewesen mir eine solche persönliche Fertigkeit
+        in der geometrischen Form für elementare algebraische Operationen
+        zu erwerben, daß der Gedanke an moderne Darstellungsmittel
+        nicht mein Urteil darüber beeinflussen konnte, welche
+        Umformungen oder Darstellungsarten mehr oder minder naheliegend
+        seien.  Zur Einübung einer solchen Fertigkeit gewährt
+        <!-- page 37 (PDF 54) -->
+        Apollonius Lehre von den Kegelschnitten selbst ein gutes Hülfsmittel.
+        Es geschieht nämlich oft, daß Apollonius in seinen
+        Beweisen ganz kleine Sprünge derselben Art macht, wie wenn
+        ein analytisch-geometrischer Schriftsteller eine leichte Zwischenrechnung
+        dem Leser selbst überläßt.  Übersetzen wir die Darstellung
+        des Apollonius in die Sprache unserer Algebra, so ist
+        in vielen Fällen gerade eine solche Zwischenrechnung ausgelassen,
+        und diese Sprünge sind deshalb, indem sie die im
+        übrigen breite Darstellung abkürzen, vielmehr eine Erleichterung
+        für den modernen Leser.  Da nun die Alten in den geometrisch-algebraischen
+        Operationen ein wohl bekanntes Hülfsmittel besaßen,
+        welches auf dem in der Lehre von den Kegelschnitten
+        behandelten Gebiet unserer Buchstabenrechnung äquivalent war,
+        so liegt die Annahme nahe, daß es die Meinung des Apollonius
+        war, seine Leser würden mit Hülfe dieser geometrischen Algebra
+        leicht selbst die Behauptungen verificieren können, welche wir
+        gegenwärtig durch eine leichte Buchstabenrechnung verificieren.
+        Hätte er dagegen gemeint, daß die Richtigkeit durch Anwendung
+        bestimmter Kunstgriffe oder durch Zurückführung auf
+        bestimmte Sätze in Euklids Elementen dargethan werden müßte,
+        so wie <em>Pappus</em> es in den <em>Hülfssätzen</em> macht, welche er an
+        die meisten von diesen Stellen bei Apollonius anschließt, so
+        würde er wahrscheinlich ausdrückliche Erläuterungen hierfür
+        gegeben haben.  Denn er war berechtigt gewisse Forderungen
+        an die Fertigkeit, aber nicht an die Erfindungskraft seiner Leser
+        zu stellen.
+    </p>
+    <p>
+        <!-- "z. B" as printed: no full stop is visible after the B. -->
+        Wenn also z. B
+        <em>Apollonius</em> im Beweise
+        für den 24sten
+        Satz des dritten Buchs
+        ohne irgendwelchen besonderen
+        Beweis darauf
+        baut, daß, wenn wie
+        in <xref ref="ch1-figure-8" text="custom">Fig. 8</xref> <m>AB = CD</m>,
+        folgende Relation zwischen
+        den aus den Abschnitten der geraden Linie gebildeten
+        Rechtecken stattfindet:
+        <!-- page 38 (PDF 55) -->
+        <md>
+            EC\cdot EB = AC\cdot AB + ED\cdot EA,
+        </md>
+        so erscheint es mir am wahrscheinlichsten, daß er die Richtigkeit
+        hiervon dadurch erkannt hat, daß er die betreffenden
+        Rechtecke zeichnete, wie in <xref ref="ch1-figure-8" text="custom">Fig. 8</xref>, wo <m>EA' = EA</m> und <m>EB' = EB</m>,
+        worauf die Richtigkeit des Satzes daraus hervorgeht, daß die über
+        <m>CD</m> und <m>A'B'</m> gezeichneten Rechtecke gleich groß sind, <em>oder</em> <mdash/>
+        was für den in solchen Operationen hinreichend Geübten ausreichend
+        gewesen ist <mdash/> dadurch, daß er sie sich gezeichnet
+        dachte.  Er hat sich eher <em>dieselben Operationen</em> angewandt
+        gedacht, welche Euklid im zweiten Buch gebraucht, als daß
+        er sich die angeführte Behauptung so bewiesen gedacht hat
+        wie von Pappus geschehen ist in dem hierzu gehörigen 4ten
+        Lemma durch Einführung des gemeinsamen Mittelpunkts von
+        <m>AD</m> und <m>BC</m> und eine an diesen Mittelpunkt geknüpfte <em>Anwendung
+        des sechsten Satzes</em> im zweiten Buche Euklids.
+    </p>
+    <!-- Original: Fig. 8 (set at the right of the paragraph above, on page 37, with the text running round it) -->
+    <figure xml:id="ch1-figure-8">
+        <caption/>
+        <image source="ch1-figure-8" width="61%">
+            <description>
+                <p>
+                    A horizontal line with the points <m>E</m>, <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> in that order
+                    from the left.  Above it, on the vertical through <m>E</m>, are the points <m>A'</m> (lower)
+                    and <m>B'</m> (higher).  A low rectangle of height <m>EA'</m> runs from <m>E</m> to <m>D</m>; a
+                    taller rectangle of height <m>EB'</m> runs from <m>E</m> to <m>C</m>; and a vertical line rises
+                    from <m>A</m> to the top of the taller rectangle.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Auf ähnliche Weise halte ich es im wesentlichen für einen
+        Ausfluß der Pedanterie späterer Zeiten, wenn Pappus auch in
+        einer großen Menge von den übrigen Hülfssätzen zu der Lehre
+        von den Kegelschnitten die Behauptungen des Apollonius auf
+        <em>Sätze</em> und nicht auf <em>Operationen</em> zurückführt.  Der Beweis
+        des Eutokius<!-- Original: footnote 1 --><fn>
+        <pubtitle>Apollonii Pergaei conicorum libri VIII</pubtitle>, ed. Halley, Oxoniæ 1710, S. 188. <mdash/>
+        Eutokius lebte etwa 500 n. Chr. (Tannery in <pubtitle>Bulletin des Sciences
+        mathématiques</pubtitle> 1884, S. 322).</fn> für das 6te Lemma zum 3ten Buch dürfte deshalb
+        auch der eigenen Anschauungsweise des Apollonius näher liegen
+        als der Beweis, welchen Pappus anführt.  Jedenfalls sind die
+        geometrisch-algebraischen Operationen, welche die Alten kannten,
+        faktisch das leichteste Mittel gewesen diese Behauptungen zu
+        verificieren, und man ist deshalb berechtigt dieselben zur Übung
+        in diesen Operationen zu gebrauchen<!-- Original: footnote 2 --><fn>
+        Will man zur Erlangung größerer Übung etwas schwierigere Beispiele
+        haben, so kann ich hierfür empfehlen die Sätze 124 und 125 im 7ten
+        Buch des Pappus durch die geometrische Algebra zn beweisen.</fn>.
+    </p>
+    <!-- The chapter ends with a short rule on page 38 (PDF 55); the next chapter begins on page 39 (PDF 56). -->
 </chapter>

@@ -1,0 +1,24 @@
+entry: ch1
+decisions:
+  - pdf_page: 20
+    where: "printed p. 3, footnote 2, title of Marie's book"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "new rule: the page prints the title in roman inside „…“; it is now <q> rather than an italic <pubtitle>. Added to conventions.md: quoted titles are <q>, unquoted ones <pubtitle> (PDF 20)."
+  - pdf_page: 36
+    where: "printed p. 19, last paragraph, 'nur éine Lösung angiebt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "the page prints the stressed 'éine' with an acute accent; the accent had been left out"
+  - pdf_page: 51
+    where: "printed p. 34, second paragraph, 'Hülfsfigur des Apollonius'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'Apollonius' is set in normal type here, not letter-spaced, so the <em> is removed"
+summary: "All three findings were confirmed on the scan and fixed: a missing accent, a quoted title marked up as pubtitle, and a wrongly emphasised name. As this is the pilot entry, conventions.md now settles the ſs ligature as ß (no longer flagged) and adds a rule for quoted versus unquoted titles."
