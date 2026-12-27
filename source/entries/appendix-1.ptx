@@ -1,8 +1,286 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: I. Apollonius' Vorreden zur Schrift über die Kegelschnitte -->
+<!-- Heading "Anhang I."  Sections 1-3 print the Greek text (left) and the German translation  -->
+<!-- (right) in parallel columns; each pair of corresponding paragraphs is one sidebyside.      -->
+<!-- Sections 4-6 are German only.  Letter-spaced words (Sperrdruck) are <em>, as in ch1.      -->
+<!-- The Greek is set with iota subscripts, which the printer prints as a small stroke under   -->
+<!-- the letter (checked at high zoom); they are kept as printed.                              -->
 <appendix xml:id="appendix-1" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 499 (PDF 516) -->
     <title>Apollonius' Vorreden zur Schrift über die Kegelschnitte</title>
-    <p>
-        Not yet transcribed (printed pages 499-506).
-    </p>
+
+    <!-- Original: 1. Vorrede zum ganzen Werk. -->
+    <section xml:id="appendix-1-section-whole-work">
+        <title>Vorrede zum ganzen Werk</title>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <!-- The footnote "1)" is printed on the appendix's title, where PreTeXt allows none; -->
+            <!-- it is hung on the first words of the entry, the Greek salutation.                -->
+            <p><em><foreign xml:lang="el">Ἀπολλώνιος Εὐδήμῳ χαίρειν.</foreign></em><!-- Original: footnote 1 on the title, page 499 --><fn xml:id="appendix-1-fn-halley">Nach <em>Halleys</em> Ausgabe.</fn></p>
+            <p><em>Apollonius grüßt den Eudemus.</em></p>
+        </sidebyside>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">Εἰ τῷ τε σώματι εὖ ἐπανάγεις, καὶ τὰ ἄλλα κατὰ γνώμην ἐστί
+                σοι, καλῶς ἂν ἔχοι· μετρίως δὲ ἔχομεν καὶ αὐτοί. καθ' ὃν δὲ καιρὸν ἤμην μετά
+                σου ἐν Περγάμῳ, ἐθεώρουν σε σπεύδοντα μετασχεῖν τῶν πεπραγμένων ἡμῖν κωνικῶν.
+                πέπομφα οὖν σοι τὸ πρῶτον βιβλίον διορθωσάμενος· τὰ δὲ λοιπὰ, ὅταν
+                εὐαρεστήσωμεν, ἐξαποστελοῦμεν. οὐκ ἀμνημονεῖν γὰρ οἴομαί σε παρ' ἐμοῦ
+                ἀκηκοότα, διότι τὴν περὶ ταῦτα ἔφοδον ἐποιησάμην, ἀξιωθεὶς ὑπὸ Ναυκράτους τοῦ
+                γεωμέτρου, καθ' ὃν δὲ καιρὸν ἐσχόλαζε παρ' ἡμῖν παραγενηθεὶς εἰς
+                Ἀλεξάνδρειαν· καὶ διότι πραγματεύσαντες αὐτὰ ἐν ὀκτὼ βιβλίοις, ἐξ αὐτῆς
+                μεταδεδώκαμεν αὐτὰ, εἰς τὸ σπουδαιότερον, διὰ τὸ πρὸς ἔκπλῳ αὐτὸν εἶναι, οὐ
+                διακαθάραντες, ἀλλὰ πάντα τὰ ὑποπίπτοντα ἡμῖν θέντες, ὡς ἔσχατον
+                <!-- page 500 (PDF 517) -->
+                ἐπελευσόμενοι. ὅθεν καιρὸν νῦν λαβόντες, ἀεὶ τὸ τυγχάνον διορθώσεως
+                ἐκδίδομεν. καὶ ἐπεὶ συμβέβηκε καὶ ἄλλους τινὰς τῶν συμμεμιχότων ἡμῖν
+                μετειληφέναι τὸ πρῶτον καὶ τὸ δεύτερον βιβλίον πρὶν ἢ διορθωθῆναι, μὴ
+                θαυμάσῃς, ἐὰν περιπίπτῃς αὐτοῖς ἑτέρως ἔχουσιν.</foreign></p>
+            <p>Wenn Du Dich körperlich wohl befindest und es Dir sonst nach Wunsch geht, so ist
+                es mir lieb; auch mir geht es leidlich. Als ich mit Dir in Pergamon war, bemerkte
+                ich, daß Du begierig warst in die von mir verfaßten Kegelschnitte einzudringen.
+                Ich habe Dir deshalb das erste Buch in verbesserter Ausgabe geschickt; die übrigen
+                werde ich Dir senden, wenn ich damit zufrieden bin. Denn ich glaube, Du erinnerst
+                Dich von mir gehört zu haben, weshalb ich diese zu schreiben unternommen habe,
+                nämlich auf die Aufforderung des Geometers Naukrates hin, damals als er nach
+                Alexandrien gekommen war und sich bei mir aufhielt; und weshalb ich, nachdem ich
+                dieselben in acht Büchern behandelt hatte, ihm diese sogleich mitgeteilt habe, ohne
+                sie mit dem gehörigen
+                <!-- page 500 (PDF 517), German column -->
+                Fleiß durchzuarbeiten (weil er sobald als möglich sich einschiffen wollte),
+                sondern alles zusammenschreibend, so wie es mir einfiel, in der Absicht es
+                hinterher durchzusehen. Deshalb gebe ich sie, da ich nun Zeit bekommen habe, nach
+                und nach heraus, so wie ich sie verbessert habe. Und da es sich ereignet hat, daß
+                auch einige andere von denen, welche bei mir waren, das erste und zweite Buch
+                erhalten haben bevor es verbessert wurde, so darfst Du Dich nicht wundern, wenn Du
+                auf sie in einer anderen Fassung triffst.</p>
+        </sidebyside>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">ἀπὸ δὲ τῶν ὀκτὼ βιβλίων τὰ πρῶτα τέσσαρα πέπτωκε πρὸς
+                εἰσαγωγὴν στοιχειώδη. περιέχει δὲ τὸ μὲν πρῶτον τὰς γενέσεις τῶν τριῶν τομῶν
+                καὶ τῶν ἀντικειμένων, καὶ τὰ ἐν αὐταῖς ἀρχικὰ συμπτώματα ἐπιπλέον καὶ καθόλου
+                μᾶλλον ἐξειργασμένα παρὰ τὰ ὑπὸ τῶν ἄλλων γεγραμμένα. τὸ δὲ δεύτερον τὰ περὶ
+                τὰς διαμέτρους καὶ τοὺς ἄξονας τῶν τομῶν συμβαίνοντα, καὶ τὰς ἀσυμπτώτους, καὶ
+                ἄλλα γενικὴν καὶ ἀναγκαίαν χρείαν παρεχόμενα πρὸς τοὺς διορισμούς· τίνας δὲ
+                διαμέτρους, ἢ τίνας ἄξονας καλῶ, εἰδήσεις ἐκ τούτου τοῦ βιβλίου. τὸ δὲ τρίτον
+                πολλὰ καὶ παράδοξα <!-- As printed: θεορήματα (omicron); θεωρημάτων on PDF 518, 520 -->θεορήματα
+                χρήσιμα πρός τε τὰς συνθέσεις τῶν στερεῶν τόπων καὶ τοὺς διορισμούς, ὧν
+                <!-- page 501 (PDF 518) -->
+                τὰ πλεῖστα καλὰ καὶ ξένα</foreign><!-- Original: footnote 1, page 501 --><fn xml:id="appendix-1-fn-pappus"><foreign xml:lang="el">ὧν τὰ πλείονα καὶ καλὰ καὶ ξένα κατανοήσαντες εὕρομεν μὴ συντιθέμενον</foreign> etc. Pappus, Ausgabe v. Hultsch, S. 676, 5<ndash/>7.</fn><foreign xml:lang="el">. ἃ καὶ κατανοήσαντες συνείδομεν μὴ συντιθέμενον ὑπὸ
+                Εὐκλείδου τὸν ἐπὶ τρεῖς καὶ τέσσαρας γραμμὰς τόπον, ἀλλὰ μόριον τὸ τυχὸν
+                αὐτοῦ, καὶ τοῦτο οὐκ εὐτυχῶς· οὐ γὰρ δυνατὸν ἄνευ τῶν προσευρημένων ἡμῖν
+                τελειωθῆναι τὴν σύνθεσιν. τὸ δὲ τέταρτον ποσαχῶς αἱ τῶν κώνων τομαὶ ἀλλήλαις
+                τε καὶ τῇ τοῦ κύκλου περιφερείᾳ συμβάλλουσι, καὶ ἄλλα ἐκ περισσοῦ, ὧν
+                οὐδέτερον ὑπὸ τῶν πρὸ ἡμῶν γέγραπται· κώνου τομὴ ἢ κύκλου περιφέρεια καὶ ἔτι
+                ἀντικείμεναι ἀντικειμέναις κατὰ πόσα σημεῖα συμβάλλουσι.</foreign></p>
+            <p>Von den acht Büchern nun enthalten die vier ersten die Elemente (allgemeine
+                Grundlage) dieser Disciplin. Das erste von diesen enthält die Erzeugung der drei
+                Kegelschnitte und der gegenüberliegenden Schnitte, sowie deren Haupteigenschaften,
+                vollständiger und allgemeiner behandelt als es von den früheren dargestellt
+                worden ist. Das zweite Buch behandelt <!-- The page prints "das" at a line end and "jenige" on the next line, with no hyphen. -->dasjenige,
+                was sich auf die Durchmesser und die Axen der Schnitte bezieht, die Asymptoten und
+                anderes, was von allgemeiner und wesentlicher Bedeutung für die Diorismen ist: was
+                ich aber Durchmesser, und was ich Axen nenne, das wirst Du aus diesem Buche
+                erfahren. Das dritte Buch enthält viele und merkwürdige Theoreme,
+                <!-- page 501 (PDF 518), German column -->
+                die nützlich sind für die Synthesis und den Diorismus körperlicher Örter, und von
+                denen die meisten schön und neu sind. Nachdem ich diese gefunden hatte, nahm ich
+                wahr, daß von Euklid die Synthesis des Ortes zu drei und vier Geraden nicht
+                gegeben sei, sondern nur ein Teil derselben und dieser überdies nicht glücklich;
+                denn es war nicht möglich, daß diese Synthesis <!-- The mark after "richtig" is a small dot like a worn comma. -->richtig, vollendet
+                wurde ohne das, was von mir neu gefunden ist. Das vierte Buch lehrt, auf wie viele
+                Arten sich Kegelschnitte unter sich und mit einer Kreisperipherie schneiden können,
+                und anderes mehr, was beides nicht von meinen Vorgängern behandelt ist: in wie viel
+                Punkten ein Kegelschnitt oder ein Kreis und gegenüberliegende Schnitte sich mit
+                gegenüberliegenden Schnitten schneiden.</p>
+        </sidebyside>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">τὰ δὲ λοιπά ἐστι περιουσιαστικώτερα· ἔστι γὰρ τὸ μὲν περὶ
+                ἐλαχίστων καὶ μεγίστων ἐπιπλέον· τὸ δὲ περὶ ἴσων καὶ ὁμοίων τομῶν κώνου· τὸ
+                δὲ περὶ διοριστικῶν θεωρημάτων· τὸ δὲ προβλημάτων κωνικῶν
+                διωρισμένων.</foreign></p>
+            <p>Die übrigen vier Bücher enthalten weitergehende Betrachtungen. Das fünfte handelt
+                nämlich ausführlicher über Minima und Maxima; das sechste über kongruente und
+                ähnliche Kegelschnitte; das siebente über Theoreme, die auf Diorismen Bezug haben;
+                das achte behandelt (durch Diorismen) abgegrenzte Aufgaben über Kegelschnitte.</p>
+        </sidebyside>
+
+        <!-- page 502 (PDF 519) -->
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">οὐ μὴν ἀλλὰ καὶ πάντων <!-- As printed: εκ- with no breathing, at a line end -->εκδοθέντων ἔξεστι τοῖς
+                περιτυγχάνουσι κρίνειν αὐτὰ, ὡς ἂν αὐτῶν ἕκαστος αἱρῆται.
+                εὐτύχει.</foreign></p>
+            <p>Doch, wenn alles dies herausgegeben ist, können die Leser darüber nach ihrem
+                eigenen Ermessen urteilen. Leb' wohl!</p>
+        </sidebyside>
+    </section>
+
+    <!-- Original: 2. Besondere Vorrede zum zweiten Buch. -->
+    <section xml:id="appendix-1-section-book-2">
+        <title>Besondere Vorrede zum zweiten Buch</title>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><em><foreign xml:lang="el">Ἀπολλώνιος Εὐδήμῳ χαίρειν.</foreign></em></p>
+            <p><em>Apollonius grüßt den Eudemus.</em></p>
+        </sidebyside>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">Εἰ ὑγιαίνεις ἔχοι ἂν καλῶς, καὶ αὐτὸς δὲ μετρίως ἔχω.
+                Ἀπολλώνιον τὸν υἱόν μου πέπομφα πρός σε κομίζοντα τὸ δεύτερον βιβλίον τῶν
+                συντεταγμένων ἡμῖν κωνικῶν. Δίελθε οὖν αὐτὸ ἐπιμελῶς, καὶ τοῖς ἀξίοις τῶν
+                τοιούτων κοινωνεῖν μεταδίδου, καὶ Φιλωνίδης δὲ ὁ γεωμέτρης, ὃν καὶ συνέστησά
+                σοι ἐν Ἐφέσῳ, ἐάν ποτε ἐπιβάλλῃ εἰς τοὺς κατὰ Πέργαμον τόπους, μετάδος αὐτῷ·
+                καὶ σεαυτοῦ ἐπιμελοῦ ἵνα ὑγιαίνῃς. εὐτύχει.</foreign></p>
+            <p>Wenn Du gesund bist, so freut es mich; mir selbst geht es leidlich. Ich habe meinen
+                Sohn Apollonius zu Dir geschickt, um Dir das zweite Buch der von mir verfaßten
+                Kegelschnitte zu überbringen. Lies dasselbe nun sorgfältig durch und teile es
+                denen mit, die verdienen dergleichen kennen zu lernen. Und wenn der Geometer
+                Philonides, mit dem ich Dich in Ephesus bekannt machte, in die Gegend von Pergamon
+                kommen sollte, so teile es auch ihm mit. Habe Acht auf deine Gesundheit. Lebe
+                wohl.</p>
+        </sidebyside>
+    </section>
+
+    <!-- Original: 3. Besondere Vorrede zum vierten Buch. -->
+    <section xml:id="appendix-1-section-book-4">
+        <title>Besondere Vorrede zum vierten Buch</title>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><em><foreign xml:lang="el">Ἀπολλώνιος Ἀττάλῳ χαίρειν.</foreign></em></p>
+            <p><em>Apollonius grüßt den Attalus.</em></p>
+        </sidebyside>
+
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">Πρότερον μὲν ἐξέθηκα, γράψας πρὸς Εὔδημον τὸν Περγαμηνὸν,
+                τῶν συντεταγμένων ἡμῖν Κωνικῶν ἐν ὀκτὼ βιβλίοις τὰ πρῶτα τρία. μετηλλαχότος
+                δὲ ἐκείνου, τὰ λοιπὰ διεγνωκότες πρός σε γράψαι, διὰ τὸ φιλοτιμεῖσθαί σε
+                μεταλαμβάνειν τὰ ὑφ' ἡμῶν πραγματευόμενα, πεπόμφαμεν ἐπὶ τοῦ παρόντος σοι
+                <!-- page 503 (PDF 520) -->
+                τὸ τέταρτον. περιέχει δὲ τοῦτο κατὰ πόσα σημεῖα πλεῖστα δυνατόν ἐστι τὰς τῶν
+                κώνων τομὰς ἀλλήλαις τε καὶ τῇ τοῦ κύκλου περιφερείᾳ συμβάλλειν, ἐάν περ μὴ
+                ὅλαι ἐπὶ ὅλας ἐφαρμόζωσιν· ἔτι κώνου τομὴ καὶ κύκλου περιφέρεια ταῖς
+                ἀντικειμέναις κατὰ πόσα σημεῖα πλεῖστα συμβάλλουσι καὶ ἔτι ἀντικείμεναι
+                ἀντικειμέναις· καὶ ἐκτὸς τούτων ἄλλα οὐκ ὀλίγα ὅμοια τούτοις. τούτων δὲ τὸ μὲν
+                προειρημένον Κόνων ὁ Σάμιος ἐξέθηκε πρὸς Θρασύδαιον, οὐκ ὀρθῶς ἐν ταῖς
+                ἀποδείξεσιν ἀναστραφείς· διὸ καὶ μετρίως αὐτοῦ ἀνθήψατο Νικοτέλης ὁ Κυρηναῖος.
+                περὶ δὲ τοῦ δευτέρου μνείαν μόνον πεποίηται ὁ Νικοτέλης ἐν τῇ πρὸς τὸν Κόνωνα
+                ἀντιγραφῇ, ὡς δυναμένου δειχθῆναι· δεικνυμένῳ δὲ οὔτε ὑπ' αὐτοῦ τούτῳ, οὔθ'
+                ὑπ' ἄλλου τινὸς ἐντετύχαμεν. τὸ μέν τοι τρίτον, καὶ τὰ ἄλλα τὰ ὁμογενῆ
+                τούτοις, ἁπλῶς ὑπὸ οὐδενὸς νενοημένα εὕρηκα. πάντα δὲ τὰ λεχθέντα, ὅσοις οὐκ
+                ἐντέτυχα, πολλῶν καὶ ποικίλων προσεδεῖτο ξενιζόντων θεωρημάτων· ὧν τὰ μὲν
+                πλεῖστα τυγχάνω ἐν τοῖς πρώτοις τρισὶ βιβλίοις ἐκτεθεικώς, τὰ δὲ λοιπὰ ἐν
+                τούτῳ. Ταῦτα δὲ θεωρηθέντα χρείαν ἱκανὴν παρέχεται πρός τε τὰς τῶν
+                προβλημάτων συνθέσεις καὶ τοὺς διορισμούς.</foreign></p>
+            <p>Bisher habe ich von den Kegelschnitten, die ich in acht Büchern verfaßt habe, die
+                drei ersten herausgegeben, die ich an Eudemus von Pergamon gerichtet habe. Da er
+                aber gestorben ist, und da ich beschlossen habe die übrigen an Dich zu senden, weil
+                Du den Wunsch hast meine Schriften kennen zu lernen, so schicke ich Dir
+                <!-- page 503 (PDF 520), German column -->
+                jetzt das vierte. Dies Buch zeigt, in wieviel Punkten höchstens Kegelschnitte sich
+                unter einander oder mit einer Kreisperipherie schneiden können, ohne ganz
+                zusammenzufallen, ferner in wieviel Punkten höchstens ein Kegelschnitt und eine
+                Kreisperipherie gegenüberliegende Schnitte schneiden, oder zwei gegenüberliegende
+                Schnitte zwei andere, und außerdem eine Reihe von ähnlichen Dingen. Über den ersten
+                von diesen Gegenständen hat Konon von Samus an Thrasydäus geschrieben, ohne
+                indessen die Beweise richtig durchzuführen, weshalb Nikoteles von Kyrene ihn mit
+                Recht angegriffen hat. Den zweiten Gegenstand hat Nikoteles in seiner Schrift gegen
+                Konon nur erwähnt als etwas, das sich beweisen lasse; ich habe es aber weder von
+                ihm <!-- As printed: "nach" (for "noch") -->nach von jemand anders bewiesen gesehen. Der dritte und die übrigen damit
+                verwandten sind, soviel ich gefunden habe, überhaupt niemandem in den Sinn
+                gekommen. Alles das erwähnte, soweit ich es nicht von anderen bewiesen gefunden
+                habe, verlangt viele und verschiedene neue Theoreme; die meisten von diesen habe
+                ich in den drei ersten Büchern dargestellt, den Rest in diesem. Die Betrachtung
+                derselben gewährt aber einen nicht geringen Nutzen für die Synthesis und den
+                Diorismus von Aufgaben.</p>
+        </sidebyside>
+
+        <!-- page 504 (PDF 521) -->
+        <sidebyside widths="48% 48%" valign="top">
+            <p><foreign xml:lang="el">Νικοτέλης μὲν γὰρ, ἕνεκα τῆς πρὸς τὸν Κόνωνα διαφορᾶς,
+                οὐδεμίαν ἐκ τῶν ὑπὸ τοῦ Κόνωνος εὑρημένων εἰς τοὺς διορισμούς φησιν ἔρχεσθαι
+                χρείαν, οὐκ ἀληθῆ λέγων. καὶ γὰρ εἰ ὅλως ἄνευ τούτων δύναται κατὰ τοὺς
+                διορισμοὺς ἀποδίδοσθαι, ἀλλὰ τοί γε δι' αὐτῶν ἐστι κατανοεῖν προχειρότερον
+                ἔνια· οἷον ὅτι πλεοναχῶς ἢ τοσαυταχῶς ἂν γένοιτο, καὶ πάλιν ὅτι οὐκ ἂν
+                γένοιτο. ἡ δὲ τοιαύτη πρόγνωσις ἱκανὴν ἀφορμὴν συμβάλλεται πρὸς τὰς ζητήσεις·
+                καὶ πρὸς τὰς ἀναλύσεις τῶν διορισμῶν εὔχρηστα τὰ θεωρήματά ἐστι ταῦτα. χωρὶς
+                δὲ τῆς τοιαύτης εὐχρηστίας, καὶ δι' αὐτὰς τὰς ἀποδείξεις ἄξια ἔσται ἀποδοχῆς·
+                καὶ γὰρ ἄλλα πολλὰ τῶν ἐν τοῖς μαθήμασι διὰ τοῦτο, καὶ οὐ δι' ἄλλο τι,
+                ἀποδεχόμεθα.</foreign></p>
+            <p>Zwar erklärt Nikoteles wegen seines Streites mit Konon, daß nichts von dem, was
+                Konon gefunden habe, von Nutzen für den Diorismus sei; aber das ist nicht richtig;
+                denn wenn man auch ganz ohne dieses Diorismen geben kann, so wird doch vieles
+                leichter mit dessen Hülfe begriffen: z. B. daß eine Aufgabe mehrere Lösungen hat
+                und wie viele, oder daß sie gar keine hat. Eine solche Vorherbestimmung gewährt
+                einen recht guten Ausgangspunkt für die Untersuchungen, und für die Analysis der
+                Diorismen sind diese Theoreme sehr nützlich. Aber auch abgesehen von diesem Nutzen
+                sind sie der Beweise selbst wegen würdig aufgenommen zu werden. Denn wir pflegen
+                vieles andere allein aus diesem Grunde in der Mathematik mit anzuführen.</p>
+        </sidebyside>
+    </section>
+
+    <!-- Original: 4. Besondere Vorrede zum fünften Buche. -->
+    <section xml:id="appendix-1-section-book-5">
+        <title>Besondere Vorrede zum fünften Buche</title>
+        <!-- The footnote "1)" is printed on the section heading, where PreTeXt allows none; -->
+        <!-- it is hung on the salutation, the first words of the section.                   -->
+        <p><em>Apollonius grüßt den Attalus.</em><!-- Original: footnote 1 on the heading, page 504 --><fn xml:id="appendix-1-fn-arabic">Die letzten drei Vorreden nach der von Halley gegebenen lateinischen <!-- As printed: Übersetznng -->Übersetznng des arabischen Textes.</fn></p>
+        <p>
+            In diesem fünften Buche habe ich Sätze über <em>Maxima</em> und <em>Minima</em>
+            niedergeschrieben. Man muß aber wissen, daß diejenigen welche vor mir oder zu meiner
+            Zeit lebten, sich mit der Lehre von den <em>Minimis</em> nur oberflächlich befaßt
+            haben; deshalb haben sie nur bewiesen, welche geraden Linien Kegelschnitte berühren,
+            und umgekehrt, welche Eigenschaften ihnen zukommen, weil sie Tangenten der
+            Kegelschnitte sind. Hierüber habe ich im ersten Buche gesprochen,
+            <!-- page 505 (PDF 522) -->
+            nur habe ich bei der Entwickelung die Lehre von den Minimis ausgeschlossen. Ich hatte
+            aber beschlossen in den Beweisen hierfür dieselbe <!-- A raised speck follows "Reihenfolge"; not punctuation. -->Reihenfolge zu bewahren, die ich in
+            den vorangeschickten Elementen der drei Kegelschnitte innegehalten habe, wo ich sie
+            auf einen beliebigen Durchmesser bezog; da diesen aber unzählige Eigenschaften
+            zukommen, so habe ich für jetzt nur zu zeigen versucht, wie die Sache sich
+            <!-- A raised speck follows "verhält"; not punctuation. -->verhält mit Rücksicht auf die Axen oder die Hauptdurchmesser. Aber diese Sätze über
+            <em>Minima</em> habe ich sehr genau in ihre Klassen eingeteilt und unterschieden, und
+            diesen habe ich die Sätze hinzugefügt, welche sich auf die oben erwähnte Lehre von den
+            <em>Maximis</em> beziehen. Denn dies ist für diejenigen, welche diese Wissenschaft
+            studieren, besonders notwendig sowohl für die Einteilung und den Diorismus der
+            Aufgaben, als auch für ihre Synthesis; und außerdem gehört diese Sache zu denen, welche
+            an und für sich einer Betrachtung würdig scheinen. Leb' wohl.
+        </p>
+    </section>
+
+    <!-- Original: 5. Besondere Vorrede zum sechsten Buch. -->
+    <section xml:id="appendix-1-section-book-6">
+        <title>Besondere Vorrede zum sechsten Buch</title>
+        <p><em>Apollonius grüßt den Attalus.</em></p>
+        <p>
+            Ich sende Dir das sechste Buch über die Kegelschnitte, welches Sätze über Kongruenz
+            und Ähnlichkeit von Kegelschnitten und Segmenten von Kegelschnitten enthält, wie auch
+            einiges andere, was von meinen Vorgängern nicht behandelt ist. Denn im besonderen
+            wirst Du in diesem Buche finden, wie ein Kegelschnitt, der einem gegebenen kongruent
+            ist, durch einen Schnitt an einem geraden Kegel hervorgebracht werden muß, und wie ein
+            gerader Kegel, der einem gegebenen Kegel ähnlich ist, konstruiert werden muß, damit er
+            einen gegebenen Kegelschnitt enthalte. Dies habe ich etwas vollständiger und klarer
+            behandelt als diejenigen, die vor mir darüber geschrieben haben. Leb' wohl.
+        </p>
+    </section>
+
+    <!-- Original: 6. Besondere Vorrede zum siebenten Buch. -->
+    <section xml:id="appendix-1-section-book-7">
+        <title>Besondere Vorrede zum siebenten Buch</title>
+        <p><em>Apollonius grüßt den Attalus.</em></p>
+        <p>
+            Hiermit sende ich Dir das siebente Buch über die Kegelschnitte. In diesem Buch sind
+            sehr viele neue Sätze enthalten, die sich auf die Durchmesser der Kegelschnitte und die
+            über ihnen beschriebenen
+            <!-- page 506 (PDF 523) -->
+            Figuren beziehen; alle diese gewähren ihren Nutzen bei vielen Arten von Aufgaben,
+            namentlich bei den Diorismen derselben. Hierfür findet man mehrere
+            Beispiele<!-- Original: footnote 1, page 506 --><fn xml:id="appendix-1-fn-plura">In <em>Halley's</em> Ausgabe steht <em>plura</em>. Vergl. die Anmerkung S. 404<!-- XREF: ch18, page 404 (PDF 421), the footnote there on "plura" ("Wir übersetzen hier plura durch „mehrere“ ...") -->.</fn> in den (durch Diorismen) abgegrenzten Aufgaben über
+            Kegelschnitte, die ich im achten Buche gelöst und bewiesen habe; dies achte Buch
+            bildet gleichsam einen Anhang, und ich werde dafür sorgen, daß es Dir so bald wie
+            möglich zugeht. Leb' wohl.
+        </p>
+    </section>
+    <!-- The entry ends here; "Anhang II." follows on the same page (appendix-2). -->
 </appendix>
