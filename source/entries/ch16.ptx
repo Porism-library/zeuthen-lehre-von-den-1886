@@ -1,8 +1,795 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 16. Brennpunktseigenschaften; Apollonius' drittes Buch 45—52; Apollonius' zwei Bücher über Berührungen -->
+<!-- Printed heading: "Sechzehnter Abschnitt." with the subtitle below it in sans-serif type (PDF 382). -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "grofs"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("3ten") are written on the line. -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Brennpunktseigenschaften; Apollonius' drittes Buch 45<mdash/>52; Apollonius' zwei Bücher über Berührungen</title>
+    <title>Brennpunktseigenschaften; Apollonius' drittes Buch 45<ndash/>52; Apollonius' zwei Bücher über Berührungen</title>
+
+    <!-- page 365 (PDF 382) -->
     <p>
-        Not yet transcribed (printed pages 365-383).
+        Apollonius benutzt einen der Sätze über die Erzeugung
+        eines Kegelschnittes durch Tangenten, nämlich Satz 42 des
+        3ten Buches, um die einfachsten Sätze über die Brennpunkte
+        der Ellipse und Hyperbel zu entwickeln.  Ein solcher Anschluß
+        der Lehre von den Brennpunkten an die Erzeugung durch
+        Tangenten ist an und für sich der einfachste Weg, wenn man
+        die analytisch-geometrische oder projektivisch-geometrische Bestimmung
+        der Kegelschnitte zum Ausgangspunkt nehmen will.
+        In der nachfolgenden Auseinandersetzung wollen wir uns der
+        Kürze wegen an die Ellipse halten, während Apollonius Ellipse
+        und Hyperbel zusammen behandelt.
+    </p>
+    <!-- page 366 (PDF 383) -->
+    <p>
+        In Satz 45 werden die Brennpunkte, welche keinen besonderen
+        Namen erhalten, als zwei solche Punkte (<xref ref="ch16-figure-65" text="custom">Fig. 65</xref>) <m>F</m>
+        und <m>F_1</m> der Hauptaxe <m>AA_1</m> (mit den Endpunkten <m>A</m> und <m>A_1</m>)
+        bestimmt, daß
+        <md>
+            AF\cdot FA_1 = AF_1\cdot F_1A_1 = \frac{1}{4} \text{ der Figur, d.\,h. } = \frac{1}{4}ap,
+        </md>
+        wo <m>a</m> und <m>p</m> die Längen der Axe und des Parameters bedeuten.
+        Demnächst sagt der Satz über diese Punkte aus, daß das
+        Stück <m>MM_1</m>, welches die Tangenten in <m>A</m> und <m>A_1</m> von einer
+        beliebigen Tangente abschneiden, von <m>F</m> und <m>F_1</m> aus unter
+        rechten Winkeln gesehen wird.
+    </p>
+    <!-- Original: Fig. 65 (set across the text block in the middle of the sentence above) -->
+    <figure xml:id="ch16-figure-65">
+        <caption/>
+        <image source="ch16-figure-1" width="53%">
+            <description>
+                <p>
+                    An ellipse with its major axis <m>AA_1</m> drawn horizontally; on the axis lie the foci
+                    <m>F</m> and <m>F_1</m> and, between them, the centre <m>O</m>.  At <m>A</m> and <m>A_1</m>
+                    the tangents rise vertically to <m>M</m> and <m>M_1</m>.  A tangent touches the upper half
+                    of the ellipse at <m>R</m> and runs from <m>M_1</m> through <m>R</m> and <m>G</m> to
+                    <m>M</m>, and on beyond <m>M</m> to <m>H</m>.  Lines join <m>F</m> to <m>M</m>,
+                    <m>M_1</m>, <m>G</m> and <m>R</m>, and <m>F_1</m> to <m>M</m>, <m>M_1</m> and <m>R</m>;
+                    <m>FM_1</m> and <m>F_1M</m> cross at <m>T</m>, which is joined to <m>R</m>.  <m>O</m> is
+                    joined to <m>G</m>, <m>F</m> to <m>H</m>, and <m>G</m> to <m>A</m> and <m>A_1</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Zieht man nämlich <m>FM</m> und <m>FM_1</m>, so wird <m>AM\cdot A_1M_1
+        = AF\cdot FA_1</m>, und deshalb sind die rechtwinkligen Dreiecke
+        <m>MAF</m> und <m>FA_1M_1</m> ähnlich.  Die Winkel, welche in diesen
+        Dreiecken bei <m>F</m> liegen, sind also Komplemente, mithin ist
+        Winkel <m>MFM_1</m> ein Rechter.  Auf dieselbe Weise wird der
+        Beweis für den Punkt <m>F_1</m> geführt.
+    </p>
+    <p>
+        Aus diesem Satze folgt wiederum, daß die vier Punkte
+        <m>M</m>, <m>F</m>, <m>F_1</m>, <m>M_1</m> auf einer Kreisperipherie liegen, woraus sich
+        [in 46] ergiebt, daß <m>\angle MM_1F = \angle MF_1F = \angle F_1M_1A_1</m>,
+        und daß <m>\angle M_1MF_1 = \angle FMA</m>.
+    </p>
+    <p>
+        Darauf wird [in 47] bewiesen, daß man den Berührungspunkt
+        der Tangente <m>MM_1</m> erhält, wenn man den Schnittpunkt
+        <m>T</m> zwischen <m>FM_1</m> und <m>F_1M</m> auf diese Tangente projiciert.
+        Aus 46 und 45 folgt nämlich, wenn wir diese Projektion <m>R</m>
+        nennen, daß
+        <!-- page 367 (PDF 384) -->
+        <md>
+            \frac{MA}{MR} = \frac{MF}{MT} = \frac{M_1F_1}{M_1T} = \frac{M_1A_1}{M_1R},
+        </md>
+        also daß
+        <md>
+            \frac{MR}{RM_1} = \frac{MA}{M_1A_1} = \frac{MP}{M_1P},
+        </md>
+        wo <m>P</m> den Schnittpunkt der Tangente mit der Axe bedeutet.
+        Daß <m>R</m> dann Berührungspunkt wird, folgt aus der im ersten
+        Buch (vergl. S. 83<!-- XREF: ch3, page 83 (PDF 100), Apollonius' determination of tangents in his first book -->) gegebenen Bestimmung von Tangenten.
+    </p>
+    <p>
+        Daß die Tangente gleiche Winkel mit den an ihren Berührungspunkt
+        gezogenen Brennstrahlen bildet, ergiebt sich nun
+        [48] mit Hülfe von Kreisen, die durch die Punkte <m>M</m>, <m>F</m>, <m>T</m>, <m>R</m>
+        und <m>M_1</m>, <m>F_1</m>, <m>T</m>, <m>R</m><!-- The page prints a point, not a comma, after this T ("T. R"); read as the comma of the list. --> gelegt werden, woraus hervorgeht, daß
+        <m>\angle MRF = \angle MTF = \angle F_1TM_1 = F_1RM_1</m>.<!-- As printed: no angle sign before the last member F_1RM_1. -->
+    </p>
+    <p>
+        Um ferner zu dem Hauptsatze von der Summe der Brennstrahlen
+        zu gelangen, wird die Projektion <m>G</m> des Brennpunktes
+        <m>F</m> auf die Tangente benutzt.  <m>A</m>, <m>M</m>, <m>G</m>, <m>F</m> liegen auf einem
+        Kreise, und <m>A_1</m>, <m>M_1</m>, <m>G</m>, <m>F</m> auf einem zweiten; daraus folgt,
+        daß <m>\angle AGF = \angle AMF = \angle A_1FM_1 = \angle A_1GM_1</m>.
+        Hieraus wird wiederum geschlossen, daß die Axe <m>AA_1</m> vom
+        Punkte <m>G</m> aus unter einem rechten Winkel gesehen wird [49].
+    </p>
+    <p>
+        Zieht man nun parallel dem Brennstrahle <m>F_1R</m> Linien
+        von <m>F</m> und dem Mittelpunkt <m>O</m> bis an die Tangente, so wird
+        die erstere, <m>FH</m>, gleich <m>FR</m>, woraus folgt, daß <m>G</m> die Mitte
+        zwischen <m>H</m> und <m>R</m> ist, die von <m>O</m> gezogene Linie also durch
+        diesen Punkt geht.  Die Parallele <m>OG</m> ist dann nach 49 halb
+        so groß wie die Axe <m>AA_1</m> [Satz 50].  Zugleich ist sie das
+        arithmetische Mittel zwischen <m>F_1R</m> und <m>FH</m> oder zwischen den
+        Brennstrahlen <m>F_1R</m> und <m>FR</m>.  Die Summe dieser wird also
+        gleich der Axe [51].  Daß für die Hyperbel die Differenz der
+        Brennstrahlen gleich der Axe ist, wird in 52 bewiesen.
+    </p>
+    <p>
+        Dies stellt das dar, was Apollonius über die Brennpunkte
+        mitteilt.  Er macht also keinen Satz über <em>den Brennpunkt
+        der Parabel</em> namhaft, und daraus haben moderne Schriftsteller,
+        die über diese Sache geschrieben haben, geschlossen,
+        daß man damals garnichts über diesen Punkt gewußt habe.  Das<!-- As printed: "Das" (for "Daß"). -->
+        dies indessen unrichtig ist, haben wir schon S. 213<!-- XREF: ch10, page 213 (PDF 230), Pappus' second lemma to Euclid's surface loci --> Gelegenheit
+        gehabt zu sehen, da <em>Pappus'</em> zweiter Hülfssatz zu <em>Euklids</em>
+        <!-- page 368 (PDF 385) -->
+        <em>Oberflächenörtern</em><!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 1004 ff.</fn> zeigt, daß Euklid den Satz benutzt und
+        demnach auch gekannt hat, daß <em>der geometrische Ort für
+        einen Punkt, dessen Abstände von einem gegebenen
+        Punkte und einer gegebenen Geraden in einem gegebenen
+        Verhältnis stehen, eine Ellipse, Parabel oder
+        Hyperbel ist, je nachdem das Verhältnis</em> <m>\lesseqgtr 1</m>.  Ich zeigte
+        im <xref ref="ch10" text="custom">zehnten Abschnitt</xref> (vergl. S. 212<!-- XREF: ch10, page 212 (PDF 229), the application showing that this locus theorem was well known -->) durch eine Anwendung, die
+        nicht aus der erwähnten verlorenen Schrift herrührt, daß dieser
+        Satz wahrscheinlich sogar wohl bekannt war.  Daß man dann
+        während der Beschäftigung mit Euklids Schrift gesehen hat, daß
+        jede Parabel sich als ein solcher Ort bestimmen lasse, ist anzunehmen.
+    </p>
+    <p>
+        Um nun zu verstehen, daß Apollonius dennoch weder
+        Brennpunkt und Leitlinie der Parabel noch die dem entsprechenden
+        allgemeineren Sätze über Ellipse und Hyperbel mit
+        aufgeführt hat, muß man zunächst auch hier beachten, daß
+        es aus Apollonius' eigenen Vorreden hervorgeht, daß er nicht
+        imstande ist alles zu geben, was er über die Kegelschnitte
+        weiß.  Ferner muß man, wenn man Forderungen mit Bezug
+        auf das stellen will, was jedenfalls hätte mit aufgenommen
+        werden müssen, sich hüten von den modernen Anschauungen
+        über die Bedeutung der Brennpunkte für die Astronomie oder
+        von ihrer Brauchbarkeit als Ausgangspunkt für die gesamte
+        Lehre von den Kegelschnitten auszugehen.
+    </p>
+    <p>
+        Eine besondere Erklärung des Umstandes, daß Apollonius
+        neben den übrigen Sätzen über Brennpunkte nicht auch die
+        die Parabel umfassenden Sätze über Brennpunkt und Leitlinie
+        aufgenommen hat, läßt sich vielleicht aus der oft benutzten
+        Angabe in seiner Vorrede entnehmen, daß das dritte Buch
+        namentlich die Grundlage für die Bestimmung von Örtern
+        geben solle <mdash/> also nicht die Bestimmung der Örter selbst.
+        Ob man nun zu Apollonius' Zeit die Bestimmung des Ortes
+        für einen Punkt, dessen Abstände von einem gegebenen Punkte
+        und einer gegebenen Geraden in einem gegebenen Verhältnis
+        <!-- page 369 (PDF 386) -->
+        stehen, auf dieselbe Weise bestimmte, wie es von Pappus
+        geschehen ist, oder ob man dafür eine andere Behandlung der
+        Gleichung von der Form <m>y^2 = ax^2 + bx + C</m>, auf welche der
+        Ort sich unmittelbar beziehen läßt, benutzte: für diese Bestimmung
+        bedurfte man keiner anderen Grundlage als derjenigen,
+        welche in Apollonius' erstem Buche gegeben war.  Anders dagegen
+        verhielt es sich mit der Bestimmung des Ortes für einen
+        Punkt, dessen Abstände von zwei gegebenen Punkten eine gegebene
+        Summe oder Differenz haben.  In der unmittelbaren Aufstellung
+        der Gleichung für einen solchen Ort kommen nämlich
+        zwei Wurzelzeichen vor.  Eine Arbeit, die der entspricht, welche
+        uns das Fortschaffen dieser Wurzelzeichen verursacht, war auch
+        bei der geometrischen Form, welche die Griechen solchen Fragen
+        gaben, erforderlich.  Diese wird vermieden, indem Apollonius
+        direkt beweist, daß jede Ellipse oder Hyperbel ein solcher Ort ist.
+    </p>
+    <p>
+        Daß nun in der That dies das Ziel ist, dem Apollonius
+        zustrebt, sieht man aus der Flüchtigkeit, mit der er die
+        übrigen Brennpunktseigenschaften behandelt, welche Glieder in
+        der Satzreihe bilden, die ihn an dieses Ziel führt.  Ungeachtet
+        dessen, daß sein Satz 49 in Wirklichkeit eine Bestimmung des
+        Ortes für die Projektion <m>G</m> eines Brennpunktes auf eine Tangente
+        ist, und daß im Folgenden geradezu von der Thatsache
+        Gebrauch gemacht wird, daß der Abstand des Punktes <m>G</m> vom
+        Mittelpunkte des Kegelschnittes gleich der halben Hauptaxe ist,
+        begnügt Apollonius sich doch in der Darstellung des genannten
+        Satzes damit zu sagen, daß die Hauptaxe von <m>G</m> aus unter
+        einem rechten Winkel gesehen wird.
+    </p>
+    <p>
+        Der Umstand, daß Apollonius die einzelnen Sätze über
+        Brennpunkte, durch welche er zu seinem Endresultate gelangt,
+        so wenig hervorhebt, könnte leicht die Meinung erwecken, daß
+        man überhaupt sich nur wenig mit diesen Sätzen beschäftigt
+        habe und deshalb nicht auf ihre Bedeutung aufmerksam
+        geworden sei.  Es ist von nicht geringer Wichtigkeit zu erfahren,
+        ob diese Ansicht richtig ist oder nicht.  Ist sie nämlich
+        richtig, so ist es möglich, daß das bereits Angeführte zu
+        Apollonius' Zeit wirklich die Grenze für das war, was man
+        über die Brennpunkte wußte, daß man also nicht bemerkt
+        <!-- page 370 (PDF 387) -->
+        hatte, daß der feste Punkt in den dem Euklid bekannten
+        Örtern einen der beiden Brennpunkte für die Ellipse und Hyperbel
+        darstellte, und daß man nicht versuchte die Sätze
+        über die Parabel zu finden, welche den anderen bekannten
+        Brennpunktseigenschaften der Ellipse und Hyperbel entsprechen.
+        Hat man dagegen, wie ich nachzuweisen versuchen werde, sich
+        eingehender mit diesen letzteren beschäftigt, so kann die Frage
+        nach den entsprechenden Eigenschaften der Parabel nicht unterdrückt
+        worden und noch weniger, nachdem sie erst einmal
+        aufgestellt war, unbeantwortet geblieben sein.  Dazu waren
+        die Alten zu sehr daran gewöhnt die Sätze über die Parabel
+        neben denen über die anderen beiden Kurven aufzustellen; sie
+        geben hierdurch zu erkennen, daß sie recht wohl die Übereinstimmung
+        in Sätzen und Beweisen sahen, wenn auch diese
+        letzteren oft formell von einander unabhängig waren.  Namentlich
+        müssen die Sätze über die Lage einer Parabeltangente mit
+        Beziehung auf den an den Berührungspunkt gezogenen Brennstrahl
+        und über den Ort für die Projektion des Brennpunktes
+        einer Parabel auf eine Tangente<!-- Original: footnote 1 --><fn>Der entsprechende Satz über die Ellipse und Hyperbel [49 bei Apollonius]
+        ist ein Beispiel dafür, daß es nicht ganz richtig ist, wenn man
+        zur Erklärung von <em>Apollonius'</em> vermeintlicher Blindheit gegenüber
+        den Brennpunktseigenschaften der Parabel behauptet hat, daß er sich
+        nur mit den <em>symmetrischen</em> Brennpunktseigenschaften beschäftigte.
+        Vergl. eine Anmerkung von Dr. <em>Heiberg</em>, <pubtitle>Zeitschr. f. Math. u. Phys.</pubtitle>,
+        hist. Abth. XXVIII, S. 129.</fn> sehr bald hervorgetreten
+        und äußerst leicht zu beweisen gewesen sein.
+    </p>
+    <p>
+        Daß man sich nicht so ganz wenig mit den Sätzen über die
+        Brennpunkte der Ellipse und Hyperbel beschäftigte, welche die
+        einzelnen Glieder in der Reihe von Beweisen bilden, die Apollonius
+        zuletzt zu den Sätzen über Summe und Differenz der
+        Brennstrahlen führen, schließe ich zunächst aus der eigentümlichen
+        Beschaffenheit dieser Beweisreihe.  Die äußerst einfachen
+        Hülfsmittel, welche in derselben benutzt werden, machen sie
+        nahezu so elegant wie möglich; aber es sieht nicht ganz danach
+        aus, als ob sie den Weg darstellte, auf dem man zuerst
+        zum Endresultate gelangt ist.  Dieses Resultat ist vielmehr
+        <!-- page 371 (PDF 388) -->
+        vorher gefunden worden als Antwort auf die Frage, welches
+        der geometrische Ort sei für Punkte, deren Abstände von zwei
+        gegebenen Punkten eine gegebene Summe oder Differenz haben.
+        Diese Frage kann leicht durch Konstruktionsaufgaben veranlaßt
+        sein, namentlich durch die Aufgabe einen Kreis zu konstruieren,
+        der drei gegebene Kreise berührt.  Wenn auch Apollonius in
+        seiner Schrift über <em>die Berührungen</em><!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 644 ff.  Da Apollonius in der genannten
+        Schrift auch die Fälle behandelt, wo einer oder mehrere der Kreise
+        mit geraden Linien vertauscht werden, so dürfte auch diese Aufgabe
+        eine natürliche Veranlassung dargeboten haben, die Untersuchung des
+        Brennpunktes der Parabel vorzunehmen und die Übereinstimmung
+        zwischen diesem und denjenigen der Ellipse und Hyperbel zu bemerken.</fn> diese Aufgabe, mit
+        der die Griechen sich, wie man annehmen darf, auch früher
+        beschäftigten, mittels Zirkel und Lineal gelöst hat, so lag der
+        Gedanke, dieselbe durch geometrische Örter für den Mittelpunkt
+        zu lösen, doch zu nahe, als daß man dies nicht zuerst versucht
+        haben sollte.
+    </p>
+    <p>
+        Die Analysis nun, welche darauf geführt hatte, daß dieser
+        Ort eine Ellipse oder Hyperbel sei, war wahrscheinlich zu wenig
+        übersichtlich und zu weitläufig, um in eine Synthesis umgeformt
+        zu werden.  Dagegen wird man bei genauerer Untersuchung
+        der betreffenden Punkte andere mit ihnen verbundene
+        Eigenschaften der Kurven gefunden haben, aus denen man
+        dann nach und nach die Beweisreihe hat konstruieren können,
+        die sich bei Apollonius findet.  Daß nun <mdash/> wie ich behaupte <mdash/>
+        diese Untersuchung gründlich und ziemlich umfassend gewesen
+        ist, das schließe ich aus der außerordentlichen Einfachheit
+        eben dieser Beweisreihe; denn sie aus so einfachen Gliedern
+        zusammenzusetzen hat nur dem gelingen können, der aus einer
+        größeren Zahl von Eigenschaften die einfachsten und für den
+        vorliegenden Zweck bequemsten auswählen konnte.
+    </p>
+    <p>
+        Einen anderen Beweis finde ich darin, daß sich nachweisen
+        läßt, Apollonius sei nicht der erste und einzige gewesen, der
+        sich mit den Sätzen, von denen die Rede ist, beschäftigt hat.
+    </p>
+    <p>
+        Der 31ste von <em>Pappus'</em> Hülfssätzen zu Euklids Porismen<!-- Original: footnote 2 --><fn>Ausg. v. Hultsch, S. 906.</fn>
+        <!-- page 372 (PDF 389) -->
+        lautet, wenn wir nur die Buchstaben etwas verändern und im
+        übrigen dieselbe Figur (<xref ref="ch16-figure-66" text="custom">Fig. 66</xref>) zeichnen, folgendermaßen:
+    </p>
+    <p>
+        Gegeben ist ein Halbkreis über <m>A_1A</m> als Durchmesser; in
+        den Endpunkten <m>A</m> und <m>A_1</m> dieser Strecke werden die Senkrechten
+        <m>AM</m> und <m>A_1M_1</m> erreichtet,<!-- As printed: "erreichtet". -->
+        und eine beliebige Gerade <m>MM_1</m>
+        wird gezogen; in dem Punkte <m>G</m>
+        (in dem diese Gerade den Halbkreis
+        schneidet) wird die <m>GF</m> senkrecht
+        zu <m>M_1M</m> gezogen; trifft diese Senkrechte
+        die <m>A_1A</m> in <m>F</m>, so ist
+        <md>
+            AM\cdot A_1M_1 = A_1F\cdot FA.
+        </md>
+    </p>
+    <!-- Original: Fig. 66 (set at the left of the paragraph above, with the text running round it) -->
+    <figure xml:id="ch16-figure-66">
+        <caption/>
+        <image source="ch16-figure-2" width="38%">
+            <description>
+                <p>
+                    A semicircle on the horizontal diameter <m>A_1A</m>, <m>A_1</m> at the left.  At <m>A</m> a
+                    perpendicular rises to <m>M</m>, above the semicircle; at <m>A_1</m> a short perpendicular
+                    goes down to <m>M_1</m>.  The straight line <m>M_1M</m> crosses the diameter and meets the
+                    semicircle at <m>G</m>.  From <m>G</m> a line perpendicular to <m>M_1M</m> runs down to the
+                    right and meets the diameter, produced beyond <m>A</m>, at <m>F</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Merkwürdigerweise <em>beweist</em> nun
+        Pappus nicht diesen Satz selbst, sondern <em>die Umkehrung</em>
+        desselben, oder man kann sagen, da die Einzelheiten des Beweises
+        sich umkehren lassen, daß er die Analysis giebt, aus
+        der sich der synthetische Beweis eben des Satzes, den er ausspricht,
+        würde ableiten lassen.  Der wirklich bewiesene Satz
+        fällt <mdash/> ohne daß ein Kegelschnitt genannt wird <mdash/> genau
+        mit dem zusammen, daß der geometrische Ort für die Projektion
+        eines Brennpunktes einer Ellipse oder Hyperbel (die Figur
+        entspricht der letzteren) auf eine Tangente der Kreis über der
+        Hauptaxe als Durchmesser ist, also genau mit demjenigen, den
+        Apollonius in 49 beweist und darauf in 50 anwendet, ohne daß
+        er sich, bei seinem Eifer das Endresultat zu erreichen, Zeit läßt,
+        denselben auszusprechen.  Die Bestimmung der Tangente <m>M_1M</m>
+        durch das Rechteck aus den Stücken, welche sie auf den Tangenten
+        der Scheitelpunkte abschneidet, und des Brennpunktes
+        <m>F</m> durch das dem ersteren gleiche Rechteck <m>A_1F\cdot FA</m> ist genau
+        dieselbe wie die, welche Apollonius anwendet.  Dasselbe gilt
+        für Pappus' ganzen Beweis.
+    </p>
+    <p>
+        Nun darf man annehmen, daß der hier vorliegende Hülfssatz,
+        ebenso wie Pappus' Hülfssätze zu bekannten Werken,
+        nichts anderes enthalten habe als einen ausführlicheren Nachweis
+        von etwas, das dem Verfasser des Hauptwerkes bekannt
+        war, das dieser aber entweder als etwas auch seinen Lesern
+        bekanntes betrachtete oder indirekt aus dem Zusammenhange
+        <!-- page 373 (PDF 390) -->
+        so hervortreten ließ, daß ein besonderer Beweis überflüssig
+        wurde.  Euklid kannte also einen Satz, der nach seinem Inhalt
+        und nach dem Beweise, den Pappus für den nächstliegenden
+        ansieht, genau mit einem wichtigen Satze aus Apollonius' Lehre
+        von den Brennpunkten zusammenfällt, einen Satz überdies, der
+        erst dann eine einfache Form annimmt, wenn man ihn als
+        einen Satz über Brennpunkte auffaßt.
+    </p>
+    <p>
+        Der Umstand also, daß der Hülfssatz, abgesehen von der
+        Form, ganz der Lehre von den Brennpunkten angehört, macht
+        es wahrscheinlich, daß dasselbe mit dem oder den von Euklids
+        Porismen der Fall gewesen ist, zu deren Beweisen er gehört.
+        Sogar <em>Chasles</em>, der keine bewußte Verbindung zwischen
+        Euklids Porismen und der Lehre von den Kegelschnitten annimmt,
+        stützt auf den angeführten Hülfssatz sein Porisma 174,
+        das <mdash/> selbstverständlich ohne einen Kegelschnitt besonders zu
+        nennen <mdash/> aussagt, daß die Senkrechten, welche in den Schnittpunkten
+        einer Tangente eines Kegelschnittes mit dem über der
+        Hauptaxe als Durchmesser beschriebenen Kreise errichtet werden,
+        durch feste Punkte gehen; ferner seine Porismen 194 und
+        195, welche ausdrücken, daß die Enveloppe des einen Schenkels
+        eines rechten Winkels, dessen anderer Schenkel durch einen
+        festen Punkt geht, während der Scheitelpunkt auf einer Kreisperipherie
+        gleitet, ein Kegelschnitt ist (mit dem festen Punkte
+        als Brennpunkt); endlich sein Porisma 196, welches aussagt,
+        daß die Enveloppe der Sehnen eines Kreises, welche die Endpunkte
+        paralleler Sehnen verbinden, die durch feste, auf einem
+        Durchmesser gleich weit vom Mittelpunkte gelegene Punkte
+        gezogen sind, ein Kegelschnitt ist (mit den festen Punkten als
+        Brennpunkten).
+    </p>
+    <p>
+        Daß Euklids Bücher über die Porismen unter Formen,
+        bei denen die Kegelschnitte nicht genannt werden, die hier
+        erwähnten oder andere Sätze über Brennpunkte<!-- Original: footnote 1 (PDF 390, running on to PDF 391) --><fn>Da die Bücher über die Porismen, wenigstens vorzugsweise, (unvollständige)
+        Sätze über Örter enthalten haben, und da ich geneigt bin,
+        einen etwas größeren Abstand zwischen Euklids Porismen und Pappus'
+        Hülfssätzen anzunehmen als Chasles thut, so würde ich mir eher den
+        citierten Hülfssatz in einem Porisma angewandt denken können,
+        welches den Ort behandelt für die Schnittpunkte zwischen einer Tangente
+        eines Kegelschnittes und einer Geraden, welche, vom Brennpunkt
+        aus gezogen, die Tangente unter einem gegebenen Winkel schneidet.</fn> enthalten
+        <!-- page 374 (PDF 391) -->
+        haben, würde, wie schon bemerkt (S. 168<!-- XREF: ch8, page 168 (PDF 185), the remark that the Porisms may have contained theorems on foci -->), vollkommen zu der
+        Vermutuug<!-- As printed: "Vermutuug" (a turned n). --> über den Ursprung der Porismen stimmen, die ich
+        im <xref ref="ch8" text="custom">achten Abschnitt</xref> aufgestellt habe, und daß Euklid die dazu
+        nötigen Kenntnisse besaß, bezeugt Pappus' Hülfssatz.  Untersuchungen
+        über <em>Brennpunkte sind also schon vor Apollonius
+        bekannt gewesen</em>.  Man hatte also Zeit genug
+        gehabt auch an die <em>Parabel</em> denken.<!-- As printed: no "zu" before "denken". -->
+    </p>
+    <p>
+        Sind diese meine Behauptungen richtig, so hat man allerdings
+        aufs neue einigen Grund sich darüber zu wundern, daß
+        in Apollonius' Werk, das doch in die gesamte Lehre von den
+        Kegelschnitten einführen sollte, einige der wichtigsten Brennpunktseigenschaften
+        der Ellipse und Hyperbel nur als Glieder
+        in einer Beweisreihe angeführt und die entsprechenden Sätze
+        über die Parabel garnicht genannt werden<!-- Original: footnote 1 --><fn>Als eine mögliche Veranlassung dieses Umstandes ließe sich anführen,
+        daß die Beweise für die Brennpunktseigenschaften der Parabel am
+        leichtesten sich durch den erst im fünften Buch bewiesenen Satz
+        führen lassen, daß die Subnormale gleich <m>\frac{p}{2}</m> ist (<m>SN</m> in <xref ref="ch16-figure-67" text="custom">Fig. 67</xref> im
+        Folgenden), da in Folge dessen <m>F</m> die Mitte von <m>PN</m> wird, mithin
+        <m>FR = FP</m>.  Wir haben nämlich aus der Vorrede zu Apollonius'
+        fünftem Buch gesehen, daß der Wert der Subnormale vor Apollonius
+        bekannt war, und daß er dieselbe im ersten Buch hätte berücksichtigen
+        können, dies aber des Zusammenhangs wegen bis zum fünften
+        Buche verschoben hat.  Doch würde Apollonius sich aus diesem Grunde
+        nicht haben hindern lassen, die Brennpunktseigenschaften der Parabel
+        im dritten Buche mit zu behandeln, wenn es für ihn von Wichtigkeit
+        gewesen wäre.</fn>.  Der Grund hierfür
+        kann, da es sich vor allem um die Sätze über die Lage
+        der Tangente mit Beziehung auf die an den Berührungspunkt
+        gezogenen Brennstrahlen handelt, nicht der sein, daß dieselben
+        in Werke über geometrische Örter aufgenommen worden waren.
+        Indessen kann es auch nicht wohl ein anderer sein als der,
+        daß man sich in anderen Schriften hinreichend mit diesen
+        Sätzen beschäftigt hatte.
+    </p>
+    <p>
+        Hierbei muß man an eine bestimmte Klasse von Schriften
+        <!-- page 375 (PDF 392) -->
+        denken, nämlich die Schriften über <em>Katoptrik</em> oder über die
+        Zurückwerfung des Lichtes von spiegelnden Flächen.  In einem
+        kürzlich entdeckten Bruchstücke einer solchen Schrift, nämlich
+        in dem Teil des sogenannten <q><em>Fragmentum Bobiense</em></q>,
+        der von Dr. <em>Heiberg</em><!-- Original: footnote 1 --><fn><pubtitle>Zeitschr. f. Math. u. Phys.</pubtitle>, hist. Abth. XXVIII, S. 121 ff.</fn> interpretiert ist, findet man auch
+        wirklich einen vollständigen Beweis für den Satz, daß eine
+        Parabeltangente gleiche Winkel mit der Axe und dem an den
+        Berührungspunkt gezogenen Brennstrahl bildet.  Wenn auch
+        anzunehmen ist, daß dieser Beweis in einer viel späteren Zeit
+        ausgearbeitet wurde als die ist, mit der wir uns hier beschäftigen,
+        so wollen wir denselben hier doch mitteilen, da er den
+        ältesten darstellt, welcher uns erhalten ist, und da er sich ganz
+        genau an die in Apollonius' Kegelschnitten enthaltenen Sätze
+        anschließt.
+    </p>
+    <p>
+        Ist (<xref ref="ch16-figure-67" text="custom">Fig. 67</xref>) <m>F</m> der Brennpunkt einer Parabel, auf der Axe
+        bestimmt durch den Abstand <m>AF = \frac{1}{4}p</m> vom Scheitelpunkt,
+        und sind <m>RS</m> und <m>RP</m> Ordinate und Tangente eines beliebigen
+        Kurvenpunktes <m>R</m>, so wird nach der Gleichung der Parabel,
+        und weil <m>A</m> die Mitte zwischen <m>P</m> und <m>S</m> ist, das Stück <m>AG</m>
+        der Scheitelpunktstangente bestimmt durch
+        <md>
+            AG^2 = \frac{1}{4}SR^2 = \frac{1}{4}p\cdot AS = AF\cdot AS = AF\cdot PA.
+        </md>
+        Hieraus folgt, daß <m>FG \perp PR</m>, und, da <m>PG = GR</m>, daß
+        <m>PF = FR</m>, sowie daß <m>\angle RPF = \angle FRP</m>.  [Trägt man
+        <!-- page 376 (PDF 393) -->
+        auf der Verlängerung der Axe das Stück <m>AE = FA</m> ab, so
+        folgt auch aus <m>PF = FR</m>, daß <m>FR = ES</m>, also die früher
+        erwähnte Haupteigenschaft des Brennpunktes der Parabel; aber
+        die Katoptrik gab dem Verfasser keine Veranlassung hierauf
+        einzugehen].
+    </p>
+    <!-- Original: Fig. 67 (set across the text block in the middle of the paragraph above, on PDF 392) -->
+    <figure xml:id="ch16-figure-67">
+        <caption/>
+        <image source="ch16-figure-3" width="48%">
+            <description>
+                <p>
+                    A horizontal axis with the points <m>P</m>, <m>E</m>, <m>A</m>, <m>F</m>, <m>S</m>, <m>N</m> in
+                    that order from the left.  A long vertical line crosses the axis at <m>E</m>.  A parabola
+                    with vertex <m>A</m> opens to the right.  The tangent at its point <m>R</m> runs down to the
+                    left through <m>G</m>, which lies vertically above <m>A</m>, to <m>P</m> on the axis.  From
+                    <m>R</m> lines go down to <m>F</m>, to <m>S</m> (the vertical ordinate) and to <m>N</m>;
+                    <m>G</m> is joined to <m>A</m> and to <m>F</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Über das Bruchstück, dessen Inhalt hier wiedergegeben ist,
+        stellt <em>Heiberg</em> in Übereinstimmung mit <em>Belger</em>, der früher
+        die Fortsetzung desselben Manuskriptes herausgegeben hatte, die
+        Vermutung auf, daß es aus dem 6ten Jahrhundert n. Chr. von
+        <em>Anthemius</em> stamme und sich an ein anderes erhaltenes Fragment
+        desselben Verfassers angeschlossen habe, das in Dr. Heibergs
+        Übersetzung<!-- Original: footnote 1 --><fn>a. a. O. S. 128<ndash/>129.</fn> folgendermaßen lautet: <q>Da aber die Alten auch
+        die gewöhnlichen Brennspiegel erwähnt haben, wie man die
+        Einfallsflächen konstruieren solle, nur rein mechanisch, ohne
+        geometrische Beweise hierfür vorzubringen, alle aber solche
+        (d. h. die Meridiankurven der Flächen) als Kegelschnitte bezeichnend,
+        ohne aber anzugeben, welche, und wie sie entstehen,
+        so werden wir hier versuchen, die Konstruktionen
+        einiger solcher Einfallsflächen zu geben, und zwar nicht ohne
+        Beweis, sondern durch die geometrischen Methoden begründet</q>.
+    </p>
+    <p>
+        Der Umstand, daß Anthemius, wie ersichtlich, keinen
+        älteren Beweis kennt, ist nach Heiberg ein Grund für die Annahme<!-- Original: footnote 2 --><fn>Entscheidend ist dieses Argument indessen keineswegs, da es nicht
+        nötig ist, daß Anthemius das Manuskript gekannt hat.  Dieser Grund
+        spricht also nicht gegen Cantors Annahme (<pubtitle>Hermes</pubtitle> XVI, S. 637 ff.),
+        daß das Manuskript viel älter sein und z. B. von Diokles herrühren
+        könne.</fn>, daß das soeben nach dem Fragmentum Bobiense
+        mitgeteilte nicht älter als Anthemius ist, und da darin gerade
+        das Versprechen erfüllt wird, welches er giebt, so ist es natürlich,
+        ihm dasselbe zuzuschreiben.  Anthemius' Unkenntnis eines
+        älteren Beweises ist dagegen kein zuverlässiges Zeugnis dafür,
+        daß niemand früher einen solchen geführt habe.  Im Gegenteil,
+        wenn Anthemius uns mitteilt, daß man vor seiner Zeit Brennspiegel
+        <em>gekannt</em> habe, die aus Kegelschnitten gebildet waren
+        (und das können nur solche gewesen sein, die durch Umdrehung
+        <!-- page 377 (PDF 394) -->
+        von Kegelschnitten um die Hauptaxe gebildet waren), so
+        erfahren wir mit genau derselben Sicherheit, daß man die
+        Haupteigenschaft dieser Brennspiegel <em>bewiesen</em> habe.  Solche
+        Spiegel sind nämlich zu schwierig zu konstruieren, als daß
+        jemand auf ihre Konstruktion verfallen konnte ohne vorher auf
+        theoretischem Wege ihre Eigenschaften gefunden und bewiesen
+        zu haben.  <em>Wenn</em> also <em>die</em> <q>Alten</q>, welche Anthemius kennt,
+        so wenig von der alten griechischen Mathematik gewußt haben
+        sollten, daß sie die Anwendbarkeit parabolischer Hohlspiegel
+        erwähnten ohne dieselbe beweisen zu können, so müssen sie
+        das, was sie hiervon wußten, noch älteren Schriftstellern verdankt
+        haben, welche die Beweise geführt hatten.
+    </p>
+    <p>
+        Da indessen die Alten, nach Anthemius, nur von der Benutzung
+        der Kegelschnitte gesprochen haben ohne anzugeben,
+        welchen Kegelschnitt sie meinen, so wäre es immer noch möglich,
+        daß sie nur an ellipsoidische Hohlspiegel gedacht und
+        dann auch aus Apollonius' drittem Buche gewußt hätten, daß
+        Strahlen, welche von dem einen Brennpunkt ausgehen, nach
+        dem anderen zurückgeworfen werden.  Diese Möglichkeit ist
+        wirklich vorhanden, <em>sobald</em> man annehmen darf, daß man
+        in der alten Zeit sich nicht mit dem Studium der Zurückwerfung
+        <em>paralleler</em> Lichtstrahlen beschäftigt hat.
+    </p>
+    <p>
+        Hierauf könnte das Werk deuten, das uns unter dem
+        Namen von <em>Euklids</em> Katoptrik aufbewahrt ist.  In diesem
+        Werke findet sich nichts über parallele Lichtstrahlen, und in
+        dem letzten Satze desselben, der von sphärischen Hohlspiegeln
+        handelt, werden ausdrücklich Strahlen betrachtet, welche von
+        <em>einem Punkt</em> der Sonne ausgehen, und nicht parallele Strahlen.
+        Da überdies nichts über die Grenzen für die Entfernung dieses
+        leuchtenden Punktes gesagt, sondern derselbe nur stillschweigend
+        als weiter vom Spiegel entfernt als der Kugelmittelpunkt betrachtet
+        wird, so erhält man keine andere Grenze für die
+        Schnittpunkte der zurückgeworfenen Strahlen mit dem durch
+        den leuchtenden Punkt gezogenen Durchmesser als eben den
+        Kugelmittelpunkt.
+    </p>
+    <p>
+        Dieser Umstand dürfte den Verfasser des Stückes vom
+        Fragmentum Bobiense, welches auf den Beweis des Satzes
+        <!-- page 378 (PDF 395) -->
+        über die Parabel<!-- Original: footnote 1 --><fn>Was sich hiervon nicht bei Heiberg findet, muß man in <em>Belgers</em>
+        Artikel, <pubtitle>Hermes</pubtitle> XVI, S. 261 ff. suchen.</fn> folgt, zu dem Ausspruch veranlaßt haben,
+        daß einige den Brennpunkt eines cirkularen Spiegels im Mittelpunkte
+        annehmen; aber <mdash/> fügt er hinzu <mdash/> diese fehlerhafte
+        Meinung hat <em>Apollonius</em> in seinem Buche über Brennspiegel
+        (oder <q>gegen die Katoptriker</q>) hinlänglich widerlegt, und er
+        hat deutlich gemacht, wo der Brennpunkt liegt.  Von welchem
+        Brennpunkt nun die Rede ist, erfährt man dadurch, daß der
+        Verfasser des Fragmentes, trotz dieser Anerkennung von Apollonius'
+        Resultat, nicht ganz mit seiner Darstellung zufrieden
+        ist und deshalb eine andere an die Stelle setzt.  Aus dieser<!-- Original: footnote 2 --><fn>Vergl. <em>Cantors</em> Wiederherstellung am Schlusse seines und Wachsmuths
+        Artikels, <pubtitle>Hermes</pubtitle> XVI, S. 640 ff.</fn>
+        ergiebt sich, daß von <em>parallelen</em> Strahlen die Rede ist, die
+        von einem sphärischen Spiegel zurückgeworfen werden, der von
+        jeder durch die Axe <m>DB</m> (<xref ref="ch16-figure-68" text="custom">Fig. 68</xref>) gelegten
+        Diametralebene in einem Kreisbogen <m>ABC</m>
+        von 90<degree/> geschnitten wird.  Es wird bewiesen,
+        daß die zurückgeworfenen Strahlen die Axe
+        in Punkten treffen, die zwischen der Mitte
+        <m>E</m> des Radius <m>BD</m> und dessen Schnittpunkt
+        <m>F</m> mit der Ebene des den Spiegel
+        begrenzenden Kugelkreises <m>AC</m> liegen.
+    </p>
+    <!-- Original: Fig. 68 (set at the left of the text, which runs round it) -->
+    <figure xml:id="ch16-figure-68">
+        <caption/>
+        <image source="ch16-figure-4" width="27%">
+            <description>
+                <p>
+                    A circular arc <m>ABC</m>, bulging to the right, with its chord <m>AC</m> drawn vertically.
+                    A horizontal line runs from <m>D</m> at the left through <m>E</m> and through <m>F</m>, where
+                    it crosses the chord, to <m>B</m>, the midpoint of the arc.  <m>D</m> and <m>E</m> are marked
+                    with short ticks.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Dasselbe hat also Apollonius gewußt
+        und ausgesprochen.  Da nun die Anwendbarkeit
+        des Hohlspiegels als Brennspiegels auf der Nähe der
+        Punkte <m>E</m> und <m>F</m> beruht, so enthielt diese Untersuchung eine
+        Aufforderung zu der Frage, ob es nicht Hohlspiegel geben
+        könne, welche alle parallelen Strahlen auf denselben Punkt
+        zurückwerfen.  Diese Aufforderung mußte um so stärker auf
+        Apollonius einwirken, als er durch seine Kenntnis der Brennpunkte
+        der Ellipse imstande war Spiegel zu konstruieren, die
+        Strahlen, welche von einem festen Punkte ausgingen, auf einen
+        anderen zurückwarfen, und dadurch mußte er zugleich darauf
+        geführt werden zu versuchen, ob nicht parabolische Spiegel
+        <!-- page 379 (PDF 396) -->
+        gerade die verlangte Eigenschaft haben sollten.  Daß er, <em>wenn
+        die Frage einmal so gestellt war</em>, mit großer Leichtigkeit
+        die Antwort finden mußte, ist einleuchtend.
+    </p>
+    <p>
+        Wir sehen also, daß die Frage betreffs der Brennspiegel
+        Apollonius auf die Betrachtung des Parabelbrennpunktes führen
+        mußte, <em>wenn</em> er denselben nicht schon früher kannte.
+        Übrigens bin ich am meisten zu der Annahme geneigt, daß
+        er denselben kannte, und daß man nicht vom Studium der
+        sphärischen Brennspiegel zu dem der parabolischen und möglicherweise
+        elliptischen übergegangen ist, sondern daß man
+        umgekehrt, nachdem man durch Entdeckung der Sätze über
+        Brennpunkte die Anwendbarkeit paraboloidischer Hohlspiegel
+        erkannt hatte, untersuchte, in wie weit sphärische Hohlspiegel,
+        die man konstruieren konnte und die vielleicht auch früher
+        eine so flüchtige Behandlung erfahren hatten wie in der Euklid
+        zugeschriebenen Katoptrik, an die Stelle dieser treten konnten.
+    </p>
+    <p>
+        Mit dieser Untersuchung also hat Apollonius sich in seiner
+        katoptrischen Arbeit beschäftigt, und wenn er nach der Erwähnung
+        im Fragmentum Bobiense nicht ausführlich auf die Behandlung
+        paraboloidischer Spiegel eingegangen ist<!-- Original: footnote 1 --><fn>Es wäre nicht undenkbar, daß Anthemius bei ihm die aus Kegelschnitten
+        gebildeten Brennspiegel erwähnt gefunden hat, ohne daß
+        die Eigenschaften derselben genauer beschrieben oder bewiesen waren.</fn>, so ist der
+        natürliche Grund dafür der gewesen, daß diese Eigenschaften
+        bekannt waren.  Vielleicht darf man dann die Vermutung aufstellen,
+        daß die Erfindung dieser dem <em>Archimedes</em> zu verdanken
+        sei, der sich so viel mit der Parabel und dem Umdrehungsparaboloid
+        beschäftigt und auch in einer verlorenen
+        Schrift die Katoptrik<!-- Original: footnote 2 --><fn><em>Heiberg</em>, <pubtitle>Quaestiones Archimedeae</pubtitle>, S. 33, oder <em>Archimedes</em>, Ausg.
+        v. Heiberg, II, S. 466<ndash/>467.</fn> behandelt hat.  Ob nicht die hervorragende
+        Schönheit gerade dieser Erfindung die Quelle für die
+        Sage gewesen ist, daß er die römische Flotte durch Brennspiegel
+        in Brand gesteckt habe?
+    </p>
+    <p>
+        Daß die Erfindung der verschiedenen Brennspiegel in
+        dieser natürlichen Ordnung vor sich gegangen ist, stimmt recht
+        <!-- page 380 (PDF 397) -->
+        gut zu dem Umstande, daß Anthemius in der citierten Stelle
+        die durch Kegelschnitte hervorgebrachten Brennspiegel die gewöhnlichen
+        (<foreign xml:lang="el">συνήθη</foreign>) nennt.  Wegen der Schwierigkeit ihrer
+        Konstruktion können sie allerdings zu einer Zeit, wo man auch
+        die sphärischen Spiegel kannte, im praktischen Sinne nicht
+        gewöhnlich gewesen sein.  Dagegen wird diese Benennung verständlich,
+        wenn sie ursprünglich aus einer Schrift herrührt, in
+        der die Lehre von den sphärischen Spiegeln zum ersten Mal
+        entwickelt wurde, also vielleicht aus Apollonius' katoptrischer
+        Arbeit.
+    </p>
+    <!-- The page leaves an extra blank line here (PDF 397), where the text turns to Apollonius' books on tangencies; no heading is printed. -->
+    <p>
+        In Verbindung mit den Brennpunktseigenschaften der Kegelschnitte
+        habe ich im Vorhergehenden auch die Konstruktion
+        eines Kreises, der drei gegebene Kreise berührt, und Apollonius'
+        Schrift über diese Aufgabe erwähnt.  Der Zusammenhang besteht
+        darin, daß der geometrische Ort für den Mittelpunkt eines
+        Kreises, der zwei gegebene Kreise berührt, aus zwei Kegelschnitten
+        besteht, deren Brennpunkte die Mittelpunkte der
+        Kreise sind (aus zwei Parabeln, wenn der eine Kreis mit einer
+        Geraden vertauscht wird).  Die genannte Aufgabe läßt sich
+        mittels Zirkel und Lineal lösen, und deshalb hat Apollonius
+        diese Kegelschnitte nicht benutzt; aber dadurch ist umgekehrt
+        die ebene Lösung derselben von Bedeutung gegenüber diesen
+        Kegelschnitten.  Die Konstruktion eines Kreises, der durch zwei
+        gegebene Punkte geht und einen gegebenen Kreis berührt, ist
+        in Wirklichkeit gleichbedeutend mit der Konstruktion der Schnittpunkte
+        zwischen einer Geraden und einem Kegelschnitt, von
+        dem die Brennpunkte und die Länge der Hauptaxe gegeben
+        sind<!-- Original: footnote 1 --><fn>Deshalb kann man diese Aufgabe und ihre Diskussion einer elementar-geometrischen
+        Lehre von den Kegelschnitten zu Grunde legen, wie
+        ich es gethan habe in einer Arbeit, <pubtitle>Tidsskrift for Mathematik</pubtitle> 1878,
+        die später besonders herausgegeben ist unter dem Titel: <pubtitle>Grundriss
+        einer elementar-geometrischen Kegelschnittslehre</pubtitle> (Leipzig 1882).</fn>, und die Konstruktion eines Kreises, der durch einen
+        gegebenen Punkt geht und zwei gegebene Kreise berührt, ist
+        eine mittels Zirkel und Lineal ausführbare Konstruktion der
+        <!-- page 381 (PDF 398) -->
+        Schnittpunkte zwischen zwei Kegelschnitten mit einem gemeinschaftlichen
+        Brennpunkt.
+    </p>
+    <p>
+        Es liegt nichts vor, was darauf deuten könnte, daß die
+        Griechen von diesen Umständen Gebrauch gemacht hätten, und
+        der geringere Grad von Interesse für die Brennpunkte, für den
+        der Mangel einer Untersuchung des Parabelbrennpunktes in
+        Apollonius' Hauptwerk Zeugnis ablegte, macht es vielleicht
+        sogar unwahrscheinlich, daß sie es gethan haben; aber wenn
+        über die Mittel berichtet werden soll, die den Griechen da, wo
+        sich Verwendung dafür finden konnte, zu Gebote standen, so
+        verdienen die Konstruktion des Berührungskreises von 3 Kreisen
+        und die Lösungen der hierin einbegriffenen specielleren Aufgaben,
+        die Apollonius nach Pappus auch aufgenommen hat,
+        angeführt zu werden.
+    </p>
+    <p>
+        Es wird aus diesem Grunde nicht unpassend sein hier
+        einige Worte über die Art hinzuzufügen, wie <em>Apollonius</em>
+        wahrscheinlicherweise diese Konstruktionsaufgaben gelöst hat, um
+        so mehr als man aus <em>Pappus'</em> Hülfssätzen zu Apollonius' verlorener
+        Schrift mehr hierüber schließen kann, als aus den meisten
+        übrigen Kommentaren desselben.  Wenn nämlich als Hülfssatz
+        zum zweiten Buch die Konstruktion eines Dreiecks angeführt
+        wird<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 848.</fn>, das in einen Kreis beschrieben ist, während die Seiten
+        durch drei feste Punkte einer Geraden gehen, so liegt nichts
+        unzutreffendes in der Annahme, daß Apollonius in seinem
+        zweiten Buch, in dem sich die Lösung der allgemeinsten von
+        den Berührungsaufgaben befand, von der folgenden sehr naheliegenden
+        Reduktion auf die von Pappus behandelte Aufgabe
+        Gebrauch gemacht habe.
+    </p>
+    <p>
+        <m>A</m>, <m>B</m> und <m>C</m> (<xref ref="ch16-figure-69" text="custom">Fig. 69</xref>) seien die Mittelpunkte der drei
+        gegebenen Kreise, deren Radien wir <m>a</m>, <m>b</m> und <m>c</m> nennen wollen,
+        und einer der gesuchten Berührungskreise sei gezeichnet.  Dann
+        werden, was auch die Alten wußten (wie wir unter anderem aus
+        Pappus' 4tem Buche<!-- Original: footnote 2 --><fn>Ausg. v. Hultsch, S. 210.</fn> ersehen können), die Verbindungslinien der
+        <!-- page 382 (PDF 399) -->
+        Berührungspunkte <m>P</m>, <m>Q</m> und <m>R</m> durch drei solche Ähnlichkeitspunkte
+        <m>D</m>, <m>E</m> und <m>F</m> gehen, welche auf einer Geraden liegen.
+        Verlängert man nun <m>PQ</m> und <m>PR</m>, bis sie den Kreis um <m>A</m> zum
+        zweiten Male in <m>S</m> und <m>T</m> schneiden, so wird die Linie <m>ST</m>
+        parallel der <m>QR</m>; sie schneidet also die Linie <m>DEF</m> in einem
+        Punkte <m>G</m>, der durch <m>\frac{DF}{GF} = \frac{b}{a}</m> bestimmt ist.  Dann kommt
+        es darauf an, in den Kreis um <m>A</m> ein Dreieck <m>PST</m> zu beschreiben,
+        dessen Seiten durch die bekannten Punkte <m>G</m>, <m>E</m>
+        und <m>F</m> gehen.
+    </p>
+    <!-- Original: Fig. 69 (set across the text block in the middle of the paragraph above) -->
+    <figure xml:id="ch16-figure-69">
+        <caption/>
+        <image source="ch16-figure-5" width="83%">
+            <description>
+                <p>
+                    Three given circles: a large one about <m>A</m> at the left, a small one about <m>C</m>
+                    below the middle, and a very small one about <m>B</m> at the right.  A fourth circle, in
+                    the middle, touches the circle about <m>A</m> at <m>P</m>, the circle about <m>B</m> at
+                    <m>Q</m>, and the circle about <m>C</m> at <m>R</m>.  The line <m>PQ</m> is produced to the
+                    left to <m>S</m> on the circle about <m>A</m> and to the right to <m>F</m>; the line
+                    <m>PR</m> is produced up to <m>T</m> on the circle about <m>A</m> and down to <m>E</m>; the
+                    line <m>QR</m> is produced to <m>D</m>.  <m>D</m>, <m>F</m> and <m>E</m> lie on one long
+                    straight line, which runs up through <m>H</m> to <m>G</m> at the top right; the line
+                    <m>ST</m> is produced to meet it at <m>G</m>.  Dashed lines: the chord <m>TU</m> of the
+                    circle about <m>A</m>, and the line from <m>U</m> through <m>P</m> to <m>H</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die von Pappus angeführte Lösung dieser Aufgabe findet
+        man, wenn man die Sehne <m>TU</m> parallel der <m>EF</m> zieht, sowie
+        <!-- page 383 (PDF 400) -->
+        die Sehne <m>UP</m>, welche <m>EF</m> in <m>H</m> schneiden möge.  Das Viereck
+        <m>SPHG</m> ist dann ein Sehnenviereck, da die Winkel <m>S</m> und <m>H</m>
+        Supplemente sind; Punkt <m>H</m> läßt sich also dadurch bestimmen,
+        daß <m>FG\cdot FH</m> gleich der Potenz des Punktes <m>F</m> mit Bezug auf
+        den Kreis <m>A</m> sein muß.
+    </p>
+    <p>
+        Dann ist die Aufgabe wiederum darauf reduciert, von <m>E</m>
+        und <m>H</m> an einen unbekannten Punkt <m>P</m> des Kreises <m>A</m> zwei
+        gerade Linien zu ziehen, welche den Kreis <m>A</m> zum zweiten
+        Male in den Punkten <m>U</m> und <m>T</m> so schneiden, daß die Sehne
+        <m>UT</m> der Geraden <m>EH</m> parallel wird.  Diese Aufgabe <mdash/> welche
+        übrigens identisch ist mit der folgenden: den Berührungspunkt
+        <m>P</m> des Kreises <m>A</m> mit einem Kreise zu bestimmen, der durch
+        <m>E</m> und <m>H</m> geht <mdash/> löst Pappus in einem Hülfssatze zum ersten
+        Buche über die Berührungen<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 834 ff.</fn> dadurch, daß er den Schnittpunkt
+        <m>I</m> zwischen <m>EH</m> und der im Punkte <m>U</m> an den Kreis <m>A</m>
+        gezogenen Tangente bestimmt.  Da das Viereck <m>UPEI</m> ein
+        Sehnenviereck wird, so geschieht diese Bestimmung dadurch,
+        daß <m>HE\cdot HI</m> gleich der Potenz des Punktes <m>H</m> mit Bezug auf
+        den Kreis <m>A</m> wird.
+    </p>
+    <p>
+        Wie man sieht, ist bei der hier abgeleiteten Konstruktion
+        eines Kreises, der drei andere Kreise berührt, eine so unmittelbare
+        Anwendung von Pappus' Hülfssätzen gemacht, daß man
+        kaum bezweifeln kann, daß die Lösung nahe mit der zusammenfällt,
+        an welche Pappus denkt.  Sie muß dann auch im wesentlichen
+        mit Apollonius' eigener Lösung zusammenfallen, selbst
+        wenn Pappus bei seinen Hülfskonstruktionen, die zu schwierig
+        sind, als daß Apollonius dieselben ohne weiteres als bekannt
+        vorausgesetzt haben kann, einzelne Änderungen an Apollonius'
+        Konstruktionen oder Beweisen beabsichtigt haben sollte.
     </p>
 </chapter>
