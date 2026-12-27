@@ -613,7 +613,7 @@
         die Bestimmung der Fläche eines Parabelsegmentes zum Gegenstand.
         Die hierauf abzielende Umformung der Gleichung der
         Parabel haben wir bereits im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> erwähnt.
-        Daselbst wurde (S. 59 ff.<!-- XREF: ch2, page 59 (PDF 76), Archimedes' transformation of the equation of the parabola referred to a chord and the tangent at its end -->) bewiesen, daß, wenn (Fig. 11<!-- XREF: ch2, Fig. 11 -->) eine
+        Daselbst wurde (S. 59 ff.<!-- XREF: ch2, page 59 (PDF 76), Archimedes' transformation of the equation of the parabola referred to a chord and the tangent at its end -->) bewiesen, daß, wenn (<xref ref="ch2-figure-11" text="custom">Fig. 11</xref>) eine
         Sehne <m>AC = a</m> einer Parabel zur Abscissenaxe genommen
         wird, und zwar ihr Endpunkt <m>A</m> zum Anfangspunkt, während
         <!-- page 447 (PDF 464) -->

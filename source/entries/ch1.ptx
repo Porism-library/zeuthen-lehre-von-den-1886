@@ -1494,11 +1494,11 @@
     <p>
         Ein Beispiel für die Anwendung der Hülfsfigur des Apollonius
         als Konstruktionsmittel findet sich im 32sten Satze seines
-        ersten Buchs und wird in unserem <xref ref="ch3" text="custom">dritten Abschnitt</xref> (Fig. 15<!-- XREF: ch3, Fig. 15 -->)
+        ersten Buchs und wird in unserem <xref ref="ch3" text="custom">dritten Abschnitt</xref> (<xref ref="ch3-figure-15" text="custom">Fig. 15</xref>)
         genauer dargestellt werden; ein sehr hübsches Beispiel für die
         Anwendung derselben als eines geometrisch-algebraischen Operationsmittels
         findet sich im 15ten Satze desselben Buch und
-        wird in unserem <xref ref="ch4" text="custom">vierten Abschnitt</xref> (Fig. 17<!-- XREF: ch4, Fig. 17 -->) eine genauere Darstellung
+        wird in unserem <xref ref="ch4" text="custom">vierten Abschnitt</xref> (<xref ref="ch4-figure-17" text="custom">Fig. 17</xref>) eine genauere Darstellung
         finden.
     </p>
     <p>

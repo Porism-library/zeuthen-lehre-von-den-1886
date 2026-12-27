@@ -267,7 +267,7 @@
         Schlusse des <xref ref="ch6" text="custom">vorigen Abschnitts</xref> mitgeteilt haben, so ergiebt
         sich sofort, daß die darin durch eine einfache Anwendung des
         Potenzsatzes gefundene und darauf weiter umgeformte Relation
-        (Fig. 27<!-- XREF: ch6, Fig. 27 -->)
+        (<xref ref="ch6-figure-27" text="custom">Fig. 27</xref>)
         <md>
             \frac{RM\cdot MS}{RC^2} = \text{constans}
         </md>
@@ -649,7 +649,7 @@
         daß sie diese Bedingung in einer Form ausdrückten, durch welche in
         <em>gleicher Weise</em> Rücksicht auf die Sehnen <m>AB</m> und <m>CD</m> genommen
         wurde, ebenso wie Apollonius in III, 54<ndash/>56 die beiden Tangenten
-        <m>BA</m> und <m>BC</m> (Fig. 27<!-- XREF: ch6, Fig. 27 -->) in gleicher Weise berücksichtigt.</fn> zwischen Produkten von Strecken in
+        <m>BA</m> und <m>BC</m> (<xref ref="ch6-figure-27" text="custom">Fig. 27</xref>) in gleicher Weise berücksichtigt.</fn> zwischen Produkten von Strecken in
         zwei gegebenen Richtungen, sowie die Richtung des Durchmessers
         <m>EF</m>, der die Sehnen in der einen der gegebenen Richtungen
         halbiert.  Dies wird in Übereinstimmung mit Apollonius'

@@ -1050,7 +1050,7 @@
         darstellen wollte.  Auf diesem Wege würde man z. B.
         zur Bestimmung des am Schlusse von Apollonius' drittem Buche
         aufgestellten Ortes gelangen, wenn das <em>Ortsproblem</em> vorgelegt
-        wäre, den Ort für den Schnittpunkt <m>M</m> (Fig. 27<!-- XREF: ch6, Fig. 27 -->) der
+        wäre, den Ort für den Schnittpunkt <m>M</m> (<xref ref="ch6-figure-27" text="custom">Fig. 27</xref>) der
         Geraden <m>AM</m> und <m>CM</m> zu finden, welche durch zwei feste
         Punkte <m>A</m> und <m>C</m> gehen und auf festen, durch <m>C</m> und <m>A</m> gehenden
         Geraden die Stücke <m>CP</m> und <m>AQ</m> abschneiden, welche ein
