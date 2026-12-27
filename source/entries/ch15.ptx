@@ -1,8 +1,964 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 15. Erzeugung der Kegelschnitte durch eine bewegte Gerade (durch Tangenten); Apollonius' Kegelschnitte, 3tes Buch, 41—43; die Bücher über den Verhältnisschnitt und den Flächenschnitt -->
+<!-- Printed heading: "Fünfzehnter Abschnitt." with the subtitle below it in sans-serif type, ending in a full stop. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; book titles are <pubtitle>.  Raised ordinal endings ("3tes", "25stes") are written on the line. -->
+<!-- The chapter begins partway down page 343 (PDF 360), below the end of the fourteenth Abschnitt, -->
+<!-- and ends partway down page 365 (PDF 382), above the heading of the sixteenth. -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Erzeugung der Kegelschnitte durch eine bewegte Gerade (durch Tangenten); Apollonius' Kegelschnitte, 3tes Buch, 41<mdash/>43; die Bücher über den Verhältnisschnitt und den Flächenschnitt</title>
+    <title>Erzeugung der Kegelschnitte durch eine bewegte Gerade (durch Tangenten); Apollonius' Kegelschnitte, 3tes Buch, 41<ndash/>43; die Bücher über den Verhältnisschnitt und den Flächenschnitt</title>
+
+    <!-- page 343 (PDF 360) -->
     <p>
-        Not yet transcribed (printed pages 343-365).
+        Das dritte Buch von Apollonius' Kegelschnitten enthält,
+        wie wir in unserem <xref ref="ch6" text="custom">sechsten Abschnitt</xref> bemerkten, außer den
+        Theorien, deren Inhalt und weitere Bedeutung wir bereits
+        studiert haben, noch in zwei kleineren aber selbständigen
+        Satzgruppen [41<ndash/>43 und 45<ndash/>52] die erste Grundlage für einige
+        Theorien, welche in der modernen Lehre von den Kegelschnitten
+        große Bedeutung erlangt haben, nämlich die Lehre von der
+        Erzeugung der Kegelschnitte durch Tangenten und die Lehre
+        von deren Brennpunkten.  Wir wollen in diesem und dem
+        folgenden Abschnitte untersuchen, wie weit die Griechen in
+        diesen Richtungen gelangt waren.
+    </p>
+    <p>
+        Ein Satz bezieht sich auf die <em>Erzeugung</em> eines Kegelschnittes
+        <em>durch Tangenten</em>, wenn er eine Bestimmung von
+        dessen Tangenten unabhängig von ihren Berührungspunkten
+        giebt.  Doch würde es unnatürlich sein diesen modernen Namen
+        innerhalb der griechischen Lehre von den Kegelschnitten zu
+        benutzen, wenn man in derselben nur einen einzelnen hierher
+        gehörigen Satz fände, oder wenn die Griechen keinen Blick
+        für die Vorteile der Betrachtungsweise gezeigt hätten, welche
+        in solchen Sätzen ihren Ausdruck findet.  Die folgende Übersicht
+        über das Material, welches uns hier zu Gebote steht,
+        wird indessen zeigen, daß die Griechen in der That auf dem
+        <!-- page 344 (PDF 361) -->
+        hier bezeichneten Gebiete hinreichend und in dem Grade heimisch
+        waren, daß es zweckmäßig sein kann ihre hierher gehörigen
+        Arbeiten, deren Gegenstand wir dann mit dem angeführten
+        Namen bezeichnen dürfen, zusammen zu betrachten.
+    </p>
+    <p>
+        Zur Lehre von dieser Erzeugung durch Tangenten gehören
+        zunächst die drei Sätze 41<ndash/>43 im dritten Buche von
+        <em>Apollonius'</em> Kegelschnitten, welche die Verbindung zwischen
+        den Punktreihen angeben, in denen eine bewegliche Tangente
+        zwei beliebige Tangenten der Parabel [41], zwei parallele
+        Tangenten der Ellipse oder Hyperbel [42] und die Asymptoten
+        der Hyperbel [43] schneidet.  Der letzte von diesen
+        Sätzen ist allerdings so einfach, daß man es so zu sagen nicht
+        vermeiden kann denselben zu finden, wenn man sich mit den
+        Asymptoten der Hyperbel beschäftigt.  Satz 42, der im Folgenden
+        zur Entwicklung der Lehre von den Brennpunkten
+        weiter angewendet wird, könnte nur aus diesem Grunde mit
+        angeführt sein, ohne daß dabei an seine eigentümliche Bedeutung
+        genauer gedacht worden wäre.  Doch hätte man in
+        solchem Falle erwarten dürfen, daß er von seinen Anwendungen
+        nicht durch Satz 43 und 44 getrennt worden wäre.
+        Was aber namentlich gegen die Auffassung spricht, daß die
+        drei Sätze mehr zufällig entstanden sein sollten und ohne dazu
+        bestimmt zu sein, wirklich als Mittel für die Erzeugung eines
+        Kegelschnittes durch Tangenten angewendet zu werden, das ist
+        das vereinigte Auftreten dieser 3 Sätze, von denen der erste
+        die <em>allgemeine</em> Form für die Erzeugung einer Parabel durch
+        Tangenten in der projektivischen Geometrie darstellt, während
+        der zweite für die Ellipse und der zweite und dritte für die
+        Hyperbel die <em>einfachsten</em> Formen enthalten, welche die
+        Erzeugung durch Tangenten in der projektivischen Geometrie
+        durch specielle Wahl der hierfür benutzten festen Tangenten
+        annehmen kann.  Zusammengenommen enthalten sie die Erzeugung
+        aller möglichen Kegelschnitte durch Tangenten.
+    </p>
+    <p>
+        Diese Vollständigkeit deutet darauf hin, daß man auch
+        über das unterrichtet gewesen ist, wozu diese Sätze sich anwenden
+        lassen, und eine Bestätigung hierfür findet man in
+        zwei kleinen Schriften des <em>Apollonius</em>.  Die einfachste Anwendung
+        <!-- page 345 (PDF 362) -->
+        von der Erzeugung einer Kurve durch Tangenten ist
+        nämlich die zur Bestimmung von Tangenten, die von gegebenen
+        Punkten gezogen werden sollen.  Nun wird durch 41 die Bestimmung
+        einer Tangente, die durch einen gegebenen Punkt
+        an eine Parabel gezogen werden soll, gerade auf die Konstruktion
+        zurückgeführt, welche mit großer Sorgfalt in Apollonius'
+        zwei Büchern über den <em>Verhältnisschnitt</em> behandelt ist,
+        und durch 42 und 43 wird die Bestimmung von Tangenten,
+        die von einem gegebenen Punkte an eine Ellipse oder Hyperbel
+        gezogen werden sollen, auf wichtige Fälle der allgemeinen Aufgabe
+        zurückgeführt, die in seinen zwei Büchern über den
+        <em>Flächenschnitt</em> behandelt ist.  Die Ausführlichkeit, mit
+        der diese Aufgaben behandelt werden, deutet auf eine bestimmte
+        und wichtige Anwendung, und wenn die Kegelschnitte
+        auch nicht genannt werden, so kann diese Anwendung doch
+        kaum eine andere als die von uns erwähnte sein<!-- Original: footnote 1 --><fn>
+        Auch Halley, der die Schrift über den Verhältnisschnitt herausgegeben
+        und derselben eine Wiederherstellung der Schrift über den Flächenschnitt
+        hinzugefügt hat, bringt die Zwecke dieser Schriften in Verbindung
+        mit der erwähnten Anwendung auf Kegelschnitte.  Man vergleiche
+        z. B. S. 168 seiner Ausgabe.</fn>.
+    </p>
+    <p>
+        Hierdurch schreiben wir den Schriften über den Verhältnisschnitt
+        und über den Flächenschnitt eine Anwendung zu, die
+        durchaus derjenigen entspricht, welche wir im <xref ref="ch9" text="custom">neunten Abschnitt</xref>
+        der Schrift über den bestimmten Schnitt zugeschrieben haben.
+        Diese Übereinstimmung in den sich von selbst darbietenden
+        Anwendungen spricht in hohem Grade für die Richtigkeit dessen,
+        was wir von jeder einzelnen Schrift behaupten.
+    </p>
+    <p>
+        Satz 41 sagt aus, daß, wenn (<xref ref="ch15-figure-60" text="custom">Fig. 60</xref>) die Linien <m>DE</m>, <m>DZ</m>
+        und <m>EZ</m> die Parabel beziehungsweise in <m>A</m>, <m>B</m> und <m>C</m> berühren,
+        <md>
+            \frac{CZ}{ZE} = \frac{ED}{DA} = \frac{ZB}{BD}
+        </md>
+        ist.
+    </p>
+    <p>
+        Für den Beweis benutzt man die der Sehne <m>AC</m> parallele
+        Tangente <m>KL</m> mit dem Berührungspunkte <m>T</m>, den durch <m>T</m>
+        gezogenen Durchmesser <m>EY</m> und den durch <m>B</m> gezogenen <m>MQ</m>,
+        <!-- page 346 (PDF 363) -->
+        sowie die zu dem letzteren gehörenden Ordinaten <m>AO</m> und <m>CQ</m>.
+        Nach den Sätzen des ersten Buches ist <m>YT = \tfrac{1}{2} YE</m>, also
+        <m>CL = \tfrac{1}{2} CE</m>, und <m>QB = \tfrac{1}{2} QM</m>, mithin <m>CZ = \tfrac{1}{2} CM</m>.  Hieraus
+        und aus der Figur folgt, daß
+        <md>
+            \frac{CZ}{CL} = \frac{CM}{CE} = \frac{CX}{CY}
+        </md>
+        oder, da auch <m>CY = \tfrac{1}{2} CA</m>, daß
+        <md>
+            \frac{CZ}{CE} = \frac{CX}{CA},
+        </md>
+        und daraus, daß
+        <md>
+            \frac{CZ}{ZE} = \frac{CX}{XA}.
+        </md>
+    </p>
+    <!-- Original: Fig. 60 -->
+    <figure xml:id="ch15-figure-60">
+        <caption/>
+        <image source="ch15-figure-60" width="45%">
+            <description>
+                <p>
+                    A parabolic arc from <m>A</m> at the lower left to <m>C</m> at the lower right, with the chord
+                    <m>AC</m>; <m>X</m> and <m>Y</m> lie on the chord.  The tangent <m>KL</m> touches the arc at its
+                    highest point <m>T</m>, parallel to <m>AC</m>.  The tangent at <m>C</m> rises to <m>L</m>, <m>Z</m>,
+                    <m>E</m> and <m>M</m> at the top; the tangent at <m>A</m> rises through <m>D</m> and <m>K</m> to
+                    <m>E</m>.  A third tangent touches the arc at <m>B</m> and runs from <m>D</m> through <m>Z</m> to a
+                    point <m>P</m> at the upper right.  The diameter <m>EY</m> passes through <m>T</m>; the line
+                    <m>MQ</m> passes through <m>N</m>, <m>B</m>, <m>O</m> and <m>X</m> down to <m>Q</m>, which is joined
+                    to <m>C</m>; <m>AO</m> is drawn.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Auf ganz dieselbe Weise wird bewiesen, daß
+        <md>
+            \frac{AD}{DE} = \frac{AX}{XC} \quad\text{oder}\quad \frac{ED}{DA} = \frac{CX}{XA}.
+        </md>
+        Daß auch das Verhältnis <m>\dfrac{ZB}{BD}</m> denselben Wert hat, folgt daraus,
+        daß <m>ZB = \tfrac{1}{2} CQ</m> und <m>BD = \tfrac{1}{2} OA</m>.
+    </p>
+    <p>
+        <!-- page 347 (PDF 364) -->
+        Mit Bezug auf die hier benutzte Figur wollen wir daran
+        erinnern, daß <em>Archimedes</em> im Buche über die Quadratur
+        der Parabel bewiesen hat, daß auch das Verhältnis <m>\dfrac{XB}{BN}</m> denselben
+        Wert <m>\dfrac{CX}{XA}</m> hat (vergl. S. 61<!-- XREF: ch2, page 61 (PDF 78), Archimedes' transformation of the representation of the parabola -->); hieraus geht hervor, daß
+        man auch vor Apollonius sich mit dieser Figur beschäftigt hat.
+    </p>
+    <p>
+        In 42 wird bewiesen, daß, wenn eine beliebige Tangente
+        einer Ellipse oder Hyperbel die Tangenten in den Endpunkten
+        <m>A</m> und <m>B</m> eines Durchmessers (<xref ref="ch15-figure-61" text="custom">Fig. 61</xref>) in <m>C</m> und <m>D</m> schneidet,
+        <md>
+            AC \cdot BD = \left(\frac{b}{2}\right)^2
+        </md>
+        ist, worin <m>b</m> die Länge des dem Durchmesser <m>AB</m> konjugierten
+        Durchmessers bedeutet.
+    </p>
+    <!-- Original: Fig. 61 -->
+    <figure xml:id="ch15-figure-61">
+        <caption/>
+        <image source="ch15-figure-61" width="45%">
+            <description>
+                <p>
+                    An ellipse with the diameter <m>BA</m> extended to the right to <m>K</m>; <m>Z</m> (the centre)
+                    and <m>L</m> lie on the diameter between <m>B</m> and <m>A</m>.  The tangent at <m>B</m> rises to
+                    <m>D</m> at the top; the tangent at <m>A</m> rises to <m>C</m>.  A tangent touching the ellipse at
+                    <m>E</m> runs from <m>D</m> through <m>T</m>, <m>E</m> and <m>C</m> to <m>K</m>.  The conjugate
+                    semidiameter <m>ZM</m> is extended to <m>T</m>; <m>ME</m> is parallel to the diameter, and
+                    <m>EL</m> is the ordinate from <m>E</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Vom ersten Buche her ist nämlich bekannt, daß die Tangente
+        in einem Punkte <m>E</m> und die von demselben Punkte an
+        den betrachteten Durchmesser gezogene Ordinate diesen Durchmesser
+        in Punkten <m>K</m> und <m>L</m> schneiden, die einander harmonisch
+        zugeordnet sind mit Beziehung auf <m>A</m> und <m>B</m>.  Ist <m>Z</m> der
+        Mittelpunkt der Kurve, so hat man sicher längst gewußt, daß
+        aus den im ersten Buch gefundenen Ausdrücken für diese Verbindung
+        sich ableiten läßt, daß
+        <md>
+            \frac{KB}{KZ} = \frac{KL}{KA},
+        </md>
+        das heißt, da <m>KZ</m> das arithmetische Mittel zwischen <m>KA</m> und <m>KB</m>
+        <!-- page 348 (PDF 365) -->
+        darstellt, daß <m>KL</m> das ist, was auch die Griechen die mittlere
+        harmonische Proportionale zwischen denselben beiden Größen
+        nannten.  Doch hält <em>Apollonius</em> es nicht für überflüssig
+        diese Umformung der Proportionen durchzuführen.  Dadurch
+        erhält man weiter:
+        <md>
+            \frac{BD}{ZT} = \frac{LE}{AC},
+        </md>
+        oder
+        <md>
+            BD \cdot AC = ZT \cdot LE;
+        </md>
+        aber
+        <md>
+            ZT \cdot LE = ZT \cdot ZM = \left(\frac{b}{2}\right)^2
+        </md>
+        liefert diejenige Bestimmung der Tangente mit Bezug auf den
+        konjugierten Durchmesser <m>ZT</m>, deren Richtigkeit Apollonius im
+        ersten Buche nicht nur für die Ellipse sondern auch für die
+        Hyperbel nachgewiesen hat.
+    </p>
+    <p>
+        Der dritte Satz [43] der Gruppe, daß das Rechteck aus
+        den beiden Stücken, welche eine Tangente einer Hyperbel auf
+        den Asymptoten, vom Mittelpunkt an gerechnet, abschneidet,
+        konstant ist, folgt so unmittelbar aus dem zweiten Buche, daß
+        kein Grund vorliegt bei dem Beweise zu verweilen.
+    </p>
+    <p>
+        Wenn man nun im Anschluß an 41 eine Tangente <m>ZD</m>
+        (<xref ref="ch15-figure-60" text="custom">Fig. 60</xref>) von einem gegebenen Punkte <m>P</m> an eine Parabel
+        ziehen will, von der man bereits zwei Tangenten <m>EC</m> und <m>EA</m>
+        sowie deren Berührungspunkte <m>C</m> und <m>A</m> kennt, so kommt es
+        darauf an diese so zu bestimmen, daß sie auf der ersten vom
+        Schnittpunkte (<m>E</m>), auf der zweiten vom Berührungspunkte (<m>A</m>)
+        an gerechnet Stücke (<m>EZ</m> und <m>AD</m>) abschneidet, welche in einem
+        gegebenen Verhältnis <m>\left(\dfrac{EC}{AE}\right)</m> stehen.  Diese Aufgabe wird im
+        ersten Buche von Apollonius' Schrift über den Verhältnisschnitt<!-- Original: footnote 1 --><fn>
+        <pubtitle>Apollonii Pergaei de Sectione Rationis Libri duo, ex Arabico versi</pubtitle>,
+        herausgegeben von Halley (Oxford 1706).</fn>
+        äußerst detailliert gelöst, so daß in den einzelnen Fällen die
+        Bedingungen für die Lösbarkeit sorgfältig diskutiert werden.
+    </p>
+    <p>
+        Sind statt der Berührungspunkte <m>A</m> und <m>C</m> noch zwei Tangenten
+        gegeben, welche <m>EC</m> in <m>Z_1</m> und <m>Z_2</m>, <m>EA</m> in <m>D_1</m> und <m>D_2</m>
+        <!-- page 349 (PDF 366) -->
+        schneiden, so muß die Linie <m>PZD</m> Stücke abschneiden, die,
+        von <m>Z_1</m> und <m>D_1</m> an gerechnet, in einem gegebenen Verhältnis
+        <m>\left(\dfrac{Z_1 Z}{D_1 D} = \dfrac{Z_1 Z_2}{D_1 D_2}\right)</m> stehen.  Diese Aufgabe wird ausführlich im
+        <em>zweiten Buch</em> der oben erwähnten Schrift gelöst.
+    </p>
+    <p>
+        Wenn wir nun vorläufig, wie es in diesen beiden Büchern
+        durchaus geschieht, von den Anwendungen auf die Parabel
+        absehen, so besteht die allgemeine Aufgabe darin, durch einen
+        Punkt <m>P</m> (<xref ref="ch15-figure-62" text="custom">Fig. 62</xref>) eine Linie so zu ziehen, daß sie auf zwei
+        gegebenen Linien von zwei gegebenen Punkten <m>A</m> und <m>A_1</m> an
+        Stücke <m>AM</m> und <m>A_1 M_1</m> abschneidet, welche in einem gegebenen
+        Verhältnis stehen.  Diese Aufgabe wird im <em>zweiten
+        Buch</em> auf die speciellere zurückgeführt, wo der Punkt <m>A_1</m> mit
+        dem Schnittpunkt der beiden Linien vertauscht ist.  Das geschieht
+        dadurch, daß man <m>PA_1</m> zieht und durch ihren Schnittpunkt
+        <m>A'_1</m> mit <m>AM</m> eine Parallele zu <m>A_1 M_1</m>.  Das auf dieser Parallelen
+        abgeschnittene Stück <m>A'_1 M'_1</m> steht dann nämlich in einem
+        gegebenen Verhältnis zu <m>A_1 M_1</m>, folglich auch zu <m>AM</m>.  Wir
+        brauchen uns also nur mit der Aufgabe zu beschäftigen, durch
+        <m>P</m> eine Linie <m>PMM'_1</m> zu ziehen, welche die beiden Linien
+        <m>A'_1 M</m> und <m>A'_1 M'_1</m> in solchen Punkten <m>M</m> und <m>M'_1</m> schneidet,
+        daß <m>\dfrac{A'_1 M'_1}{AM}</m> einen gegebenen Wert <m>\lambda</m> erhält.
+    </p>
+    <!-- Original: Fig. 62 -->
+    <figure xml:id="ch15-figure-62">
+        <caption/>
+        <image source="ch15-figure-62" width="50%">
+            <description>
+                <p>
+                    A horizontal line carries, from left to right, the points <m>C</m>, <m>M</m>, <m>(C)</m>, <m>A</m>,
+                    <m>A'_1</m> and <m>B</m>.  A second line runs from <m>A_1</m> at the bottom up through <m>M_1</m>.
+                    From the point <m>P</m> at the upper right a line runs down to the left through <m>M'_1</m> and
+                    <m>M_1</m> to <m>M</m>; another runs from <m>P</m> through <m>A'_1</m> to <m>A_1</m>.  Through
+                    <m>A'_1</m> a line parallel to <m>A_1 M_1</m> rises to <m>M'_1</m>, and <m>PB</m> is drawn
+                    parallel to it.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Diese Aufgabe wird im <em>ersten Buch</em> behandelt, von
+        dessen Konstruktionen und Diskussionen das zweite Buch mit
+        Ausnahme der angeführten Reduktion nur Wiederholungen enthält.
+        Das Hauptverfahren besteht in Folgendem.  Durch den
+        <!-- page 350 (PDF 367) -->
+        gegebenen Punkt <m>P</m> wird <m>PB</m> parallel zu <m>A'_1 M'_1</m> gezogen,
+        und <m>\lambda</m> denkt man sich so durch einen Punkt <m>C</m> der Linie <m>AM</m>
+        bestimmt, daß <m>\dfrac{A'_1 M'_1}{AM} = \dfrac{BP}{AC} = \lambda</m>.
+    </p>
+    <p>
+        Dann folgt aus dieser Proportion und aus <xref ref="ch15-figure-62" text="custom">Fig. 62</xref>, daß
+        <md>
+            \frac{AM}{AC} = \frac{A'_1 M'_1}{BP} = \frac{A'_1 M}{BM},
+        </md>
+        woraus <m>\dfrac{MC}{AC} = \dfrac{BA'_1}{BM}</m>, so daß das Rechteck <m>BM \cdot MC</m> einen
+        gegebenen Wert erhält.  <em>Die Aufgabe ist also auf eine
+        Flächenanlegung zurückgeführt.</em>
+    </p>
+    <p>
+        Für andere Lagen der Punkte bleibt die Lösung <mdash/> abgesehen
+        von den Modifikationen oder den Vereinfachungen, welche
+        in speciellen Fällen eintreten können, z. B. wenn die gegebenen
+        Linien parallel sind oder wenn <m>A</m> mit <m>A'_1</m> zusammenfällt <mdash/>
+        dieselbe und läßt sich sogar, wenn man die Strecken mit Vorzeichen
+        rechnet, in éine gemeinsame Darstellung zusammenziehen.
+        Wenn nun auch Apollonius nicht im Besitze <em>dieses</em>
+        Mittels ist, so kann doch der Leser, der in seinen Kegelschnitten
+        gesehen hat, mit wie großer Gewandtheit er Sätze und Beweise
+        betreffs der Ellipse, Parabel und Hyperbel zusammenzuziehen
+        versteht, nur mit Verwunderung wahrnehmen, daß er hier
+        dieselben Operationen für jeden einzelnen Fall wiederholt.  Die
+        Ursache hierfür darf man darin suchen, daß ihm darum zu
+        thun ist gerade das hervorzuheben, was die einzelnen Fälle
+        charakterisiert, so daß klar hervortritt, wie viele Auflösungen
+        sich jedesmal innerhalb der bestimmten Grenzen ergeben; dies
+        wird auch mit einer Sorgfalt durchgeführt, die, wie man leicht
+        sieht, nicht ohne Beschwerde gewesen sein kann<!-- Original: footnote 1 --><fn>
+        <em>Halley</em> sucht (S. 139 seiner oben citierten Ausgabe) einen keineswegs
+        überflüssigen ferneren Grund für die große Breite dieser Schrift in
+        dem Umstande, daß sie für Anfänger bestimmt war und deshalb
+        mit schulmäßiger Vollständigkeit und Strenge als erstes Beispiel für
+        diese Art von Untersuchungen ausgeführt werden mußte.  Die angeführten
+        Eigenschaften machen dieselbe für uns auch zu einem vortrefflichen
+        Beispiele nicht nur für die <em>Form</em> der Alten, sondern
+        <!-- the footnote continues on page 351 (PDF 368) -->
+        auch <mdash/> wie schon erwähnt <mdash/> für ihre methodische Benutzung der
+        Flächenanlegungen (oder quadratischen Gleichungen) und der sich
+        daran anschließenden Diorismen.  Halleys Vermutung widerstreitet
+        durchaus nicht unserer Annahme über die Zwecke dieser Schrift; denn
+        da in der ganzen Schrift die Parabel garnicht erwähnt wird, so kann
+        sie recht wohl für Anfänger geschrieben sein, wenn auch der Verfasser
+        ausdrücklich die Absicht gehabt hat, die Leser durch dieselbe
+        gleichzeitig in methodischer Untersuchung zu üben und auf die Behandlung
+        der wichtigen Aufgaben über die Kegelschnitte vorzubereiten,
+        welche von vornherein diese sowohl wie die wahrscheinlich ebenso
+        ausführlichen Schriften über den Flächenschnitt und den bestimmten
+        Schnitt hervorgerufen haben.  Doch läßt sich die übermäßig große,
+        schulmäßige Breite auch noch auf andere Weise erklären, z. B. dadurch
+        daß Apollonius, veranlaßt durch die Anwendungen auf die Kegelschnitte,
+        diese Untersuchungen in jugendlichem Alter vorgenommen
+        habe, wo er sich selbst, wenigstens wenn es sich um etwas neues
+        handelte, an diese Darstellungsart gebunden glaubte.  Für die reichhaltige
+        Lehre von den Kegelschnitten würde diese Art der Darstellung
+        nicht durchführbar sein, und daß Apollonius es vermocht hat, in den
+        Kegelschnitten die strengen Anforderungen an Vollständigkeit in der
+        Beweisführung mit einem so starken Zusammendrängen der verschiedenen
+        Fälle zu vereinigen, dürfte darauf beruhen, daß er sich hier
+        auf einem Gebiete bewegte, das von seinen Vorgängern wohl vorbereitet
+        war.</fn>.
+    </p>
+    <p>
+        <!-- page 351 (PDF 368) -->
+        So findet man in dem durch <xref ref="ch15-figure-62" text="custom">Fig. 62</xref> dargestellten Fall,
+        daß sich éine und nur éine Auflösung ergiebt, da für den
+        Augenblick nur nach einer Linie <m>PM</m> gefragt wird, die so
+        mit Beziehung auf die gegebenen Punkte gelegen ist, wie die
+        Figur zeigt.  Daß die Lösung der Aufgabe bei dieser Lage
+        überhaupt möglich ist für alle Werte des gegebenen Verhältnisses,
+        folgt daraus, daß der bekannte Wert <m>BA'_1 \cdot AC</m> des
+        Rechtecks <m>BM \cdot MC</m> kleiner ist als <m>BA \cdot AC</m>, also in jedem
+        Falle kleiner als der Maximalwert <m>\left(\dfrac{BC}{2}\right)^2</m> eines Rechtecks,
+        dessen Seiten <m>BC</m> zur Summe haben.  Da es zwei Punkte giebt,
+        welche die Linie <m>BC</m> auf die Weise teilen, wie <m>M</m> hier bestimmt
+        werden soll, so ist noch ein Beweis dafür erforderlich, daß
+        nur éiner von diesen Punkten auf <m>AC</m> fällt und demnach eine
+        solche Lösung giebt, wie sie für den Augenblick gesucht wird.
+        Auch das folgt daraus, daß <m>BM \cdot MC</m> kleiner als <m>BA \cdot AC</m> sein
+        <!-- page 352 (PDF 369) -->
+        soll; die unbekannten Punkte <m>M</m> müssen dann nämlich auf
+        verschiedene Seiten von <m>A</m> fallen<!-- Original: footnote 1 --><fn>
+        Dagegen lag durchaus kein logischer Grund dafür vor, daß Apollonius
+        noch hinterher <mdash/> wie es allerdings in dem durch die Araber überlieferten
+        Text geschieht (Ausg. v. Halley, S. 16) <mdash/> einen <em>synthetischen</em>
+        Beweis dafür durchführte, daß das Verhältnis <m>\dfrac{A'_1 N'_1}{AN}</m> einen
+        von dem gegebenen verschiedenen Wert annimmt, wenn <m>M</m> der gesuchte
+        Punkt ist und <m>N</m> ein anderer Punkt der Strecke <m>AC</m>, sowie
+        <m>N'_1</m> der Schnittpunkt der Linien <m>PN</m> und <m>A'_1 M'_1</m>.  Das folgt nämlich
+        unmittelbar aus der aufgestellten Analysis, in der gezeigt ist, daß
+        die <em>einzigen möglichen</em> Lösungen durch Flächenanlegung bestimmt
+        werden.  Die <em>synthetische</em> Begründung dafür, daß die als möglich
+        angegebene Lösung <em>wirklich</em> den gestellten Bedindungen<!-- As printed: "Bedindungen" (for Bedingungen) --> genügt, ist
+        dagegen vollständig an ihrem Platz, da die <em>Analysis</em> nicht ausdrücklich
+        so aufgestellt wird, daß man erkennen kann, daß jedes einzelne von
+        ihren Gliedern sich umkehren lasse.</fn>.
+    </p>
+    <p>
+        Die Diskussion erhält ein größeres Interesse und ihre Anwendung
+        auf die Parabel eine größere Bedeutung in den
+        Fällen, wo das gegebene Verhältnis gewissen Grenzbedingungen
+        unterworfen werden muß, damit die Lösung der Aufgabe
+        möglich sein soll.  Das wird z. B. stattfinden, wenn die verschiedenen
+        Punkte eine solche Lage einnehmen wie in <xref ref="ch15-figure-63" text="custom">Fig. 63</xref>,
+        in der allein auf die im ersten Buch behandelten specielleren
+        Fälle Rücksicht genommen wird, und in der die Bezeichnungen
+        dieselbe Bedeutung haben wie in <xref ref="ch15-figure-62" text="custom">Fig. 62</xref>.  Apollonius beginnt<!-- Original: footnote 2 --><fn>Ausg. v. Halley, S. 47.</fn>
+        die hierzu gehörende Diskussion damit, den Grenzfall aufzustellen,
+        indem er sagt, daß man auf eine besondere Weise
+        eine Lösung erhalte, wenn der Punkt <m>M</m> (wie in <xref ref="ch15-figure-63" text="custom">Fig. 63</xref> angenommen)
+        in die Mitte zwischen <m>B</m> und <m>C</m> fällt, in welchem
+        <!-- page 353 (PDF 370) -->
+        Falle das gegebene Rechteck <m>BM \cdot MC = BA'_1 \cdot AC</m> seinen
+        Maximalwert annimmt.  Um den zugehörigen Grenzwert des
+        gegebenen Verhältnisses
+        <md>
+            \lambda = \frac{A'_1 M'_1}{AM} = \frac{BP}{AC}
+        </md>
+        darzustellen, sucht Apollonius die diesem entsprechende Lage
+        des Punktes <m>C</m>.  Dieser wird dadurch bestimmt, daß man
+        <md>
+            \frac{A'_1 B}{MC} = \frac{BM}{CA} = \frac{A'_1 M}{MA}
+        </md>
+        erhält, folglich, da <m>MC = BM</m>,
+        <md>
+            <!-- Original: (I) -->
+            <mrow xml:id="ch15-eq-I" number="yes">\frac{A'_1 B}{A'_1 M} = \frac{BM}{MA} = \frac{A'_1 M}{A'_1 A},</mrow>
+        </md>
+        oder daß <m>A'_1 M</m> die mittlere Proportionale zwischen <m>A'_1 B</m> und
+        <m>A'_1 A</m> ist.  Hierdurch wird <m>M</m> bestimmt, also auch <m>C</m>.
+    </p>
+    <!-- Original: Fig. 63 -->
+    <figure xml:id="ch15-figure-63">
+        <caption/>
+        <image source="ch15-figure-63" width="50%">
+            <description>
+                <p>
+                    A horizontal line carries, from left to right, the points <m>A'_1</m>, <m>B</m>, <m>M</m>, <m>C</m>
+                    and <m>A</m>.  From <m>A'_1</m> a line rises to <m>M'_1</m> at the upper left, and <m>BP</m> is
+                    parallel to it.  A line from <m>M'_1</m> runs down through <m>P</m> to <m>M</m>.  Dashed lines run
+                    from a point on <m>A'_1 M'_1</m> to <m>P</m> and to <m>C</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Je nachdem nun das gegebene Verhältnis <m>\lambda</m> kleiner oder
+        größer wird als der durch den hier gefundenen Punkt <m>C</m> bestimmte
+        Wert von <m>\dfrac{BP}{AC}</m>, erhält Apollonius keine oder zwei
+        Auflösungen.  Zum Schluß<!-- Original: footnote 1 --><fn>a. a. O. S. 52.</fn> wird noch folgende Bestimmung
+        vom Grenzwert des Verhältnisses hinzugefügt.  Man hat
+        <md>
+            <mrow>CA \amp = A'_1 A + A'_1 B - (A'_1 C + A'_1 B)</mrow>
+            <mrow>\amp = A'_1 A + A'_1 B - 2 A'_1 M</mrow>
+            <mrow>\amp = A'_1 A + A'_1 B - 2\sqrt{A'_1 A \cdot A'_1 B}.</mrow>
+        </md>
+        Die Bedeutung des hierdurch erhaltenen Ausdrucks läßt sich
+        am besten übersehen, wenn wir die Punkte auf ein System
+        von Parallelkoordinaten mit den festen Linien als Axen beziehen
+        und die Koordinaten von <m>P</m> mit <m>x</m> und <m>y</m>, die Abscisse
+        von <m>A</m> mit <m>a</m> bezeichnen.  Das Verhältnis <m>\lambda = \dfrac{BP}{AC}</m> wird dann
+        (abgesehen von dem willkürlich gewählten Vorzeichen)
+        <md>
+            <!-- Original: (II) -->
+            <mrow xml:id="ch15-eq-II" number="yes">\lambda = \frac{y}{a + x - 2\sqrt{ax}}.</mrow>
+        </md>
+    </p>
+    <p>
+        Nehmen wir nun an, daß Apollonius wirklich diese Resultate
+        auf die Parabel angewandt habe, so kann er nicht unterlassen
+        <!-- page 354 (PDF 371) -->
+        haben zu bemerken, daß der Grenzfall der ist, wo die
+        Parabel durch den gegebenen Punkt <m>P</m> geht, und daß <m>PM</m>
+        dann mit der Tangente in diesem Punkte zusammenfällt.  Die
+        Parabel berührt die beiden gegebenen Linien, und zwar <m>A'_1 A</m>
+        im Punkte <m>A</m>, und der Punkt <m>C</m> ist bestimmt als der Schnittpunkt
+        von <m>A'_1 A</m> mit der Tangente, welche auf <m>A'_1 M'_1</m> ein
+        Stück gleich <m>BP</m> abschneidet.  Man hat dann zunächst, daß
+        die Tangente <m>PM</m> die Mitte <m>M</m> zwischen diesem Punkte <m>C</m> und
+        der schiefen Projektion <m>B</m> des Punktes <m>P</m> trifft, sowie daß die
+        Relation <xref ref="ch15-eq-I"/> zwischen den hier genannten Punkten stattfindet.
+        Von größerer Bedeutung indessen ist die Relation <xref ref="ch15-eq-II"/>, die sich
+        auffassen läßt als <em>die Gleichung einer Parabel, die auf
+        ein Paar Tangenten als Koordinatenaxen bezogen
+        ist</em>.  Diese Gleichung, in der man sich <m>\lambda</m> dargestellt denken
+        kann als das Verhältnis <m>\dfrac{b}{a}</m> zwischen den Stücken, welche
+        zwischen dem Anfangspunkt und den Berührungspunkten der
+        Parabel mit den Axen abgeschnitten werden, giebt unmittelbar <m>y</m>,
+        ausgedrückt durch <m>x</m>, während man heutigen Tages die symmetrische
+        Form
+        <md>
+            \left(\frac{x}{a}\right)^{\frac{1}{2}} + \left(\frac{y}{b}\right)^{\frac{1}{2}} = 1
+        </md>
+        vorzieht, auf die jene sich leicht reducieren läßt.  Dies Resultat
+        ließ sich auch aus einer Betrachtung der Parabel als Ort zu
+        drei Geraden ableiten.
+    </p>
+    <p>
+        Mit der Lösung werden, wie schon gesagt, auch die hier
+        gefundenen Diorismen auf die im zweiten Buch behandelte
+        allgemeine Aufgabe über den Verhältnisschnitt übertragen.
+        Daraus würden sich mit Rücksicht auf das, was über die Anwendung
+        der allgemeinen Aufgabe auf die Parabel gesagt ist,
+        weitere Sätze über diese Kurve ergeben.  Da wir aber nirgendwo
+        einen bestimmten von diesen benutzt finden und es auch keine
+        Sätze sind, denen man jetzt Bedeutung beilegt, so wollen wir
+        uns damit begnügen als Beispiel einen derselben anzuführen,
+        der eine unmittelbare Umformung des in der Diskussion gewonnenen
+        Resultates <xref ref="ch15-eq-I"/> ist; die Bezeichnungen (aber nur diese)
+        wählen wir ebenso wie in <xref ref="ch15-figure-62" text="custom">Fig. 62</xref>.
+    </p>
+    <!-- page 355 (PDF 372) -->
+    <!-- Original: unheaded statement, set as a paragraph of its own and cited in the next sentence as "Dieser Satz" -->
+    <theorem xml:id="ch15-thm-parabel">
+        <statement>
+            <p>
+                Wenn eine Tangente <m>AM</m> einer Parabel von zwei anderen
+                Tangenten <m>AA_1</m> und <m>MP</m> in <m>A</m> und <m>M</m> geschnitten wird, wo
+                <m>P</m> der Berührungspunkt von <m>MP</m> ist, während <m>A_1</m> einen beliebigen
+                Punkt von <m>AA_1</m> bedeutet, und wenn die erstgenannte
+                Tangente <m>AM</m> ferner noch von <m>A_1 P</m> in <m>A'_1</m>, und von einer
+                Parallelen, die durch <m>P</m> zu der Tangente gezogen ist, welche
+                außer der <m>A_1 A</m> von <m>A_1</m> ausgeht, in <m>B</m> geschnitten wird, so ist
+                <md>
+                    A'_1 M^2 = A'_1 A \cdot A'_1 B.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- An ink blot covers the "es" of "Dieser" on the page; the word is clear from what remains. -->
+        Dieser Satz giebt, wenn man z. B. <m>A'_1</m> und <m>M</m> fest sein läßt,
+        eine Relation zwischen den Bestimmungen der Tangenten, welche
+        von einem beweglichen Punkte (<m>A_1</m>) der festen Geraden <m>A'_1 P</m>
+        ausgehen.
+    </p>
+    <p>
+        Die Aufgaben, von einem Punkte <m>P</m> eine Tangente an
+        eine Ellipse oder Hyperbel zu ziehen, die auf ein Paar konjugierter
+        Durchmesser bezogen sind, oder an eine Hyperbel, die
+        auf ihre Asymptoten bezogen ist, sind nach den darüber bewiesenen
+        Sätzen [42 und 43] speciell einbegriffen in der Aufgabe,
+        von einem Punkte <m>P</m> eine Gerade zu ziehen, welche
+        auf zwei gegebenen Geraden Stücke abschneidet, die, von gegebenen
+        Punkten aus gerechnet, ein Rechteck von konstantem
+        Inhalt bilden.  Im ersten Falle werden die beiden gegebenen
+        Geraden parallel, im zweiten fallen die festen Punkte mit dem
+        Schnittpunkte der Geraden zusammen.  Die Behandlung der
+        angeführten allgemeinen Aufgabe hat nach Pappus' Bericht<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 640<ndash/>643.</fn>
+        den Gegenstand von <em>Apollonius'</em> verlorenem Werk <em>über
+        den Flächenschnitt</em> ausgemacht.  Da Pappus zugleich angiebt,
+        daß die Sätze dieses Werkes einzeln den Sätzen in der Schrift
+        über den Verhältnisschnitt entsprochen haben, so wissen wir,
+        daß die beiden Fälle, auf die es hier ankommt, besonders
+        behandelt worden sind.
+    </p>
+    <p>
+        Dieselbe Angabe giebt uns zugleich eine ziemlich sichere
+        Vorstellung davon, wie die allgemeine Aufgabe des Werkes
+        behandelt worden ist<!-- Original: footnote 2 --><fn>
+        Deshalb hat Halley seiner Ausgabe der Schrift über den Verhältnisschnitt
+        in einem Anhange die höchst wahrscheinlichen Grundzüge zu
+        <!-- the footnote continues on page 356 (PDF 373) -->
+        einer Wiederherstellung der Schrift über den Flächenschnitt hinzufügen
+        können.  Mit diesen befinden sich unsere nachfolgenden Bemerkungen
+        in Übereinstimmung.</fn>; das ergiebt sich leicht durch Betrachtung
+        <!-- page 356 (PDF 373) -->
+        des in <xref ref="ch15-figure-62" text="custom">Fig. 62</xref> dargestellten Falles.  Die Reduktion auf den
+        Fall, wo einer der gegebenen Punkte mit dem Schnittpunkte
+        der gegebenen Geraden zusammenfällt, läßt sich zunächst auf
+        ganz dieselbe Weise wie beim Verhältnisschnitt ausführen.
+        <!-- Fig. 62 is printed again at this point of the page; it is placed after this paragraph. -->
+        Darauf kann man sich den gegebenen Wert des Rechtecks
+        <m>A'_1 M'_1 \cdot AM</m> als ein Rechteck <m>PB \cdot AC</m> bestimmt denken, wo <m>C</m>
+        <em>(in <xref ref="ch15-figure-62" text="custom">Fig. 62</xref> als <m>(C)</m> bezeichnet)</em> ein Punkt der Linie <m>AM</m> ist.
+        Man erhält dann, da
+        <md>
+            \frac{A'_1 M'_1}{BP} = \frac{A'_1 M}{BM},
+        </md>
+        daß:
+        <md>
+            \frac{AM}{BM} = \frac{AC}{A'_1 M} = \frac{CM}{BA'_1},
+        </md>
+        wonach das Rechteck <m>A'_1 M \cdot CM</m> einen bekannten Inhalt erhält.
+        Die Aufgabe ist also auf eine Flächenanlegung zurückgeführt.
+    </p>
+    <!-- Fig. 62 is printed again on page 356 (PDF 373), with its caption "Fig. 62.": the woodcut of page 349 (PDF 366). -->
+    <!-- It is set as an image without a figure of its own, so that it is not numbered again. -->
+    <image source="ch15-figure-62r" width="50%">
+        <shortdescription>Fig. 62 printed again: the line through C, M, (C), A, A'1 and B, with the lines from P.</shortdescription>
+    </image>
+    <p>
+        Da der bekannte Inhalt hier auf dieselbe Weise wie im
+        Buche über den Verhältnisschnitt bestimmt ist, wenn auch
+        durch andere Punkte, so werden die einzelnen Diskussionen,
+        die vorzunehmen sind, sich auf dieselbe Weise ausführen lassen,
+        doch so, daß die Resultate sich anders auf die verschiedenen
+        Fälle verteilen.  Die Übereinstimmung in dieser Beziehung zeigt
+        sich auch darin, daß Pappus für die beiden Bücher dieselben
+        Hülfssätze aufstellt.
+    </p>
+    <p>
+        <!-- page 357 (PDF 374) -->
+        Die besonderen Fälle von Flächenschnitt, die Bedeutung
+        für die Lehre von den Kegelschnitten haben, nämlich diejenigen,
+        wo entweder die beiden gegebenen Geraden parallel sind, oder
+        die gegebenen festen Punkte beide auf den Schnittpunkt der
+        gegebenen Geraden fallen, müssen in Übereinstimmung mit
+        dem, was sich in der Schrift über den Verhältnisschnitt findet,
+        zu Anfang des ersten Buches behandelt sein.  Wie die Aufgabe
+        in diesen besonderen Fällen behandelt sein kann, geht aus
+        dem hervor, was dort über die allgemeine Aufgabe gesagt ist.
+        Einzelheiten aus Apollonius' Diorismen dieser Fälle zu besitzen
+        würde hier von keiner so großen Bedeutung für uns sein, wo
+        die Alten im voraus die entsprechenden Punktgleichungen für
+        die Kegelschnitte kannten, nämlich die, durch welche sie auf
+        ein Paar konjugierter Durchmesser oder auf die Asymptoten
+        bezogen werden.
+    </p>
+    <p>
+        Wenn wir nun die Vermutung aufstellen, daß beide hier
+        erwähnten kleinen Schriften des Apollonius wegen ihrer Anwendung
+        auf die Konstruktion von Tangenten an Kegelschnitte
+        ausgearbeitet sind, so könnte man vielleicht hinsichtlich <em>des
+        Flächenschnittes</em> einige Bedenken hegen, da nur ein kleiner
+        Teil dieser letzteren Schrift die hier erwähnte Anwendung
+        findet.  Daß die Schrift über diese Anwendungen weit hinausgeht,
+        läßt sich indessen auf zwei<!-- a speck stands over the z of "zwei" --> verschiedene Arten erklären.
+    </p>
+    <p>
+        Zunächst konnte es dem Apollonius, wenn er vorher Gelegenheit
+        hatte den Verhältnisschnitt in voller Allgemeinheit zu
+        behandeln, nicht fernliegen hinterher zu prüfen, ob ähnliches
+        sich nicht auch für den Flächenschnitt durchführen lasse.  Hierbei
+        stieß er dann auf keine anderen Schwierigkeiten als diejenigen,
+        welche bereits überwunden waren entweder durch den einen
+        von den speciellen Flächenschnitten, welche er der Anwendungen
+        wegen ausgeführt hatte, oder in den Büchern über
+        den Verhältnisschnitt.  Diesen konnte er überdies Schritt für
+        Schritt folgen.  Dann war Grund genug für ihn vorhanden,
+        um in seine Schrift, die unabhängig von den Anwendungen
+        auf die Kegelschnitte auftritt, die vollständige Behandlung aufzunehmen.
+    </p>
+    <p>
+        <!-- page 358 (PDF 375) -->
+        Indes gelangt man zu einer anderen möglichen Erklärung,
+        wenn man bedenkt, daß die Enveloppe einer Geraden, die auf
+        zwei festen geraden Linien Stücke abschneidet, welche, von
+        beliebigen festen Punkten an gerechnet, ein Rechteck von konstantem
+        Inhalt bilden, im allgemeinen ein Kegelschnitt ist, der
+        die beiden festen Geraden berührt (oder, wenn man, wie die
+        Alten, nicht durch Vorzeichen zwischen Richtungen unterscheidet,
+        aus zwei solchen Kegelschnitten zusammengesetzt ist).  In Wirklichkeit
+        liegt nichts unzutreffendes in der Annahme, daß Apollonius
+        die hierdurch angegebene Eigenschaft der Kegelschnitte
+        gekannt und über den Flächenschnitt ausdrücklich mit dem
+        Bewußtsein geschrieben habe, daß er dadurch Mittel an die
+        Hand gäbe, um Tangenten von einem Punkt an einen Kegelschnitt,
+        der durch gegebene Tangenten bestimmt war, zu ziehen.
+        Wir haben nämlich zunächst gesehen <mdash/> und namentlich in
+        der Bestimmung des Orts zu vier Geraden ein vollkommen
+        zuverläßiges Beispiel dafür gehabt <mdash/>, daß Apollonius' Bücher
+        über die Kegelschnitte keineswegs <em>alles</em> enthalten, was man
+        damals über diese Kurven wußte.  Auf mich macht die in den
+        drei Sätzen 41<ndash/>43 enthaltene, kurzgefaßte Darstellung der
+        <em>einfachsten</em> Art, Tangenten eines Kegelschnittes unabhängig
+        von den Berührungspunkten zu bestimmen, sogar den Eindruck,
+        als solle sie für derartige Bestimmungen <em>die Grundlage</em>
+        bilden; für diese allein war Verwendung in einem Kompendium
+        der Theorie dieser Kurven, da man von ihr aus zu anderen
+        Bestimmungen übergehen konnte.  Außerdem wird man sehen,
+        daß die nachfolgende Ableitung des Satzes, auf den es hier
+        ankommt, den griechischen Geometern keineswegs ferngelegen
+        haben kann.
+    </p>
+    <p>
+        Es sei <m>ABCD</m> (<xref ref="ch15-figure-64" text="custom">Fig. 64</xref>) ein Parallelogramm, das um einen
+        Kegelschnitt beschrieben ist, <m>E</m> und <m>F</m> die Berührungspunkte
+        der Seiten <m>AB</m> und <m>CD</m>.  Wenn nun eine fünfte Tangente die
+        Seiten des Parallelogramms in <m>M</m>, <m>P</m>, <m>N</m>, <m>Q</m> schneidet, so ist
+        nach Apollonius' Kegelschnitten III, 42
+        <md>
+            EA \cdot FD = EM \cdot FN,
+        </md>
+        also
+        <md>
+            \frac{EA}{FN} = \frac{EM}{FD} = \frac{AM}{ND} = \frac{AP}{PD},
+        </md>
+        <!-- page 359 (PDF 376); the page opens with Fig. 64, placed after this paragraph -->
+        oder, da <m>EA = CF</m>,
+        <md>
+            \frac{CF}{AP} = \frac{FN}{PD} = \frac{CN}{AD}.
+        </md>
+        Das Rechteck <m>AP \cdot CN</m> erhält also den von der Lage der
+        fünften Tangente unabhängigen Wert <m>AD \cdot CF</m>.
+    </p>
+    <!-- Original: Fig. 64 -->
+    <figure xml:id="ch15-figure-64">
+        <caption/>
+        <image source="ch15-figure-64" width="45%">
+            <description>
+                <p>
+                    An ellipse inscribed in the parallelogram <m>ABCD</m>, whose sides <m>AB</m> (at the top) and
+                    <m>DC</m> (at the bottom) are horizontal; the ellipse touches <m>AB</m> at <m>E</m> and <m>DC</m>
+                    at <m>F</m>.  A fifth tangent meets the line <m>BA</m> extended at <m>M</m> on the upper left,
+                    the side <m>AD</m> at <m>P</m>, the side <m>DC</m> at <m>N</m>, and the line <m>BC</m> extended
+                    at <m>Q</m> at the bottom.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wären umgekehrt die festen Geraden <m>AD</m> und <m>DC</m> gegeben,
+        sowie die Punkte <m>A</m> und <m>C</m> und der Wert des Rechtecks
+        <m>AP \cdot CN</m>, so würde man, wenn man dieses gleich <m>AD \cdot CF</m>
+        setzt, den Berührungspunkt <m>F</m>, und demnächst den Berührungspunkt
+        <m>E</m> bestimmen können.  Da man nun zugleich die Richtung
+        der zum Durchmesser <m>EF</m> gehörenden Sehnen und der
+        Tangente <m>AD</m> kennt, so läßt sich die an den Berührungspunkt
+        dieser Tangente gezogene Sehne leicht bestimmen; dadurch
+        erhält man die Gleichung des Kegelschnittes in dem durch den
+        Durchmesser <m>EF</m> und die zugehörigen Sehnen bestimmten
+        Koordinatensystem.  Nimmt man Strecken und dadurch Rechtecke
+        nicht mit Vorzeichen, so erhält man, wie bereits angeführt,
+        zwei Kegelschnitte.
+    </p>
+    <p>
+        Daß die Griechen auf dem hier angeführten Wege die geschilderte
+        Darstellung <em>der Erzeugung eines Kegelschnittes
+        <!-- page 360 (PDF 377) -->
+        als Enveloppe von geraden Linien, welche einander
+        entsprechende Punkte zweier beliebiger projektivischer
+        Punktreihen verbinden</em>, gefunden haben können,
+        wird um so wahrscheinlicher, wenn man bedenkt, daß Satz
+        und Beweis aufgestellt wurden lange bevor von projektivischer
+        Geometrie überhaupt die Rede war, nämlich von <em>Newton</em> in
+        seinen <pubtitle>Principia</pubtitle><!-- Original: footnote 1 --><fn>
+        25stes Lemma zum ersten Buche.  C. <em>Taylor</em> hat die Aufmerksamkeit
+        darauf gelenkt, daß hier wirklich einer der Hauptsätze der projektivischen
+        Geometrie aufgestellt werde (<pubtitle>Ancient and modern Geometry</pubtitle>,
+        S. LXXXIV).</fn>.  Nun weiß ich zwar wohl, daß viele zu
+        der Annahme geneigt sind, es geschehe aus einer gewissen
+        Liebhaberei, wenn Newton seine Sätze nach Art der Alten aufstelle
+        und beweise; in Wirklichkeit habe er bei seinen persönlichen
+        Untersuchungen moderne Hülfsmittel vorzugsweise benutzt.
+        Selbstverständlich hat er das nicht versäumt, wo es ihm
+        zum Nutzen gereichen konnte; aber in diesem wie in manchem
+        anderen Falle konnte die damals existierende analytische Geometrie
+        ihm keine sonderliche Hülfe gewähren, es sei denn bei
+        einem Beweise <em>a posteriori</em>; jedenfalls konnte dieselbe ihn nicht
+        so leicht und einfach zum Ziele führen, wie es durch seinen
+        Anschluß an die Alten geschehen ist.
+    </p>
+    <p>
+        In der That muß man zugeben, daß der geführte Beweis
+        so einfach ist und so sehr mit dem Verfahren der Alten übereinstimmt,
+        daß diese aller Wahrscheinlichkeit nach den Satz
+        finden mußten, wenn sich für sie eine Veranlassung bot, denselben
+        zu suchen.  War derselbe nun nicht bekannt, bevor
+        <em>Apollonius</em> über den <em>Flächenschnitt</em> schrieb und einzelne
+        der in diesem vorkommenden Konstruktionen auf die Bestimmung
+        der Tangenten von Kegelschnitten anwandte, so mußte
+        die Veranlassung, ihn zu suchen, durch eben diese Schrift
+        gegeben worden sein.  Apollonius mußte ebenso wie <em>Halley</em>
+        veranlaßt werden zu versuchen, ob nicht auch die allgemeinen
+        Konstruktionen dieser selben Schrift sich auf ähnliche Weise
+        anwenden ließen, und würde dann sicher, ebenso wie im
+        wesentlichen <em>Halley</em><!-- Original: footnote 2 --><fn>
+        S. 163 seiner oben citierten Ausgabe und Wiederherstellung von Apollonius
+        <!-- the footnote continues on page 361 (PDF 378) -->
+        beiden kleineren Schriften.  Es scheint nämlich, als ob Halley,
+        dessen Schrift 1706 erschien, während die erste Ausgabe der <pubtitle>Principia</pubtitle>
+        von 1686 datiert, übersehen habe, daß die Beantwortung der Frage,
+        welche er sich stellt, sich bei Newton findet.  Denn erstens citiert er
+        diesen nicht, und zweitens würde er, wenn er die <pubtitle>Principia</pubtitle> benutzt
+        hätte, nicht übersehen haben, daß die eine von den beiden Enveloppen,
+        die man erhält, wenn man die Vorzeichen nicht berücksichtigt,<!-- the comma is faint on the page and could be taken for a full stop -->
+        eine Ellipse sein kann.</fn>, das Ziel erreicht haben.
+    </p>
+    <p>
+        <!-- page 361 (PDF 378) -->
+        Man könnte vielleicht in dem, was über <em>Euklids</em> Porismen
+        berichtet ist, eine fernere Stütze dafür finden, daß die Alten
+        wirklich, sogar vor Apollonius, solche Erzeugungen von Kegelschnitten
+        durch Tangenten gekannt haben wie die ist, mit der
+        wir uns beschäftigen.  Ebenso nämlich wie wir angenommen
+        haben, daß die Porismen, welche ausdrücken, daß Punkte
+        auf einer geraden Linie liegen, im wesentlichen nur Ausnahmefälle
+        sind, in denen ein geometrischer Ort, hervorgebracht durch
+        projektivische Büschel, <em>nicht</em> ein Kegelschnitt wird, ebenso
+        wohl könnten wir annehmen, daß die Porismen, welche ausdrücken,
+        <q>daß gerade Linien durch einen Punkt gehen</q><!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 656.</fn>, im
+        wesentlichen nur entstanden sind als Ausnahmefälle, in denen
+        die Enveloppe der Verbindungslinien zwischen zwei projektivischen
+        Punktreihen <em>nicht</em> ein Kegelschnitt wird.
+    </p>
+    <p>
+        Wenn die Griechen wirklich, was wir recht wahrscheinlich
+        gemacht zu haben glauben, die erwähnte Erzeugung eines
+        Kegelschnittes kannten, so mußten sie auch einen noch wichtigeren
+        Gebrauch von den Porismen machen können.  Der
+        nämlich, der mit den Porismen vertraut war, muß leicht imstande
+        gewesen sein, die Verbindung zwischen den projektivischen
+        Punktreihen auch auf <em>andere Arten</em> auszudrücken als
+        dadurch, daß das Rechteck aus den Abständen von festen
+        Punkten konstant sein solle; wir können also dasselbe, was
+        wir über die Erzeugung durch projektivische Büschel gesagt
+        haben, auch hier sagen, daß nämlich einige Wahrscheinlichkeit
+        dafür spricht, daß <em>die Griechen die Erzeugung eines
+        Kegelschnittes durch Tangenten mittels projektivischer
+        Punktreihen unter verschiedenen Formen
+        <!-- page 362 (PDF 379) -->
+        kannten</em>, doch ohne dieselben in dem Gattungsbegriff Projektivität
+        zusammenzufassen.  Wie aber unsere historischen Beweise
+        hier weniger vollständig sind, so müssen wir auch annehmen,
+        daß die Kenntnisse der Griechen auf diesem Gebiete
+        weniger umfassend waren als mit Bezug auf die Erzeugung
+        eines Kegelschnittes durch Punkte.
+    </p>
+    <p>
+        In jemehr Formen die Erzeugung der Kegelschnitte als
+        Enveloppen der Verbindungslinien zwischen projektivischen
+        Punktreihen bei den Griechen aufgetreten ist, um so verständlicher
+        wird es, daß <em>Apollonius</em> dieselben in seine kompendiöse
+        Darstellung nicht hat aufnehmen können, sondern sich
+        damit hat begnügen müssen, die Grundlage dafür kurz darzustellen
+        und die weitere Entwicklung, hiervon sowohl wie von
+        der Lehre von körperlichen Örtern für Punkte, anderen Werke
+        zuzuweisen.  Eine Stelle bei Pappus scheint sogar darauf hinzudeuten,
+        daß man diese an dieselbe Stelle verwiesen hatte wie
+        die Lehre von den körperlichen Örtern, und daß man die
+        Sätze über die Erzeugung eines Kegelschnittes durch Tangenten
+        als eine besondere Art von Sätzen über körperliche Örter betrachtete.
+        In seiner Klassifikation der Örter<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 660<ndash/>662.  Pappus' Bemerkungen an dieser Stelle
+        enthalten einen Auszug aus der Einleitung zu <em>Apollonius'</em> Schrift
+        über ebene Örter.</fn> wird nämlich
+        außer von Örtern für Punkte auch von Örtern für Linien und
+        Flächen gesprochen, und im besonderen wird gesagt, daß die
+        Örter für eine einfach unendliche Menge von Linien (<foreign xml:lang="el">τόποι
+        διεξοδικοί</foreign>) Oberflächen sind.  Hierbei muß man wohl zunächst
+        an die Erzeugung von Flächen durch Linien im Raume denken.
+        Da nun aber die Griechen <mdash/> wenigstens in den drei Sätzen
+        in Apollonius' drittem Buche <mdash/> Systeme von einer einfach
+        unendlichen Anzahl von Linien derselben Ebene untersucht
+        haben, so liegt die Annahme nicht fern (was der Wortlaut bei
+        Pappus auch vollkommen gestattet), daß der Teil einer Ebene,
+        welcher alle diese geraden Linien enthält, auch als ein <foreign xml:lang="el">τόπος
+        διεξοδικός</foreign> für diese aufgefaßt worden sein kann.  Der Ort für
+        die Tangenten einer Ellipse oder Parabel wird dann der Teil
+        <!-- page 363 (PDF 380) -->
+        der Ebene, welcher auf den konvexen Seiten der beiden Kurven
+        liegt.  Der Ort für die Tangenten einer Hyperbel, d. h. eines
+        Hyperbelastes, wird der Teil der Ebene, der auf der konvexen
+        Seite derselben, doch außerhalb desjenigen Winkels zwischen
+        den Asymptoten liegt, welcher den zweiten Ast enthält.
+    </p>
+    <p>
+        Da nun diese Örter durch die Kurve, welche die Linien
+        berühren sollen, wesentlich charakterisiert werden, so war es
+        nicht unnatürlich, wenn diese Kurve ein Kegelschnitt war, auch
+        diese Örter als eine Art von körperlichen Örtern zu betrachten.
+    </p>
+    <p>
+        In den Fällen, wo alle Geraden durch einen Punkt gehen,
+        wie in den oben angeführten Porismen, würde die ganze Ebene
+        Ort der Geraden werden, doch so, daß dieser durch den Punkt
+        besonders charakterisiert wird.  Auf diese Weise würden diese
+        Porismen nicht, wie wir im <xref ref="ch8" text="custom">achten Abschnitt</xref> als möglich
+        angenommen haben, solche unvollständige Sätze sein, in denen
+        von einem Punkt als Ort (<foreign xml:lang="el">τόπος ἐφεκτικός</foreign>) für einen Punkt die
+        Rede ist, sondern solche, in denen von einem <foreign xml:lang="el">τόπος διεξοδικός</foreign>
+        für eine Gerade die Rede ist.
+    </p>
+    <p>
+        Sollte nun auch diese Erklärung von Apollonius' Einteilung
+        der Örter, welche ich nur als möglich aufstelle, unrichtig sein,
+        so ist damit doch nicht ausgeschlossen, daß die Sätze über
+        Erzeugung der Kegelschnitte durch Tangenten in die Lehre
+        der Alten über körperliche Örter mit aufgenommen sein konnten.
+        Für die Möglichkeit dieser Annahme liefert die Art, wie Halley
+        sich ausdrückt, ein indirektes Zeugnis, indem er in seinen Zusätzen
+        über die Anwendungen des Verhältnisschnittes und
+        Flächenschnittes die Enveloppen beständig <em>Örter</em> nennt, Örter
+        nämlich für die unbekannten Berührungspunkte der Tangenten.
+        Dasselbe hätten die Alten thun können.
+    </p>
+    <p>
+        Wenn die Griechen nun wirklich eine ausgedehntere Kenntnis
+        der Erzeugung von Kegelschnitten durch Tangenten besessen
+        haben als die ist, welche in den Sätzen in Apollonius' drittem
+        Buche ihren Ausdruck findet, so geht es geradezu aus unserer
+        Beweisführung hervor, daß sie dieselbe in Übereinstimmung
+        mit der Schrift vom Flächenschnitt angewandt haben müssen,
+        um Tangenten von einem gegebenen Punkt an einen Kegelschnitt
+        zu ziehen, der durch fünf Tangenten, unter denen zwei
+        <!-- page 364 (PDF 381) -->
+        Paare parallel sind, bestimmt ist.  Die bekannten Umformungen
+        der Ausdrücke, welche die Verbindung zwischen den projektivischen
+        Punktreihen bestimmen, würden sie auch befähigt
+        haben, die Bestimmung von Tangenten eines Kegelschnittes,
+        von dem fünf beliebige Tangenten gegeben sind, auf irgend
+        einem Wege hierauf zurückzuführen.  Der Diorismus zum
+        Flächenschnitt muß an und für sich eine Bestimmung der
+        Punkte eines Kegelschnittes, bezogen auf ein System von
+        Parallelkoordinaten mit zwei Tangenten als Axen, geliefert
+        haben.  Ferner ist die Bestimmung von Tangenten eines Kegelschnittes
+        von der Art, daß sie unmittelbar zur Lösung der
+        Aufgabe führt: die fehlenden gemeinschaftlichen Tangenten von
+        Kegelschnitten zu finden, die bereits zwei gegebene Tangenten
+        gemeinschaftlich haben.
+    </p>
+    <p>
+        Ob nun in der That irgend ein alter griechischer Mathematiker
+        Gebrauch z. B. von der zuletzt angeführten Bestimmung
+        gemacht hat, darüber läßt sich keine sichere Ansicht aufstellen.
+        Jene Bestimmung soll hier auch nur hervorgehoben werden als
+        Beitrag zu einer Schilderung des Gebietes, innerhalb dessen die
+        Griechen <em>sich mit vollkommener Freiheit zu bewegen
+        vermochten</em>, so daß sie Sätze finden und auf der Grundlage
+        dieser sich gegenseitig Aufgaben zum Lösen stellen konnten.
+        Wollte ich den Versuch machen, durch mehr einzelne Beispiele
+        dieses Gebiet, das nach den Auseinandersetzungen in diesem
+        und dem vorhergehenden Abschnitt zu Apollonius' Zeit im Besitze
+        der griechischen Mathematiker war, genauer zu schildern,
+        so würde ich gezwungen sein zu willkürlichen Annahmen zu
+        greifen.  Ich ziehe es deshalb vor auf etwas bestimmtes hinzuweisen,
+        das allerdings in der neueren Zeit, aber mit den
+        Hülfsmitteln der alten Geometrie ausgeführt ist, nämlich auf
+        den <em>ganzen fünften Abschnitt des ersten Buches von
+        Newtons</em> <pubtitle>Principia</pubtitle>, aus dem bereits zweimal (im <xref ref="ch7" text="custom">siebenten
+        Abschnitt</xref> und kürzlich in diesem) Einzelheiten citiert worden
+        sind.  Dadurch wird in Wirklichkeit keine zu hohe Vorstellung
+        von dem erweckt, was die alte Geometrie leisten <em>konnte</em>,
+        wenn die Griechen selbst auch möglicherweise die Bestätigung
+        dafür durch Behandlung <em>anderer</em> Fragen geliefert haben.
+        <!-- page 365 (PDF 382) -->
+        Denn die Hülfe, die Newton bei <em>diesen Untersuchungen</em>
+        aus der damaligen modernen Mathematik entnehmen konnte,
+        stand hinter der zurück, welche Euklids Porismen und die
+        ganze Entwicklung, aus der diese hervorgegangen sind, den
+        Alten gewährten.  Allerdings war Newton durch sein hervorragendes
+        und alleinstehendes Genie unterstützt; aber das Jahrhundert,
+        in dem <em>Euklid</em>, <em>Archimedes</em> und <em>Apollonius</em>
+        wirkten, besaß auch seine großen Mathematiker, und diese
+        hatten hier, wo es darauf ankam <em>antike Methoden anzuwenden</em>,
+        zu deren Benutzung sie mündlich und durch jetzt
+        verlorene Bücher erzogen worden waren, viel vor Newton voraus,
+        der in dieser Beziehung auf die wenigen hinterlassenen
+        Schriften angewiesen war, deren Abfassungsart überdies mehr
+        darauf berechnet ist volle Sicherheit für die Gültigkeit der
+        gewonnenen Resultate zu geben als den Weg hervortreten zu
+        lassen, auf dem diese Resultate erreicht worden sind.
     </p>
 </chapter>
