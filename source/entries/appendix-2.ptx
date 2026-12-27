@@ -1,8 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: II. Pappus' Mitteilungen über Apollonius' acht Bücher über die Kegelschnitte -->
+<!-- Original: II. Pappus' Mitteilungen über Apollonius 8 Bücher über die Kegelschnitte -->
+<!-- The original sets the Greek text (left) and the German translation (right) in two parallel
+     columns; each printed page is one sidebyside here.  Letter-spaced names are <em>, as in the
+     rest of the book.  Greek numerals printed with a following stroke are written with the
+     Greek numeral sign (δʹ, γʹ); numeral letters printed with an acute (ή, έ) are kept so. -->
 <appendix xml:id="appendix-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Pappus' Mitteilungen über Apollonius' acht Bücher über die Kegelschnitte</title>
-    <p>
-        Not yet transcribed (printed pages 506-507).
-    </p>
+    <title>Pappus' Mitteilungen über Apollonius 8 Bücher über die Kegelschnitte</title>
+    <!-- page 506 (PDF 523): the entry begins below the end of Anhang I -->
+    <!-- The footnote mark 2) stands on "Mitteilungen" in the title; PreTeXt allows no footnote
+         in a title, so the note hangs on the heading of the Greek column. -->
+    <sidebyside widths="48% 48%" margins="0%" valign="top">
+        <stack>
+            <p>
+                <foreign xml:lang="el">Κωνικῶν ή.</foreign><fn xml:id="appendix-2-fn-1">Im ganzen folge ich hier der Ausgabe von <em>Hultsch</em>, S. 672<ndash/>678. Die in Eckklammern [ ] eingeschlossenen Stellen hält Hultsch für zweifelhaft, im wesentlichen wohl wegen der Schwierigkeiten, welche sie darbieten. Indessen fallen einige von diesen Schwierigkeiten fort durch die Änderungen und Erklärungen, die mir Dr. <em>Heiberg</em> bereitwilligst mitgeteilt hat und denen ich in meiner Übersetzung gefolgt bin.</fn>
+            </p>
+            <p>
+                <foreign xml:lang="el">Τὰ Εὐκλείδου βιβλία δʹ κωνικῶν Ἀπολλώνιος
+                ἀναπληρώσας καὶ προσθεὶς ἕτερα δʹ παρέδωκεν ή κωνικῶν τεύχη. Ἀρισταῖος δέ,
+                ὃς γέγραφε τὰ μέχρι τοῦ νῦν ἀναδιδόμενα στερεῶν τόπων τεύχη έ συνεχῆ τοῖς
+                κωνικοῖς, ἐκάλει [καὶ οἱ πρὸ Ἀπολλωνίου] τῶν τριῶν κωνικῶν γραμμῶν τὴν μὲν
+                ὀξυγωνίου, τὴν δὲ ὀρθογωνίου, τὴν δὲ ἀμβλυγωνίου κώνου τομήν. ἐπεὶ δ' ἐν
+                ἑκάστῳ τῶν τριῶν τούτων κώνων διαφόρως τεμνομένων</foreign>
+                <!-- "τεμνο-" / "μένων" is divided across the page turn; the whole word is kept here. -->
+            </p>
+        </stack>
+        <p>
+            Indem er Euklids vier Bücher über Kegelschnitte vervollständigte und vier andere
+            hinzufügte, lieferte Apollonius acht Bücher über Kegelschnitte. Aristäus, der die
+            noch verbreiteten fünf Bücher über körperliche Örter im Anschluß an die
+            Kegelschnitte geschrieben hat, hatte [wie die Vorgänger des Apollonius] von den drei
+            konischen Linien die eine Schnitt des spitzwinkligen, die zweite Schnitt des
+            rechtwinkligen, die dritte Schnitt
+        </p>
+    </sidebyside>
+    <!-- page 507 (PDF 524) -->
+    <sidebyside widths="48% 48%" margins="0%" valign="top">
+        <p>
+            <foreign xml:lang="el">αἱ γʹ γίνονται γραμμαί, διαπορήσας, ὡς φαίνεται,
+            Ἀπολλώνιος, τί δήποτε ἀποκληρώσαντες οἱ πρὸ αὐτοῦ ἣν μὲν ἐκάλουν ὀξυγωνίου
+            κώνου τομὴν δυναμένην καὶ ὀρθογωνίου καὶ ἀμβλυγωνίου εἶναι, ἣν δὲ ὀρθογωνίου
+            εἶναι δυναμένην ὀξυγωνίου τε καὶ ἀμβλυγωνίου, ἣν δὲ ἀμβλυγωνίου δυναμένην εἶναι
+            ὀξυγωνίου τε καὶ ὀρθογωνίου, μεταθεὶς τὰ ὀνόματα καλεῖ τὴν μὲν ὀξυγωνίου
+            καλουμένην ἔλλειψιν, τὴν δὲ ὀρθογωνίου παραβολήν, τὴν δὲ ἀμβλυγωνίου ὑπερβολήν,
+            ἑκάστην ἀπό τινος ἰδίου συμβεβηκότος. χωρίον γάρ τι παρά τινα γραμμὴν
+            παραβαλλόμενον ἐν μὲν τῇ ὀξυγωνίου κώνου τομῇ ἐλλεῖπον γίνεται τετραγώνῳ, ἐν δὲ
+            τῇ ἀμβλυγωνίου ὑπερβάλλον τετραγώνῳ, ἐν δὲ τῇ ὀρθογωνίου οὔτε ἐλλεῖπον οὐδ'
+            ὑπερβάλλον.</foreign>
+        </p>
+        <p>
+            des stumpfwinkligen Kegels genannt. Da aber an jedem von diesen drei Kegeln je nach
+            der Art, wie sie geschnitten werden, die drei Linien vorkommen, so vermochte
+            Apollonius, wie es scheint, nicht zu erkennen, nach welchem Einteilungsprincip seine
+            Vorgänger die eine Schnitt des spitzwinkligen Kegels genannt hatten, während sie
+            auch an dem rechtwinkligen und stumpfwinkligen gefunden werden konnte, die andere
+            Schnitt des rechtwinkligen, während sie auch an dem spitzwinkligen und
+            stumpfwinkligen gefunden werden konnte, die dritte endlich Schnitt des
+            stumpfwinkligen Kegels, während sie auch an dem spitzwinkligen und rechtwinkligen
+            Kegel gefunden werden konnte. Deshalb veränderte er die Namen und nannte die Linie,
+            welche Schnitt des spitzwinkligen Kegels hieß, Ellipse, diejenige, welche Schnitt
+            des rechtwinkligen Kegels hieß, Parabel, und diejenige, welche Schnitt des
+            stumpfwinkligen Kegels hieß, Hyperbel, jede nach einer besonderen Eigenschaft.
+            Denn wenn ein Rechteck an eine gewisse Linie angelegt wird, so wird es beim Schnitt
+            des spitzwinkligen Kegels um ein Quadrat zu klein sein
+            (<foreign xml:lang="el">ἐλλείπειν</foreign>), bei dem des stumpfwinkligen um ein
+            Quadrat zu groß sein (<foreign xml:lang="el">ὑπερβάλλειν</foreign>), und bei dem
+            des rechtwinkligen wird das an-
+            <!-- The scan ends here: page 507 (PDF 524) is the last page of the volume as scanned
+                 (PDF 525 is the digitizer's end leaf).  The translation breaks off mid-word
+                 ("an-") and is transcribed only as far as the scan goes. -->
+        </p>
+    </sidebyside>
 </appendix>
