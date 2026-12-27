@@ -1,0 +1,17 @@
+entry: ch15
+decisions:
+  - pdf_page: 369
+    where: "page 352, footnote 1, last sentence: 'da die Analysis nicht ausdrücklich'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "This 'Analysis' is set in normal type on the page, so the emphasis was taken off."
+  - pdf_page: 369
+    where: "page 352, footnote 1: 'aus der aufgestellten Analysis, in der gezeigt ist'"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "This earlier 'Analysis' is the letter-spaced one (A n a l y s i s), but the transcription had no emphasis on it, so <em> was added here. The emphasis had been put on the wrong one of the two occurrences."
+summary: "The single finding was right: the emphasis on 'Analysis' in footnote 1 of p. 352 sat on the unspaced occurrence. It now sits on the earlier, letter-spaced one. No other changes were made; the codex reviewer reported nothing."
