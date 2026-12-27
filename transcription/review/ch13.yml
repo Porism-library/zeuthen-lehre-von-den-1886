@@ -1,0 +1,17 @@
+entry: ch13
+decisions:
+  - pdf_page: 305
+    where: "paragraph 'Haben O und H (Fig. 52) …', interrupted by Fig. 52"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page runs one sentence on past Fig. 52 ('die Fußpunkte der von / O an eine Parabel gezogenen Normalen'). The two p's are joined into one, and the figure now stands just before the paragraph with a comment marking where it was printed. A figure cannot go inside a p."
+  - pdf_page: 311
+    where: "paragraph 'Wir wollen uns, um mit éiner Figur (Fig. 54) …', interrupted by Fig. 54"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page runs one sentence on past Fig. 54 ('Zu Anfang des fünften / Buches [1–3]'). The two p's are joined into one, and the figure now stands just before the paragraph with a comment marking where it was printed."
+summary: "Codex's two findings were right: in both places a figure printed mid-sentence had split the paragraph in two. Each paragraph is now joined and its figure placed just before it. Claude found nothing, and I found no other errors."
