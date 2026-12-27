@@ -94,8 +94,8 @@
         eine solche bestimmt definierte Bedeutung in die aufgestellte
         Verbindung zwischen Verhältnissen hineinlegte, daß diese Verbindung
         eben die ist, welche wir Gleichheit nennen.<!-- Original: footnote 2 --><fn>
-        <em>Maximilien Marie</em> scheint in <pubtitle>Histoire des Sciences Mathématiques et
-        Physiques</pubtitle>, T. I. S. 5 einen Unterschied darin zu finden, daß in einer modernen
+        <em>Maximilien Marie</em> scheint in <q>Histoire des Sciences Mathématiques et
+        Physiques</q>, T. I. S. 5 einen Unterschied darin zu finden, daß in einer modernen
         Proportion <m>\frac{a}{b} = \frac{c}{d}</m> zwischen vier Strecken <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> diese
         Größen die Zahlenwerte (Maßzahlen) der Strecken oder ihre Verhältnisse
         zu einer bestimmten Einheit bezeichnen.  Das wird dann eine verwickeltere
@@ -850,7 +850,7 @@
         er sehr wohl weiß, daß der Aufgabe, welche durch die Gleichung
         ausgedrückt wird, ebensowohl genügt wird durch <m>x = AD</m>
         wie durch <m>x = BD</m>.  Wenn er nichtsdestoweniger VI, 28 nur
-        eine Lösung angiebt, so muß das <em>entweder</em> darauf beruhen,
+        éine Lösung angiebt, so muß das <em>entweder</em> darauf beruhen,
         daß er meint, die gestellte Aufgabe enthalte nur die Forderung
         ein Rechteck anzulegen, welches der gestellten Bedingung genügt,
         <!-- page 20 (PDF 37) -->
@@ -1492,7 +1492,7 @@
         </image>
     </figure>
     <p>
-        Ein Beispiel für die Anwendung der Hülfsfigur des <em>Apollonius</em>
+        Ein Beispiel für die Anwendung der Hülfsfigur des Apollonius
         als Konstruktionsmittel findet sich im 32sten Satze seines
         ersten Buchs und wird in unserem <xref ref="ch3" text="custom">dritten Abschnitt</xref> (Fig. 15<!-- XREF: ch3, Fig. 15 -->)
         genauer dargestellt werden; ein sehr hübsches Beispiel für die

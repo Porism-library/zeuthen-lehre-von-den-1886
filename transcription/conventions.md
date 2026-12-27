@@ -12,4 +12,8 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **μ / u**: μ has a descender on its left stroke; italic u sits on the baseline. μ is used as a constant factor. Write: `\mu, u`. (see PDF 418)
 - **≧ / ≥**: The book's greater-or-equal sign has two full bars under the angle (≧); write \geqq (and \leqq for ≦), not \geq. Write: `\geqq`. (see PDF 418)
 - **prime ' (turned-comma form)**: Primes on point letters are often printed as a small raised turned comma (ʻ) rather than a straight stroke; they are ordinary primes: write P', O'. Write: `P'`. (see PDF 131)
-- **ſs ligature (dafs, grofs)**: The Antiqua type sets ß as long s + s (dafs, Gröfse, Mittelgröfsen). Proposed: transcribe as ß (daß, Größe). A reviewer should confirm whether the edition writes ß or keeps 'fs'. Write: `ß`. (see PDF 10, 18) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **ſs ligature (dafs, grofs)**: The Antiqua type sets ß as long s + s (dafs, Gröfse, Mittelgröfsen). This ligature is how Antiqua type of the period prints ß, not a separate spelling: transcribe it as ß (daß, Größe, Mittelgrößen). Do not flag it. Write: `ß`. (see PDF 10, 18, 36) **Settled in the ch1 review.**
+
+## Markup
+
+- **Book and journal titles**: A title printed inside quotation marks („Histoire des Sciences …“) is written as `<q>…</q>`, which keeps the printed quotes. A title printed without quotes (Hankel, Zur Geschichte der Mathematik …) is written as `<pubtitle>`. (see PDF 20, footnotes 1 and 2)
