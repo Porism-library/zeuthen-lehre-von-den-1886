@@ -1,8 +1,1139 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 13. Körperliche Aufgaben (Fortsetzung); Apollonius' fünftes Buch -->
+<!-- Printed heading: "Dreizehnter Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Raised ordinal endings ("5tes", "2ten") are written on the line. -->
+<!-- Bracketed numbers such as [51] or [5tes Buch, 51 und 52] cite the propositions of Apollonius' fifth book; they are kept as printed text. -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Körperliche Aufgaben (Fortsetzung); Apollonius' fünftes Buch</title>
+
+    <!-- page 284 (PDF 301) -->
     <p>
-        Not yet transcribed (printed pages 284-309).
+        Außer den bereits angeführten ist nur noch éin Beispiel
+        dafür aufbewahrt, wie die Alten eine körperliche Aufgabe behandelten,
+        nämlich <em>Apollonius' Konstruktion einer Normale
+        von einem gegebenen Punkt an einen gegebenen
+        Kegelschnitt</em>.  Dieses Beispiel wird uns indessen dadurch viel
+        bedeutender als alle übrigen, daß wir hier <mdash/> wenn auch durch
+        eine arabische Übersetzung <mdash/> eben die ursprüngliche Behandlung
+        der Aufgabe nebst dem zugehörigen Diorismus haben,
+        während wir uns sonst mit den Referaten viel jüngerer Schriftsteller
+        über die Lösungen begnügen mußten und, abgesehen
+        von einer Ausnahme <mdash/> nämlich dem von Eutokius gefundenen
+        Manuskript <mdash/>, selber die Diorismen erraten mußten.  Sehr
+        bedeutungsvoll ist auch die Lösung der vorgelegten Aufgabe
+        selbst und das im Diorismus enthaltene Resultat.  Endlich ist
+        es von Interesse die eigentümliche Form kennen zu lernen, in
+        der das Normalenproblem auftritt, sowie die Untersuchungen,
+        welche diese Form mit sich bringt; die Verbindung dieser Umstände
+        bewirkt, daß die Behandlung des Problems das ganze
+        fünfte Buch anfüllt.
+    </p>
+    <p>
+        Vorläufig wollen wir indessen von dieser Form absehen
+        und unabhängig von derselben, wenn auch in genauester Übereinstimmung
+        mit Apollonius' eigenen synthetischen Beweisen,
+        die Konstruktion und den Diorismus ableiten, welche den
+        Hauptinhalt des Buches ausmachen.
+    </p>
+    <p>
+        Es sei <m>OM</m> (<xref ref="ch13-figure-51" text="custom">Fig. 51</xref>) eine von einem Punkte <m>O</m> an einen
+        Kegelschnitt gezogene Normale, <m>N</m> und <m>H</m> die Projektionen
+        vom Fußpunkt <m>M</m> der Normale und vom Punkt <m>O</m> auf die
+        Hauptaxe des Kegelschnittes, und <m>G</m> sei der Schnittpunkt der
+        Axe mit der Normale.  Dann ist <m>NG</m> die Größe, welche später
+        Subnormale genannt worden ist, und die für die Parabel gleich
+        <m>\frac{p}{2}</m> ist, wenn <m>p</m> den Parameter bedeutet, für die Ellipse und
+        <!-- page 285 (PDF 302) -->
+        Hyperbel gleich <m>\mp\frac{b^2}{a^2}x</m>, wenn <m>a</m> und <m>b</m> die Axen sind, <m>x</m> die
+        Abscisse des Punktes <m>M</m> vom Mittelpunkt der Kurve an gerechnet,
+        und wo wir durch das Vorzeichen auf moderne Art die Lage
+        mit Beziehung auf den Punkt <m>N</m> angegeben haben.  Die eigentümliche
+        Weise, wie Apollonius diese Ausdrücke
+        für die Subnormale findet, die, wie
+        hinterher gezeigt wird, mit der im
+        ersten Buch gegebenen Bestimmung
+        von Tangenten übereinstimmen, werden
+        wir später mitteilen.  Diese Bestimmung
+        der Projektion von <m>MG</m> auf
+        die Axe führt zu einem, von der gegebenen Kurve verschiedenen
+        geometrischen Ort, der den Punkt <m>M</m> enthalten muß.  Bezeichnet
+        man die Koordinaten des Punktes <m>M</m> mit <m>x</m> und <m>y</m>,
+        die des Punktes <m>O</m> mit <m>x_1</m> und <m>y_1</m>, so ergiebt sich aus der
+        Figur:
+        <md>
+            \frac{y}{-y_1} = \frac{NG}{x_1 - x - NG},
+        </md>
+        also für die <em>Parabel</em>, da der Anfangspunkt ein beliebiger
+        Punkt der Axe sein kann,
+        <md>
+            <mrow xml:id="ch13-eq-1" number="yes">xy - \left(x_1 - \frac{p}{2}\right)y - y_1 . \frac{p}{2} = 0,</mrow>
+        </md>
+        und für die <em>Ellipse</em> oder <em>Hyperbel</em>, wenn der Mittelpunkt
+        zum Anfangspunkt genommen wird,
+        <md>
+            <mrow xml:id="ch13-eq-2" number="yes">\left(1 \mp \frac{b^2}{a^2}\right)xy - x_1 y \pm \frac{b^2}{a^2}y_1 x = 0.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 51 (set at the right of the paragraph above, with the text running round it) -->
+    <figure xml:id="ch13-figure-51">
+        <caption/>
+        <image source="ch13-figure-51" width="33%">
+            <description>
+                <p>
+                    An arc of a conic rising to the upper right, with the point <m>M</m> on it.  A horizontal
+                    line, the axis, carries the points <m>N</m>, <m>G</m>, <m>H</m> from left to right.  The
+                    perpendicular <m>MN</m> drops from <m>M</m> to the axis; the normal runs from <m>M</m> down to
+                    the right through <m>G</m> and ends below the axis at <m>O</m>, from which the perpendicular
+                    <m>OH</m> rises to the axis.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Der gesuchte Ort, dessen Schnittpunkte mit der gegebenen
+        Kurve die Fußpunkte <m>M</m> der Normale sind, ist also in beiden
+        Fällen eine gleichseitige Hyperbel, deren Asymptoten sich leicht
+        konstruieren lassen, und die durch <m>O</m> und den Mittelpunkt der
+        Kurve geht [5tes Buch, 51 und 52].
+    </p>
+    <p>
+        Bevor wir zu dem Diorismus übergehen, der von Apollonius
+        hieran angeschlossen wird, wollen wir bemerken, daß
+        <!-- page 286 (PDF 303) -->
+        es die Anwendung dieser Konstruktion auf die <em>Parabel</em> sein
+        muß, mit der Pappus sich unzufrieden erklärt, wenn er im
+        vierten Buch<fn>
+        Die Stelle ist S. 258<!-- XREF: ch12, page 258 (PDF 275), the passage of Pappus' fourth book quoted in translation --> in Übersetzung angeführt.</fn> den Apollonius beschuldigt, daß er im fünften
+        Buch der Kegelschnitte den Fehler begehe, eine <em>ebene</em> Aufgabe
+        über die Parabel <em>durch Kegelschnitte</em> zu behandeln.
+        Hierin hat er auch nicht Unrecht, <em>wenn man die gegebene
+        Parabel als vollständig gezeichnet annehmen will</em>,
+        so daß <em>diese</em> bei der Entscheidung, in wie weit die gestellte
+        Aufgabe eben oder körperlich ist, gar nicht in Betracht kommt.
+        In der That ist es nicht unnatürlich diese Auffassung dem
+        Pappus beizulegen oder richtiger den älteren Geometern, von
+        denen er die angeführte Kritik des Apollonius entlehnt haben
+        muß; denn er würde sich eingehender über dieselbe ausgesprochen
+        haben, wenn sie zu seiner Zeit nicht bekannt gewesen
+        wäre.  Wir haben nämlich gesehen, daß Apollonius auch an
+        einer anderen Stelle, nämlich im zweiten Buch, sich mit Konstruktionen
+        beschäftigt, die sich an vollständig gezeichnete
+        Kegelschnitte anschließen.  Nachdem er dort die Axen derselben
+        konstruiert hat, lassen sich die Lage dieser Axen und
+        ihre Größen sowohl wie die der Parameter als bekannt betrachten,
+        wenn ein vollständig gezeichneter Kegelschnitt vorgelegt
+        wird.  Daß Apollonius bei seiner Konstruktion im fünften
+        Buch die Axen benutzt, steht also dem nicht im Wege, daß
+        er selbst oder spätere Leser auch in diesem Buch die <em>Kurve
+        des Kegelschnittes</em> selbst als das Gegebene betrachtet haben
+        können.
+    </p>
+    <p>
+        Da Pappus' Kritik sich kaum auf andere Weise befriedigend
+        erklären läßt, so müssen wir annehmen, daß man zu Pappus'
+        Zeit eine Konstruktion der Normalen, die sich von einem
+        Punkte an eine gegebene Parabel ziehen lassen, mit Hülfe
+        dieser Kurve selbst sowie mit Zirkel und Lineal gekannt hat.
+        Diese Konstruktion kann nur in einer direkten Bestimmung des
+        Kreises bestanden haben, der durch die Fußpunkte der drei
+        Normalen geht.  Diese werden, wie wir oben sahen, in einem
+        Koordinatensystem, dessen Abscissenaxe die Axe und dessen
+        <!-- page 287 (PDF 304) -->
+        Ordinatenaxe die Tangente im Scheitelpunkt der Parabel ist,
+        bestimmt durch die Gleichung <xref ref="ch13-eq-1" text="custom">(1)</xref> und die Gleichung der Parabel:
+        <md>
+            y^2 = px.
+        </md>
+        Multipliciert man die letztere Gleichung mit <m>x</m> und setzt in
+        diese den Ausdruck für <m>xy</m> aus der ersten ein, so erhält man:
+        <md>
+            \left(x_1 - \frac{p}{2}\right)y^2 + y_1 . \frac{p}{2} . y = px^2;
+        </md>
+        hieraus erhält man durch Verbindung mit der Gleichung der
+        Parabel:
+        <md>
+            x^2 + y^2 - \left(x_1 + \frac{p}{2}\right)x - \frac{y_1}{2} . y = 0;
+        </md>
+        dies ist die Gleichung eines Kreises, der die Parabel im Scheitelpunkt
+        und in den Fußpunkten der gesuchten Normalen schneidet.
+    </p>
+    <p>
+        Ganz ebenso wird das Verfahren der Alten kaum gewesen
+        sein, denn sie würden dann einer stereometrischen Darstellung
+        des Durchgangsgliedes bedurft haben, das wir durch eine Gleichung
+        dritten Grades in Konstanten und Variablen ausgedrückt
+        haben; doch würde dies vermieden werden, wenn man die
+        Gleichung der Parabel mit <m>\frac{x}{p}</m> statt mit <m>x</m> multiplicierte.  Thut
+        man das, so lassen alle vorgenommenen Operationen sich leicht
+        in der geometrischen Form der Alten darstellen.  Wenn Apollonius
+        selbst diese Vereinfachung der Konstruktion nicht vorgenommen
+        hat, so kann das möglicherweise darauf beruhen,
+        daß er für seine Person sich den gegebenen Kegelschnitt nicht
+        so vorgelegt gedacht hat, daß die Lösung eben wird, falls nur
+        die Hülfskurve ein Kreis ist.  Ist er nicht von solchen Voraussetzungen<!-- The final n of "Voraussetzungen" carries a speck of ink on the page. -->
+        ausgegangen, so hat er vielleicht auch nicht weiter
+        Wert darauf gelegt, dies letztere zu erreichen.  Das schließe ich
+        daraus, daß in den früher betrachteten körperlichen Aufgaben
+        das Bestreben, den einen der zur Konstruktion benutzten beiden
+        Kegelschnitte durch einen Kreis zu ersetzen, sich nur dann
+        gezeigt hat, wenn die Einführung des Kreises, wie in Apollonius'
+        Konstruktion der beiden mittleren Proportionalen, zu
+        einer mechanischen Lösung führen konnte.  Wenn überdies die
+        eine von den beiden Kurven ein <mdash/> im voraus nicht vollständig
+        <!-- page 288 (PDF 305) -->
+        gezeichneter <mdash/> Kegelschnitt sein mußte, so wurde auch dadurch
+        kein wesentlicher Vorteil erreicht, daß die andere ein Kreis
+        wurde; denn in diesem Falle bestand das Ziel der Lösung
+        nicht in einer genauen Konstruktion, sondern im theoretischen
+        Studium, namentlich in der im Diorismus enthaltenen Grenzbestimmung,
+        und für diese ist eine andere Kurve oft mindestens
+        ebenso bequem.
+    </p>
+    <p>
+        Dies gilt nachweislich für die gleichseitigen Hyperbeln,
+        die Apollonius für seine Konstruktion der Normalen benutzt,
+        und deren Anwendung in dazu gehörigen Diorismen ich nun
+        zeigen werde.
+    </p>
+    <!-- Original: Fig. 52 (printed inside the following paragraph, after "die Fußpunkte der von") -->
+    <figure xml:id="ch13-figure-52">
+        <caption/>
+        <image source="ch13-figure-52" width="40%">
+            <description>
+                <p>
+                    A horizontal axis carries the points <m>K</m>, <m>A</m>, <m>N</m>, <m>E</m>, <m>H</m> from left to
+                    right.  A parabola with vertex <m>A</m> opens to the right, its upper and lower arcs passing
+                    through <m>M</m> above the axis and running down to the lower right below it.  A vertical
+                    line rises from <m>E</m> to <m>I</m>; a branch of a hyperbola, with the axis and this vertical
+                    as asymptotes, crosses the parabola near <m>M</m>.  The tangent at <m>M</m> runs from <m>K</m> on
+                    the axis up to <m>I</m> on the vertical.  From <m>M</m> a vertical drops to <m>N</m> on the axis
+                    and a horizontal runs to <m>P</m> on the line <m>EI</m>.  At <m>H</m> a short vertical runs down
+                    to the points <m>O</m> and <m>O'</m>, close together below the axis.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Haben <m>O</m> und <m>H</m> (<xref ref="ch13-figure-52" text="custom">Fig. 52</xref>) dieselbe Bedeutung wie in
+        <xref ref="ch13-figure-51" text="custom">Fig. 51</xref>, so wurden nach Gleichung <xref ref="ch13-eq-1" text="custom">(1)</xref> die Fußpunkte der von
+        <m>O</m> an eine Parabel gezogenen Normalen durch die Schnittpunkte
+        dieser Kurve mit einer gleichseitigen Hyperbel bestimmt, deren
+        Asymptoten die Axe der Parabel und die Senkrechte <m>EI</m> auf
+        dieser in einer Entfernung <m>HE = \frac{p}{2}</m> von der Projektion des
+        Punktes <m>O</m> sind, und wo das konstante Rechteck, das aus den
+        Asymptoten und Parallelen, die zu diesen durch einen Kurvenpunkt
+        gezogen sind, gebildet wird, gleich <m>HO . \frac{p}{2}</m> ist.  Will
+        man nun untersuchen, von welchen Punkten <m>O</m> einer auf der
+        <!-- page 289 (PDF 306) -->
+        Axe errichteten Senkrechten <m>HO</m> man Normalen ziehen kann,
+        deren Fußpunkte durch den Hyperbelast bestimmt werden, auf
+        dem <m>O</m> selbst nicht liegt, so kommt es darauf an den Punkt <m>M</m>
+        der Parabel zu bestimmen, für den das erwähnte Rechteck
+        <m>MN . MP</m> den möglichst großen Wert erhält.  Dies tritt ein,
+        wenn <m>M</m> die Mitte desjenigen Stückes <m>KI</m> ist, welches die Asymptoten
+        der Hyperbel auf einer Tangente abschneiden, die in <m>M</m>
+        an die Parabel gezogen ist; denn in diesem Falle ist das
+        Rechteck <m>(ME)</m> größer als die Rechtecke, die man durch eine
+        andere Wahl des Punktes <m>M</m> auf der Tangente erhalten würde,
+        und um so mehr größer als diejenigen, die anderen Punkten
+        <m>M</m> der Kurve entsprechen würden [51].
+    </p>
+    <p>
+        Der Punkt <m>N</m> läßt sich nun leicht bestimmen, denn es
+        ist <m>AN = \frac{1}{2}KN = \frac{1}{2}NE</m>, mithin <m>AN = \frac{1}{3}AE</m>.  Dadurch
+        sind der Punkt <m>M</m> und das Rechteck <m>ME</m> bestimmt, und durch
+        Anlegung des letzteren an <m>EH = \frac{p}{2}</m> erhält man den Maximalwert
+        <m>HO'</m> von <m>HO</m>.  Von <m>O'</m> läßt sich nur éine Normale an
+        die entgegengesetzte Seite der Axe ziehen, und von anderen
+        Punkten 2 oder 0, je nachdem <m>HO \lessgtr HO'</m>.
+    </p>
+    <p>
+        Die Bestimmung der Normale, deren Fußpunkt auf dieselbe
+        Seite der Axe fällt wie <m>O</m>, mit Hülfe des durch <m>O</m> gehenden
+        Hyperbelastes ist eine Bestimmung für sich, die überdies in
+        zwei Fälle geteilt ist, je nachdem <m>O</m> innerhalb oder außerhalb
+        der Parabel liegt [57 und 62], die aber keine weitere Veranlassung
+        zu einem Diorismus giebt.
+    </p>
+    <p>
+        Der geometrische Ort für die Punkte <m>O'</m> ist die Evolute
+        der Parabel.  Ohne ausdrücklich von einem solchen Ort zu
+        sprechen giebt also Apollonius eine Konstruktion von den
+        Punkten desselben, die einer gegebenen Abscisse entsprechen,
+        und es würde nicht schwierig sein aus dieser Konstruktion
+        Ausdrücke für die Ordinaten, also die Gleichung der Evolute,
+        abzuleiten.  Aus der Konstruktion folgt, daß die Evolute die
+        Axe in dem Punkte trifft, dessen Abstand vom Scheitelpunkte
+        gleich <m>\frac{p}{2}</m> ist.  Dies ist übrigens bei Apollonius schon früher
+        <!-- page 290 (PDF 307) -->
+        ausgedrückt in der Bestimmung der Normalen, die von Punkten
+        der Axe aus gezogen werden [4 und 6].
+    </p>
+    <p>
+        Mit einer ähnlichen Vollständigkeit wird die Aufgabe in
+        Betreff der Ellipse und Hyperbel gelöst.  Da man sich selbstverständlich
+        durch sorgfältige Betrachtung der Figur dagegen
+        sichern kann irgend einen Fall zu übergehen, so ist die einzige
+        Schwierigkeit, deren Überwindung wirkliches Interesse darbietet,
+        die Bestimmung der einer gegebenen Abscisse entsprechenden
+        Ordinaten der Evolute oder solcher Punkte, von
+        denen zwei zusammenfallende Normalen ausgehen.  Diese Ordinaten
+        werden charakterisiert als Grenzwerte zwischen den
+        Ordinaten solcher Punkte, von denen aus durch einen einzelnen
+        Ast der Hülfshyperbel 2 oder 0 Normalen bestimmt werden
+        können, oder von denen aus sich im ganzen 4 oder 2 Normalen
+        an eine Ellipse, 3 oder 1 an einen Hyperbelast ziehen
+        lassen.
+    </p>
+    <p>
+        Während Apollonius [52] die Ellipse und einen Hyperbelast
+        zusammen behandelt, Fälle, die keine wesentlichen Verschiedenheiten
+        darbieten, wollen
+        wir uns der Einfachheit wegen an
+        die Ellipse halten.  In Formel <xref ref="ch13-eq-2" text="custom">(2)</xref>
+        haben wir gezeigt, daß die Fußpunkte
+        der von einem Punkte <m>O</m>
+        gezogenen Normalen auf einer vollständigen
+        Hyperbel liegen (<xref ref="ch13-figure-53" text="custom">Fig. 53</xref>),
+        die durch <m>O</m> und den Mittelpunkt <m>C</m>
+        der Kurve geht, und deren Asymptoten
+        durch die Gleichungen
+        <md>
+            x = \frac{a^2}{a^2 - b^2}x_1, \qquad y = -\frac{b^2}{a^2 - b^2}y_1
+        </md>
+        dargestellt werden, worin <m>a</m> und <m>b</m> die Axen bedeuten, <m>x_1</m> und
+        <m>y_1</m> die Koordinaten von <m>O</m>.  Für den Diorismus kommt nun nur
+        der Hyperbelast in Betracht, der nicht durch <m>C</m> und <m>O</m> geht.  Es
+        ist ferner nur die Abscisse <m>x_1</m> gegeben, die wieder die eine
+        Asymptote <m>EI</m> bestimmt.  Die andere Asymptote <m>KG</m> und der
+        Punkt <m>M</m>, den die Ellipse und der Hyperbelast gemeinsam
+        haben, müssen so bestimmt werden, daß die Ordinate <m>y_1</m> den
+        <!-- page 291 (PDF 308) -->
+        möglichst großen numerischen Wert erhält.  Dies Maximum
+        wird eintreten, wenn der Hyperbelast die Ellipse in <m>M</m> berührt,
+        oder wenn <m>M</m> die Mitte des Stückes <m>IK</m> ist, welches die
+        Asymptoten auf der Tangente abschneiden, die in diesem
+        Punkte an die Ellipse gezogen ist.
+    </p>
+    <!-- Original: Fig. 53 (set at the left of the paragraph above, on page 290, with the text running round it) -->
+    <figure xml:id="ch13-figure-53">
+        <caption/>
+        <image source="ch13-figure-53" width="40%">
+            <description>
+                <p>
+                    A horizontal axis carries the points <m>L</m>, <m>A</m>, <m>N</m>, <m>R</m>, <m>E</m>, <m>H</m>,
+                    <m>C</m> from left to right; a quarter of an ellipse rises from its vertex <m>A</m> through
+                    <m>M</m> to the top of a vertical line above the centre <m>C</m>.  The tangent at <m>M</m> runs
+                    from <m>L</m> on the axis through <m>K</m> and <m>M</m> up to <m>I</m>, on the vertical line rising
+                    from <m>E</m>.  A horizontal line through <m>K</m> meets the vertical from <m>M</m> at <m>P</m>, the
+                    vertical <m>EI</m> at <m>G</m> and the vertical from <m>H</m> at <m>D</m>, and goes on to the vertical
+                    above <m>C</m>.  From <m>M</m> a vertical drops to <m>N</m> and a horizontal runs to <m>EI</m>.  Below
+                    the axis, the verticals from <m>E</m> and <m>H</m> are joined by a short horizontal at the level
+                    of the point <m>O'</m>, under <m>H</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Denken wir uns nun die Aufgabe gelöst und bezeichnen
+        wir mit <m>G</m> den Schnittpunkt der beiden Asymptoten, mit <m>N</m>
+        und <m>P</m> die Projektionen des Punktes <m>M</m> auf die Axe der Ellipse
+        und auf die Asymptote <m>KG</m>, so ist
+        <md>
+            \text{Rechteck } (CG) = \text{Rechteck } (GM),
+        </md>
+        also auch
+        <md>
+            \text{Rechteck } (CP) = \text{Rechteck } (EM),
+        </md>
+        woraus folgt:
+        <md>
+            \frac{CN}{NM} = \frac{EN}{NP} = \frac{CE}{PM}.
+        </md>
+        Hieraus und aus der Figur erhält man, da <m>PK = GP = EN</m>,
+        daß
+        <md>
+            \frac{CE}{CN} = \frac{PM}{NM} = \frac{PK}{NL} = \frac{EN}{NL} = \frac{CN}{CL}.
+        </md>
+        Da <m>ML</m> die Ellipse berühren soll, so hat man zugleich
+        <md>
+            \frac{CN}{CA} = \frac{CA}{CL}.
+        </md>
+        Folglich erhält man das unbekannte Stück <m>CN</m> durch Elimination
+        von <m>CL</m>, also durch die Gleichung
+        <md>
+            CN^3 = CA^2 . CE;
+        </md>
+        oder nach der Art, wie die Alten eine solche Elimination ausführen:
+        setzt man <m>\frac{CN}{CA} = \frac{CE}{CR}</m>, so wird
+        <md>
+            \frac{CE}{CN} = \frac{CN}{CL} = \frac{CN}{CA} \cdot \frac{CA}{CL} = \left(\frac{CE}{CR}\right)^2,
+        </md>
+        folglich
+        <md>
+            \frac{CE}{CR} = \frac{CR}{CN} = \frac{CN}{CA},
+        </md>
+        oder <m>CN</m> <em>wird die größere von den beiden mittleren
+        Proportionalen zwischen</em> <m>CE</m> <em>und</em> <m>CA</m>.
+    </p>
+    <p>
+        <m>CA</m> ist die Halbaxe <m>\frac{a}{2}</m>; das Stück <m>CE</m>, welches gleich
+        <!-- page 292 (PDF 309) -->
+        <m>\frac{a^2}{a^2 - b^2} . CH</m> ist, bestimmt Apollonius, da <m>H</m> gegeben ist, durch
+        <m>\frac{HE}{CE} = \frac{p}{a}</m>.  Die Strecke <m>CN</m> ist dann auch bestimmt und
+        dadurch der Punkt <m>M</m>.  Der gesuchte Grenzpunkt <m>O'</m> für die
+        durch <m>H</m> gehende Ordinate ergiebt sich nunmehr dadurch, daß
+        <m>\text{Rechteck } (O'G) = \text{Rechteck } (CG)</m> oder <m>\text{Rechteck } (O'E) =
+        \text{Rechteck } (CD) = \frac{CH}{CN} . \text{Rechteck } (CP) = \frac{CH}{CN} . \text{Rechteck } (EM)</m>,
+        woraus man <mdash/> ohne die unbekannte Asymptote <m>KG</m> der Hülfshyperbel
+        zu konstruieren <mdash/> findet, daß <m>\frac{HO'}{MN} = \frac{CH}{CN} \cdot \frac{EN}{HE}</m>;
+        dadurch ist <m>HO'</m> vollständig bestimmt.  Giebt man dieser Bestimmung
+        mit Hülfe der Gleichung der Ellipse ihren analytischen
+        Ausdruck, so erhält man die Gleichung für die Evolute
+        der Ellipse.  <m>O'</m> fällt auf die Axe, wenn <m>E</m> und damit auch <m>M</m>
+        auf <m>A</m> fällt.  Die Evolute trifft also die Axe in einer Entfernung
+        <m>\frac{p}{2}</m> vom Scheitelpunkte <m>A</m> [6].  Dieselbe Bestimmung wird
+        auf genau entsprechende Weise für die Hyperbel ausgeführt.
+    </p>
+    <p>
+        Wenn wir hier, Apollonius' synthetische Darstellung umkehrend,
+        die entsprechende Analysis gegeben haben, so
+        müssen wir bemerken, daß Apollonius, da die Bedingungen
+        für die Lösbarkeit wie gewöhnlich in der synthetischen Darstellung
+        vor der Konstruktion angegeben werden, die Hülfshyperbel
+        nicht eher nennt als im dritten der von ihm betrachteten
+        Fälle, wo <m>HO \lt HO'</m>, und wo sich 2 Lösungen (von
+        denen, die augenblicklich gesucht werden) ergeben; er benutzt
+        die Hülfshyperbel dann nur zur Konstruktion eben dieser
+        Lösungen.  Weil jedoch die Bedingungen für die Lösbarkeit
+        durch dieselbe Analysis gefunden sein müssen, aus der die
+        Konstruktion sich ergeben hat, so muß der zu dieser dienende
+        Hyperbelast dem Apollonius bei Untersuchung der Lösbarkeit
+        ebenso vollständig zur Verfügung gestanden haben, wie er uns
+        zur Verfügung steht<fn>
+        Diese Auffassung, daß sich in der Analysis einer Aufgabe der Diorismus
+        <!-- page 293 (PDF 310): the footnote continues -->
+        erst findet, <em>nachdem</em> man die Art der Auflösung gefunden hat,
+        daß er also das Resultat von dem wird, was man jetzt eine Diskussion
+        der gefundenen Lösung nennt, wird bestätigt z. B. durch
+        Archimedes' Analysis in Satz VII des 2ten Buches über die Kugel und
+        den Cylinder (Ausg. v. Heiberg, I, S. 232).</fn>.  <em>Hinterher</em> war es indessen nicht
+        <!-- page 293 (PDF 310) -->
+        schwierig die Erwähnung der Hyperbel zu vermeiden und nur
+        von den zu ihr gehörigen gleich großen Rechtecken (in dem
+        synthetisch aufgestellten Beweise für die Bedingungen der Möglichkeit)
+        zu sprechen.  Statt einen Satz über Tangenten der
+        Hyperbel anzuwenden benutzt Apollonius <mdash/> dem wir bei
+        unserer Wiedergabe der zur Parabel gehörigen Diskussion auch
+        in dieser Beziehung gefolgt sind <mdash/> Euklids Bedingungen für
+        die Auflösbarkeit quadratischer Gleichungen.  In dieser letzten
+        Beziehung weicht der Diorismus von dem ab, der in dem von
+        Eutokius gefundenen Manuskript an die Lösung der Gleichung
+        angeschlossen wird, auf welche Archimedes' Kugelteilung führt;
+        daselbst wird die Berührung einer Parabel und einer Hyperbel,
+        deren Axen und Asymptoten dieselbe gegenseitige Lage einnehmen
+        wie bei der hier vorgenommenen Bestimmung der
+        Normalen an eine Parabel, <em>direkt</em> für den Diorismus benutzt.
+        Indessen können wir dieser Abweichung nach dem bereits
+        angeführten keine wesentliche Bedeutung beilegen.
+    </p>
+    <!-- The page leaves a blank line before the next paragraph. -->
+    <p>
+        Hiermit haben wir den Hauptinhalt von Apollonius' 5tem
+        Buche angegeben.  Indessen muß zum Verständnis der Weitläufigkeit
+        des Buches auch die Form erwähnt werden, unter
+        der das Normalenproblem auftritt.  Die gesuchten Linien werden
+        nicht als senkrecht auf Tangenten in deren Berührungspunkten
+        bestimmt, <em>sondern als die möglichst kleinen oder möglichst
+        großen Linien, die man von einem gegebenen
+        Punkte an einen Kegelschnitt ziehen kann</em>.
+    </p>
+    <p>
+        Liegt der gegebene Punkt auf einer Axe, und nimmt man
+        an, daß er die Abscisse <m>x_1</m> habe, während der entsprechende
+        Fußpunkt der Normale die Koordinaten <m>x</m> und <m>y</m> hat, so muß
+        <m>y^2 + (x - x_1)^2</m> ein Minimum sein, und da <m>y^2</m> durch einen
+        Ausdruck zweiten Grades in <m>x</m> bestimmt wird, so ist die Bestimmung
+        <!-- page 294 (PDF 311) -->
+        eines Minimums auf diejenige Bestimmung eines
+        Maximums zurückgeführt, welche sich in <em>Euklids</em> Diorismus
+        der Gleichungen zweiten Grades im 6ten Buch findet.  Der Gedanke
+        an diesen Diorismus, den Apollonius an anderen Stellen,
+        z. B. bei der Bestimmung von Tangenten im ersten Buch,
+        direkter benutzt, dürfte auch hier seiner Bestimmung zu Grunde
+        liegen; aber er hat denselben dann hinterher in einen synthetischen
+        Beweis verwandelt, der unabhängig von dem die
+        Flächenanlegung betreffenden Satz über Maxima ist.  Den Gedankengang
+        dieses Beweises wollen wir mitteilen, um bei dem
+        Leser die Erinnerung daran wach zu halten, daß dasjenige,
+        was wir durch Produkte von Strecken wiedergeben, Flächen
+        sind, die dadurch, daß sie wirklich in der Figur angebracht
+        werden, den bewiesenen Sätzen eine unmittelbare Anschaulichkeit
+        verleihen.
+    </p>
+    <!-- Original: Fig. 54 (printed inside the following paragraph, after "Zu Anfang des fünften") -->
+    <figure xml:id="ch13-figure-54">
+        <caption/>
+        <image source="ch13-figure-54" width="50%">
+            <description>
+                <p>
+                    Half an ellipse above its axis <m>CA</m>, which carries the points <m>C</m>, <m>K</m>, <m>Z</m>,
+                    <m>E</m>, <m>D</m>, <m>A</m> from left to right; <m>D</m> is the centre.  From <m>C</m> the perpendicular
+                    <m>CN</m> drops below the axis, and the line from <m>N</m> to <m>D</m> crosses the verticals through
+                    <m>K</m> and <m>Z</m> at <m>U</m> and <m>S</m>.  The ordinate <m>ZH</m> rises from <m>Z</m> to the point
+                    <m>H</m> of the curve, and the ordinate <m>KT</m> from <m>K</m> to the point <m>T</m>, its vertical
+                    going on below the axis through <m>U</m> to <m>V</m>.  Lines join <m>E</m> to <m>T</m>, to <m>S</m>
+                    and to <m>V</m>; the line from <m>H</m> through <m>E</m> goes on below the axis to <m>O</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wir wollen uns, um mit éiner Figur (<xref ref="ch13-figure-54" text="custom">Fig. 54</xref>) auskommen
+        zu können, an die Ellipse halten [10].  Zu Anfang des fünften
+        Buches [1<ndash/>3] hat Apollonius der Mittelpunktsgleichung derselben
+        folgende graphische Darstellung gegeben: in einem Endpunkte
+        <m>C</m> einer Axe wird eine Senkrechte <m>CN</m>, die gleich <m>\frac{p}{2}</m>
+        ist, errichtet und <m>N</m> mit dem Mittelpunkte <m>D</m> verbunden; das
+        Quadrat einer beliebigen Ordinate <m>ZH</m> wird dann gleich dem
+        Doppelten des Trapezes <m>CZSN</m>, welches dieselbe abschneidet.
+        Diese graphische Darstellung, welche als speciell in derjenigen
+        einbegriffen aufgefaßt werden kann, von der im ersten Buch bei
+        <!-- page 295 (PDF 312) -->
+        der Transformation der Koordinaten so wichtige Anwendungen
+        gemacht wurden (S. 91, Gleichung (2)<!-- XREF: ch4, page 91 (PDF 108), Gleichung (2) -->), wird hier direkt aus der
+        graphischen Darstellung der Scheitelpunktsgleichung abgeleitet,
+        indem das Trapez <m>CZSN</m> halb so groß wird wie das Rechteck
+        mit den Seiten <m>CZ</m> und der zu <m>Z</m> gehörenden Ordinate
+        derjenigen Linie, die parallel zu <m>DN</m> durch den Scheitelpunkt
+        <m>A</m> gezogen ist.  Trägt man nun <m>ZE = ZS</m> ab, so folgt aus
+        der Figur, daß <m>ZE = \frac{p}{a} . ZD</m>, und es wird <m>ZE^2 = 2 . \triangle ZES</m>,
+        mithin auch
+        <md>
+            EH^2 = ZE^2 + ZH^2 = 2 . \text{Viereck } CESN.
+        </md>
+    </p>
+    <p>
+        Zieht man dagegen eine andere Linie <m>ET</m> von <m>E</m> an die
+        Kurve, so wird
+        <md>
+            <mrow>ET^2 = EK^2 + KT^2 = 2\ [\text{Trapez } CKUN + \triangle KEV]</mrow>
+            <mrow>= 2 . \text{Viereck } CESN + \triangle USV,</mrow>
+        </md>
+        folglich
+        <md>
+            EH^2 \lt ET^2.
+        </md>
+    </p>
+    <p>
+        Hätte man in der Figur <m>F</m><!-- As printed: the figure has no point F. --> auf der entgegengesetzten Seite
+        von <m>T</m> angenommen, so würde das überschießende Dreieck
+        <m>USV</m> nur innerhalb des Winkels <m>ESD</m> abgeschnitten worden
+        sein.  Es ist also bewiesen, daß <m>EH^2</m> und folglich auch <m>EH</m>
+        ein Minimum ist.  Doch begnügt Apollonius sich hiermit nicht,
+        sondern giebt zugleich einen Ausdruck für den Flächeninhalt
+        des Dreiecks <m>USV</m>, um welches <m>ET^2</m> <q>überschießt</q>.
+    </p>
+    <p>
+        Daß die gefundene kleinste Linie <m>EH</m> senkrecht auf der
+        Tangente in <m>H</m> steht, wird auf doppelte Weise gezeigt: einmal
+        durch Benutzung der im ersten Buch gefundenen Bestimmung
+        von Tangenten [18], und zweitens durch unmittelbare Anwendung
+        der Eigenschaften des Minimums [19].  Mit Hülfe dieses
+        letzten Satzes hätte die Bestimmung von Tangenten von Anfang
+        an aus der eben entwickelten Bestimmung von Normalen
+        abgeleitet werden können.  Es ist recht auffallend, wie nahe
+        dieselbe dann in ihren Hauptprincipien mit der Methode der
+        Tangenten übereinstimmt, welche von <em>Descartes</em>, der Apollonius'
+        fünftes Buch nicht kannte, benutzt wird.  Das fünfte
+        Buch, das wir griechisch nicht besitzen, wurde nämlich erst
+        später aus dem Arabischen übersetzt.
+    </p>
+    <!-- page 296 (PDF 313) -->
+    <p>
+        Umgekehrt hätte man auch, nachdem die Tangente so wie
+        im ersten Buch bestimmt war, daran die Bestimmung der Subnormale
+        anschließen und hinterher auf eine mit Satz 19 übereinstimmende
+        Weise die Eigenschaft des Minimums beweisen,
+        also Apollonius' oben angeführten direkten Beweis für diese
+        Eigenschaft entbehren können.  Das ist nicht nur die Art, in der
+        man jetzt in der Regel verfährt, sondern eine derartige Bestimmung
+        der Subnormale scheint nach einer Bemerkung in der besonderen
+        Vorrede zum fünften Buch<fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> vor Apollonius von dessen
+        Vorgängern und Zeitgenossen ausgeführt worden zu sein.  An
+        etwas anderes aus dem Inhalt des fünften Buches als gerade
+        an diese Bestimmung kann Apollonius nicht wohl gedacht
+        haben, wenn er andeutet, daß er das im voraus bekannte
+        bereits im ersten Buch hätte anführen können.
+    </p>
+    <p>
+        In den folgenden Sätzen des fünften Buches wird eine
+        Linie wie <m>EH</m> (<xref ref="ch13-figure-54" text="custom">Fig. 54</xref>) nicht als durch ihre Lage gegen die
+        Tangente charakterisiert betrachtet, sondern durch ihre Eigenschaft
+        als Minimum.  Wenn dann die gefundene Bestimmung
+        der Subnormale <m>ZE</m>, wie wir gesehen haben, der Bestimmung
+        von Normalen, die von anderen Punkten <m>O</m> aus gezogen werden,
+        zu Grunde gelegt wird, so ist die verlangte Eigenschaft der
+        gesuchten Linien die, daß <em>zwischen der Kurve und der
+        ersten Axe ein Stück abgeschnitten werden soll,
+        welches ein Minimum der Abstände des Schnittpunktes
+        mit der Axe von der Kurve ist</em>.  Erst hinterher
+        wird gezeigt, daß dasselbe auch ein Minimum oder Maximum
+        der Abstände des gegebenen Punktes <m>O</m> von der Kurve ist.
+    </p>
+    <p>
+        Dies letztere in Verbindung mit der daran angeschlossenen
+        Entscheidung, wann man ein Maximum und wann man ein
+        Minimum erhält, ließ sich leicht durch sorgfältige Betrachtung
+        der Figur <em>finden</em>.  Bei einer solchen Betrachtung mußte man
+        wahrnehmen, daß bei den Radienvektoren, die von <m>O</m> an
+        den Kegelschnitt gezogen werden, die einzigen Übergänge vom
+        Wachsen zum Abnehmen in den von <m>O</m> aus gezogenen Normalen
+        stattfinden, und daß umgekehrt solche Übergänge in
+        <!-- page 297 (PDF 314) -->
+        jeder von <m>O</m> aus gezogenen Normale stattfinden, wenn <m>O</m> kein
+        Punkt der Evolute ist.  Eine Schwierigkeit bestand allein darin,
+        diese Betrachtungen in solche umzuwandeln, die den Forderungen,
+        welche die Griechen an einen strengen Beweis stellten,
+        genügten.
+    </p>
+    <p>
+        Hierbei kam es nur darauf an folgendes zu zeigen: ist <m>MN</m>
+        ein Bogen eines Kegelschnittes, an dessen sämtliche Punkte
+        Normalen gezogen sind, und fallen die Stücke dieser Normalen,
+        die auf derselben Seite des Bogens liegen wie der Punkt <m>O</m>,
+        auf dieselbe Seite der von <m>O</m> gezogenen
+        Radienvektoren wie der Punkt
+        <m>N</m> (<xref ref="ch13-figure-55" text="custom">Fig. 55</xref>), so ist <m>ON \gt OM</m>.  Auf
+        welche Seite der Radienvektoren die
+        Normalen fallen, läßt sich nämlich
+        überall leicht durch dieselben Untersuchungen
+        entscheiden, die zur Konstruktion
+        der Normalen und zur Diskussion
+        dieser Konstruktion geführt
+        haben.
+    </p>
+    <!-- Original: Fig. 55 (set at the right of the two paragraphs around it, with the text running round it) -->
+    <figure xml:id="ch13-figure-55">
+        <caption/>
+        <image source="ch13-figure-55" width="25%">
+            <description>
+                <p>
+                    An arc <m>MN</m> of a conic, rising from <m>M</m> at the lower left to <m>N</m> at the upper right,
+                    with the points <m>S</m>, <m>Q</m>, <m>P</m> on or near it between them.  Below, the point <m>O</m>
+                    is joined to <m>M</m>, <m>Q</m> and <m>N</m>.  Short tangent strokes mark <m>NP</m> at <m>N</m> and
+                    <m>QS</m> at <m>Q</m>; from <m>M</m> the line <m>MR</m>, perpendicular to <m>OM</m>, runs up inside the
+                    arc, and short normals leave <m>M</m> and <m>N</m> on the side of <m>O</m>.  A horizontal dotted
+                    line crosses the figure above <m>O</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Daß <m>ON \gt OM</m>, wird dadurch
+        bewiesen, daß, wenn <m>ON \leqq OM</m><!-- The page prints the sign as = set above <. -->
+        wäre, ein Kreis durch <m>N</m> um den
+        Mittelpunkt <m>O</m> notwendigerweise den
+        Bogen <m>MN</m> schneiden müßte.  Da nämlich <m>ON</m> einen spitzen
+        Winkel mit der in <m>N</m> an die Kurve gezogenen Tangente
+        <m>NP</m> bildet, so muß ein Stück dieser Tangente innerhalb des
+        Kreises fallen, der also auf seinem Wege von <m>N</m> bis nach
+        <m>OM</m> anfangs außerhalb der Kurve liegen wird.  Dagegen wird
+        derselbe am Ende seines Weges nach <m>OM</m> innerhalb der auf
+        <m>OM</m> senkrechten Linie <m>MR</m> fallen, die nach den Voraussetzungen
+        selbst innerhalb des Bogens <m>MN</m> fällt.  Ist nun <m>Q</m> der Schnittpunkt
+        dieses Kreises mit dem Bogen und <m>QS</m> die Tangente des
+        Bogens in <m>Q</m>, so wird nach den gegebenen Voraussetzungen
+        der Winkel <m>OQS</m> spitz sein, also ein Stück von <m>QS</m> innerhalb
+        des Kreises fallen; aber das widerstreitet der Annahme, daß
+        der Kreis vom Punkte <m>Q</m> an innerhalb des Bogens <m>QM</m> liegen
+        soll.  Die Annahme, daß <m>ON \leqq OM</m><!-- The page prints the sign as = set above <. -->, ist also absurd.
+    </p>
+    <!-- page 298 (PDF 315) -->
+    <p>
+        Indessen sieht man, daß Apollonius selbst nicht ganz zufrieden
+        ist mit diesem Beweis<fn>
+        Um denselben vollkommen exakt zu machen, hätte auch hervorgehoben
+        werden müssen, daß <m>Q</m>, wenn der Kreis den Bogen <m>NM</m> in mehreren
+        Punkten schneidet, <em>der letzte</em> Punkt sein muß, in dem der Kreisbogen
+        von <m>N</m> bis <m>OM</m> gerechnet <m>NM</m> schneidet.  Dieser Mangel kann
+        möglicherweise von den arabischen Herausgebern herrühren, durch
+        die wir Apollonius' 5<ndash/>7tes Buch besitzen.</fn> durch Anschauung, der doch
+        gewiß gerade den Gedankengang ausdrückt, welcher ihn zum
+        Resultat geführt hat, und der den Vorteil hat auf Bogen <m>MN</m>
+        aller möglichen Kurven anwendbar zu sein.  Er wendet denselben
+        nämlich nur in den Fällen an, wo die Hauptaxe der
+        Kurve eine Lage hat wie die
+        punktierte Linie in <xref ref="ch13-figure-55" text="custom">Fig. 55</xref>; hat
+        dieselbe dagegen eine Lage wie
+        die in <xref ref="ch13-figure-56" text="custom">Fig. 56</xref> angedeutete, so
+        benutzt er besondere Eigenschaften
+        der Kegelschnitte, um einen
+        anderen Beweis an die Stelle zu
+        setzen<fn>
+        Da mehrere von den Sätzen des Buchs nur aufgestellt sind, weil sie
+        in diesem zweiten Beweise gebraucht werden sollten, so hat man
+        keinen Grund zu der Annahme, daß dieser Beweis von den Arabern
+        eingeschoben sei.</fn>, nämlich den folgenden.
+    </p>
+    <!-- Original: Fig. 56 (set at the left of the paragraphs above and below, with the text running round it) -->
+    <figure xml:id="ch13-figure-56">
+        <caption/>
+        <image source="ch13-figure-56" width="33%">
+            <description>
+                <p>
+                    An arc of a conic from <m>M</m> at the upper left down to <m>N</m> at the right.  The tangents at
+                    <m>M</m> and <m>N</m> meet at <m>P</m> above the arc; the chord <m>MN</m> is drawn, and the diameter
+                    <m>PR</m> runs from <m>P</m> to the point <m>R</m> of the chord.  The point <m>O</m>, at the lower
+                    left, is joined to <m>M</m> and to <m>N</m>.  Short normals leave <m>M</m> and <m>N</m> downward, and
+                    a horizontal dotted line crosses the figure between the arc and <m>O</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Ist <m>P</m> der Schnittpunkt der
+        Tangenten <m>PM</m> und <m>PN</m>, so
+        wird nach den Voraussetzungen
+        der Winkel <m>ONP</m> spitz und der Winkel <m>OMP</m> stumpf.  Hieraus
+        folgt:
+        <md>
+            ON^2 + PN^2 \gt OP^2 \gt OM^2 + PM^2.
+        </md>
+        Zugleich ist <m>PN \lt PM</m>, was, wenn <m>PR</m> der zur Sehne <m>MN</m>
+        gehörige Durchmesser ist, daraus folgt, daß der Winkel <m>MRP</m>
+        unter den gegebenen Voraussetzungen für alle drei Kegelschnitte
+        stumpf wird.  Durch Subtraktion erhält man also,
+        daß <m>ON \gt OM</m>.
+    </p>
+    <!-- The page leaves a blank line before the next paragraph. -->
+    <p>
+        Wenn alle Schriftsteller, die über die griechische Mathematik
+        geschrieben haben, übereinstimmend Apollonius' fünftes
+        <!-- page 299 (PDF 316) -->
+        Buch als das schönste uns erhaltene Beispiel dafür anführen,
+        wie weit die griechische Lehre von den Kegelschnitten gelangen
+        konnte, so denken sie dabei nicht an solche weitläufige, aber
+        nicht schwierige Untersuchungen wie die zuletzt angeführte,
+        sondern gewiß in der Regel ausschließlich an die Konstruktion
+        der Normalen, die sich von einem gegebenen Punkte ziehen
+        lassen, und an den hieran angeschlossenen Diorismus, der
+        indirekt die Bestimmung der Evoluten der Kegelschnitte enthält.
+        Dieser Bewunderung kann ich in vollem Maße beipflichten.
+        Nur kann ich in den hier gefundenen Resultaten nichts sehen,
+        was auf eine überraschende Weise von dem abwiche, was ich
+        sonst in der griechischen Lehre von den Kegelschnitten finde.
+        Im Gegenteil habe ich hier versucht die Hauptuntersuchungen
+        des fünften Buches in ihrem weiteren Zusammenhange darzustellen,
+        und demgemäß habe ich dieselben als ein <em>Beispiel</em>
+        für die Lösung und Diskussion <em>körperlicher Aufgaben</em>
+        (im weiteren Sinne) dargestellt, auf welche die Alten so großes
+        Gewicht legten, und an welche ihre Lehre von den Kegelschnitten
+        sich so eng anschloß.  Abgesehen von den bedeutungsvollen
+        weiteren Anwendungen der gefundenen Resultate,
+        mit denen ich mich bald beschäftigen werde, halte ich die
+        Lösung des Normalenproblems eben deshalb für so schön, weil
+        die Aufgabe naheliegend aber doch schwierig ist, und weil die
+        Schwierigkeiten durch sinnreiche Anwendung der <em>einfachsten</em>
+        Sätze über Kegelschnitte im ersten und zweiten Buch überwunden
+        werden.
+    </p>
+    <p>
+        Wenn man eine entgegengesetzte Ansicht aufgestellt und
+        im fünften Buche eine höhere Geometrie hat erblicken wollen,
+        die sich wesentlich über die in den vier ersten Büchern behandelten
+        Elemente erheben sollte, so scheint diese Auffassung
+        in etwas durch Apollonius' eigene Vorrede<fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> gestützt zu
+        werden.  Er sagt nämlich, daß die letzten vier Bücher weitergehende
+        Betrachtungen mitteilen sollen (daß sie περιουσιαστικώτερα
+        sind), während die vier ersten <mdash/> nach Halleys lateinischer
+        Übersetzung <mdash/> die <q>Elemente</q> dieser Lehre enthalten
+        <!-- page 300 (PDF 317) -->
+        (πέπτωκε πρὸς εἰσαγωγὴν στοιχειώδη).  Indessen muß man sich
+        bemühen diese Worte in Übereinstimmung mit dem zu verstehen,
+        was sich in den verschiedenen Büchern wirklich findet,
+        und nicht nach modernen Unterscheidungsmerkmalen zwischen
+        elementarer und höherer Mathematik.  Es würde durchaus
+        irrig sein die Untersuchungen im fünften Buche als eine höhere
+        Art von Untersuchungen <em>aus dem Grunde</em> zu betrachten,
+        weil sie zu Resultaten, nämlich der Bestimmung der Evoluten,
+        führen, zu deren Erreichung man sich jetzt der Differentialrechnung
+        bedient; denn die hierzu dienende Bestimmung
+        der Grenzen für die Lösbarkeit von Aufgaben sind vollständig
+        von derselben Art wie die Diorismen, welche sich
+        <em>überall</em> an die Probleme der Alten angeschlossen finden, und
+        welche stets als Bestimmungen von Maxima und Minima aufgefaßt
+        werden können.  Nur haben diese im vorliegenden
+        Falle hinsichtlich der Ellipse und Hyperbel besonders große
+        Forderungen an Aufmerksamkeit und Kombinationsvermögen
+        gestellt, während die Diskussion bei der Parabel <mdash/> auf die
+        wir bereits in einem anderen Zusammenhange gestoßen sind <mdash/>
+        keine sonderliche Schwierigkeit verursachen konnte.
+    </p>
+    <p>
+        Der auffallende Unterschied zwischen dem fünften Buche
+        und den vorhergehenden besteht vielmehr darin<fn>
+        Das stimmt zu der Übersetzung, welche von den oben citierten Worten
+        aus der Vorrede in <xref ref="appendix-1" text="custom">Anhang 1</xref> gegeben ist.</fn>, daß diese
+        eine zusammenhängende Darstellung der Grundlage <em>der gesamten
+        Lehre von den Kegelschnitten</em> geben, auf der
+        alle Specialuntersuchungen aufgebaut werden müssen, während
+        im fünften Buche, ebenso wie in den die Lehre von den Kegelschnitten
+        betreffenden Schriften des <em>Archimedes</em>, eben eine
+        solche <em>Specialuntersuchung</em> vorliegt.  Dasselbe gilt, wie
+        wir sehen werden, vom sechsten und siebenten Buch; das
+        achte ist verloren.  Es wird sich zeigen, wie einige von den
+        in diesen letzten enthaltenen Resultaten während der Untersuchungen
+        gefunden sein können, die zur Aufführung des in
+        den vier ersten Büchern gegebenen Lehrgebäudes gehören.  In
+        diesem war aber kein Platz für dieselben, wenn man der
+        <!-- page 301 (PDF 318) -->
+        Übersichtlichkeit nicht dadurch schaden wollte, daß man mehr
+        als das notwendige aufnahm.
+    </p>
+    <p>
+        Allerdings unterliegt es bis zu einem gewissen Grade der
+        Willkür, was man zum Lehrgebäude, und was man zu Specialuntersuchungen
+        rechnen will.  Das ist vom Wissen und Können
+        der jedesmaligen Zeit abhängig, und die einzelnen Glieder des
+        ersteren haben in der Regel früher zu den letzteren gehört.
+        Das Lehrgebäude mußte bei <em>Apollonius</em> dasjenige in sich
+        aufnehmen, was vorher genügend bekannt und hinreichend
+        bearbeitet war, um in einer kurzen und übersichtlichen Form
+        dargestellt werden zu können, sowie dasjenige, was man zu
+        seiner Zeit als die Grundlage zu betrachten pflegte sowohl für
+        das, was wir den zweiten Teil der Lehre von den Kegelschnitten
+        nennen können, nämlich die in besondere Schriften
+        <mdash/> wie in Aristäus' fünf Bücher <mdash/> gehörende Lehre von körperlichen
+        Örtern und körperlichen Aufgaben, als auch für die
+        Behandlung verschiedenartiger Aufgaben, die einfach genug
+        waren, um als Übungen betrachtet werden zu können.  Ferner
+        mußte dasselbe alle die Verbesserungen enthalten, die dazu
+        dienen konnten der aufgeführten Grundlage für weitere Untersuchungen
+        größere Allgemeinheit zu verleihen (z. B. die <mdash/> möglicherweise
+        schon vorher bekannte <mdash/> Darstellung der Kegelschnitte
+        durch solche Schnitte an schiefen Kegeln, die nicht
+        senkrecht auf der Symmetrieebene stehen) und derselben
+        größere Anwendbarkeit zu geben.  In letzterer Beziehung war
+        es namentlich notwendig eine vollständige Behandlung zusammengehörender
+        Hyperbeläste, ohne welche die Bestimmung des
+        Orts zu vier Graden und vieler anderer körperlicher Örter unvollständig
+        bleiben mußte, mit in das Lehrgebäude aufzunehmen.
+    </p>
+    <p>
+        Ein solches Lehrgebäude muß sich durch eine gewisse
+        Kürze charakterisieren, welche durch die Arbeiten der Vorgänger
+        möglich geworden ist.  Wenn wir von der Weitläfigkeit<!-- As printed ("Weitläufigkeit" on page 293). -->
+        absehen, die Apollonius bei der letztgenannten <em>neuen</em> Verbesserung
+        anwenden zu müssen glaubt, so ist auch in der
+        That die Darstellung in den vier ersten Büchern kurz im Verhältnis
+        zu den vielen und verschiedenartigen Resultaten, die
+        <!-- page 302 (PDF 319) -->
+        vorgeführt werden.  Das gilt nicht am wenigsten von den Abschnitten
+        des dritten Buches, die wir noch nicht genauer besprochen
+        haben.  Bei der Darstellung einer Specialuntersuchung
+        dagegen kam es für die Alten darauf an das neue, was vorgeführt
+        wurde, mit einer gewissen Breite auszuführen: zuerst
+        die Grundlage für dasselbe so zu bereiten, daß der Leser zu
+        der Überzeugung gelangte, das Raisonnement enthalte keine
+        Lücken; darauf so ins einzelne zu gehen, daß der Leser sah,
+        kein Fall werde vergessen; endlich die gewonnenen Resultate
+        auszunützen und auf weitere Untersuchungen anwendbar
+        zu machen.  So verfährt Apollonius im fünften Buch, dessen
+        <em>Hauptinhalt</em> wir allein aus Satz 51 für die Parabel und
+        Satz 52 für die Ellipse und Hyperbel kennen lernen können,
+        das aber doch mit seinen 77 Sätzen zu dem umfangreichsten
+        von Apollonius' sämtlichen Büchern über die Kegelschnitte
+        angewachsen ist.
+    </p>
+    <p>
+        Der Unterschied zwischen den vier ersten und den vier
+        letzten Büchern besteht also darin, daß die ersten ein <em>Kompendium</em>
+        der Lehre von den Kegelschnitten bilden, die letzten
+        eine Reihe ausführlicherer <em>Monographien</em>.  Eine Unterscheidung
+        zwischen mehr oder minder elementaren Teilen in der modernen
+        Bedeutung des Wortes <sq>elementar</sq> müßte, wenn man ein solches
+        wünscht, vielmehr innerhalb des Lehrgebäudes selbst vorgenommen
+        werden.  In der Weise haben wir auch in unserer
+        Darstellung unterschieden, indem wir hervorgehoben haben,
+        daß Punkte und Tangenten der Kegelschnitte, während sie im
+        ersten und zweiten Buch nur in ihren Verbindungen mit Durchmessern
+        und Asymptoten betrachtet werden, im dritten und
+        vierten Buch in Verbindung mit beliebig gelegenen Punkten
+        und Geraden oder mit beliebig gelegenen anderen Kegelschnitten
+        vorkommen.  Von diesem Gesichtspunkt aus sind auch das
+        sechste und siebente Buch elementar.
+    </p>
+    <p>
+        Auch im fünften Buch werden, wie wir gesehen haben,
+        nur die <em>elementaren Hülfsmittel</em> benutzt, welche<!-- A speck of ink touches the h of "welche". --> im
+        ersten und zweiten Buch entwickelt sind, abgesehen davon, daß
+        das im vierten Buch gefundene Resultat, ohne direkt benutzt
+        zu werden, einen Überblick über die verschiedenartigen Lösungen,
+        <!-- page 303 (PDF 320) -->
+        welche möglich sind, geben konnte.  Die Anwendungen dagegen,
+        die Apollonius von den gefundenen Resultaten gemacht
+        wissen will, wenn er am Schlusse der besonderen Vorrede<fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn>
+        des Buchs sagt, daß sie <em>besonders notwendig für Einteilung
+        und Diorismus der Probleme</em> seien, müssen
+        sich sicherlich weiter erstreckt haben.
+    </p>
+    <p>
+        Ein Beispiel einer körperlichen Aufgabe, deren Diorismus
+        sich durch Hülfe der Konstruktion der Normalen finden läßt,
+        haben wir bereits im <xref ref="ch12" text="custom">vorhergehenden Abschnitt</xref> getroffen, nämlich
+        die Einschiebung zwischen zwei gerade Linien.  Doch gehörte
+        diese Aufgabe noch zu denen, welche durch Apollonius'
+        zweites Buch gelöst wurden, und da die Existenz der Normale,
+        welche für die Grenzbestimmung benutzt werden mußte, unmittelbar
+        einleuchtend war, so gab es keine Verwendung für
+        den Diorismus, der zur Konstruktion der Normale selbst gehörte.
+    </p>
+    <p>
+        Die Aufgaben, welche Apollonius im Auge hat, müssen im
+        allgemeinen solche sein, die durch die Schnittpunkte zwischen
+        einem Kegelschnitt und einem Kreise gelöst werden.  Hat man
+        nun durch Benutzung <em>einiger</em> der gegebenen Größen den
+        Kegelschnitt und den Mittelpunkt des Kreises vollkommen bestimmt,
+        so kann man, wie in der oben angeführten Aufgabe,
+        durch Konstruktion der Normalen die Grenzen finden zwischen
+        den Werten der Radien, denen 0, 2 und 4 Auflösungen entsprechen,
+        und dadurch die Grenzwerte für eine solche gegebene
+        Größe, von der die Radien, außer von den bereits benutzten,
+        abhängen.  Ob diese Grenzwerte Maxima oder Minima werden,
+        ist davon abhängig, ob die entsprechenden Normalen es sind,
+        und dadurch tragen die hierauf bezüglichen Untersuchungen
+        des Apollonius ihre Früchte.  Die Anzahl solcher Grenzwerte,
+        und dadurch die Anzahl der verschiedenen Möglichkeiten, welche
+        eintreten können, hängt ab von der Lage des Kreismittelpunktes
+        mit Beziehung auf die Evolute des Kegelschnittes.
+        Dadurch gelangt man zu der von Apollonius in der Vorrede
+        erwähnten <q>Einteilung</q> einer Aufgabe.  Die Grenzwerte für
+        <!-- page 304 (PDF 321) -->
+        eine andere von den gegebenen Größen, welche diese Einteilung
+        bedingen, lassen sich aus dem Grenzwerte für eine
+        einer willkürlichen Abscisse entsprechende Ordinate der Evolute
+        ableiten, dessen Bestimmung den Diorismus zu Apollonius'
+        Konstruktion der Normale ausmacht.
+    </p>
+    <p>
+        Der Diorismus der vorgelegten Aufgabe läßt sich allerdings
+        nicht immer ganz in dieser Reihenfolge ausführen, nämlich
+        dann nicht, wenn der Radius des Kreises von keinen anderen
+        Größen als denen abhängt, die bereits bei der Bestimmung
+        seines Mittelpunktes benutzt sind; aber es ist einleuchtend, daß
+        man doch immer, wenn die Aufgabe durch die Schnittpunkte
+        zwischen einem Kegelschnitt und einem Kreise gelöst wird, die
+        Konstruktion der Normale und deren Diorismus benutzen kann,
+        um die Grenzrelationen zwischen den gegebenen Größen aufzustellen.
+        Da jede Aufgabe, welche sich mittels der Schnittpunkte
+        zweier Kegelschnitte lösen läßt, auch durch einen
+        Kegelschnitt und einen Kreis gelöst werden <em>kann</em>, so könnte
+        man sogar auf diesem Wege zu einem allgemeingültigen Mittel
+        für den Diorismus solcher Aufgaben gelangen.  Indessen scheint
+        es, als ob man auch nicht nach Apollonius' Zeit die Konstruktion
+        der Normale als ein solches Mittel benutzt hat; denn in
+        solchem Falle würden die Bestrebungen, Konstruktionen durch
+        zwei Kegelschnitte auf solche durch einen Kegelschnitt und
+        einen Kreis zu reducieren, solche Förderung gefunden haben,
+        daß man sie auch bei <em>Pappus</em> müßte spüren können.  Das
+        trifft aber wie schon bemerkt nur für solche Fälle zu, in denen
+        man es dadurch möglich machen konnte, die vorgelegte Aufgabe
+        als eben zu betrachten.  Man wird sich dann damit
+        begnügt haben Apollonius' fünftes Buch für die Diskussion
+        solcher Aufgaben zu verwenden, deren Konstruktion durch
+        einen Kegelschnitt und einen Kreis die einfachste war.
+    </p>
+    <p>
+        Der Grund dafür, daß man in dieser Anwendung nicht
+        weiter gegangen ist, muß darin gelegen haben, daß man
+        einerseits nicht imstande war die Benutzung der angedeuteten
+        allgemeinen Methode überall vollständig durchzuführen, und
+        daß man andererseits in vielen Fällen, wo dieselbe sich wirklich
+        durchführen ließ, leichter dadurch zum Ziele gelangte, daß
+        <!-- page 305 (PDF 322) -->
+        man den Diorismus an die nächstliegende Konstruktion statt
+        an diejenige anschloß, die sich durch Vertauschung des einen
+        der beiden Kegelschnitte mit einem Kreise gewinnen ließ.
+    </p>
+    <p>
+        Daß es körperliche Aufgaben <mdash/> im weiteren Sinne <mdash/>
+        gab, deren Diorismus unüberwindliche Schwierigkeiten darbieten
+        mußten, einerlei ob man die beschriebene Reduktion anwandte
+        oder die vielen verschiedenen bekannten Sätze über Tangenten
+        der beiden Kegelschnitte, welche die Aufgabe am unmittelbarsten
+        lösen, schließe ich daraus, daß die Bedingung für die
+        Berührung der Kegelschnitte (die Taktinvariante) in den Koefficienten
+        jeder der Gleichungen der beiden Kegelschnitte vom
+        sechsten Grade ist; eine solche Bedingung auszudrücken würde
+        den Griechen wenigstens außerordentlich schwer geworden sein.
+        Daß es andererseits vorher und unabhängig von den in Apollonius'
+        fünftem Buche gefundenen Resultaten Mittel gab, die
+        man benutzen konnte, um die Diorismen etwa vorkommender
+        Aufgaben zu finden, geht daraus hervor, daß die Aufstellung
+        von Diorismen körperlicher Aufgaben in der Vorrede im wesentlichen
+        als eine bekannte Schwierigkeit betrachtet zu werden
+        scheint, deren Überwindung durch Hinzufügung neuer Mittel
+        zu denen, die man bereits besaß, erleichtert werden soll.
+    </p>
+    <p>
+        Worin diese schon früher bekannten Mittel bestanden haben
+        können und, wie man weiß, bestanden haben, dafür haben
+        wir Beispiele im <xref ref="ch12" text="custom">vorhergehenden Abschnitt</xref> und in der Ausführung
+        des Diorismus selbst in Apollonius' fünftem Buche
+        gesehen.  Es würde jedoch von Bedeutung sein, dieses noch
+        genauer zu untersuchen.  Nach dem, was wir in unserer Untersuchung
+        über körperliche Örter gesehen haben, lag nämlich die
+        Bestimmung dieser und dadurch die Auffindung der <em>Lösung</em>
+        einer beliebigen vorgelegten körperlichen Aufgabe wahrscheinlich
+        im ganzen innerhalb des Bereichs der Schwierigkeiten, die man
+        überwinden konnte.  Ob man dann die Behandlung so durchführen
+        konnte, wie es bei einer für die Öffentlichkeit bestimmten
+        Schrift erforderlich war, hing davon ab, wie weit man zugleich
+        mit dem <em>Diorismus</em> fertig werden konnte.
+    </p>
+    <p>
+        Indessen können wir aus Mangel an Angaben zu keinem
+        positiven Resultat gelangen: wir müssen die Frage, bei welchen
+        <!-- page 306 (PDF 323) -->
+        körperlichen Aufgaben die Griechen imstande waren Diorismen
+        aufzustellen, dahin beantworten, daß sie sich wahrscheinlich
+        auf solche beschränkt haben, bei denen der Grad
+        der Gleichung für die Größe, deren Grenzen gesucht wurden,
+        sich auf irgend eine Weise auf 4 oder darunter reducieren
+        ließ, bei denen also die Grenzbestimmung selbst mittels sich
+        schneidender Kegelschnitte<fn>
+        Da man indessen andere Kurven kannte, so sind Ausnahmen von dieser
+        Regel nicht undenkbar.  Vergl. den Schluß des <xref ref="ch14" text="custom">nächsten Abschnittes</xref>.</fn> gefunden werden konnte.  Statt
+        im allgemeinen zu untersuchen, welche Diorismen man innerhalb
+        dieser Begrenzung wahrscheinlich behandeln konnte, wenn
+        Veranlassung dazu gegeben war, wollen wir lieber versuchen
+        nur eine Klasse von solchen aufzustellen, um dadurch Gelegenheit
+        zu erhalten, von den Mitteln, über die man verfügen
+        konnte und die wohl zum Teil mit Rücksicht auf eine solche
+        Anwendung entwickelt waren, einige mehr anzuführen, als wir
+        bereits in diesem Zusammenhange mitzuteilen Anlaß gehabt
+        haben.
+    </p>
+    <p>
+        Wir wollen zunächst annehmen, daß die Lösung einer
+        Aufgabe mittels der Schnittpunkte zweier Hyperbeln <m>\varphi</m> und <m>\psi</m>
+        gefunden sei, und daß im Diorismus die eine, <m>\varphi</m>, und die Asymptoten
+        der anderen als gegeben betrachtet werden, während die
+        Grenzen für die zu dieser letzteren, <m>\psi</m>, gehörende konstante
+        Fläche des Rechtecks aus den Abständen von den Asymptoten
+        gefunden werden sollen.  Ein solcher Grenzwert wird einer
+        Hyperbel <m>\psi</m>, die <m>\varphi</m> berührt, angehören.  Der Berührungspunkt <m>P</m>
+        wird dann die Mitte der Stücke sein, welche die beiden Paare
+        von Asymptoten auf der Tangente in <m>P</m> abschneiden.  <m>P</m> läßt
+        sich bestimmen als Schnittpunkt zwischen der Hyperbel <m>\varphi</m> und
+        dem geometrischen Ort für die gemeinschaftlichen Mitten der
+        Stücke, welche die beiden Paare von Asymptoten auf derselben
+        Geraden abschneiden.
+    </p>
+    <p>
+        Dieser letzte Ort läßt sich, wenn man die Mittelpunkte
+        der Hyperbeln mit <m>A</m> und <m>B</m>, ihre Asymptoten beziehungsweise
+        mit <m>a_1</m>, <m>a_2</m> und <m>b_1</m>, <m>b_2</m> bezeichnet, auf folgende Weise bestimmen.
+        Wenn eine Gerade sich um den Schnittpunkt <m>C</m> von <m>a_1</m>
+        <!-- page 307 (PDF 324) -->
+        und <m>b_1</m> dreht, so werden die Mitten <m>A'</m> und <m>B'</m> der auf dieser
+        abgeschnittenen Stücke gerade Linien <m>a'</m> und <m>b'</m> durchlaufen, die
+        den Geraden <m>a_2</m> und <m>b_2</m> parallel sind.  Der Schnittpunkt <m>P</m>
+        von <m>AA'</m> und <m>BB'</m> ist ein Punkt des geometrischen Orts, da
+        er die gemeinsame Mitte der Stücke ist, welche auf einer
+        Parallelen zu der durch <m>C</m> gezogenen Transversale abgeschnitten
+        werden.  <m>P</m> ist aber Eckpunkt eines Dreiecks <m>PA'B'</m>, dessen
+        beide anderen Eckpunkte sich auf den festen Geraden <m>a'</m> und
+        <m>b'</m> bewegen, während seine Seiten sich um feste Punkte <m>A</m>,
+        <m>B</m>, <m>C</m> drehen.  Der Ort für <m>P</m> ist also ein Kegelschnitt, der,
+        wie wir (S. 169<!-- XREF: ch8, page 169 (PDF 186), the conclusion drawn from Pappus' ten condensed porisms -->) aus den 10 von Pappus zusammengezogenen
+        Porismen geschlossen haben, den Alten bekannt war.  Haben
+        die beiden Hyperbeln eine Asymptote gemeinsam, so ist der
+        Ort des Punktes <m>P</m> nach eben diesen zusammengezogenen Porismen
+        eine Gerade.
+    </p>
+    <p>
+        Auf den hier betrachteten Fall läßt sich ziemlich leicht der
+        reducieren, wo der Kegelschnitt <m>\varphi</m> eine Ellipse ist, welche beide
+        Asymptoten von <m>\psi</m> schneidet; man kann dann zunächst <m>\varphi</m>
+        als Ort zu <em>solchen</em> vier Geraden darstellen, von denen die
+        Asymptoten von <m>\psi</m> zwei gegenüberliegende sind.  Ein Berührungspunkt
+        <m>P</m> zwischen <m>\varphi</m> und einer Kurve <m>\psi</m> wird dann die
+        gemeinsame Mitte der Stücke sein, welche diese und das andere
+        Paar gegenüberliegender Seiten auf der Tangente abschneiden.
+        Durch eine Erweiterung desselben Verfahrens könnte man noch
+        weiter zu solchen Fällen gehen, wo auch <m>\psi</m> eine Ellipse ist,
+        von der man die Lage und das Verhältnis der Axen kennt;
+        oder man könnte, nachdem die Übereinstimmung mit dem Fall,
+        wo zwei Hyperbeln betrachtet wurden, auf die Vermutung
+        geführt hatte, daß man auch hier die Berührungspunkte mittels
+        der Schnittpunkte zwischen <m>\varphi</m> und einem Kegelschnitt bestimmen
+        müsse, andere Mittel zur wirklichen Bestimmung eines
+        solchen Kegelschnittes suchen.
+    </p>
+    <p>
+        Einen hierunter gehörenden speciellen Fall werden wir
+        Gelegenheit haben im <xref ref="ch14" text="custom">folgenden Abschnitt</xref> zu besprechen.  Ein
+        anderer Fall ist derjenige, der in Apollonius' fünftem Buche
+        behandelt wird, wo die Kurven <m>\psi</m> Kreise mit gegebenem Mittelpunkt
+        sind, die gesuchten Berührungspunkte also Fußpunkte
+        <!-- page 308 (PDF 325) -->
+        der von diesem Mittelpunkt aus gezogenen Normalen.  Indessen
+        zeigt dieser Umstand, daß die von <em>uns</em> zusammengestellten
+        Hülfsmittel, die die Alten nach unserer Meinung benutzen
+        konnten, wenn <em>bestimmt vorgelegte Aufgaben</em> ihnen
+        Gelegenheit dazu boten, nicht als eine allgemeine Methode aufgefaßt
+        werden dürfen, welche die Alten selbst ausdrücklich
+        aufgestellt hätten.  Jedenfalls können sie dies nicht gethan
+        haben, bevor Apollonius sein fünftes Buch geschrieben hatte,
+        da wir aus seiner Vorrede schließen dürfen, daß nicht nur die
+        schwierige Diskussion, sondern auch die Konstruktion der Normalen
+        etwas neues war.
+    </p>
+    <p>
+        Daß man vor <em>Apollonius</em> die hier aufgestellte Bestimmung
+        von Diorismen nur <em>vereinzelt</em> benutzt haben kann,
+        folgt auch aus der dazu gehörigen Benutzung eines körperlichen
+        Orts, der von den Alten in einen Ort zu vier Geraden umgewandelt
+        worden sein muß; denn die <em>allgemeine</em> Bestimmung
+        eines solchen Orts wurde ja erst durch <em>Apollonius'</em> Kegelschnitte
+        ermöglicht.  Ein anderes Hindernis für eine solche
+        <em>allgemeine Ableitung</em> von Diorismen wie die hier von
+        uns gegebene bestand darin, daß dieselben auf die Lösung
+        einer körperlichen Aufgabe zurückgeführt wurden, bei der also
+        ein neuer Diorismus erforderlich sein konnte, der wenigstens
+        einer allgemeinen Aufstellung Schwierigkeiten entgegengesetzt
+        haben würde.  Im einzelnen Falle kann man dagegen in der
+        Lage gewesen sein, diesen Diorismus zu entbehren oder ihn
+        durch die Begrenzung in der gegenseitigen Lage der angewandten
+        Kegelschnitte, welche die ursprüngliche Aufgabe etwa mit
+        sich brachte, durchzuführen.  Im Gegensatz hierzu ist es ein
+        Hauptverdienst von Apollonius' fünftem Buche, daß es, wie
+        oben gezeigt, die Möglichkeit gewährte, auf alle gegenseitigen
+        Lagen eines Kegelschnittes und eines Kreises Rücksicht zu
+        nehmen.
+    </p>
+    <p>
+        Diese Betrachtungen können uns eine Andeutung darüber
+        geben, was das für körperliche Aufgaben gewesen sein mögen,
+        mit deren Lösung und Diskussion die Griechen sich beschäftigt
+        haben.  Es ist nicht überflüssig solche Winke neben der Mitteilung
+        der <em>aufbewahrten Aufgaben</em> und Lösungen zu
+        <!-- page 309 (PDF 326) -->
+        geben.  Von diesen darf man nämlich mit Bestimmtheit behaupten,
+        daß <em>sie nicht hinreichend umfassende Proben
+        für die Arten von Aufgaben geben, die man behandelt
+        hat</em>.  Ich schließe das daraus, daß nach Apollonius' allgemeiner
+        Vorrede sein drittes Buch namentlich zur Bestimmung körperlicher
+        Örter dienen soll, und daß der Zweck einer solchen Bestimmung
+        die Lösung körperlicher Aufgaben war, daß aber
+        dennoch <em>bei keiner einzigen der aufbewahrten körperlichen
+        Aufgaben der Inhalt von Apollonius' drittem
+        Buche für die Lösung zur Verwendung kommt</em>.
     </p>
 </chapter>
