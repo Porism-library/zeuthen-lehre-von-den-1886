@@ -1,8 +1,1378 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 11. „Körperliche Aufgaben“ -->
+<!-- Printed heading: "Elfter Abschnitt." with the subtitle „Körperliche Aufgaben“. below it in sans-serif type. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; the one word printed in bold type is <alert>. -->
+<!-- Raised ordinal endings ("7tem", "5ten") are written on the line. -->
+<!-- The chapter begins partway down page 226 (PDF 243), after the end of the tenth Abschnitt; -->
+<!-- the footnote on that page belongs to the tenth Abschnitt and is not part of this file. -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title><q>Körperliche Aufgaben</q></title>
+
+    <!-- page 226 (PDF 243) -->
     <p>
-        Not yet transcribed (printed pages 226-257).
+        Nach einem Citat aus Pappus' 7tem Buch, das wir zu
+        Beginn des vorhergehenden Abschnittes (S. 203<!-- XREF: ch10, page 203 (PDF 220), the quotation from Pappus' seventh book at the beginning of the tenth Abschnitt -->) benutzten,
+        erhielten geometrische Örter ihre Bedeutung dadurch, daß sie
+        sich bei der Lösung von Aufgaben anwenden ließen.  Das
+        geschah ebenso wie jetzt dadurch, daß Punkte, auf deren Bestimmung
+        die Lösung einer Aufgabe beruht, als Durchschnittspunkte
+        zwischen zwei geometrischen Örtern gefunden werden.
+        Bestehen diese nur aus <q>ebenen Örtern</q> (<foreign xml:lang="el">τόποι ἐπίπεδοι</foreign>), d. h.
+        aus Geraden oder Kreisen, so heißt die Aufgabe, die immer,
+        wo es überhaupt möglich ist, auf diesem Wege gelöst werden
+        muß, selbst eine <q>ebene Aufgabe</q> (<foreign xml:lang="el">πρόβλημα ἐπίπεδον</foreign>).  Muß
+        man dagegen seine Zuflucht zu <q>körperlichen Örtern</q> (<foreign xml:lang="el">τόποι
+        στερεοί</foreign>) nehmen und erweisen sich diese als ausreichend, so
+        heißt die Aufgabe eine <q>körperliche Aufgabe</q> (<foreign xml:lang="el">πρόβλημα στερεόν</foreign>).
+        Wenn endlich für die Lösung die Benutzung anderer
+        Kurven verlangt wird, welche unter dem einen Namen <q>lineare
+        <!-- page 227 (PDF 244) -->
+        Örter</q> (<foreign xml:lang="el">τόποι γραμμικοί</foreign>) zusammengefaßt werden, so heißt die
+        Aufgabe auch linear (<foreign xml:lang="el">πρόβλημα γραμμικόν</foreign>).
+    </p>
+    <p>
+        Diese Erklärungen, welche Pappus sowohl im 3ten wie im
+        4ten Buch<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 54 und 270.</fn> giebt, bringen die sogenannten körperlichen Aufgaben
+        in Verbindung mit körperlichen Örtern oder Kegelschnitten,
+        und deswegen müssen wir uns auch hier mit den körperlichen
+        Aufgaben beschäftigen.  Dazu ist um so mehr Grund vorhanden,
+        als gerade körperliche Aufgaben, namentlich die Verdoppelung
+        des Würfels, ursprünglich die Lehre von den Kegelschnitten
+        bei den Griechen hervorgerufen haben sollen, eine Annahme,
+        welche mit Pappus' Außerung<!-- As printed: capital A without umlaut dots --> über den Gebrauch geometrischer
+        Örter bei der Lösung von Aufgaben vollkommen übereinstimmt.
+    </p>
+    <p>
+        Was den <em>Ursprung</em> der angeführten Benennungen betrifft,
+        so sagt Pappus ausdrücklich an den eben angeführten Stellen,
+        daß die Aufgaben eben, körperlich oder linear heißen, <alert>weil</alert> für
+        ihre Lösung die Benutzung der geometrischen Örter, welche
+        die entsprechenden Namen haben, erforderlich ist.  Hierzu
+        scheint es auch zu stimmen, daß <sq>körperliche Örter</sq> und <sq>ebene
+        Örter</sq> schon in besonderen Schriften von Aristäus und Apollonius
+        behandelt sind, daß dagegen aber die Namen <sq>ebene und körperliche
+        Aufgaben</sq> <mdash/> so viel mir bekannt ist <mdash/> nicht bei so
+        alten Schriftstellern vorkommen.  Eine Veranlassung zur Benutzung
+        dieser letzten Benennungen hätte Apollonius allerdings
+        in der Vorrede zum vierten Buch haben können, da die hier
+        erwähnten Aufgaben genau dieselben sind, welche Pappus
+        körperlich nennt.  Dies deutet zwar zunächst darauf hin, daß
+        die Benennung der Aufgaben damals noch nicht in Gebrauch
+        gekommen war und also jünger ist als die Namen der Örter.
+        Doch läßt sich der Umstand, daß Apollonius an der angeführten
+        Stelle die Benennung <sq>körperliche Aufgaben</sq> nicht braucht, auch
+        dann erklären, wenn diese, wie sich aus einigen Gründen als
+        wahrscheinlich ergeben wird, zu seiner Zeit eine etwas engere
+        Bedeutung hatte als die ist, welche Pappus angiebt, und deshalb
+        auch nicht auf alle Aufgaben anwendbar war, welche
+        Apollonius im Auge hatte.  Dies ist aber denkbar, da der
+        <!-- page 228 (PDF 245) -->
+        Name <sq>körperliche Aufgaben</sq> recht wohl zu, und namentlich vor
+        Apollonius' Zeit gebraucht sein kann, ohne daß derselbe sich
+        in einer von den alten Schriften findet, welche noch Pappus
+        kennt, oder doch ohne daß Pappus Gelegenheit gefunden hat
+        zu bemerken, daß derselbe nur auf eine etwas enger begrenzte
+        Klasse von Aufgaben angewandt wurde.  Es liegt deshalb
+        nichts unzutreffendes in der Annahme, daß Pappus' Erklärung
+        von dem Ursprunge der verschiedenen Benennungen nur aus
+        einer ziemlich naheliegenden Vermutung hervorgegangen sei,
+        welche in der Zwischenzeit entstanden ist.
+    </p>
+    <p>
+        Da nun diese Frage nach dem Ursprung, wie wir sehen
+        werden, in einer gewissen Verbindung mit einer wichtigeren
+        historischen Frage steht, so wollen wir genau prüfen, ob mehr
+        Grund ist bei Pappus' Erklärung stehen zu bleiben, oder ob
+        eine andere vorzuziehen ist, die darauf hinauslaufen würde,
+        daß ebenso wie die körperlichen Örter erst als Mittel zur
+        Lösung der körperlichen Aufgaben entstanden sind, so auch
+        die aufgestellte <em>Einteilung der Aufgaben in ebene, körperliche
+        und lineare die ursprüngliche</em> ist.
+    </p>
+    <p>
+        Hält man sich an <em>Pappus' Erklärung</em>, daß zuerst die
+        Örter die erwähnten Namen erhalten haben, so würde man
+        auch annehmen müssen, daß unter diesen die <em>körperlichen
+        Örter</em> zuerst so benannt wurden, und daß dies darum
+        geschah, weil die Kegelschnitte ursprünglich als Schnitte an
+        Kegeln erzeugt sind, und weil diese Erzeugungsart definitionsmäßig
+        zum Ausgangspunkt für die Untersuchung ihrer
+        Eigenschaften genommen wurde.  Die angewandte Benennung
+        würde näher liegen, wenn man annehmen dürfte, daß man,
+        nachdem sich gezeigt hatte, daß ein geometrischer Ort, der für
+        die Lösung einer Aufgabe gebraucht werden sollte, keine gerade
+        Linie oder kein Kreis war, demnächst <em>stereometrischer</em>
+        Betrachtungsarten sich bediente um zu prüfen, ob der Ort
+        ein Kegelschnitt sein könne.  Derjenige, welcher Pappus' Erklärung
+        für den Ursprung der Benennung <sq>körperliche Örter</sq> festhält,
+        könnte sich deshalb leicht verleiten lassen aus dieser
+        zu schließen, daß man wirklich bei der Bestimmung geometrischer
+        Örter so verfahren sei.  Einem solchen Schlusse fehlt
+        <!-- page 229 (PDF 246) -->
+        indessen, wie wir im <xref ref="ch2" text="custom">zweiten</xref> und <xref ref="ch7" text="custom">siebenten Abschnitt</xref> gesehen
+        haben, jede anderweitige historische Stütze, da keine Spur
+        darauf deutet, daß Aristäus in seiner Schrift über körperliche
+        Örter im Gegensatz zu allem, was uns von der griechischen
+        Lehre von den Kegelschnitten aufbewahrt ist, diese sollte
+        stereometrisch behandelt haben, und da Apollonius' drittes
+        Buch, welches für die Bestimmung körperlicher Örter besonders
+        nützlich sein sollte, rein planimetrisch ist und vor allem auf
+        planimetrische Anwendungen hinweist.
+    </p>
+    <p>
+        Pappus' Erklärung des Ursprunges der Benennung <sq>körperliche
+        Örter</sq> ist also allein auf die stereometrische <em>Definition</em>
+        der Kegelschnitte aufgebaut, und die Benennung <sq>ebene Örter</sq>
+        würde sich dann nur im Gegensatz zu jener gebildet haben.
+        Das stimmt auch dazu, daß Pappus sagt, die ebenen Aufgaben
+        würden mit Recht so genannt, weil die Linien, mit deren
+        Hülfe sie gelöst würden, ihren <em>Ursprung</em> in der Ebene hätten.
+        Hat nun auch dieses Unterscheidungsmerkmal den körperlichen
+        Örtern und Aufgaben gegenüber eine formale Berechtigung,
+        wenn man einseitig den Gedanken an den Ursprung oder die
+        Definition der Kegelschnitte festhält, so wird dasselbe doch
+        von dem Augenblicke an logisch unhaltbar, wo man anfängt
+        sich auch linearer Örter zu bedienen.  Auf der einen Seite ist
+        es nämlich Pappus und seinen Vorgängern gelungen einigen
+        von diesen, z. B. der Quadratrix, eine räumliche Erzeugung zu
+        geben, welche den Namen <sq>körperliche Örter</sq> für die Kegelschnitte
+        weniger bezeichnend macht; auf der anderen Seite
+        gehören die meisten linearen Örter, wie die Konchoide, vollständig,
+        sowohl ihrer Definition (Entstehung) als ihrer Behandlung
+        nach, der Ebene an.  Wenn man also keine natürlichere
+        Erklärung für die Entstehung der Einteilung und Benennung
+        der geometrischer Örter und Aufgaben finden kann als die von
+        Pappus gegebene, so muß man annehmen, daß die Benennungen
+        <sq>lineare Örter und Aufgaben</sq> erst entstanden sind, als
+        die Namen <sq>ebene und körperliche Örter</sq> und deren Bedeutungen
+        in dem Grade fest standen, daß man nicht mehr an ihren Ursprung
+        dachte.
+    </p>
+    <p>
+        <!-- page 230 (PDF 247) -->
+        Gegenüber dieser Erklärung, welche ihre beste Stütze in
+        Pappus' Autorität hat und allerdings nicht unmöglich, aber
+        doch zu künstlich ist, als daß sie sonderliche Befriedigung
+        gewähren könnte, wollen wir versuchen die aufzustellen, daß
+        die Namen <sq>eben</sq> und <sq>körperlich</sq> ursprünglich gewissen <em>Aufgaben</em>
+        angehört haben, und daß sie nach diesen erst später
+        auf die geometrischen Örter übertragen worden sind, welche
+        bei der Lösung dieser Aufgaben benutzt wurden<!-- Original: footnote 1 --><fn>
+        Als ich einstmals mündlich diese Auffassung dem verstorbenen Professor
+        <em>Oppermann</em> gegenüber berührte, antwortete er, daß ganz
+        dieselbe sich ihm aufgedrängt habe, als er vor vielen Jahren die griechischen
+        Geometer studierte.  Damals sprach ich nicht weiter mit ihm
+        über diese Sache und weiß durchaus nicht, ob er die erwähnte Anschauung
+        so wie ich motivieren, oder weiter anwenden würde; aber
+        während ich später dieses Thema weiter verfolgte, hat schon das Bewußtsein,
+        mit einem so gründlichen Kenner der antiken Geometrie
+        übereinzustimmen, wenigstens anregend auf mich gewirkt.</fn>.  Wenn also
+        Aufgaben, welche mit Zirkel und Lineal gelöst werden, <em>eben</em>
+        genannt wurden, so beruht das nicht auf irgendwelcher besonderen
+        Eigenschaft der Geraden oder des Kreises, sondern
+        darauf, daß diese Aufgaben dieselben sind, welche algebraisch
+        von Gleichungen von <em>höchstens</em> dem zweiten Grade abhängen
+        würden.  Wenn man nämlich bedenkt, wie die Griechen in
+        ihren <em>Flächenanlegungen</em> diese Gleichungen (auch die vom
+        ersten Grade, welche parabolische Flächenanlegungen geben)
+        als Forderungen in Bezug auf Flächen ebener Figuren ausdrückten,
+        und wie sie dieselben durch Umlegungen und Verwandlungen
+        solcher Flächen lösten, so ist ersichtlich, daß die
+        angeführte Benennung auf diese Aufgaben gut paßt, und daß
+        es natürlich war dieselbe von dem Augenblick an zu benutzen,
+        wo man auf andere Aufgaben stieß, die im Gegensatz zu diesen
+        als <em>körperliche</em> bezeichnet werden konnten.
+    </p>
+    <p>
+        Dies mußte geschehen, sobald man die Operationen, durch
+        welche Aufgaben auf Flächenanlegung zurückgeführt werden,
+        und die genau der algebraischen Operation, eine Aufgabe auf
+        eine Gleichung zu bringen, entsprechen, auf solche Aufgaben
+        anzuwenden versuchte, welche von <em>Gleichungen dritten
+        <!-- page 231 (PDF 248) -->
+        Grades</em> abhängen, und dabei den Versuch machte diese Aufgaben
+        in eine Form umzuwandeln, die der entsprach, welche
+        die ebenen Aufgaben als Flächenanlegungen erhalten hatten.
+        Eine solche Form erhält man durch Anwendung von Gebilden
+        mit drei Dimensionen, und wir haben schon berührt, daß die
+        Griechen dieselben benutzten, sowohl um Zahlen, die durch
+        wirkliche Multiplikation gebildet waren, wie auch um Größen
+        darzustellen, welche in der modernen algebraischen Sprache durch
+        Produkte von drei anderen dargestellt würden.  Die kubische
+        Gleichung <m>x^3 + ax^2 + Bx + \Gamma = 0</m> wird nämlich, wenn man
+        <mdash/> wie wir durch die Bezeichnungen angedeutet haben <mdash/>
+        <m>x</m> und <m>a</m> durch Strecken, <m>B</m> durch eine Fläche (Rechteck),
+        <m>\Gamma</m> durch ein Volumen (Parallelepipedon) darstellt, zu einer
+        einfachen Relation zwischen Rauminhalten.  Aufgaben, welche
+        sich auf diese geometrische Form, unter welcher die kubische
+        Gleichung bei den <em>Arabern</em>, ja noch bei <em>Vieta</em> auftritt,
+        reducieren lassen, werden ganz natürlich im Gegensatz zu den
+        vorher genannten ebenen Aufgaben als körperliche Aufgaben
+        bezeichnet.  Der Ursprung der Bezeichnungen würde dann derselbe
+        sein, welcher jedenfalls den entsprechenden, jetzt gebräuchlichen
+        Ausdrücken <sq>quadratische und kubische Gleichungen</sq>
+        zukommt.  Diese Übereinstimmung würde ganz vollständig sein,
+        wenn man annehmen könnte, daß eine Aufgabe erst den
+        Namen <sq>eben</sq> oder <sq>körperlich</sq> erhalten habe, <em>nachdem sie</em>
+        in Flächenanlegungen oder in die entsprechenden stereometrischen
+        Aufgaben <em>umgeformt worden sei</em>.
+    </p>
+    <p>
+        Indem man aber dasselbe Verfahren auf mehr und mehr
+        Aufgaben anzuwenden versuchte, mußte man auch auf solche
+        treffen, die algebraisch von Gleichungen höherer Grade abhängen
+        würden, die sich also nicht durch eine Relation ersten
+        Grades zwischen Strecken, Flächen und Rauminhalten darstellen
+        ließen, und die man also garnicht oder jedenfalls nur auf Umwegen
+        durch eine Gleichung darstellen konnte.  Diese wurden
+        lineare Aufgaben genannt, vielleicht weil man bei ihrer Behandlung
+        direkt und ohne irgendwelche Gleichung als Zwischenglied
+        auf die hierzu dienenden, neuen krummen Linien hingewiesen
+        <!-- page 232 (PDF 249) -->
+        wurde; aber es ist auch möglich, daß dieser Name
+        erst in einer Zeit entstanden ist, wo die von uns vermutete
+        ursprüngliche Veranlassung zu den Namen <sq>ebene und körperliche
+        Aufgaben</sq> vergessen war.
+    </p>
+    <p>
+        Der Einteilung der Aufgaben in ebene, körperliche <mdash/> und,
+        als Ergänzung hierzu, lineare <mdash/> würde also das Bestreben zu
+        Grunde liegen dieselben dadurch zu lösen, daß man sie in
+        der angegebenen Weise auf eine Gleichung zu bringen versuchte.
+        Unsere Annahme wird daher ihre beste Stütze in dem
+        Nachweise finden, daß dieses Verfahren so verbreitet gewesen
+        ist, daß eine solche Einteilung in der That einige Verwendung
+        finden konnte.
+    </p>
+    <p>
+        Daß dies nun mit Rücksicht auf die ebenen Aufgaben
+        vollständig der Fall gewesen ist, sieht man aus der in den
+        vorhergehenden Abschnitten nachgewiesenen häufigen Anwendung
+        der geometrischen Algebra, bei der die Flächenanlegung
+        eine Hauptrolle spielt.  Hiervon wird man noch fester überzeugt
+        werden, wenn man im Folgenden sieht, daß der Hauptgegenstand
+        der uns erhaltenen Schrift des Apollonius über den
+        Verhältnisschnitt der war, eine gewisse geometrische Aufgabe
+        auf Flächenanlegung zurückzuführen und diese bei Lösung und
+        Diskussion derselben zu verwenden, und daß die verlorene
+        Schrift über den Flächenschnitt einen ähnlichen Gegenstand
+        gehabt hat, was wir im Vorhergehenden auch von der Schrift
+        über den bestimmten Schnitt angenommen haben.
+    </p>
+    <p>
+        Daß man auch die naheliegende Erweiterung desselben
+        Verfahrens auf solche Aufgaben versucht habe, welche algebraisch
+        von Gleichungen dritten Grades abhängen würden, dafür
+        hat man vor allem einen Beweis in der großen Bedeutung,
+        welche man der Aufgabe von der Verdoppelung des Würfels
+        oder allgemeiner von der Multiplikation des Würfels mit einem
+        gegebenen Verhältnis beilegte.  Diese Bedeutung hat die Aufgabe
+        sicherlich nicht durch einen Orakelspruch erhalten, vielmehr
+        ist der Orakelspruch von dem geometrischen Interesse
+        inspiriert gewesen, welches die erwähnte Aufgabe schon vorher
+        in Anspruch nahm; aber diese Bedeutung rührt daher, daß
+        die Frage nach der Multiplikation des Würfels die stereometrische
+        <!-- page 233 (PDF 250) -->
+        Form für die reine kubische Gleichung ist, und daß
+        also alle geometrischen Aufgaben, welche von dem Ausziehen
+        von Kubikwurzeln abhängig gemacht werden konnten, sich auf
+        diese Form zurückführen ließen.  Hat man z. B. die Gleichung
+        <m>x^3 = bcd</m>, so wird man, wenn man <m>a</m> als mittlere Proportionale
+        zu <m>c</m> und <m>d</m> bestimmt, diese umformen können in
+        <m>x^3 = a^2 b = a^3 \cdot \frac{b}{a}</m>, also in die Multiplikation des Würfels <m>a^3</m>
+        mit einem linearen Verhältnis, zu dessen Nenner man immer
+        die Kante des Würfels machen kann.  Nun findet man allerdings
+        bei den großen mathematischen Schriftstellern keine Aufgaben,
+        welche direkt auf die Forderung, einen Würfel mit
+        einem Verhältnis zu multiplicieren, zurückgeführt sind; aber in
+        Wirklichkeit erreicht man dasselbe durch eine Zurückführung
+        auf die Konstruktion von zwei mittleren Proportionalen <m>x</m> und <m>y</m>
+        zwischen <m>a</m> und <m>b</m>, bestimmt durch die Gleichungen
+        <md>
+            a:x = x:y = y:b.
+        </md>
+        Daß diese Konstruktion zusammenfällt mit der Bestimmung
+        der Seite <m>x</m> des multiplicierten Würfels <m>a^2 b</m>, war nämlich im
+        Altertum eine wohlbekannte Sache.  Wenn man sagte, daß
+        eine Aufgabe auf die Bestimmung von zwei mittleren Proportionalen
+        zurückgeführt sei, so fiel dies ebenso genau mit einer
+        Zurückführung auf die Multiplikation eines Würfels zusammen,
+        wie eine Zurückführung auf die Konstruktion einer mittleren
+        Proportionale mit der Verwandlung eines Rechtecks in ein
+        Quadrat.
+    </p>
+    <p>
+        Als Beispiele für die Reduktion von Aufgaben auf die Konstruktion
+        von zwei mittleren Proportionalen, die dann als bekannt
+        vorausgesetzt wird, können wir bei <em>Archimedes</em> die Sätze 1
+        und 5 des zweiten Buchs über die Kugel und den Cylinder
+        anführen, wo diese Konstruktion zur Bestimmung einer Kugel,
+        die einem gegebenen Kegel oder Cylinder gleich ist, und eines
+        Kugelabschnittes, der einem gegebenen Abschnitt gleich und
+        einem zweiten ähnlich ist, benutzt wird, und bei <em>Apollonius'</em>
+        Satz 52 des 5ten Buches über die Kegelschnitte.  Die zuerst
+        erwähnte Anwendung macht es wahrscheinlich, daß man vorher
+        dieselbe Konstruktion zur Bestimmung eines Würfels benutzt
+        <!-- page 234 (PDF 251) -->
+        habe, der z. B. einem gegebenen Prisma oder einer gegebenen
+        Pyramide gleich ist.  Auf solche Aufgaben, die also zu den
+        ersten gehören, welche auf die Verdoppelung des Würfels
+        zurückgeführt sind, würde sich der Name <sq>körperlich</sq> sogar auch
+        anwenden lassen, ohne daß irgendwelche Zurückführung auf
+        eine Relation zwischen Würfeln und Parallelepipeden erforderlich
+        wäre.
+    </p>
+    <p>
+        Es könnte scheinen, als ob dadurch, daß man die Multiplikation
+        des Würfels in die Bestimmung von zwei mittleren
+        Proportionalen umformte, diese Multiplikation den stereometrischen
+        Charakter verloren habe, der nach unserer
+        Meinung den Namen <q>körperliche Aufgaben</q> verursacht hat.
+        Durch Betrachtung der ältesten bekannten Bestimmung dieser
+        mittleren Proportionalen, nämlich derjenigen, welche wir <em>Archytas</em><!-- Original: footnote 1 --><fn>
+        Archytas' Lösung, welche in den meisten Darstellungen der Geschichte
+        der Mathematik mitgeteilt wird, findet sich in Eutokius' Kommentar
+        zu Archimedes (vergl. Heibergs Ausgabe von Archimedes, III, S. 98 ff.).</fn>
+        verdanken, wird man indessen erkennen, daß die
+        Sache in der ersten Zeit nicht so aufgefaßt wurde.  Wie künstlich
+        die Ausführung der Konstruktion, welche Archytas giebt,
+        auch sein mag, so ist der Gedankengang derselben doch recht
+        natürlich, wenn er sich ausdrücklich vorgenommen hat dadurch
+        zur Konstruktion zu gelangen, daß er das Verfahren,
+        welches für die planimetrische Bestimmung von éiner mittleren
+        Proportionale benutzt wird, auf den Raum erweitert.  Eine
+        natürliche Veranlassung zu einem solchen Versuch kann die
+        Betrachtung gegeben haben, daß die Bestimmung von zwei
+        mittleren Proportionalen der Multiplikation des Würfels gegenüber
+        dieselbe Rolle spielt, wie die Bestimmung von éiner
+        gegenüber der entsprechenden ebenen Aufgabe.  Da dieser
+        Versuch gelang, und da man bei der gefundenen Konstruktion
+        in der That nur durch Benutzung der drei Dimensionen des
+        Raumes Platz erhalten hatte um die beiden ebenen Figuren,
+        welche <m>x</m> als mittlere Proportionale zwischen <m>a</m> und <m>y</m>, <m>y</m> als
+        solche zwischen <m>x</m> und <m>b</m> geben, in die richtige Verbindung zu
+        bringen, so mußte man dadurch noch mehr in der Auffassung
+        <!-- page 235 (PDF 252) -->
+        bestärkt werden, daß die Stereometrie das natürliche Mittel
+        zur Behandlung dieser Art von Aufgaben sei.  Die übrigens
+        unbekannten Kurven, welche von <em>Eudoxus</em> hierfür angewandt
+        wurden, scheinen auch<!-- Original: footnote 1 --><fn>Genaueres hierüber folgt im <xref ref="ch21" text="custom">21sten Abschnitt</xref>.</fn> mit der Stereometrie in Verbindung
+        gestanden zu haben.  Da <em>Menächmus</em> später dieselbe Aufgabe
+        durch Kegelschnitte löste<!-- Original: footnote 2 --><fn>Archimedes, Ausg. v. Heiberg, III, S. 92.</fn>, indem er <m>x</m> und <m>y</m> als Koordinaten
+        eines Durchschnittspunktes zwischen den Parabeln
+        <md>
+            x^2 = ay \quad \text{und} \quad y^2 = bx
+        </md>
+        oder zwischen einer von diesen und der Hyperbel
+        <md>
+            xy = ab
+        </md>
+        bestimmte, so kann man recht wohl eine unbestimmte Vermutung
+        darüber gehabt haben, daß die stereometrische Definition
+        der Kegelschnitte in irgendwelcher Verbindung mit der
+        Anwendbarkeit derselben auf die Lösung körperlicher Aufgaben
+        gestanden habe.  Eine solche Vermutung kann, selbst wenn
+        meine Annahme richtig ist, daß die Aufgaben zuerst den Namen
+        <sq>körperlich</sq> erhalten haben und daß der entsprechende Name
+        der Kegelschnitte im wesentlichen ihrer Anwendbarkeit für die
+        Lösung dieser Aufgaben zuzuschreiben sei, zur Bildung dieses
+        letzten Namens mitgewirkt haben.
+    </p>
+    <p>
+        Die Verdoppelung des Würfels ist nicht das einzige Beispiel
+        dafür, daß man im Altertum Aufgaben, deren Lösung von
+        kubischen Gleichungen abhängt, auf Gleichungen brachte und
+        diese stereometrisch ausdrückte.  Noch ein wichtiges Beispiel
+        hierfür findet sich im zweiten Buche von <em>Archimedes'</em> Schrift
+        über die Kugel und den Cylinder.  In Satz 4<!-- Original: footnote 3 --><fn>Satz 5 in Peyrards französischer Ausgabe.</fn> daselbst behandelt
+        er die Aufgabe, durch eine Ebene eine Kugel in zwei
+        Segmente zu teilen, deren Inhalte in einem gegebenen Verhältnis
+        stehen.  Diese Aufgabe wird durch eine Proportion
+        ausgedrückt, welche mit einer Gleichung vom dritten Grade
+        identisch ist, und die Lösung dieser wird zum Schlusse versprochen.
+        Doch fehlt dieselbe in dem uns überlieferten Text
+        und hat schon früh gefehlt.  Archimedes' Kommentator, <em>Eutokius</em>,
+        <!-- page 236 (PDF 253) -->
+        <!-- The name is divided "Eu-" / "tokius" at the page turn; the second part is letter-spaced. -->
+        meint indessen in einem alten Manuskript, das ebenso
+        wie Archimedes' authentische Arbeiten im dorischen Dialekt
+        geschrieben war, und in welchem die Kegelschnitte auf dieselbe
+        altertümliche Weise wie von Archimedes benannt werden, eine
+        allerdings fehlerhafte Kopie von Archimedes' eigener Lösung
+        und Diskussion gefunden zu haben.  Da nun die Historiker im
+        Ganzen nicht abgeneigt sind Eutokius' Vermutung für richtig<!-- Original: footnote 1 --><fn>
+        So auch <em>Heiberg</em>, der letzte Herausgeber von Archimedes; man
+        vergl. unter anderem seine Ausgabe I, S. 215.  Die betreffende Stelle
+        bei Eutokius findet sich in derselben Ausgabe, III, S. 152 ff.</fn>
+        zu halten und zu glauben, daß seine berichtigte Ausgabe
+        des erwähnten Manuskriptes im wesentlichen das wiedergiebt,
+        was Archimedes selbst über diese Sache gegeben hatte, so will
+        ich hier auf diese Annahme vertrauen, indem ich mich <em>vorläufig</em>
+        an die angeführten äußeren Gründe halte.
+    </p>
+    <p>
+        Mit Rücksicht auf die ganze Behandlung der erwähnten
+        geometrischen Aufgabe wollen wir zunächst bemerken, daß
+        Archimedes, welcher den Inhalt eines Segments nicht auf dieselbe
+        Weise wie wir ausdrückte, nicht so unmittelbar die Aufgabe
+        durch die Gleichung
+        <md>
+            (3r - h) h^2 = 4 \frac{m}{m + n} \cdot r^3
+        </md>
+        darstellen konnte, wo <m>h</m> die Höhe des einen Segments, <m>r</m> den
+        Kugelradius und <m>\frac{m}{n}</m> das gegebene Verhältnis bedeutet.  Er gelangt
+        zuerst zu einer hiermit gleichbedeutenden Proportion
+        durch eine Reihe von Operationen, welche mit unseren Eliminationen
+        gleichbedeutend sind, und bei denen er direkt <em>der
+        Bildung einer Gleichung</em> oder Proportion mit einer einzigen
+        Unbekannten, oder richtiger mit einem einzigen unbekannten
+        Punkt <em>zustrebt</em>.
+    </p>
+    <p>
+        Die Bestimmung des Volumens eines Kugelsegments <m>ADC</m>
+        (vergl. <xref ref="ch11-figure-40" text="custom">Fig. 40</xref>, welche einen ebenen Schnitt durch die Symmetrieaxe
+        darstellt), von der er ausgeht, ist die, daß das Segment
+        einem Kegel über derselben Grundfläche <m>AC</m> gleich ist,
+        dessen Höhe <m>LX</m> durch die Proportion
+    </p>
+    <!-- page 237 (PDF 254) -->
+    <!-- Original: Fig. 40 -->
+    <figure xml:id="ch11-figure-40">
+        <caption/>
+        <image source="ch11-figure-40" width="50%">
+            <description>
+                <p>
+                    A circle with a horizontal diameter <m>DB</m> and centre <m>K</m>.  A vertical chord
+                    <m>AC</m> crosses the diameter at <m>X</m>, a little to the right of <m>K</m>, with
+                    <m>A</m> at the top and <m>C</m> at the bottom.  The diameter is extended to the left
+                    to a point <m>L</m> and to the right through <m>T</m> and <m>R</m> to <m>Z</m>.  The
+                    lines <m>LA</m> and <m>LC</m> form a cone over the base <m>AC</m> with vertex
+                    <m>L</m>, and the lines <m>RA</m> and <m>RC</m> a second cone with vertex <m>R</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        <md>
+            \frac{KB + XB}{XB} = \frac{LX}{DX}
+        </md>
+        bestimmt wird, wo <m>K</m> den Mittelpunkt der Kugel bezeichnet.
+    </p>
+    <p>
+        Um den Plan deutlich zu machen, dem Archimedes bei
+        seinen Umformungen folgt, wollen wir lieber in dieser Proportion
+        die Bezeichnung <m>h</m> für die Höhe des Segments, <m>r</m> für den
+        Radius der Kugel und <m>k</m> für die Höhe des Kegels einführen;
+        dadurch setzen wir nämlich nur die Anschauungsmittel, an die
+        wir uns bei Operationen mit ebendenselben Sätzen über Proportionen
+        gewöhnt haben, an Stelle derjenigen, welche die
+        Griechen besaßen, indem sie den Punkten in der Figur folgten.
+        Dann erhält man
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch11-eq-1" number="yes">\frac{3r - h}{2r - h} = \frac{k}{h}.</mrow>
+        </md>
+        Drückt man nun auf dieselbe Weise das andere Kugelsegment
+        <m>ABC</m> mit der Höhe <m>h'</m> durch einen Kegel mit der Höhe <m>k'</m> aus,
+        so ergiebt sich ferner
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch11-eq-2" number="yes">\frac{3r - h'}{2r - h'} = \frac{k'}{h'},</mrow>
+        </md>
+        sowie
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch11-eq-3" number="yes">2r = h + h',</mrow>
+        </md>
+        und nach der Forderung der Aufgabe
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch11-eq-4" number="yes">\frac{k}{k'} = \frac{m}{n}.</mrow>
+        </md>
+    </p>
+    <p>
+        <!-- page 238 (PDF 255) -->
+        Es kommt also darauf an, aus diesen Gleichungen <m>k</m>, <m>k'</m>
+        und <m>h'</m> zu elimineren; Archimedes erreicht dasselbe durch Fortschaffen
+        der unbekannten Punkte <m>L</m> und <m>R</m> aus den Proportionen
+        <xref ref="ch11-eq-1"/>, <xref ref="ch11-eq-2"/> und <xref ref="ch11-eq-4"/>, die man sich auf die von ihm benutzte
+        Art, durch welche unsere Gleichung <xref ref="ch11-eq-3"/> durch die Figur selbst
+        überflüssig gemacht wird, dargestellt denken muß.  Die Elimination
+        wird dadurch ausgeführt, daß man zuerst mit Hülfe
+        von <xref ref="ch11-eq-3"/> die Gleichungen <xref ref="ch11-eq-1"/> und <xref ref="ch11-eq-2"/> auf die Formen
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch11-eq-5" number="yes">\frac{h}{h'} = \frac{k - h}{r} = \frac{r}{k' - h'} = \frac{k - h + r}{k' + h - r}</mrow>
+        </md>
+        bringt.  Die Gleichheit des zweiten und vierten Verhältnisses
+        giebt
+        <md>
+            \frac{k - h + r}{k - h} = \frac{k + k'}{k - h + r}
+        </md>
+        oder
+        <md>
+            (k - h + r)^2 = (k - h)(k + k'),
+        </md>
+        mithin
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch11-eq-6" number="yes">\frac{k + k'}{k - h} = \left(\frac{k - h + r}{k - h}\right)^2 = \left(\frac{h + h'}{h}\right)^2 = \left(\frac{2r}{h}\right)^2,</mrow>
+        </md>
+        wo man die letzten Umformungen aus der Gleichheit der beiden
+        ersten Verhältnisse in <xref ref="ch11-eq-5"/> erhält.  Nun giebt <xref ref="ch11-eq-4"/>
+        <md>
+            <mrow>\frac{m + n}{m} = \frac{k + k'}{k} = \frac{k + k'}{k - h} \cdot \frac{k - h}{k} = \left(\frac{2r}{h}\right)^2 \frac{r}{r + h'}</mrow>
+            <mrow>= \left(\frac{2r}{h}\right)^2 \cdot \frac{r}{3r - h},</mrow>
+        </md>
+        wo wiederum die Umformung des letzten Faktors auf der
+        Gleichheit der beiden ersten Verhältnisse in <xref ref="ch11-eq-5"/> beruht.
+    </p>
+    <p>
+        In dem letzten Ausdruck für <m>\frac{m + n}{m}</m> haben wir also die
+        kubische Gleichung gefunden, welche zur Bestimmung von <m>h</m>
+        dient.  Um diese auszudrücken hat Archimedes in die Figur
+        einen Punkt <m>Z</m> eingeführt, der so bestimmt ist, daß <m>BZ = r</m>,
+        wodurch <m>3r - h = XZ</m>, und einen Punkt <m>T</m>, der so bestimmt
+        ist, daß <m>TZ = \frac{m}{m + n} \cdot r</m>.  Dann erhält er die Proportion
+        <md>
+            <!-- Original: (7) -->
+            <mrow xml:id="ch11-eq-7" number="yes">\frac{DB^2}{DX^2} = \frac{XZ}{TZ},</mrow>
+        </md>
+        <!-- page 239 (PDF 256) -->
+        in der alle Punkte mit Ausnahme von <m>X</m> bekannt sind.  Die
+        Aufgabe besteht dann darin, die bekannte Strecke <m>DZ</m> durch
+        einen Punkt <m>X</m> so zu teilen, daß diese Proportion stattfindet.
+    </p>
+    <p>
+        Die Aufgabe ist hier nicht auf eine in stereometrischer
+        Form dargestellte kubische Gleichung zurückgeführt, sondern
+        <mdash/> entsprechend der Darstellung der Multiplikation des Würfels
+        als einer Bestimmung von zwei mittleren Proportionalen <mdash/>
+        auf eine mit einer solchen kubischen Gleichung gieichbedeutende<!-- As printed: "gieich-" with i for l -->
+        Proportion.  In der von Eutokius mitgeteilten weiteren Behandlung
+        und Diskussion wird dagegen die stereometrische
+        Darstellungsform eingeführt: <em>Teilung einer Strecke in zwei
+        solche Abschnitte, daß das aus dem einen Abschnitt
+        und dem Quadrate des anderen gebildete Parallelepipedon
+        ein gegebenes Volumen erhält</em>, und diese wird
+        gleichzeitig mit der Darstellung durch die Proportion <xref ref="ch11-eq-7"/> benutzt.
+        Die Einführung dieses Volumens ist nicht ohne Bedeutung
+        für die allgemeine Diskussion der Bestimmung von <m>X</m>
+        durch die Proportion <xref ref="ch11-eq-7"/>.  In der hierzu gehörigen Grenzbedingung
+        sind nämlich die gegebenen Werte von <m>DB</m> und <m>TZ</m>,
+        jeder für sich genommen, gleichgültig; es kommt nur darauf
+        an, daß das aus diesen bestimmte Parallelepipedon <m>DB^2 \cdot TZ</m>
+        kleiner wird als der Maximalwert, den <m>DX^2 \cdot XZ</m> für die verschiedenen
+        Lagen des Punktes <m>X</m> auf der bekannten Linie <m>DZ</m>
+        annehmen kann.  Da nun auch Archimedes in seinem eigenen
+        Text auf diese Diskussion hindeutet, indem er sagt, daß die
+        in Proportion <xref ref="ch11-eq-7"/> gegebene Aufgabe einen Diorismus (Abgrenzung)
+        verlangt, wenn dieselbe allgemein gestellt wird, aber
+        nicht in der vorliegenden speciellen Anwendung, in der die
+        Grenzbedingungen von selbst erfüllt sind, so ist kein Grund zu
+        der Annahme vorhanden, daß die Einführung der stereometrischen
+        Darstellung Eutokius' Verbesserung des vorliegenden
+        mangelhaften Manuskripts zu verdanken sei.  Jedenfalls mußte
+        eine solche Darstellung dem Archimedes ebenso nahe liegen
+        wie dem Eutokius.
+    </p>
+    <p>
+        Was nun die Form betrifft, welche unsere Gleichung dritten
+        Grades hier erhalten hat, so ist es beachtenswert, daß dieselbe
+        vollkommen mit der Form übereinstimmt, in der die Anwendung
+        <!-- page 240 (PDF 257) -->
+        der Flächenanlegungen oder der quadratischen Gleichungen
+        am häufigsten bei den griechischen Schriftstellern auftritt.  Eine
+        Aufgabe, welche auf diesem letzteren Wege gelöst werden
+        soll, wird nämlich im allgemeinen darauf zurückgeführt <q>auf
+        einer gegebenen Strecke oder deren Verlängerung einen Punkt
+        zu bestimmen, dessen Abstände von den Endpunkten der
+        Strecke ein Rechteck von gegebener Fläche bilden</q>, und diese
+        Fläche wird, wie hier das gegebene Volumen, durch die Abstände
+        der Endpunkte der Strecke von zwei gegebenen Punkten
+        der Linie bestimmt<!-- Original: footnote 1 --><fn>
+        Das sieht man namentlich aus Apollonius' Schrift über den Verhältnisschnitt;
+        ein Referat über diese Schrift werden wir im <xref ref="ch15" text="custom">15ten Abschnitt</xref>
+        geben.</fn>.  Diese Übereinstimmung verdient um so
+        mehr beachtet zu werden, als man dadurch, daß man der
+        Darstellung der kubischen Gleichung dieselbe Ausdehnung giebt
+        wie derjenigen der quadratischen, dieselbe auf jede Gleichung
+        von der Form
+        <md>
+            <!-- Original: (8) -->
+            <mrow xml:id="ch11-eq-8" number="yes">x^3 + ax^2 + \Gamma = 0</mrow>
+        </md>
+        anwendbar machen kann.  Die Wurzeln dieser Gleichung, und
+        zwar sowohl die positiven wie die negativen, die ja positive
+        Wurzeln in einer <em>anderen</em> Gleichung von derselben Form
+        sind und also auch für die Alten Lösungen anderer Aufgaben
+        derselben Art darstellen konnten, werden sich nämlich immer
+        dadurch bestimmen lassen, daß man auf einer Strecke (<m>\pm a</m>)
+        oder ihrer Verlängerung einen solchen Punkt bestimmt, daß
+        das Quadrat seines Abstandes (<m>x</m>) von dem einen Endpunkt
+        und sein Abstand von dem anderen Endpunkt ein Parallelepipedon
+        von gegebenem Volumen (<m>\pm \Gamma</m>) bilden.
+    </p>
+    <p>
+        Nunmehr wollen wir anführen, wie nach den Mitteilungen
+        von <em>Eutokius die kubische Gleichung</em>, auf welche die
+        Teilung der Kugel zurückgeführt ist, <em>durch Kegelschnitte
+        gelöst wird</em>.  Diese Lösung schließt sich möglichst eng an
+        die Proportion <xref ref="ch11-eq-7"/> an, durch welche die Aufgabe dargestellt
+        wird.  Setzt man nämlich
+        <md>
+            <!-- Original: (9) -->
+            <mrow xml:id="ch11-eq-9" number="yes">\frac{DB^2}{DX^2} = \frac{e}{y},</mrow>
+        </md>
+        <!-- page 241 (PDF 258) -->
+        wo <m>e</m> eine Strecke bedeutet (die beliebig sein kann, die aber
+        in der von Eutokius mitgeteilten Lösung gleich der Strecke
+        <m>DZ</m> (<m>= 3r</m>) ist, die geteilt werden soll), so zeigt die Proportion
+        <xref ref="ch11-eq-7"/>, daß auch
+        <md>
+            <!-- Original: (10) -->
+            <mrow xml:id="ch11-eq-10" number="yes">\frac{XZ}{TZ} = \frac{e}{y}.</mrow>
+        </md>
+        Läßt man nun <m>X</m> die Linie <m>DZ</m> durchlaufen, und ist <m>y</m> eine
+        in <m>X</m> errichtete Ordinate, so stellt <xref ref="ch11-eq-9"/> eine Parabel mit dem
+        Scheitel in <m>D</m> und mit <m>DZ</m> als Tangente dar, und <xref ref="ch11-eq-10"/> eine
+        Hyperbel mit <m>DZ</m> und der in <m>Z</m> darauf errichteten Senkrechten
+        als Asymptoten.  <m>X</m> wird dann die Projektion eines Schnittpunktes
+        dieser Kurven auf <m>DZ</m>, oder, wie wir es algebraisch
+        ausdrücken würden, <m>h</m> wird die Abscisse eines solchen Schnittpunktes.
+    </p>
+    <p>
+        Auch hier wollen wir bemerken, daß nicht nur jede Gleichung
+        von der Form <xref ref="ch11-eq-8"/> sich unmittelbar auf dieselbe Weise
+        lösen, sondern daß diese Lösung sich sogar auf jede Gleichung
+        dritten Grades anwenden läßt.  Schreibt man diese:
+        <md>
+            x^3 + ax^2 + Bx = Cd,
+        </md>
+        so lassen ihre Wurzeln sich bestimmen als Abscissen der
+        Durchschnittspunkte zwischen der Hyperbel <m>y = \frac{C}{x}</m> und der
+        Parabel <m>dy = x^2 + ax + B</m>.
+    </p>
+    <p>
+        Noch bleibt uns übrig von dem <em>Diorismus</em> zu sprechen,
+        von dem Archimedes, wie schon bemerkt, in der Schrift über
+        die Kugel und den Cylinder sagt, daß er nötig sei bei einer
+        Proportion von der Form <xref ref="ch11-eq-7"/>, in der <m>X</m> ein Punkt der gegebenen
+        Strecke <m>DZ</m> selbst sein soll, oder bei einer Gleichung
+        von der Form
+        <md>
+            <!-- Original: (11) -->
+            <mrow xml:id="ch11-eq-11" number="yes">x^2 (a - x) = b^2 c,</mrow>
+        </md>
+        wo <m>a</m> eine gegebene Strecke bedeutet und <m>b^2 c</m> ein in einer
+        für die Lösung bequemen Form dargestelltes Volumen.  Da es
+        sich um eine <em>Teilung</em> von <m>a</m> handelt, so wird hier nur nach
+        solchen Wurzeln gefragt, welche den Bedingungen <m>0 \lt x \lt a</m>
+        genügen, und das thun in Wirklichkeit alle positiven Wurzeln.
+        Die Möglichkeit solcher ist davon abhängig, ob das gegebene
+        Volumen <m>b^2 c</m> größer, gleich oder kleiner ist als der Maximalwert
+        <!-- page 242 (PDF 259) -->
+        von <m>x^2 (a - x)</m>.  In dem von <em>Eutokius</em> mitgeteilten
+        Manuskript wird gesagt, daß dieser Maximalwert stattfinde,
+        wenn <m>x = \tfrac{2}{3} a</m>.  Hat nämlich <m>b^2 c</m> den hierzu gehörenden Wert
+        <m>\tfrac{4}{27} a^3</m>, so berühren sich die für die Konstruktion benutzten Kurven
+        <xref ref="ch11-eq-9"/> und <xref ref="ch11-eq-10"/> oder
+        <md>
+            x^2 = \frac{b^2}{e} \cdot y \quad \text{und} \quad y(a - x) = ce.
+        </md>
+        Denn erstens bestimmt die Abscisse <m>x = \tfrac{2}{3} a</m> einen gemeinschaftlichen
+        Punkt <m>P</m> (<xref ref="ch11-figure-41" text="custom">Fig. 41</xref>) der beiden Kurven; weiter wird
+        die in <m>P</m> an die Parabel gezogene Tangente auf der Tangente des Scheitelpunktes
+        das Stück <m>\frac{x}{2}</m> abschneiden, also
+        durch die Mitte <m>S</m> der Abscisse <m>DQ</m>
+        gehen.  Da hierdurch <m>SQ = QZ</m> wird,
+        so ist ersichtlich, daß <m>P</m> die Mitte des
+        Stückes wird, welches die Asymptoten
+        der Hyperbel von der an die Parabel
+        gezogenen Tangente abschneiden.  Diese
+        berührt also die Hyperbel in demselben
+        Punkte.
+    </p>
+    <!-- Fig. 41 is set at the left of the lines "die in P an die Parabel ..." to "Punkte." -->
+    <!-- Original: Fig. 41 -->
+    <figure xml:id="ch11-figure-41">
+        <caption/>
+        <image source="ch11-figure-41" width="22%">
+            <description>
+                <p>
+                    A horizontal line through <m>D</m>, <m>S</m>, <m>Q</m>, <m>Z</m> from left to right,
+                    with a vertical line through <m>D</m>.  A parabola with vertex <m>D</m> touches the
+                    horizontal line there and rises to the right.  A branch of a hyperbola, with the
+                    horizontal line and the vertical through <m>Z</m> as asymptotes, rises towards the
+                    upper right and touches the parabola at <m>P</m>, above <m>Q</m>.  The common tangent at
+                    <m>P</m> crosses the horizontal line at <m>S</m> and runs on down to the vertical
+                    through <m>D</m>.  Vertical segments stand at <m>Q</m> (up to <m>P</m>) and at <m>Z</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Daß <m>x^2 (a - x)</m> nun wirklich einen <em>Maximalwert</em> annimmt,
+        wenn <m>x = \tfrac{2}{3} a</m> ist oder wenn <m>X</m> auf den Punkt <m>Q</m> der
+        Figur fällt, wird ferner dadurch gezeigt, daß man <m>X</m> andere
+        Lagen entweder auf <m>DQ</m> oder auf <m>QZ</m> einnehmen läßt.  Läßt
+        man gleichzeitig <m>c</m> und <m>e</m>, und dadurch auch die Hyperbel,
+        unveränderlich sein, so muß die Parabel, deren Schnittpunkt
+        mit der Hyperbel den Punkt <m>X</m> bestimmen soll, durch einen
+        von <m>P</m> verschiedenen Punkt der Hyperbel gehen, also innerhalb
+        der Parabel <m>PD</m> fallen.  Ihr Parameter <m>\frac{b^2}{e}</m> wird mithin kleiner,
+        folglich auch das diesem entsprechende Volumen <m>b^2 c</m>.
+    </p>
+    <p>
+        Diese Diskussion sowohl wie die Figur lassen erkennen,
+        daß, wenn <m>b^2 c \lt \tfrac{4}{27} a^3</m>, zwei Lösungen entstehen, von denen
+        die eine kleiner, die andere größer als <m>\tfrac{2}{3} a</m> ist, oder daß durch
+        die Proportion <xref ref="ch11-eq-7"/> zwei Punkte <m>X</m> bestimmt werden, von denen
+        der eine auf <m>DQ</m> fällt, der andere auf <m>QZ</m>.
+    </p>
+    <p>
+        <!-- page 243 (PDF 260) -->
+        Soll nun die hier diskutierte Gleichung <xref ref="ch11-eq-11"/> oder die
+        Proportion <xref ref="ch11-eq-7"/> im besonderen auf die Teilung der Kugel angewendet
+        werden, so ist (<xref ref="ch11-figure-40" text="custom">Fig. 40</xref>) <m>a = DZ = 3r</m>, <m>b = DB = 2r</m>,
+        <m>c = TZ = \frac{m}{m + n} \cdot r</m>, mithin
+        <md>
+            b^2 c = 4 \frac{m}{m + n} r^3;
+        </md>
+        da <m>4 \frac{m}{m + n} r^3</m> kleiner als <m>4r^3</m> oder als <m>\tfrac{4}{27} a^3</m> ist, so ist die
+        Teilung möglich, und da der gesuchte Punkt <m>X</m> auf den Durchmesser
+        <m>DB</m> der Kugel fallen muß, so muß <m>X</m> kleiner als <m>DB</m>
+        oder als <m>\tfrac{2}{3} a</m> sein.  Man kann folglich nur die eine von den
+        beiden Lösungen der Gleichung gebrauchen.  Die gestellte Aufgabe
+        erhält also immer éine und nur éine Auflösung und
+        giebt, wie Archimedes sagt, keine Veranlassung zu einem Diorismus.
+    </p>
+    <p>
+        Es ist klar, daß jede Gleichung dritten Grades, in der das
+        Glied vom ersten Grade fehlt, sich ganz auf dieselbe Weise
+        diskutieren lassen muß, wie es hier mit der specielleren Form
+        geschehen ist.  Ferner lassen sich auch wenigstens die Bedingungen
+        dafür, daß ein gegebener Wert von <m>x</m> zweimal Wurzel
+        einer allgemeinen Gleichung dritten Grades wird, leicht ableiten
+        aus der angedeuteten Lösung mittels einer Parabel und einer
+        Hyperbel.  Es kommt nur darauf an, daß diese Kurven sich
+        in einem Punkte mit der gegebenen Abscisse berühren.
+    </p>
+    <p>
+        Fassen wir das alles zusammen, so ergiebt sich, daß <em>Archimedes
+        eine gewisse Aufgabe, die nicht unmittelbar
+        als kubische Gleichung hervortrat, auf eine solche
+        Gleichung zurückgeführt hat; daß er graphisch durch
+        die Schnittpunkte zweier Kegelschnitte diese Gleichung,
+        welche unter die Form <m>x^3 - ax^2 + b^2 c = 0</m> gehörte,
+        gelöst hat, und daß er seine Lösung zur Bestimmung
+        der positiven Wurzeln in jeder solchen
+        Gleichung, in der <m>a</m> und <m>c</m> positiv sind, angewandt
+        und die Bedingungen dafür untersucht hat, daß
+        zwischen 0 und <m>a</m> sich 0, 1 oder 2 Wurzeln ergeben</em>.
+    </p>
+    <p>
+        Es zeigte sich ferner, daß <em>Lösung und Diskussion
+        sich unmittelbar auf alle solchen kubischen Gleichungen,
+        <!-- page 244 (PDF 261) -->
+        in denen das Glied vom ersten Grade fehlt,
+        anwenden</em> und sich ziemlich leicht auf jede kubische Gleichung
+        ausdehnen lassen.
+    </p>
+    <p>
+        Hierbei haben wir nun allerdings vorausgesetzt, daß <em>Eutokius'</em>
+        Vermutung, das von ihm gefundene Manuskript enthalte
+        wirklich <em>Archimedes'</em> eigene weitere Behandlung der
+        Aufgabe, richtig sei.  Diese Vermutung wird in hohem Grade
+        bestärkt durch die Übereinstimmung zwischen diesem Manuskript
+        und Archimedes' eigener Äußerung, daß der Diorismus
+        erst Anwendung auf die durch die Gleichung ausgedrückte
+        allgemeinere Aufgabe finde, und durch die unmittelbare Anknüpfung
+        der Lösung an die Proportion, in der Archimedes
+        die Aufgabe ausdrückt.
+    </p>
+    <p>
+        Hierzu kommt, daß die mitgeteilte Lösung eine unmittelbare
+        Erweiterung von Menächmus' Lösung der reinen kubischen
+        Gleichung ist, so daß sie, wenn man das Problem erst
+        auf Archimedes' trinomische Gleichung reduciert hatte, die
+        nächstliegende sein mußte.  Aus diesen Gründen, denen wir
+        bald noch einen hinzufügen werden, würden wir auch, selbst
+        wenn Eutokius' Manuskript nur als eine Vermutung über Archimedes'
+        Lösung entstanden sein sollte, diese Vermutung für die
+        beste halten, die möglich ist.  Seinerseits ist dieses Manuskript,
+        das aus einer viel älteren Zeit als der des Eutokius stammen
+        muß, ein <em>sicheres</em> Zeugnis dafür, daß dasjenige, was hier
+        dem Archimedes zugeschrieben wird, jedenfalls innerhalb der
+        alten griechischen Mathematik erreicht worden ist.  Der Diorismus
+        fällt übrigens, wie wir im <xref ref="ch13" text="custom">13ten Abschnitt</xref> sehen werden,
+        in seinen Hauptzügen mit dem zusammen, den <em>Apollonius</em>
+        in seinem fünften Buche auf eine andere Aufgabe anwendet.
+    </p>
+    <p>
+        Was nun <em>Archimedes</em> selbst betrifft, so würde, selbst
+        wenn man von dem Manuskripte und den obenstehenden Folgerungen
+        absehen und sich unmittelbar an seine authentischen
+        Werke halten wollte, aus diesen letzteren mit <em>Bestimmtheit</em>
+        hervorgehen, daß er <em>eine Lösung</em> der erwähnten trinomischen
+        Gleichung besaß; denn er kann sich unmöglich damit
+        begnügt haben eine Aufgabe, die er nach seiner eigenen Angabe
+        vollständig behandelt, auf eine andere zurückzuführen,
+        <!-- page 245 (PDF 262) -->
+        die er nicht lösen konnte.  Daß er auch <em>den Diorismus</em>
+        kannte, geht aus seinen Äußerungen unmittelbar hervor, und
+        auch dieser Umstand ist ein Zeugnis dafür, daß er wirklich
+        mit einer Methode diese Aufgabe zu lösen bekannt war.
+    </p>
+    <p>
+        Aus einer Äußerung an einer anderen Stelle bei Archimedes
+        kann man ferner sehen, daß diese Auflösungsmethode,
+        selbst wenn sie von derjenigen, die wir ihm nach Eutokius
+        beigelegt haben, verschieden<!-- A speck stands before "verschieden"; not a mark of the text --> sein sollte, dennoch ebenso wie
+        diese auf alle Gleichungen dritten Grades anwendbar war,
+        in denen das Glied vom ersten Grade fehlte.  Am Schlusse
+        der Vorrede zu dem Werke über Konoide und Sphäroide sagt
+        er nämlich<!-- Original: footnote 1 --><fn>Ausg. v. Heiberg, I, S. 286.</fn>, daß die in dieser Schrift gefundenen Resultate
+        anwendbar seien, um viele Sätze zu finden und viele Aufgahen<!-- As printed: "Aufgahen" -->
+        zu lösen, und als Beispiel für diese nennt er folgende: durch
+        eine Ebene, welche einer gegebenen parallel ist, von einem
+        gegebenen Sphäroid oder Konoid ein Segment abzuschneiden,
+        welches einem gegebenen Kegel, Cylinder oder einer gegebenen
+        Kugel gleich wird.
+    </p>
+    <p>
+        Für die rechtwinkligen Konoide, d. h. Umdrehungsparaboloide,
+        wird diese Aufgabe <q>eben</q> und geht uns also hier
+        nichts an.
+    </p>
+    <p>
+        Für die Sphäroide, d. h. Umdrehungsellipsoide, wird die
+        Aufgabe nach Archimedes' Bestimmung der Volumina von
+        Sphäroidsegmenten nicht wesentlich verschieden von derjenigen,
+        wo das Segment ein Kugelsegment ist.  Da überdies im letzteren
+        Falle das Verhältnis zwischen dem Volumen des verlangten
+        Segmentes und dem der Kugel, von der das Segment
+        abgeschnitten werden soll, leicht zu bestimmen ist, so ist es
+        wohl keinem Zweifel unterworfen, daß Archimedes die genannte
+        Aufgabe auf dieselbe Gleichung oder Proportion <xref ref="ch11-eq-7"/>, zu der er
+        in der Schrift über die Kugel und den Cylinder gelangt, zurückgeführt
+        habe, doch mit der Verallgemeinerung, daß die gegebene
+        Größe <m>TZ</m> nicht schon durch die Form der Fragestellung
+        einer Begrenzung unterworfen war.  Darum ist der Diorismus
+        nun nicht mehr überflüssig, wenn auch sein Resultat nur das
+        <!-- page 246 (PDF 263) -->
+        selbstverständliche wird, daß das Segment kleiner als das
+        Sphäroid sein muß.  Die Anwendung der Gleichung der Ellipse
+        kann möglicherweise hier eine einfachere Reduktion auf
+        die Proportion <xref ref="ch11-eq-7"/> ergeben haben, als diejenige ist, welche wir
+        in der Schrift über die Kugel und den Cylinder fanden.
+    </p>
+    <p>
+        Was endlich die stumpfwinkligen Konoide, d. h. die hyperbolischen
+        Umdrehungshyperboloide betrifft, so bestimmt Archimedes
+        das Volumen ihrer Segmente in der Weise, daß die
+        Forderung der Aufgabe für ihn genau mit der Gleichung
+        <md>
+            y^2 x \frac{3a + x}{2a + x} = \Gamma
+        </md>
+        zusammenfällt, worin <m>2a</m> die Länge desjenigen Durchmessers
+        des Hyperboloids bedeutet, welcher durch den Mittelpunkt des
+        begrenzenden ebenen Schnittes geht, <m>x</m> das Stück, welches auf
+        diesem Durchmesser zwischen der Fläche und der Ebene abgeschnitten
+        wird, <m>y</m> den Abstand vom Mittelpunkt des Schnittes
+        bis zu einem von den Punkten der Schnittkurve, welche
+        zugleich in einer festen, durch den Durchmesser gehenden
+        Ebene liegen, und <m>\Gamma</m> ein als ein rechtwinkliges Parallelepipedon
+        dargestelltes Volumen.  Nach der Gleichung des in der Diametralebene
+        liegenden hyperbolischen Schnittes steht <m>y^2</m> in
+        einem konstanten Verhältnis zu <m>x(2a + x)</m>; die aufgestellte
+        Gleichung verwandelt sich also in
+        <md>
+            x^2 (3a + x) = b^2 c
+        </md>
+        wo <m>b^2 c</m> ein neues bekanntes rechtwinkliges Parallelepipedon,
+        das auf eine für die Lösung bequeme Form gebracht ist,
+        bedeutet, oder in die Proportion <m>\frac{b^2}{x^2} = \frac{3a + x}{c}</m>, die mit der
+        bei der früheren Aufgabe aufgestellten Proportion <xref ref="ch11-eq-7"/> zusammenfällt,
+        wenn man <m>x = DX</m> einen Punkt auf der <em>Verlängerung</em>
+        der gegebenen Strecke <m>DZ</m> (<m>= 3a</m>) über <m>D</m> hinaus
+        bestimmen läßt.  Die Aufgabe fällt also nach Archimedes'
+        eigener Volumenbestimmung zusammen mit einer derjenigen
+        Formen für die kubische Gleichung ohne das Glied vom ersten
+        Grade, welche bei Aufgaben, die das Kugelsegment betrafen,
+        nicht benutzt wurden.  Man darf also annehmen, daß Archimedes
+        <!-- page 247 (PDF 264) -->
+        auch in diesem Fall die Gleichung gelöst habe, und
+        dann liegt durchaus kein Grund vor zu glauben, daß diese
+        ihm irgend welche Schwierigkeit in dem Falle dargeboten
+        haben würde, wo der gesuchte Punkt auf der Verlängerung
+        über <m>Z</m> hinaus liegen soll, oder wo die Gleichung die Form
+        <m>x^3 - ax^2 - b^2 c = 0</m> hat.  Wie Archimedes' Lösung einer
+        solchen Gleichung auch beschaffen gewesen ist: wir sehen
+        schon aus seinen eigenen Schriften, daß er dieselbe in voller
+        Allgemeinheit gelöst hat (doch so, daß die Bestimmung der
+        positiven und negativen Wurzeln einer und derselben Gleichung
+        für ihn <em>verschiedene</em> Aufgaben darbot).  Wir haben ihm
+        deshalb <em>nicht zu viel</em> beigelegt, wenn wir annehmen, daß
+        die von Eutokius gefundene Lösung diejenige war, welche er
+        benutzte.  Im übrigen ist der Umstand, daß diese Lösung
+        eben das leistet, was Archimedes nach seinen eigenen Äußerungen
+        vermochte, noch ein Grund mehr für die Annahme,
+        daß er gerade sie gebraucht hat.
+    </p>
+    <p>
+        Hiermit ist indessen nicht entschieden, daß die Lösung
+        solcher kubischen Gleichungen <em>zuerst</em> von Archimedes gefunden
+        worden ist.  Im Gegenteil: die Vollständigkeit der Behandlung
+        und der Umstand, daß ebendiese Gleichungen sich in
+        einfachen geometrischen, mit der Darstellung quadratischer Gleichungen
+        übereinstimmenden Formen darstellen lassen, zeigen,
+        daß dieselben recht wohl als selbständige Aufgaben auftreten
+        konnten.  Das von Eutokius gefundene Manuskript, von dem
+        sich nicht entscheiden läßt, ob es die Anwendung auf die besondere
+        Aufgabe von der Kugel enthalten hat<!-- Original: footnote 1 --><fn>
+        Eutokius bezeichnet die Punkte der Figur nicht durch dieselben Buchstaben,
+        welche sich in der Schrift des Archimedes finden.</fn>, kann dann
+        ein Bruchstück von einer selbständigen Behandlung der erwähnten
+        trinomischen Gleichungen sein, die glücklicherweise gerade
+        den Fall einbegreift, wo dieselben Veranlassung geben, Bedindungen<!-- As printed: "Bedin-" / "dungen" -->
+        für die Möglichkeit der Lösung aufzustellen.  Eine
+        solche Behandlung kann älter sein als Archimedes, und der
+        Grund, weshalb er sich damit begnügt die Kugelteilung auf die
+        Gleichung zurückzuführen, mag dann der sein, daß er die
+        <!-- page 248 (PDF 265) -->
+        Lösung derselben als bekannt betrachtet, wenigstens für seine
+        Leser in Alexandria, wohin er die Schrift sandte.  In solchem
+        Falle wird das Versprechen, am Schlusse einen Diorismus und
+        eine Lösung zu geben, welches <em>Diokles</em> nicht kennt oder nicht
+        beachtet, wahrscheinlich ein Versuch<!-- Original: footnote 1 --><fn>
+        Diese Annahme ist um so mehr zulässig, als in dem überlieferten
+        Text der Beweis dieses Satzes unzweifelhafte Einschiebsel enthält, die
+        zum Teil bereits zu Eutokius' Zeit vorhanden waren (vergl. Archimedes,
+        herausg. v. Heiberg, I, S. 213, Anm. 2).</fn> sein, der später eingeschobenen<!-- As printed: "einge-" / "schobenen ist" --> ist, um zu erklären, weshalb für den Augenblick
+        keine Lösung gegeben wird.  <em>Oder</em> Archimedes kann selbst
+        eine Lösung der vorliegenden Aufgabe gefunden, und sich dann,
+        gerade weil er die weiter reichende Anwendbarkeit der in der
+        Gleichung ausgedrückten <em>allgemeineren</em> Aufgabe kannte oder
+        vorhersah, vorgenommen haben dieselbe hinterher besonders
+        zu behandeln, und so wirklich selbst das Versprechen gegeben
+        haben, das der Text enthält.  Das von Eutokius gefundene
+        Manuskript kann also entweder davon herrühren, daß Archimedes
+        wirklich seinen Vorsatz ausgeführt hat, oder es kann
+        die Tradition darüber enthalten, wie er verfahren ist.  Diese
+        beiden Erklärungen sind natürlicher als die, daß die Lösung
+        bereits zu Diokles' und Dionysodorus' Zeiten aus allen Abschriften
+        der Bücher über die Kugel und den Cylinder verschwunden
+        gewesen sein sollte, nachdem sie einmal in dieser
+        Schrift gestanden hatte.
+    </p>
+    <p>
+        Durch das Gesagte haben wir auch einen Beitrag erhalten
+        für die Beantwortung der zu Anfang dieses Abschnittes erhobenen
+        Frage, ob der Name <sq>körperliche Aufgaben</sq> sich nicht
+        auf die Darstellung solcher Aufgaben durch kubische Gleichungen
+        beziehen könne.  Hat man diese Gleichungen wirklich selbständig
+        behandelt, so war es ja auch ganz natürlich, daß man
+        ihnen selbst oder den Aufgaben, welche sich durch sie ausdrücken
+        ließen, einen besonderen Namen gab.  Von größerer
+        Bedeutung ist indessen die umgekehrte Betrachtung, und diese
+        ist es, welche der Frage nach dem Ursprunge der Benennung
+        <sq>körperliche Aufgaben</sq> ihr größtes Interesse verleiht.  Hat der
+        Name <sq>körperliche Aufgaben</sq> wirklich ursprünglich die von uns
+        <!-- page 249 (PDF 266) -->
+        vermutete, an und für sich natürlichste Bedeutung gehabt, so
+        ist dieser Name ein Zeugnis für das Gewicht, welches man
+        auf die Zurückführbarkeit der Aufgaben auf kubische Gleichungen
+        legte, also auch für die große Bedeutung, welche man
+        der Lösung dieser Gleichungen zuerkannte.  Da <em>Archimedes</em>,
+        wie wir gesehen haben, die Lösung von wenigstens einer wichtigen
+        Klasse dieser Gleichungen, auf welche sich die übrigen
+        sogar ziemlich leicht zurückführen lassen, gekannt hat, so muß
+        man <em>jedenfalls mehr den Griechen als den Arabern
+        das Verdienst der graphischen Behandlung kubischer
+        Gleichungen durch Kegelschnitte zuerkennen</em>; aber
+        haben wir Recht mit unserer Annahme über den Namen <sq>körperliche
+        Aufgaben</sq>, so können wir hierbei nicht stehen bleiben:
+        das Verdienst <em>diese Gleichungen</em>, deren algebraische Lösung
+        später die Wiedergeburt der theoretischen Mathematik in Europa
+        einleiten sollte, <em>begriffsmäßig aufgestellt zu haben</em>
+        würde dann auch bereits den <em>Griechen</em> angehören.
+    </p>
+    <p>
+        Indes müssen wir uns hier beeilen hinzuzufügen, daß
+        selbst <em>die</em> Kenntnis der kubischen Gleichungen und ihrer Behandlung,
+        die wir mit voller Bestimmtheit <em>Archimedes</em> haben
+        beilegen können, sich nichtsdestoweniger ziemlich rasch verloren
+        hat.  So sehen wir, daß bereits <em>Diokles</em>, der nach
+        Cantor spätestens etwa 100 v. Chr. gelebt haben muß, mit der
+        Bedeutung einer kubischen Gleichung nicht bekannt ist.  Er
+        sagt nämlich von Archimedes' Kugelteilung<!-- Original: footnote 1 --><fn>Vergl. Archimedes, herausg. v. Heiberg, III, S. 190.</fn>, daß diese die
+        Frage auf <q>eine andere Aufgabe, welche er nicht im Buche
+        über die Kugel und den Cylinder löst</q>, zurückführe.  Die
+        Lösung der ursprünglichen Aufgabe, die er darauf selbst anführt
+        und die wir am Schlusse dieses Abschnittes mitteilen werden,
+        ist nun allerdings von der Art, daß sie auf Grund einer Verallgemeinerung,
+        die er einführt, einer Gleichung dritten Grades
+        mit allen vier Gliedern entspricht, aber es ist überhaupt keine
+        Rede davon dieselbe in einer einzelnen Gleichung oder Proportion
+        auszudrücken.  Er verfährt insofern eleganter, als er die
+        Bestimmung der Kegelschnitte, durch welche die Aufgabe gelöst
+        <!-- page 250 (PDF 267) -->
+        wird, direkt an diese anschließt; aber gerade dadurch wird
+        seine Behandlung <em>nicht</em> zu einer Lösung der kubischen Gleichung.
+        Etwas anders verhält es sich wohl mit der Kugelteilung,
+        die dem (nach Cantor) etwas jüngeren <em>Dionysodorus</em> verdankt
+        wird, da dieser<!-- Original: footnote 1 --><fn>Archimedes, herausg. v. Heiberg, III, S. 180.</fn> wirklich die Gleichung
+        <md>
+            x^2 (a - x) = b^2 c,
+        </md>
+        ausgedrückt durch dieselbe Proportion wie bei Archimedes,
+        löst; aber nichts deutet darauf hin, daß er in der Zurückführung
+        auf die genannte Gleichung oder Proportion, welche
+        er von Archimedes entlehnt, irgendwelche umfassendere Methode
+        erblickt.  Es ist nämlich weder von einer durch die
+        Gleichung bestimmten allgemeineren Aufgabe noch von einem
+        Diorismus die Rede.  Indessen giebt er faktisch eine neue
+        Lösung derselben kubischen Gleichung <mdash/> die sich auch als
+        eine Verallgemeinerung von Menächmus' Lösung der reinen
+        kubischen Gleichung betrachten läßt <mdash/> nämlich durch die
+        Schnittpunkte der beiden Kegelschnitte
+        <md>
+            y^2 = c(a - x) \quad \text{und} \quad xy = bc.
+        </md>
+    </p>
+    <p>
+        Es wird nun von Interesse sein auch die nächsten Nachfolger
+        von Archimedes zu betrachten, und besonders zu untersuchen,
+        ob es wahrscheinlich ist, daß <em>Apollonius</em> kubische
+        Gleichungen in ihren erwähnten antiken Formen als besondere
+        Aufgaben gekannt habe.
+    </p>
+    <p>
+        Aus Apollonius' Vorreden<!-- Original: footnote 2 --><fn>Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> geht unzweifelhaft hervor,
+        <em>sowohl</em> daß man vor seiner Zeit nicht nur viele Aufgaben
+        mittels der Schnittpunkte zweier Kegelschnitte gelöst, sondern
+        auch Mittel gekannt hat, um die Anzahl der Lösungen solcher
+        Aufgaben zu bestimmen, <em>als auch</em> daß er selbst, im dritten
+        Buch durch die Vervollständigung der Grundlage für die Lehre
+        von den körperlichen Örtern, und im vierten Buch durch eine
+        vollständigere und besser begründete Bestimmung der höchsten
+        Anzahl von Schnittpunkten zwischen zwei Kegelschnitten die
+        Mittel für solche Auflösungen und Diskussionen wesentlich entwickelt
+        und verbessert hat.
+    </p>
+    <p>
+        <!-- page 251 (PDF 268) -->
+        Alles, was sich in diesen Büchern findet, weist indessen
+        mehr auf eine direkt geometrische Behandlung aller Aufgaben
+        hin, welche sich auf dem angegebenen Wege lösen lassen, als
+        auf eine Behandlung der Gleichungen dritten Grades, auf welche
+        <em>ein Teil</em> dieser Aufgaben sich zurückführen läßt.  Namentlich
+        muß es, wenn man an die Lösung der kubischen Gleichungen
+        denkt, die wir dem Archimedes zugeschrieben haben, auffallend
+        erscheinen, daß im vierten Buch nichts besonderes über die
+        Anzahl von Schnittpunkten zwischen einer Hyperbel und einer
+        Parabel, deren Axe einer Asymptote parallel ist, gesagt wird.
+        Daß man aber <mdash/> wie wir schon im <xref ref="ch9" text="custom">neunten Abschnitt</xref> berührt
+        haben <mdash/> diesem Umstande keine zu große Bedeutung beilegen
+        darf, sieht man, wenn man zu Apollonius' fünftem Buche
+        übergeht, in dem sich zeigt, daß er bei seinen eigenen Untersuchungen
+        in 51, 58 und 62 gerade die Schnittpunkte von
+        zwei solchen Kurven benutzt und, ohne nähere Begründung,
+        die richtige Anzahl von Schnittpunkten angiebt.  Es sieht
+        also vielmehr so aus, als ob Apollonius, der im vierten Buch
+        allein das Maximum von Schnittpunkten vor Augen hat, den
+        Einfluß des erwähnten Parallelismus als bekannt oder einleuchtend
+        betrachtet hat <mdash/> ebensowohl wie den Einfluß
+        gleicher Asymptotenrichtung für zwei Hyperbeln.  Möglicherweise
+        können solche Fälle in <em>Konons</em> früherer Behandlung
+        desselben Gegenstandes, die Apollonius erwähnt, untersucht
+        worden sein.  Ja wir können sagen, daß dies entweder der
+        Fall gewesen sein muß, oder auch daß Konon den Einfluß
+        eines solchen Parallelismus gleichfalls als einleuchtend betrachtet
+        haben muß, wenn anders seine Untersuchungen die
+        von Apollonius hervorgehobene Bedeutung für den Diorismus
+        von Aufgaben, die durch Kegelschnitte gelöst werden, gehabt
+        haben sollen; denn bei den einfachsten von diesen Aufgaben,
+        die man wohl aller Wahrscheinlichkeit nach zu Konons Zeit
+        gekannt hat, geben eine Hyperbel und eine Parabel in der angegebenen
+        Lage zu einander die nächstliegenden Lösungen.  Solche
+        Kurven wurden dann auch <mdash/> außer bei der hier besprochenen
+        Lösung kubischer Gleichungen <mdash/> in der einen der von Menächmus
+        gegebenen Bestimmungen der beiden mittleren Proportionalen
+        <!-- page 252 (PDF 269) -->
+        benutzt, die im übrigen selbst keine Veranlassung zur
+        Untersuchung der Anzahl der Auflösungen gegeben hat.
+    </p>
+    <p>
+        Man darf also aus dem, was sich bei Apollonius findet,
+        keine Schlüsse <em>gegen</em> eine frühere selbständige Behandlung
+        der kubischen Gleichungen ziehen wollen.  Vielmehr wird die
+        Art und Weise, wie er Konon erwähnt, in Verbindung mit
+        dem, was wir sonst über ältere Anwendungen körperlicher
+        Örter wissen, ein neuer Grund <em>für</em> die Annahme einer solchen
+        Behandlung sein.  Man sieht nämlich hieraus, daß die Anzahl der
+        Aufgaben, welche mittels der Schnittpunkte von Kegelschnitten
+        behandelt worden sind, nicht gut auf die wenigen beschränkt
+        gewesen sein kann, welche uns aufbewahrt sind, von denen
+        mehrere sogar durchaus keine Veranlassung zu einem Diorismus
+        geben.  Man kann aus dem von Apollonius erwähnten Widerspruch
+        von Nikoteles' Seite schließen, daß bereits Konon ausdrücklich
+        das Ziel verfolgte, Mittel anzugeben, um die Anzahl
+        von Lösungen für die Aufgaben, welche durch Kegelschnitte
+        gelöst werden, zu bestimmen; aber das Bedürfnis nach diesen
+        Mitteln deutet darauf hin, daß Klassen von diesen Aufgaben
+        existierten, für deren Lösung man eingehendere Regeln besaß,
+        und dann ist der Gedanke an keine andere Klasse so naheliegend,
+        wie der an die geometrischen Formen der kubischen
+        Gleichung.
+    </p>
+    <p>
+        Aus dem, was hier über <em>Apollonius</em> und <em>Diokles</em>
+        gesagt ist, läßt sich eine Erklärung dafür entnehmen, wie es
+        hat geschehen können, daß die Lösung der kubischen Gleichungen
+        durch Kegelschnitte zu den Zeiten des letztgenannten
+        vergessen war, nachdem <em>Archimedes</em> dieselbe ganz oder
+        teilweise gekannt hatte.  Diese Erklärung wird sich am besten
+        an eine zusammenfassende Darstellung der Art und Weise
+        anschließen lassen, wie die in diesem Abschnitt behandelten
+        Untersuchungen und Theorien in Übereinstimmung mit den
+        von uns mitgeteilten Thatsachen sich entwickelt haben können.
+        Wenn wir nun diese von uns vermutete Entwicklungsgeschichte
+        als ein wahrscheinliches <em>Resultat</em> unserer Mitteilungen hervortreten
+        lassen, so müssen wir doch zugleich bemerken, daß sie
+        wohl kaum die einzige mögliche Erklärung der besprochenen
+        <!-- page 253 (PDF 270) -->
+        Thatsachen abgeben wird, daß man vielmehr diese Thatsachen
+        und nicht ihren geschichtlichen Zusammenhang als
+        sichere Ausbeute unserer Untersuchung zu betrachten hat.
+        Unsere Vermutung läßt sich folgendermaßen darstellen:
+    </p>
+    <p>
+        Als man sah, mit wie großem Erfolge sich Operationen
+        mit ebenen Figuren anwenden ließen, um die Lösung geometrischer
+        Aufgaben zu finden, und als man auf diesem Wege
+        die Aufgaben, die wir quadratische Gleichungen nennen, gelöst
+        und zugleich gesehen hatte, wie viele verschiedenartige andere
+        Aufgaben sich auf diese zurückführen ließen, so war der Versuch
+        nahe gelegt, etwas ähnliches, aber weitergehendes dadurch
+        zu erreichen, daß man auf entsprechende Weise mit Würfeln
+        und Parallelepipeden verfuhr.  Besonders naheliegend war es
+        <mdash/> wie in den meisten der betrachteten Beispiele <mdash/> die Aufgaben,
+        welche andere Volumina betrafen, auf Relationen zwischen
+        den genannten beiden Körpern zurückzuführen.  Die
+        Analogie mußte die Hoffnung erwecken, daß zweierlei gelingen
+        würde: erstens die reine kubische Gleichung zu lösen oder die
+        Multiplikation des Würfels auszuführen, und zweitens auch allgemeinere
+        kubische Gleichungen durch Umstellung und Umformung
+        der Parallelepipeda, welche in der stereometrischen Darstellung
+        derselben vorkamen, auf jene einfachere Gleichung oder auf
+        die mit ihr identische Bestimmung von zwei mittleren Proportionalen
+        zurückzuführen.  Dies letztere Bestreben, dessen Verwirklichung
+        eine Lösung der allgemeinen kubischen Gleichung in
+        dem Sinne, wie sie erst von den Italienern zur Zeit der Renaissance
+        erreicht wurde, gewesen sein würde, hatte keinen Erfolg
+        und hat keine anderen Spuren hinterlassen als eben den Namen
+        <sq>körperliche Aufgaben</sq>.
+    </p>
+    <p>
+        Dagegen gelang es die beiden mittleren Proportionalen zu
+        bestimmen oder den Würfel zu multiplicieren, und man nannte
+        dann wegen ihrer Verwendbarkeit für diese Zwecke die von
+        Archytas, Eudoxus und Menächmus gefundenen Kurven, von
+        denen überdies die ersteren Raumkurven waren und die letzteren,
+        die Kegelschnitte, auf stereometrischem Wege erzeugt
+        wurden, <sq>körperliche Örter</sq>.  Daß man diesen Namen, der, als
+        man nach und nach sich auf die Benutzung von Kegelschnitten
+        <!-- page 254 (PDF 271) -->
+        beschränkte, nur auf diese angewendet wurde, allein mit der
+        Multiplikation des Würfels verband, war nichts widersinniges
+        zu einer Zeit, wo man noch hoffte alle körperlichen Aufgaben
+        auf diese Bestimmung zurückführen zu können; aber der Name
+        <sq>körperliche Örter</sq> <em>kann</em> auch entstanden sein, nachdem Archimedes
+        oder ein früherer Mathematiker gefunden hatte, daß
+        auch andere kubische Gleichungen sich mit Hülfe von Kegelschnitten
+        lösen ließen.
+    </p>
+    <p>
+        Durch diese letzte Entdeckung mußte es den Anschein
+        gewinnen, als ob man dasselbe erreicht hätte, was man durch
+        stereometrische Operationen erstrebt hatte.  Selbst wenn es
+        nämlich jetzt gelingen sollte durch diese Operationen Aufgaben
+        auf reine kubische Gleichungen zurückzuführen, so erforderte
+        die Lösung dieser die Benutzung von Kegelschnitten, mit deren
+        Hülfe man sie nun auch ohne diese Reduktion lösen konnte.
+        Die stereometrischen Operationen mußten dann forfallen<!-- As printed: "forfallen" -->.  Wir
+        finden dieselben nicht mehr bei Archimedes, wenn er <mdash/> oder
+        der Verfasser des von Eutokius gefundenen Manuskriptes <mdash/>
+        auch fortfährt die stereometrische Darstellung der Gleichung
+        selbst zu benutzen.
+    </p>
+    <p>
+        Indessen behielten die kubischen Gleichungen <mdash/> in ihrer
+        stereometrischen Form oder in der Form von Proportionen <mdash/>
+        immer noch ihre Bedeutung als einfache Aufgaben, deren
+        Lösung als bekannt vorausgesetzt werden konnte, und auf
+        die sich mannigfache andere Aufgaben zurückführen ließen.
+        Da man aber keine andere Lösung als die graphische durch
+        Kegelschnitte kannte, so mußte auch diese Bedeutung sich
+        verlieren, weil die Lehre von den Kegelschnitten, namentlich
+        durch Apollonius, sich derartig entwickelte, daß man reichere
+        Mittel erhielt <em>direkt</em> die Kurven zu bestimmen, durch welche
+        vorgelegte Aufgaben gelöst werden konnten, ja daß man in
+        den Stand gesetzt wurde dies ebenso leicht zu erreichen wie
+        die Umformung in eine kubische Gleichung.  Diese Umformung
+        war nämlich durch die damals existierenden Mittel nicht immer
+        leicht durchführbar.  Man war auch schon vor Apollonius'
+        Zeit auf Aufgaben gestoßen, die sich durch die Kegelschnitte
+        lösen ließen, die man aber nicht auf kubische Gleichungen
+        <!-- page 255 (PDF 272) -->
+        zurückzuführen vermochte, nämlich mehrere solche,
+        deren nächstliegende algebraische Darstellung eine Gleichung
+        <em>vierten</em> Grades ist.  Da nun überdies Apollonius, bei dem
+        man bald gewohnheitsmäßig alle Aufklärungen über Kegelschnitte
+        suchte, nichts über deren besondere Anwendung auf
+        kubische Gleichungen mitteilte, so wird es verständlich, daß
+        diese und ihre Lösungen dem Vergessen anheimfielen zu einer
+        Zeit, wo die Auflösbarkeit durch Kegelschnitte als eine gemeinsame
+        Eigenschaft einer umfassenderen Klasse von Aufgaben,
+        als die alten körperlichen Aufgaben waren, hervortrat.  Dann
+        wurde es natürlich, wie bei Pappus geschehen ist, auf diese
+        umfassendere Klasse die Benennung <sq>körperliche Aufgaben</sq> zu
+        übertragen.  Diese haben demnach ihrerseits diesen Namen von
+        den zu ihrer Lösung dienenden körperlichen Örtern erhalten,
+        die wiederum <mdash/> nach der hier aufgestellten Vermutung <mdash/>
+        den körperlichen Aufgaben im älteren und engeren Sinne ihren
+        Namen verdanken.
+    </p>
+    <p>
+        Von diesen letzteren haben wir ausschließlich in diesem
+        Abschnitt gesprochen.  Es bleibt uns also übrig die körperlichen
+        Aufgaben im umfassenderen Sinne zu betrachten, nämlich
+        alle solche Aufgaben, welche die Griechen mittels zweier
+        sich durchschneidender Kegelschnitte gelöst haben ohne sie
+        erst auf kubische Gleichungen zurückzuführen, sowohl diejenigen,
+        bei welchen sie eine solche Reduktion hätten benutzen
+        <em>können</em>, als auch diejenigen, welche in der zunächstliegenden
+        algebraischen Darstellung durch eine Gleichung vierten Grades
+        ausgedrückt werden.  Daß sie diese letzten Aufgaben auf
+        irgend eine Weise, die unserer Lösung der Gleichungen vierten
+        Grades entspricht, methodisch auf Gleichungen dritten Grades
+        zurückgeführt haben sollten, davon findet sich keine Spur.  Es
+        genügte ihnen, sie alle mit Hülfe von Kegelschnitten zu behandeln.
+    </p>
+    <p>
+        Mit diesen körperlichen Aufgaben in dem weiteren Sinne,
+        in dem Pappus das Wort nimmt, werden wir uns in den
+        beiden folgenden Abschnitten beschäftigen; aber bereits hier
+        werden wir ein Beispiel dafür erhalten, wenn wir zu den in
+        diesem Abschnitt behandelten Kugelteilungen nun diejenige
+        <!-- page 256 (PDF 273) -->
+        hinzufügen, welche von <em>Diokles</em> herrührt, die interessant ist
+        durch die Freiheit, mit der die Kegelschnitte benutzt werden.
+        Es ist nämlich bei dieser, wie schon erwähnt, keine Rede von
+        der Zurückführung auf eine kubische Gleichung.
+    </p>
+    <!-- Fig. 42 is set at the left of the lines "aber etwas verallgemeinert ..." to "Verhält-". -->
+    <!-- Original: Fig. 42 -->
+    <figure xml:id="ch11-figure-42">
+        <caption/>
+        <image source="ch11-figure-42" width="26%">
+            <description>
+                <p>
+                    A horizontal line through <m>L</m>, <m>A</m>, <m>D</m>, <m>X</m>, <m>B</m>, <m>R</m>,
+                    <m>C</m> from left to right, with <m>L</m> and <m>A</m> close together at the left end.
+                    A vertical line runs down from <m>L</m> to <m>A_1</m>, and a short vertical stands at
+                    <m>C</m> up to <m>C_1</m>.  The straight line <m>A_1 C_1</m> rises to the right through
+                    <m>B</m>.  An arc of an ellipse runs from <m>A_1</m> up through <m>D</m> and <m>M</m>
+                    and over to <m>C_1</m>.  A branch of a hyperbola comes down through <m>M</m> and
+                    <m>B</m>.  The vertical through <m>X</m> joins <m>M</m> above the horizontal line to
+                    <m>X_1</m> on the line <m>A_1 C_1</m> below it.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        <em>Diokles</em> benutzt<!-- Original: footnote 1 --><fn>Archimedes, herausg. v. Heiberg, III, S. 188 ff.</fn> <em>Archimedes'</em> Analysis bis zur Bildung
+        der ersten Gleichungen <xref ref="ch11-eq-5"/> [<xref ref="ch11-eq-5" text="custom">S. 238</xref> und <xref ref="ch11-figure-40" text="custom">Fig. 40</xref>], die er
+        aber etwas verallgemeinert, indem
+        er sagt, daß es darauf ankomme
+        eine gegebene Strecke <m>DB</m> (<xref ref="ch11-figure-42" text="custom">Fig. 42</xref>)
+        so in einem Punkte <m>X</m> zu teilen,
+        daß wenn man an den beiden
+        Enden von <m>DB</m> die unbekannten
+        Strecken <m>LD</m> und <m>BR</m> hinzugefügt,
+        das Verhältnis <m>\frac{LX}{XR}</m> einen gegebenen
+        Wert erhält und die Verhältnisse
+        <m>\frac{LD}{DX}</m> und <m>\frac{BR}{XB}</m> gleich den Verhältnissen
+        zwischen einer gegebenen Strecke und beziehungsweise
+        <m>XB</m> und <m>DX</m> werden.  Wenn wir nun die zuletztgenannte
+        gegebene Strecke mit <m>a</m> bezeichnen, die bei der Anwendung
+        auf die Kugelteilung der Radius <m>r</m> (<m>= \tfrac{1}{2} DB</m>) der Kugel ist,
+        und im übrigen dieselben Bezeichnungen wie früher benutzen
+        (<m>LX = k</m>, <m>XR = k'</m>, <m>DX = h</m>, <m>XB = h'</m>), so werden diese
+        Bestimmungen der gesuchten Punkte <m>L</m>, <m>X</m>, <m>R</m> in der modernen
+        Zeichensprache ausgedrückt durch die Gleichungen
+        <md>
+            <!-- Original: (1); the numbering restarts here at (1) for Diokles' solution -->
+            <mrow xml:id="ch11-eq-diokles-1" number="yes">\frac{k}{k'} = \frac{m}{n}, \qquad h + h' = 2r,</mrow>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch11-eq-diokles-2" number="yes">\frac{k - h}{h} = \frac{a}{h'}, \qquad \frac{k' - h'}{h'} = \frac{a}{h},</mrow>
+        </md>
+        in denen <m>h</m>, <m>h'</m>, <m>k</m> und <m>k'</m> unbekannt sind.  Die letzten Gleichungen
+        ergeben
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch11-eq-diokles-3" number="yes">\frac{h}{h'} = \frac{k - h}{a} = \frac{a}{k' - h'} = \frac{k}{h' + a} = \frac{h + a}{k'}.</mrow>
+        </md>
+        <!-- page 257 (PDF 274) -->
+        Statt hieraus nun, wie <em>Archimedes</em> thut, durch Elimination
+        eine Gleichung mit éiner Unbekannten zu bilden, befolgt
+        <em>Diokles</em> die Regel, welche Plücker innerhalb der modernen
+        analytischen Geometrie aufgestellt hat, nämlich die gegebenen
+        Bedingungen (Gleichungen) so weit möglich direkt zu benutzen
+        und denselben nicht durch eine Elimination ein verwickelteres
+        Aussehen zu geben.
+    </p>
+    <p>
+        Aus den Ausdrücken <xref ref="ch11-eq-diokles-1"/> und <xref ref="ch11-eq-diokles-3"/> für <m>\frac{k}{k'}</m> und <m>k \cdot k'</m> wird
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch11-eq-diokles-4" number="yes">k'^2 = \frac{n}{m} (h + a)(h' + a)</mrow>
+        </md>
+        abgeleitet, und außerdem hat man in <xref ref="ch11-eq-diokles-3"/>
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch11-eq-diokles-5" number="yes">(k' - h') h = a \cdot h'.</mrow>
+        </md>
+    </p>
+    <p>
+        Da <m>h' = 2r - h</m>, so drückt die letzte Gleichung aus, daß
+        <m>y = k' - h'</m> die im Punkte <m>X</m> errichtete Ordinate einer Hyperbel
+        ist, die sich leicht näher bestimmen läßt.  Da ferner
+        <m>h + a</m> und <m>h' + a</m> die Entfernungen des Punktes <m>X</m> von den
+        Punkten <m>A</m> und <m>C</m> angeben, die dadurch bestimmt sind, daß
+        <m>AD = BC = a</m> auf den Verlängerungen von <m>DB</m> abgetragen
+        wurden, so würde Gleichung <xref ref="ch11-eq-diokles-4"/> ausdrücken, daß <m>k'</m> die durch
+        <m>X</m> gehende Ordinate einer Ellipse mit der Axe <m>AC</m> ist.
+    </p>
+    <p>
+        Die Ordinaten <m>y</m> und <m>k' = y + h'</m> haben indessen hier
+        verschiedene Bedeutungen.  Die Ordinate <m>k'</m> darf deshalb nicht
+        von der gegebenen geraden Linie selbst aus gerechnet werden,
+        sondern von der, deren Ordinate in dem beweglichen Punkte <m>X</m>
+        den Wert <m>-h'</m> hat, d. h. von der Linie <m>BA_1</m> aus, die in <m>B</m>
+        mit der gegebenen einen Winkel von 45<degree/> bildet.  Wird die
+        Ordinate <m>k'</m>, welche in <m>X</m> senkrecht auf <m>AC</m> steht, von der
+        Linie <m>A_1 B</m> aus als <m>X_1 M</m> gerechnet, so wird der Ort für ihren
+        Endpunkt <m>M</m> eine Ellipse mit dem Durchmesser <m>A_1 C_1</m>, dessen
+        Verhältnis zu dem, den Ordinaten parallelen, konjugierten Durchmesser
+        gleich <m>\sqrt{2 \frac{m}{n}}</m> wird.
+    </p>
+    <p>
+        Die Ordinate des Schnittpunktes dieser Ellipse und der
+        oben erwähnten Hyperbel trifft die gegebene gerade Linie in
+        dem gesuchten Teilungspunkte <m>X</m>.
     </p>
 </chapter>
