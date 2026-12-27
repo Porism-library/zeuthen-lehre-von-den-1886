@@ -1,0 +1,16 @@
+entry: ch18
+decisions:
+  - pdf_page: 414
+    where: "Hieraus folgt, daß △ALC ∼ △DBO (inline, before display after Fig. 70)"
+    reviewers: [checks]
+    severity: minor
+    verdict: question
+    note: "Zooms of the full-size photograph (p414lines, p414-simsign, -simsign2, -simsign3, -simsign4) show a clean, unbroken wavy sign between „△ALC“ and „△DBO“, set at the height of the triangles. Its curl looks more like the reversed tilde ∽ (\\backsim, left end high, right end low) than like ∼. But even the tightest crop is only about 90 px wide, so I cannot be sure which way it turns. There is no other similarity or tilde sign in this chapter, nor on PDF 405–424, to compare it with, and no other entry uses \\sim or \\backsim. The mathematics needs a similarity sign but does not care which way it curls, so it cannot decide between them. The transcription keeps \\sim. Someone needs to decide from the photograph whether the book prints ∼ or ∽ for similarity, and add that rule to conventions.md, which I may not edit."
+  - pdf_page: 421
+    where: "Second paragraph, quotation „mehrere¹) … gelöst und bewiesen sind“"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation holds footnote 1, and PreTeXt's q takes only inline text, not fn. That is why the transcription uses lq/rq, and it says so in a comment. These give the same printed quotes „…“, and the page matches: the footnote mark comes after „meh-rere“ and the closing quote before the full stop."
+summary: "No changes to the transcription. The worker's check on \\sim (PDF 414) is left as a minor question even after zooming the full-size photograph: the sign is a similarity tilde, probably curled as ∽, but there is nothing nearby to compare it with, and whether the book should write \\sim or \\backsim needs a conventions rule. The lq/rq quotation on PDF 421 was rejected, since a footnote cannot sit inside q. Claude found nothing."
