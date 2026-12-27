@@ -213,7 +213,7 @@
         muß, dessen Tangente <m>QN</m> dem Durchmesser <m>OP</m> parallel ist.
         Man hat nämlich, wenn <m>RP</m> und <m>SQ</m> die Ordinaten von <m>P</m>
         und <m>Q</m> sind, welche je zu einem der gegebenen Durchmesser
-        gehören (nach Gleichung III<!-- XREF: ch3, Gleichung III --> im <xref ref="ch3" text="custom">dritten Abschnitt</xref>):
+        gehören (nach Gleichung <xref ref="ch3" text="custom">III</xref> im <xref ref="ch3" text="custom">dritten Abschnitt</xref>):
         <md>
             <mrow>\frac{PR^2}{OR\cdot MR} = \frac{b^2}{a^2} = \frac{OS\cdot NS}{SQ^2}.</mrow>
         </md>
@@ -258,7 +258,7 @@
         welcher dem Halbmesser <m>OQ \left(= \frac{d}{2}\right)</m> konjugiert ist, gleich
         <m>OP</m> ist.  Nennt man den zum Durchmesser <m>d</m> gehörenden Parameter
         <m>p</m>, so ist <m>c^2 = p\cdot d</m>; aber nach Satz 50 des ersten
-        Buchs (vergl. unseren <xref ref="ch3" text="custom">dritten Abschnitt</xref>, Fig. 14<!-- XREF: ch3, Fig. 14 -->) wird <m>p</m> bestimmt
+        Buchs (vergl. unseren <xref ref="ch3" text="custom">dritten Abschnitt</xref>, <xref ref="ch3-figure-14" text="custom">Fig. 14</xref>) wird <m>p</m> bestimmt
         durch <m>2\cdot\frac{QD}{QE}\cdot QN</m>.  Man erhält also:
         <md>
             <mrow>c^2 = p\cdot d = \frac{4\cdot QD\cdot QN\cdot QO}{QE}.</mrow>

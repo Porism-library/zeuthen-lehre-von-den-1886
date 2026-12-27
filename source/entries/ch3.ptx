@@ -447,7 +447,7 @@
     <p>
         Die Aufgabe wird ganz auf dieselbe Weise für die Hyperbel
         gelöst [53].  Für die Parabel wird sie, wenn wir dieselben
-        Bezeichnungen wie in <xref ref="ch3-figure-14" text="custom">Fig. 14</xref><!-- Original: footnote 1 --><fn>Vergleiche im Folgenden Fig. 21<!-- XREF: ch4, Fig. 21 -->.</fn> benutzen, wo dann die Durchmesser
+        Bezeichnungen wie in <xref ref="ch3-figure-14" text="custom">Fig. 14</xref><!-- Original: footnote 1 --><fn>Vergleiche im Folgenden <xref ref="ch4-figure-21" text="custom">Fig. 21</xref>.</fn> benutzen, wo dann die Durchmesser
         durch <m>B</m> und <m>E</m> mit Parallelen zu vertauschen sind,
         <!-- page 74 (PDF 91) -->
         dadurch gelöst, daß die Senkrechte auf <m>ED</m> in <m>D</m> den Durchmesser
