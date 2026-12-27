@@ -1,8 +1,1114 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 10. Über die Bestimmung körperlicher Örter -->
+<!-- Printed heading: "Zehnter Abschnitt." with the subtitle below it in sans-serif type, partway down p. 202. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("7tem") are written on the line. -->
+<!-- The run-in numbers 1. to 7. that begin paragraphs are <paragraphs> titled with the bare number. -->
+<!-- Products printed with a raised or baseline dot (AD . AZ) are written \cdot. -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Bestimmung körperlicher Örter</title>
+
+    <!-- page 202 (PDF 219) -->
     <p>
-        Not yet transcribed (printed pages 202-226).
+        Wir haben im Vorhergehenden gesehen und es wird uns
+        auch von anderer Seite her bestätigt werden, daß die Alten
+        eine große Menge <em>geometrischer Örter für Punkte von
+        einer gegebenen Eigenschaft</em> kannten.  <em>Apollonius</em> hat
+        zwei Bücher, die allerdings verloren gegangen sind, über die
+        uns aber Pappus<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 660 ff.</fn> berichtet, über <em>ebene Örter</em> geschrieben,
+        d. h. über solche, die ausschließlich gerade Linien oder Kreise
+        werden.  Von einer umfangreichen Bekanntschaft mit solchen
+        zeugt ferner der Umstand, daß eine große Menge von Euklids
+        Porismen durch Lösung der darin enthaltenen Aufgaben in
+        Ortstheoreme umgewandelt werden würden.  Was <em>körperliche
+        Örter oder solche, die Kegelschnitte werden</em>,
+        betrifft, so enthalten die Sätze aus der Lehre von den Kegelschnitten
+        viele derselben, wenn sie auch bei Apollonius als
+        Eigenschaften an den Kegelschnitten ausgesprochen werden und
+        nicht umgekehrt nachgewiesen wird, daß Punkte von einer
+        gegebenen Eigenschaften notwendig auf einem Kegelschnitt
+        liegen, und auf welche Weise dieser sich dadurch bestimmen
+        läßt.  So werden alle die Sätze, welche wir als Darstellungen
+        des Kegelschnittes durch eine gewisse Gleichung oder als Er<!-- page 203 (PDF 220) -->zeugungsarten
+        des Kegelschnittes bezeichnet haben, in Wirklichkeit
+        mit Sätzen über Örter zusammenfallen.  Auf direktere Art
+        scheinen dagegen die Sätze über Örter in einer solchen Schrift,
+        wie <em>Aristäus</em>' Bücher über körperliche Örter, entstanden zu
+        sein, und wenn Apollonius in der Vorrede zu seinen Kegelschnitten
+        unter den körperlichen Örtern, zu deren Bestimmung
+        und Diskussion die Sätze des dritten Buchs nützlich sein sollen,
+        den Ort zu vier Geraden hervorhebt, so darf man auch für
+        die übrigen als gültig annehmen, was jedenfalls für diesen gilt,
+        daß sie keineswegs bloße Umformungen oder Umkehrungen der
+        in diesem Buch ausdrücklich vorkommenden Sätze sind.  Mit
+        Beziehung auf Euklids Porismen haben wir die Annahme gemacht,
+        daß ein großer Teil der Örter, welche Apollonius im Auge hat,
+        die Örter seien, welche unter verschiedenen Formen durch projektivische
+        Büschel hervorgebracht werden.
+    </p>
+    <p>
+        Indessen deuten Apollonius' Angaben über die Anwendung
+        des dritten Buchs zur Bestimmung körperlicher Örter kaum
+        ausschließlich auf Örter hin, welche im voraus in der Einschränkung
+        bekannt waren, die durch Apollonius' Erweiterung
+        bekannter Sätze auf zusammengehörende Hyperbeläste aufgehoben
+        wurde.  Er will sicherlich zugleich den Nutzen hervorheben,
+        den sie gewähren konnten, wenn entweder die Aufgabe,
+        die Beschaffenheit des geometrischen Orts für Punkte zu finden,
+        die einer gegebenen Bedingung genügen, gestellt wurde, oder
+        im Verlauf einer Untersuchung von selbst sich darbot.
+    </p>
+    <p>
+        Daß dies durchaus zu dem Gebrauche stimmt, den die
+        Alten von geometrischen Örtern machten, sehen wir aus dem
+        Anfang von Pappus' 7tem Buch<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 634.</fn>.  Die älteren Schriften, welche
+        in diesem Buche besprochen und kommentiert werden, und zu
+        denen außer einigen mehr elementaren Werken z. B. auch
+        Apollonius' Kegelschnitte und Euklids Porismen gehören, sollen
+        nämlich nützlich sein <q>für diejenigen, welche sich, nachdem sie
+        über die ersten Elemente hinausgelangt sind, <em>durch Konstruktion
+        von Linien</em> Fertigkeit in der Lösung gestellter
+        Aufgaben erwerben wollen</q>, d. h. Fertigkeit in der Lösung von
+        <!-- page 204 (PDF 221) -->
+        Aufgaben durch Benutzung geometrischer Örter.  Man mußte
+        also um Aufgaben zu lösen die Beschaffenheit geometrischer,
+        durch eine geometrische Eigenschaft bestimmter Örter finden,
+        und zwar auch solcher Örter, die Kegelschnitte waren.  Es
+        <em>wurden</em> also Aufgaben <em>gestellt</em>, welche die Bestimmung
+        <em>neuer</em> körperlicher Örter erforderten.
+    </p>
+    <p>
+        Ein Zeugnis dafür, daß man sich bewußt war, es lasse
+        sich eine unbegrenzte Anzahl Aufgaben über die Bestimmung
+        geometrischer Örter stellen, haben wir auch in einer späteren
+        Äußerung von Pappus, die allerdings unmittelbar nur <q>ebene
+        Örter</q> betrifft.  Er wirft nämlich<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 662.</fn> einigen neueren Schriftstellern
+        vor, daß sie neue Bestimmungen ebener Örter zu
+        denen hinzugefügt hätten, deren ausdrückliche Aufstellung die
+        Alten für richtig gehalten haben, und bemerkt dazu, daß <em>es
+        unendlich viele Örter geben würde, wenn man alles
+        hierher gehörige sammeln wollte</em>.  Pappus muß dann
+        auch gemeint haben, daß in den Werken, welche er kommentiert,
+        nicht nur Sätze vorgelegt werden, welche zu Beweisen
+        für die Richtigkeit der einmal bekannten Sätze über Örter benutzt
+        werden können, sondern auch Hülfsmittel zur Bestimmung
+        <em>neuer</em> Örter.  Wir haben hier also <mdash/> wenn es dessen noch
+        bedürfte, nachdem wir gezeigt haben, daß die Alten faktisch
+        so viele geometrische Örter kannten <mdash/> ein Zeugnis dafür, daß
+        man im Altertum sich nicht nur mit den Sätzen über Örter
+        beschäftigte, welche die theoretischen Untersuchungen an sich
+        mit sich brachten, sondern daß man sich ausdrücklich mit den
+        Untersuchungen beschäftigte, welche Chasles in seiner Schrift
+        über Euklids Porismen <em>Ortsprobleme</em><!-- Original: footnote 2 --><fn>Vergl. die Anmerkung S. 181<!-- XREF: ch8, page 181 (PDF 198), the footnote on that page about Chasles' "Ortsprobleme" (probably) -->.</fn> nennt.  Für unsere
+        Kenntnis der alten Geometrie hat es große Bedeutung zu
+        prüfen, welche Hülfsquellen und Wege den Alten bei solchen
+        Untersuchungen zu Gebote standen.  Um diese richtig zu würdigen,
+        wird es zweckmäßig sein, dieselben mit der Behandlung
+        zu vergleichen, welche die analytische Geometrie denselben
+        Aufgaben zu Teil werden läßt, und das kann überdies geschehen
+        <!-- page 205 (PDF 222) -->
+        ohne daß man nötig hat übermäßig weit von den der alten
+        analytischen Methode eigentümlichen Formen abzuweichen.
+    </p>
+    <p>
+        Zunächst ist es selbstverständlich, daß jeder Fortschritt
+        in der Lehre von der Geraden, dem Kreise oder dem Kegelschnitt
+        neue Mittel zur Bestimmung ebener oder körperlicher
+        Örter für Punkte, welche gegebenen Bedingungen genügen, an
+        die Hand giebt.  Ganz besonders wird das für jeden neuen
+        Satz über Örter gelten, selbst wenn derselbe in wenig vollständiger
+        Form als ein <foreign xml:lang="el">τόπος</foreign> vorgelegt wird, dessen Vervollständigung
+        durch genauere Bestimmung der Geraden, des Kreises
+        oder des Kegelschnittes keine besondere Erfindungsgabe beansprucht.
+        Ein neuer Satz über Örter liefert nämlich eine
+        Form mehr, von der man erwarten darf, daß sie zur Umformung
+        und dadurch zur Bestimmung der gesuchten Örter
+        dienen könne.  Er spielt in dieser Hinsicht dieselbe Rolle wie
+        in der analytischen Geometrie eine neue Form, welche die
+        Gleichung der entsprechenden Kurve durch Beziehung auf ein
+        anderes Koordinatensystem oder durch neue Konstantenbestimmungen
+        erhält.
+    </p>
+    <p>
+        Es ist nicht zu bezweifeln, daß die vielen bekannten Sätze
+        wirklich diese Rolle gespielt haben, indem sie den, der sie
+        kannte, mit einer Fülle von Anknüpfungspunkten versahen,
+        die man sicherlich überall, wo es möglich war, für die Behandlung
+        von Ortsproblemen benutzt hat.  Dieser Weg, der
+        allerdings der beste ist, wenn man selbst <em>neue</em> Sätze über
+        Örter <em>finden</em> will um anderen Ortsprobleme zur Lösung aufzugeben,
+        kann auch <em>oft</em> zu der schnellsten Lösung von diesen
+        führen, aber er gewährt nicht die Gewißheit <em>immer</em> und
+        <em>sicher</em> an dieses letzte Ziel zu gelangen.  Dies erreicht man in
+        der analytischen Geometrie nicht durch die Kenntnis der <em>vielen</em>
+        Formen der Gleichung, sondern gerade durch das Festhalten
+        an den <em>wenigen Grundtypen</em> derselben, der Gleichung
+        ersten Grades für die Gerade, und der zweiten Grades für die
+        Kegelschnitte, in Verbindung mit den Vereinfachungen, welche
+        sich ergeben, wenn der Kegelschnitt ein Kreis oder eine Parabel
+        wird, oder wenn derselbe eine besonders einfache Lage mit
+        Beziehung auf das Koordinatensystem hat.
+    </p>
+    <!-- page 206 (PDF 223) -->
+    <p>
+        Wir wenden uns nun zur Untersuchung der hiermit verwandten
+        <em>Hülfsquellen zur Lösung von Ortsproblemen,
+        die den Griechen zu Gebote standen</em>, und daran wollen
+        wir, soweit Mittel vorhanden sind, eine Untersuchung darüber
+        anschließen, wie weit sie <em>wirklich</em> diese Hülfsmittel <em>benutzt
+        haben</em>.
+    </p>
+    <p>
+        Wenn eine Aufgabe über die Bestimmung eines Orts vorgelegt
+        war, so konnten die Alten, wie ich bereits im <xref ref="ch3" text="custom">dritten
+        Abschnitt</xref> berührt habe, ganz ebenso wie wir eine Analysis
+        dadurch vornehmen, daß sie einen beliebigen Punkt des Orts
+        auf ein Koordinatensystem bezogen, und dann die verlangte
+        Eigenschaft durch eine Gleichung zwischen den Koordinaten
+        ausdrückten.  Die Systeme, welche sie zu benutzen verstanden,
+        waren, wie wir gesehen haben, teils Parallelkoordinaten, teils
+        solche, die man sich leicht mit Parallelkoordinaten vertauscht
+        denken konnte.  Die in diesen anderen Systemen ferner enthaltenen
+        Punkte und Linien gewährten noch reichere Mittel,
+        als uns in den nackten Parallelkoordinatensystemen zu Gebote
+        stehen, um eine solche Wahl zu treffen, bei der man schon
+        im voraus erkennen konnte, daß sie der Gleichung eine einfachere
+        Form geben würde.  Gleichungen, die in den gegebenen
+        konstanten und in den variablen Größen von höherem als dem
+        ersten Grade waren, mußten auf die in unserem <xref ref="ch1" text="custom">ersten Abschnitt</xref>
+        beschriebenen Arten aufgestellt werden, nämlich teils
+        durch Vertauschung unserer Streckenprodukte mit Flächen, teils
+        durch Vertauschung mit Rauminhalten, teils endlich durch Anwendung
+        von Verhältnissen zur Einführung fernerer Faktoren.
+        Doch war die räumliche Darstellung und Einführung <em>variabler</em>
+        Faktoren durch Verhältnisse zu beschwerlich, als daß die Methode
+        eine über die Bestimmung von Kurven zweiter Ordnung
+        oder von körperlichen Örtern hinausgehende Anwendung finden
+        konnte.
+    </p>
+    <p>
+        Insofern die gefundene Gleichung unter eine schon bekannte
+        Form gehörte oder sich unmittelbar in eine solche umwandeln
+        ließ, mußte man durch Anwendung der für diese bekannten
+        Bestimmung den gesuchten geometrischen Ort vollständig bestimmt
+        erhalten.  Es kommt hier also darauf an einen Über<!-- page 207 (PDF 224) -->blick
+        über die einfachsten bekannten Formen zu gewinnen,
+        welche den griechischen Mathematikern, so weit wir direkt
+        wissen oder mit Sicherheit schließen können, zur unmittelbaren
+        Verfügung standen.  In Verbindung hiermit wollen wir die
+        Anwendungen zur Bestimmung von Örtern aufsuchen, welche
+        von <em>jeder</em> einzelnen gemacht sind.
+    </p>
+
+    <!-- Original: 1. (run-in number) -->
+    <paragraphs xml:id="ch10-part-1">
+        <title>1</title>
+        <p>
+            Daß den Griechen bekannt war, daß der Ort eine Gerade
+            werden mußte, wenn die Gleichung <em>entweder</em> unter die
+            Formen
+            <md>
+                ax + by + C = 0, \quad y = \alpha x + c
+            </md>
+            gehörte, wo wir wie früher durch griechische Buchstaben Verhältnisse
+            (unbenannte Zahlen), durch die kleinen lateinischen
+            Strecken und durch die großen lateinischen Flächen bezeichnen,
+            <em>oder</em> wenn dieselbe durch Vertauschung des benutzten komplicierteren
+            Koordinatensystems mit einem Parallelkoordinatensystem
+            diese Form annahm, ist klar.  Eine solche Gleichung
+            mußte nämlich durch eine Verlegung des Koordinatensystems,
+            die ihnen keine Schwierigkeiten verursachte <mdash/> z. B. an den
+            Durchschnittspunkt der Geraden mit einer der Koordinatenaxen
+            <mdash/> die Form <m>y = \alpha x</m> annehmen.
+        </p>
+        <p>
+            Wir haben auch gesehen, daß Apollonius bei der geometrischen
+            Darstellung der Gleichung für einen Kegelschnitt,
+            nämlich <m>y^2 = px + \alpha x^2</m>, <m>p + \alpha x</m> als Ordinate einer geraden
+            Hülfslinie darstellte.  Die angegebenen Formen sind im übrigen
+            speciell in solchen miteinbegriffen, welche in <em>Euklids</em> Porismen,
+            namentlich in dem bekannten ersten Porisma, geometrisch
+            ausgedrückt sind.
+        </p>
+        <p>
+            Ein direkteres Zeugnis für den Gebrauch dieser Darstellung
+            finden wir in Pappus' Inhaltsangabe von Apollonius' verlorenem
+            Werk über <em>ebene Örter</em><!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 660<ndash/>671.</fn>.  Unter den zum ersten Buch
+            gehörigen Sätzen findet sich der folgende <mdash/> von dem wir nur
+            die besonderen Aufstellungen specieller Fälle fortlassen <mdash/> als
+            VI aufgeführt:
+        </p>
+        <p>
+            Wenn man von einem Punkte an zwei der Lage nach
+            gegebene Geraden unter gegebenen Winkeln gerade Linien zieht,
+            <!-- page 208 (PDF 225) -->
+            und die Summe der einen von diesen und einer solchen, welche
+            in einem gegebenen Verhältnis zu der anderen steht, gegeben
+            ist, so wird der Punkt auf einer der Lage nach gegebenen
+            Geraden liegen.
+        </p>
+        <p>
+            Hierin ist die ausdrückliche Angabe enthalten, daß die
+            Gleichung
+            <md>
+                x + \alpha y = b,
+            </md>
+            worin aber <m>\alpha</m> und <m>b</m> positiv sind, eine gerade Linie darstellt.
+        </p>
+        <p>
+            Daß man zu Appollonius' Zeit verstand, solchen Darstellungen
+            eine weitere Anwendung zu geben, wird ferner durch
+            einen so allgemeinen Satz wie den folgenden (VII) bezeugt, der
+            ausdrückt, daß der geometrische Ort für einen Punkt, der so bestimmt
+            ist, daß seine Abstände von einer <em>beliebigen Anzahl</em>
+            der Lage nach gegebener Geraden eine Gleichung ersten Grades
+            befriedigen, eine gerade Linie wird.  Doch ist derselbe in dieser
+            Aufstellung der Begrenzung unterworfen, daß die Gleichung
+            als homogen in den variablen Abständen von den Linien vorausgesetzt
+            wird, und daß das Vorzeichen von einem der Glieder
+            dem aller übrigen entgegengesetzt ist.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 2. (run-in number) -->
+    <paragraphs xml:id="ch10-part-2">
+        <title>2</title>
+        <p>
+            Daß die Gleichung in rechtwinkligen Koordinaten
+            <md>
+                x^2 + y^2 + ax + by + C = 0
+            </md>
+            einen Kreis darstellt, sieht man durch eine Verlegung des
+            Koordinatensystems und Anwendung des pythagoreischen Lehrsatzes;
+            um das aber auf diesem Wege zu erfahren muß man
+            die Bestimmung des Punktes kennen, nach dem der Anfangspunkt
+            verlegt werden soll, nämlich des Kreismittelpunktes.  Der
+            Kunstgriff, welcher bei dieser Bestimmung angewandt wird,
+            besteht wie bekannt nur in einer zweimaligen Anwendung
+            desselben Kunstgriffes, der bei der Lösung von Gleichungen
+            zweiten Grades benutzt wird (nämlich der Addition von <m>\frac{a^2}{4}</m>
+            und <m>\frac{b^2}{4}</m>, um <m>ax</m> und <m>by</m> in die quadratischen Glieder hineinzuziehen),
+            und damit waren die Griechen, wie wir gesehen
+            haben, schon vor Euklids Zeit bekannt.
+        </p>
+        <p>
+            Mit Bestimmtheit läßt sich freilich keine wirkliche Benutzung
+            dieser zweimaligen Anwendung eines bekannten Verfahrens
+            <!-- page 209 (PDF 226) -->
+            nachweisen.  Indessen ist aus <em>Apollonius</em>' <em>ebenen Örtern</em>
+            ersichtlich, daß die Griechen jedenfalls dem Resultat nach dasselbe
+            erreicht haben, wenn auch auf einem anderen Wege, der
+            ihnen von vornherein näher gelegen haben mag.  Wir haben
+            nämlich (besonders im <xref ref="ch4" text="custom">vierten Abschnitt</xref>) hervorgehoben, daß
+            die Gleichungen, welche die Alten entwickelten, von unserer
+            algebraischen Darstellung derselben nicht nur dadurch abwichen,
+            daß sie Flächen enthielten statt unserer Streckenprodukte,
+            sondern auch dadurch, daß sie das in einzelnen Gliedern
+            gaben, was wir in mehreren ausdrücken.  Wo dies nicht der
+            Fall war, suchte man es so bald wie möglich durch Zusammenziehen
+            zu erreichen.  In der obenstehenden Gleichung des
+            Kreises wird man dann sofort für <m>x^2 + y^2</m> das Quadrat des
+            Abstandes vom Anfangspunkt oder <m>r^2</m> gesetzt haben, und
+            <m>ax + by + C</m> wird zusammengezogen sein, z. B. in das Rechteck
+            aus der Strecke <m>a</m> und dem Stück, welches auf einer Parallelen
+            zur Abscissenaxe zwischen dem Punkte <m>(x, y)</m> und der geraden
+            Linie <m>ax + by + C = 0</m> abgeschnitten wird.  Dies letzte Rechteck
+            ist demjenigen gleich, welches aus dem senkrechten Abstande
+            des Punktes <m>(x, y)</m> von dieser geraden Linie und einer
+            neuen konstanten Strecke <m>a'</m> gebildet wird.  In dem rechtwinkligen
+            Koordinatensystem mit demselben Anfangspunkt,
+            dessen Ordinatenaxe der Geraden <m>ax + by + C = 0</m> parallel
+            ist, wird der Kreis also durch eine Gleichung von der Form
+            <md>
+                r^2 + a'(x - c) = 0
+            </md>
+            dargestellt werden, wo <m>x = c</m> die neue Gleichung für die Linie
+            <m>ax + by + C = 0</m> ist, <m>x - c</m> also das Stück, welches auf der
+            neuen Abscissenaxe zwischen einem festen Punkt und dem
+            Fußpunkt der Ordinate des Kurvenpunktes <m>(x, y)</m> abgeschnitten
+            wird.  Daß diese neue Gleichung einen Kreis darstellt, wird
+            ausdrücklich von Apollonius in dem 3ten der ebenen Örter des
+            zweiten Buches ausgesprochen, die Pappus anführt<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 666.</fn>.  Um die
+            Richtigkeit dieses Satzes einzusehen ist nur eine <em>einmalige</em>
+            Anwendung des früher erwähnten, von der Auflösung der
+            <!-- page 210 (PDF 227) -->
+            Gleichungen zweiten Grades her bekannten Kunstgriffs erforderlich.
+        </p>
+        <p>
+            Durch eine weitergehende Benutzung des zweiten Buches
+            von Apollonius' ebenen Örtern wird man, ebenso wie oben
+            bei der geraden Linie, bestätigt finden, daß die Alten in der
+            That die angeführten Hülfsmittel benutzt haben.  Der Satz V
+            in Pappus' Bericht ist nämlich von einer solchen Allgemeinheit,
+            daß sich von vornherein kein Koordinatensystem darbietet, in
+            welchem die Gleichung des beschriebenen Orts eine einfachere
+            Form annimmt als die Gleichung eines vollkommen beliebigen
+            Kreises.  Es muß also eine Reduktion der soeben beschriebenen
+            Art, die allerdings den speciellen Satz IV als Zwischenglied
+            enthalten haben kann, vorgenommen sein um darzuthun, daß
+            der Ort wirklich ein Kreis ist.
+        </p>
+        <p>
+            Der Satz V sagt nämlich aus, daß der geometrische Ort
+            für einen Punkt, der so bestimmt wird, daß die Summe der
+            Flächeninhalte von Figuren, die gegebenen Figuren ähnlich sind
+            und auf den Verbindungslinien des Punktes mit einer beliebigen
+            Anzahl gegebener Punkte konstruirt werden, eine gegebene
+            Größe hat <mdash/> oder, wie man jetzt sagen würde, in der Weise,
+            daß die Quadrate der Verbindungslinien einer Gleichung ersten
+            Grades (mit positiven Koefficienten) genügen <mdash/> ein Kreis ist.
+            In Satz IV werden nur zwei Punkte betrachtet.
+        </p>
+        <p>
+            Daß der Ort auch ein Kreis wird, wenn in dieser Gleichung
+            Glieder von der Form <m>ax</m> hinzugefügt werden, wo <m>x</m> die
+            Projektion vom Abstande des laufenden Punktes von einem
+            festen Punkte auf eine feste Gerade bedeutet, wird in etwas
+            weniger allgemeiner Form in VI ausgedrückt.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 3. (run-in number) -->
+    <paragraphs xml:id="ch10-part-3">
+        <title>3</title>
+        <p>
+            Die Gleichung
+            <md>
+                y^2 = \alpha x^2 + bx + C
+            </md>
+            läßt sich, wenn die dadurch dargestellte Kurve die Linie <m>y = 0</m>
+            schneidet, auf die wohlbekannte Form <m>y^2 = px + \alpha x^2</m> bringen.
+            Jedenfalls aber kann man durch eine einmalige Anwendung des
+            für die Auflösung quadratischer Gleichungen benutzten Kunstgriffs
+            zu der Form
+            <md>
+                y^2 = \alpha x^2 + D
+            </md>
+            <!-- page 211 (PDF 228) -->
+            gelangen.  Auf eine geometrische Einkleidung dieser Form trafen
+            wir in Apollonius' erstem Buche [41]; dieselbe war also auch
+            bekannt.
+        </p>
+        <p>
+            Für die Anwendung der Gleichungsform <xref ref="ch10-part-3" text="custom">3</xref> teilt <em>Pappus</em>
+            einige Beispiele mit, deren gegenseitiger Zusammenhang Aufklärungen
+            giebt, die auch in anderen Beziehungen von Wichtigkeit
+            sind.
+        </p>
+        <p>
+            In dem ersten Beispiel<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 280<ndash/>285.</fn> wird der geometrische Ort für
+            den Eckpunkt <m>B</m> eines Dreiecks <m>ABC</m>, dessen Eckpunkte <m>A</m>
+            und <m>C</m> festliegen, bestimmt (<xref ref="ch10-figure-37" text="custom">Fig. 37</xref>), wenn <m>\angle C = 2\angle A</m>.
+            Fällt man die Senkrechte <m>BD</m> und macht <m>DE = CD</m>, so wird
+            offenbar <m>AE = BE</m>.  Nun ergiebt sich die Gleichung
+            <md>
+                BD^2 = AE^2 - DE^2,
+            </md>
+            <!-- The page prints a stray point between B and D in this display ("B.D^2"); read as BD^2, the ordinate named in the next line. -->
+            die, wenn <m>BD</m> als die Ordinate <m>y</m> betrachtet und die Abscisse <m>x</m>
+            des Punktes <m>D</m> von einem beliebigen Punkt der Linie <m>AC</m> an
+            gerechnet wird, offenbar die verlangte Form hat.  Doch werden
+            in Folge der Behandlungsart der Alten die beiden Glieder der
+            rechten Seite nicht zu einer dreigliedrigen Größe entwickelt,
+            sondern im Gegenteil nach der bekannten Regel für die Verwandlung
+            der Differenz von Quadraten in éin Glied zusammengezogen.
+            Ist <m>EZ = DE</m>, so erhält man
+            <md>
+                BD^2 = AD\cdot AZ.
+            </md>
+            Nun ist <m>CD = \frac{1}{3}CZ</m>.  Bestimmt man dann <m>H</m> so, daß <m>CH =
+            \frac{1}{3}CA</m>, so wird die Differenz <m>CH - CD = DH = \frac{1}{3}ZA</m>.  Dadurch
+            wird die Gleichung aber
+            <md>
+                BD^2 = 3AD\cdot HD,
+            </md>
+            <!-- page 212 (PDF 229) -->
+            und diese drückt aus, daß <m>B</m> auf einer Hyperbel mit den
+            Scheitelpunkten <m>A</m> und <m>H</m> liegt.  Der zu dieser Axe gehörende
+            Parameter ist <m>3AH</m>.  Ist umgekehrt eine Hyperbel, deren Parameter
+            dreimal so groß wie die Hauptaxe ist, mit der Axe <m>AH</m>
+            gegeben, so läßt sich der Punkt <m>C</m> dadurch bestimmen, daß
+            man <m>HC = \frac{1}{2}AH</m> abträgt.
+        </p>
+        <!-- Original: Fig. 37 (set in the text column of p. 211, PDF 228) -->
+        <figure xml:id="ch10-figure-37">
+            <caption/>
+            <image source="ch10-figure-1" width="40%">
+                <description>
+                    <p>
+                        A triangle <m>ABC</m> standing on a horizontal base <m>AC</m>, with <m>B</m> above and to
+                        the right of the middle.  The perpendicular <m>BD</m> drops from <m>B</m> to the base, and a line
+                        runs from <m>B</m> to the point <m>E</m> on the base.  Along the base, from left to right, lie
+                        <m>A</m>, <m>Z</m>, <m>E</m>, <m>H</m>, <m>D</m>, <m>C</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Man sieht, daß die genauere Bestimmung des geometrischen
+            Orts hier aus der gegebenen Eigenschaft mit derselben Sicherheit
+            und <mdash/> wenn man nur stets seine Afmerksamkeit auf die
+            Figur richtet <mdash/> etwa mit derselben Leichtigkeit abgeleitet wird
+            wie durch die analytische Geometrie.
+        </p>
+        <p>
+            Pappus fügt eine andere Bestimmung desselben Orts
+            hinzu, welche <q>einige</q> benutzt haben.  Beschreibt man einen
+            Kreis um das Dreieck <m>ABC</m> (<xref ref="ch10-figure-38" text="custom">Fig. 38</xref>, wo die Buchstaben dieselbe
+            Bedeutung haben wie in <xref ref="ch10-figure-37" text="custom">Fig. 37</xref>), und steht <m>FG</m> senkrecht
+            auf der Mitte von <m>AC</m>, so ist <m>\angle FCG = \angle A = \frac{1}{2}\angle C</m>.
+            Folglich ist
+            <md>
+                \frac{AF}{FD} = \frac{AG}{GB} = \frac{AC}{CB},
+            </md>
+            woraus, da <m>AF = \frac{1}{2}AC</m>, folgt, daß
+            <md>
+                <!-- Original: (a) -->
+                <mrow xml:id="ch10-eq-a">CB = 2FD \quad\text{oder}\quad \frac{BD^2 + CD^2}{FD^2} = 4. \tag{a}</mrow>
+            </md>
+            Aus der letzten Gleichung, welche offenbar die hier behandelte
+            Form hat, schließt Pappus <em>unmittelbar</em>, daß der Ort eine
+            Hyperbel ist<!-- Original: footnote 1 --><fn>Wenn Pappus sagt, daß die Kurve eine <em>Hyperbel</em> wird, sobald
+            das letzgenannte Verhältnis konstant ist, so hat er offenbar nur vergessen
+            anzuführen, daß dieser konstante Wert dann größer als 1
+            sein muß.</fn>.
+        </p>
+        <!-- Original: Fig. 38 (set in the text column of p. 212, PDF 229) -->
+        <figure xml:id="ch10-figure-38">
+            <caption/>
+            <image source="ch10-figure-2" width="40%">
+                <description>
+                    <p>
+                        A long flat arc of a circle through <m>A</m>, <m>B</m> and <m>C</m>, over the horizontal chord
+                        <m>AC</m>.  On <m>AC</m> lie, from left to right, <m>A</m>, <m>F</m>, <m>D</m>, <m>C</m>.  Short verticals
+                        rise from <m>F</m> to <m>G</m> and from <m>D</m> to <m>B</m>; lines join <m>A</m> to <m>G</m> and on to
+                        <m>B</m>, <m>B</m> to <m>C</m>, and <m>G</m> to <m>C</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Daß bereits <em>Euklid</em> in einem anderen Falle denselben
+            <!-- page 213 (PDF 230) -->
+            Schluß gemacht hat, geht hervor aus Pappus' zweitem Hülfssatz
+            zu Euklids Oberflächenörtern (<foreign xml:lang="el">τόποι πρὸς ἐπιφανείᾳ</foreign>)<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 1004 ff.  Vergl. unseren <xref ref="ch19" text="custom">neunzehnten Abschnitt</xref>.</fn>.  Wenn
+            Pappus dort nämlich einen vollständigen Beweis dafür aufstellt
+            und durchführt, daß der geometrische Ort für die Punkte, deren
+            Abstände von einem gegebenen Punkt und einer gegebenen
+            Geraden in einem gegebenen Verhältnis stehen (wie in <xref ref="ch10-figure-38" text="custom">Fig. 38</xref>
+            die Abstände des Punktes <m>B</m> von <m>C</m> und der Geraden <m>FG</m>),
+            eine Ellipse, Parabel oder Hyperbel ist, je nachdem das Verhältnis
+            <m>\lesseqqgtr 1</m>, so muß Euklid diesen Satz in der angeführten
+            Schrift benutzt haben, und das Bedürfnis nach einem Hülfssatze
+            muß dadurch entstanden sein, daß er ihn nicht bewiesen hat.
+            Er muß ihn also entweder als einleuchtend oder als bekannt
+            betrachtet haben.  That er das erstere, so muß es deswegen
+            geschehen sein, weil die Gleichung die Form erhielt, mit der
+            wir uns hier beschäftigen, und man dann leicht die Bedingungen
+            dafür, daß die Kurve eine Ellipse, Parabel oder Hyperbel
+            wurde, verificieren konnte; der Umstand indessen, daß
+            Pappus diese Bedingungen mit anführt, macht die Annahme
+            wahrscheinlicher, daß Euklid einen Satz benutzt hat, der schon
+            im voraus bekannt war, und diese Annahme stimmt auch
+            damit überein, daß derselbe Satz, ohne selbst bewiesen zu
+            werden, Anwendung an den beiden verschiedenen Stellen gefunden
+            hat, welche wir hier angeführt haben.
+        </p>
+        <p>
+            Ist diese Annahme, daß die Beziehung eines Kegelschnittes
+            auf Brennpunkt und Leitlinie wohl bekannt war, richtig, so
+            darf man Pappus' unmittelbare Anwendung der Gleichung <xref ref="ch10-eq-a" text="custom">(a)</xref>
+            nicht als Beispiel für eine allgemeine Kenntnis der Gleichungsform
+            <m>y^2 = \alpha x^2 + bx + C</m> benutzen.  Dafür haben wir dann
+            aber eine neue speciellere Form erhalten, und es kann sich
+            als vorteilhaft erwiesen haben auf diese auch andere von den
+            Gleichungen zu reducieren, welche unter dieselbe allgemeine
+            Form gehören.  Ferner wird Pappus' Beweis der vorausgesetzten
+            Sätze neue und sehr lehrreiche Beispiele für die Kunstgriffe
+            liefern, welche bei der wirklichen Behandlung von Gleichungen
+            der hier besprochenen Form angewandt wurden.  Wir werden
+            <!-- page 214 (PDF 231) -->
+            darum diesen Beweis hier kurz wiedergeben, wobei wir wie
+            gewönlich die <mdash/> nach unserer Auffassung <mdash/> leitenden Gedanken
+            besonders hervorheben.
+        </p>
+        <p>
+            Ist (<xref ref="ch10-figure-39" text="custom">Fig. 39</xref>, in der wir die Buchstaben der Gleichung <xref ref="ch10-eq-a" text="custom">(a)</xref>
+            beibehalten haben)
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-1" number="yes">\frac{BD^2 + CD^2}{FD^2} = \lambda</mrow>
+            </md>
+            gegeben, so wird es, um auch hier die Glieder zusammenziehen
+            zu können, bequem sein auf der Linie <m>FC</m> den Punkt <m>I</m> so zu
+            bestimmen, daß
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-2" number="yes">\lambda = \frac{CD^2}{DI^2}.</mrow>
+            </md>
+            Wenn dann zugleich ein Punkt <m>I'</m> dadurch bestimmt wird, daß
+            <m>DI' = ID</m>, so erhält man
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-3" number="yes">\lambda = \frac{BD^2 + CD^2}{FD^2} = \frac{CD^2}{DI^2} = \frac{BD^2}{FD^2 - DI^2} = \frac{BD^2}{FI\cdot FI'}.</mrow>
+            </md>
+            Nun zeigt die Bestimmung der Punkte <m>I</m> und <m>I'</m>, daß die beweglichen
+            Punkte <m>D</m>, <m>I</m> und <m>I'</m> ähnliche Punktreihen bilden,
+            deren Ähnlichkeitspunkt der feste Punkt <m>C</m> ist.  Ist nun <m>H</m> der
+            Punkt, auf den <m>D</m> fällt, wenn <m>I</m> auf den gegebenen Punkt <m>F</m>
+            fällt, so wird einmal <m>H</m> bestimmt <m>\left(\text{durch } \frac{CH}{HF} = \sqrt{\lambda}\right)</m> und
+            zweitens das Verhältnis <m>\frac{FI}{HD}</m> bekannt <m>\left(= \frac{FC}{HC}\right)</m>.  Ist <m>A</m> der
+            Punkt, auf den <m>D</m> fällt, wenn <m>I'</m> auf <m>F</m> fällt, so wird <m>A</m> be<!-- page 215 (PDF 232) -->stimmt
+            <m>\left(\text{durch } \frac{CA}{AF} = \sqrt{\lambda}\right)</m> und das Verhältnis <m>\frac{FI'}{AD}</m> bekannt
+            <m>\left(= \frac{FC}{AC}\right)</m>.  Aus <xref ref="ch10-eq-3" text="custom">(3)</xref> folgt nun, daß <m>\frac{BD^2}{HD\cdot AD}</m> einen bekannten
+            Wert erhält.  <m>B</m> wird also auf einem Kegelschnitt mit den
+            Scheitelpunkten <m>H</m> und <m>A</m> liegen.  Ob dieser eine Ellipse oder
+            eine Hyperbel (wie in <xref ref="ch10-figure-39" text="custom">Fig. 39</xref>) wird, hängt davon ab, ob <m>D</m>
+            auf <m>AH</m> oder auf die Verlängerung von <m>AH</m> fällt, und dies
+            beruht wieder darauf, ob <m>C</m> auf <m>II'</m> oder auf die Verlängerung
+            von <m>II'</m> fällt, also davon, ob <m>\lambda \lessgtr 1</m>.
+        </p>
+        <!-- Original: Fig. 39 (set in the text column of p. 214, PDF 231) -->
+        <!-- The woodcut draws no curve; the dot to the left of the vertical through F is printed. -->
+        <figure xml:id="ch10-figure-39">
+            <caption/>
+            <image source="ch10-figure-3" width="40%">
+                <description>
+                    <p>
+                        A horizontal line with points, from left to right, <m>A</m>, <m>F</m>, <m>H</m>, <m>I</m>,
+                        <m>D</m>, <m>I'</m>, <m>C</m>.  A vertical line crosses it at <m>F</m>, and a small dot stands
+                        to the left of that vertical, above the line.  From <m>D</m> a vertical rises to <m>B</m>,
+                        and <m>B</m> is joined to <m>C</m>.  No curve is drawn.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Der Fall, wo <m>\lambda = 1</m> ist und die Kurve eine Parabel wird,
+            wird ganz auf dieselbe Weise behandelt, ist aber einfacher.
+        </p>
+        <p>
+            Die Übereinstimmung zwischen dieser Behandlungsart und
+            derjenigen, welche Pappus bei der von den Brennpunktseigenschaften
+            unabhängigen Bestimmung des ersten geometrischen
+            Orts anwandte, zeigt, daß man nicht nur die algebraischen
+            Schwierigkeiten bei der näheren Bestimmung eines durch die
+            Gleichung <m>y^2 = \alpha x^2 + bx + C</m> gegebenen Orts zu überwinden
+            verstand, sondern daß man sogar eine elegante Durchführung
+            dieser Bestimmung entwickelt hatte.  Doch läßt sich diese
+            Methode nur dann unmittelbar anwenden, wenn die <m>x</m>-Axe die
+            Kurve schneidet.  Ebenso wie die unter einander verschiedenen
+            Bestimmungen von Örtern, auf welche wir dieselbe bei Pappus
+            angewandt sehen, stammt sie selbst gewiß auch aus den
+            besten Tagen der griechischen Mathematik.  Ja es steht dem
+            nichts im Wege, daß sie bereits in <em>Aristäus</em>' <em>körperlichen
+            Örtern</em> benutzt worden sein kann, und daß der Beweis des
+            Hülfssatzes zu Euklids Oberflächenörtern eine mehr oder weniger
+            freie Wiedergabe von Beweisen für dieselben Sätze in jener
+            Schrift ist.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 4. (run-in number) -->
+    <paragraphs xml:id="ch10-part-4">
+        <title>4</title>
+        <p>
+            Wenn man für einen geometrischen Ort eine Gleichung
+            von der Form
+            <md>
+                py = x^2 + ax + B
+            </md>
+            gefunden hat, so wird die Umformung in
+            <md>
+                p\left(y - \frac{B - \frac{a^2}{4}}{p}\right) = \left(x + \frac{a}{2}\right)^2
+            </md>
+            <!-- page 216 (PDF 233) -->
+            nur eine einmalige Anwendung des bei der Auflösung der
+            quadratischen Gleichung benutzten Kunstgriffs erfordern.  Dadurch
+            findet man sofort, daß die dargestellte Kurve eine Parabel
+            ist.  Daß die Gleichung, welche durch die bei den Alten übliche
+            Zusammenziehung von Flächen eher noch die Form
+            <md>
+                p\left(y - \frac{B}{p}\right) = x(x + a)
+            </md>
+            annehmen würde, eine Parabel darstellt, welche sich leicht
+            bestimmen läßt, das wird im übrigen jedem klar gewesen sein,
+            der sich der Umformungen der Gleichung der Parabel erinnert,
+            welche <em>Archimedes</em> in der Schrift über die Quadratur der
+            Parabel vornimmt, und die wir im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> erwähnt
+            haben.  Die diesen entsprechende umgekehrte Umformung in
+            die gewöhnliche Form der Gleichung der Parabel würde sich
+            als ein Beispiel für die hier angegebene Bestimmung einer
+            Parabel durch die aufgestellte Gleichungsform auffassen lassen.
+            Eine Anwendung derselben zur wirklichen Bestimmung eines
+            vorher unbekannten geometrischen Orts wird man schwieriger
+            finden, da der Durchmesser, welcher die der Abscissenaxe
+            parallelen Sehnen halbiert, in der Regel so leicht zu bestimmen
+            sein wird, daß man ihn unmittelbar zur Axe des Koordinatensystems
+            nehmen kann; dadurch wird dann eine Reduktion
+            der Gleichung überflüssig.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 5. (run-in number) -->
+    <paragraphs xml:id="ch10-part-5">
+        <title>5</title>
+        <p>
+            Die Vereinigung von Gliedern in der Gleichung
+            <md>
+                xy + ax + by + C = 0,
+            </md>
+            welche zeigt, daß das Produkt der Abstände des Punktes
+            <m>(x, y)</m> von zwei geraden Linien konstant ist, fällt unmittelbar
+            in die Augen.  Wenn eine solche Gleichung vorgekommen ist,
+            wird man also gleich gewußt haben, daß dieselbe eine Hyperbel
+            mit diesen Linien als Asymptoten darstellt.
+        </p>
+        <p>
+            Obgleich eine Hyperbel, bezogen auf ihre Asymptoten,
+            allerdings der am häufigsten vorkommende Ort in den uns
+            aufbewahrten Lösungen <q>körperlicher Aufgaben</q> ist, so wird
+            es dennoch einige Schwierigkeiten haben direkte Beispiele für
+            die hier erwähnte Vereinigung von Gliedern zu finden, eben
+            weil die Asymptoten so leicht in die Augen fallen, daß man
+            <!-- page 217 (PDF 234) -->
+            die Untersuchung damit <em>begonnen haben</em> wird, den Ort auf
+            diese zu beziehen.  Doch kann es vielleicht erlaubt sein ein Beispiel
+            hierfür in <em>Diokles</em>' Darstellung einer Hyperbel zu sehen,
+            die er bei einer Kugelteilung benutzt, welche wir später, im
+            <xref ref="ch11" text="custom">11ten Abschnitt</xref>, als Beispiel für die Lösung einer körperlichen
+            Aufgabe mitteilen werden.  Die Hyperbel ist nämlich dadurch
+            bestimmt, daß man in einem beweglichen Punkte einer Strecke
+            <m>2r</m>, welcher diese Strecke in die Abschnitte <m>h</m> und <m>h'</m> teilt, eine
+            Ordinate <m>y</m> errichtet, die durch die Proportion
+            <md>
+                \frac{h}{h'} = \frac{a}{y}
+            </md>
+            bestimmt wird; betrachtet man <m>h</m> als Abscisse <m>x</m>, so giebt die
+            Proportion die Gleichung
+            <md>
+                xy = a(2r - x).
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- Original: 6. (run-in number) -->
+    <paragraphs xml:id="ch10-part-6">
+        <title>6</title>
+        <p>
+            Im <xref ref="ch4" text="custom">vierten Abschnitt</xref> haben wir gesehen, sowohl daß
+            die Gleichung
+            <md>
+                \alpha x^2 + \beta xy + \gamma y^2 = D
+            </md>
+            ein ziemlich unmittelbarer Ausdruck für den Flächensatz ist,
+            als auch wie der durch eine solche Gleichung dargestellte
+            Kegelschnitt sich näher bestimmen läßt.
+        </p>
+        <p>
+            Diese Form erhält z. B. die Gleichung für den Ort eines
+            Punktes, der unveränderlich auf einer unveränderlichen Strecke,
+            deren Endpunkte auf geraden Linien gleiten, belegen ist, sofern
+            man diese Linien zu Koordinatenaxen nimmt.  Im Altertum
+            hat man wenigstens einige Veranlassung gehabt diesen Ort zu
+            untersuchen, da man, wie aus einigen von Proklus mitgeteilten<!-- Original: footnote 1 --><fn>Ausg. von Friedlein, S. 106.</fn>
+            Betrachtungen des <em>Geminus</em> hervorgeht, den Ort in dem speciellen
+            Falle kannte, wo die beiden festen Geraden einen
+            rechten Winkel bilden.  Dieser Specialfall läßt sich jedoch hier
+            nicht als Beispiel benutzen, da bei demselben die Ellipse sofort
+            durch ihre Axengleichung bestimmt wird.
+        </p>
+        <p>
+            Der Flächensatz ist ein Hülfsmittel gewesen, das sich
+            immer zur Bestimmung körperlicher Örter benutzen ließ, deren
+            Mittelpunkt ein im voraus bekannter oder ein im voraus be<!-- page 218 (PDF 235) -->stimmbarer
+            Punkt war.  In solchen Fällen hat der Flächensatz
+            sich auch anwenden lassen, bevor derselbe durch Benutzung
+            des zweiten Hyperbelastes und der konjugierten Hyperbel seine
+            volle Ausdehnung erhielt, da man immer solche Koordinatenaxen
+            wählen konnte, welche selbst den geometrischen Ort
+            schnitten.  Deshalb ist er besonders wertvoll vor Apollonius'
+            Zeit gewesen, wo man das noch umfassendere Hülfsmittel, die
+            Bestimmung des Orts zu vier Geraden, nicht in seiner vollen
+            Ausdehnung besaß.
+        </p>
+        <p>
+            In Verbindung hiermit wollen wir an die Rolle erinnern,
+            welche der Flächensatz bei der Bestimmung des letztgenannten
+            Ortes selbst gespielt hat, wenn wir auch annehmen, daß diese
+            Anwendung den Potenzsatz als Zwischenglied enthalten habe.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 7. (run-in number) -->
+    <paragraphs xml:id="ch10-part-7">
+        <title>7</title>
+        <p>
+            Wir wollen nun zu der allgemeinen Bestimmung solcher
+            körperlicher Örter übergehen, welche nicht mit gegebenen
+            Linien und Punkten in solcher Verbindung stehen, daß durch
+            Beziehung auf diese ihre Darstellung eine der vorher erwähnten
+            einfacheren Formen erhält.  Nimmt man dann einige von den
+            Linien der Figur zu Koordinatenaxen, so wird <em>die Gleichung
+            nur vom zweiten Grade werden</em>.
+        </p>
+        <p>
+            Eine kleine Vereinfachung dieser Gleichung wird man
+            indessen immer dadurch erreichen können, daß man einen
+            Punkt des gesuchten Ortes selbst zum Anfangspunkt nimmt.
+            Dadurch wird die Gleichung:
+            <md>
+                \alpha x^2 + \beta xy + \gamma y^2 + dx + ey = 0.
+            </md>
+            Naheliegende Vereinigungen von Gliedern führen dann sofort zu
+            <md>
+                x(\alpha x + \beta y + d) = -y(\gamma y + e),
+            </md>
+            oder zur Darstellung als Ort zu vier Geraden, von denen zwei
+            parallel sind.  Dies ist der Ort, dessen nähere Bestimmung wir
+            im <xref ref="ch7" text="custom">siebenten Abschnitt</xref> kennen gelernt haben.
+        </p>
+        <p>
+            Die Beziehung auf eine allgemeine Gleichung zweiten Grades
+            in Parallelkoordinaten, in der dann Zusammenziehungen vorgenommen
+            wurden, stellt hier einen Weg dar, den wir wegen
+            der Vergleichung mit der analytischen Geometrie angeführt
+            haben, und auf dem kein Schritt vorgenommen wird, welcher
+            <!-- page 219 (PDF 236) -->
+            den Griechen unbekannt war; aber ihre Behandlung der Sache
+            hat sicherlich von der unsrigen dadurch sich unterschieden,
+            daß sie, während sie die Aufgabe auf eine Gleichung brachten,
+            gleichzeitig mit dem Zusammenziehen begannen, und daß sie
+            dadurch rascher zu dem erwähnten Ort zu vier Geraden gelangten.
+            Daß sie nicht bloß gelegentlich die Zurückführung
+            auf diese Form benutzt haben, sondern daß sie sich auch
+            bewußt waren, daß dieselbe sich in allen Fällen ausführen
+            läßt, in denen es möglich ist <em>eine Gleichung ersten Grades
+            zwischen Rechtecken</em> aufzustellen, <em>die aus den Abständen
+            des beweglichen Punktes von geraden Linien,
+            zu je zweien genommen, gebildet werden, sowie aus
+            diesen in Verbindung mit gegebenen Strecken</em>: das
+            wird wahrscheinlich, wenn man beachtet, daß einige der
+            <em>ebenen Örter</em>, welche <em>Apollonius</em> sogar ausdrücklich aufgestellt
+            hat, einen entsprechenden Grad von Allgemeinheit besitzen.
+        </p>
+        <p>
+            <em>Die Darstellung als Ort zu vier Geraden, von
+            denen zwei gegenüberliegende parallel sind, war also
+            eine Darstellungsform für Kegelschnitte, welche im
+            Altertum denselben Nutzen gewährte wie die Darstellung
+            durch die allgemeine Gleichung zweiten
+            Grades in der Gegenwart.  Die genauere Bestimmung
+            des erwähnten Orts erhielt dadurch für die Griechen
+            eine ähnliche Bedeutung wie sie die Bestimmung
+            eines Kegelschnittes durch eine Gleichung zweiten
+            Grades für uns hat.</em>
+        </p>
+        <p>
+            Dadurch erklärt sich das Gewicht, welches Apollonius
+            gerade auf die Anwendbarkeit seines dritten Buches zur Bestimmung
+            des Orts zu vier Geraden legte, und dadurch versteht
+            man besser, daß er sich so, wie er es gethan, über die
+            Verbesserungen der Bestimmung des Ortes zu vier Geraden
+            aussprechen konnte, die doch unmittelbar nur Rücksicht auf
+            den Fall nehmen, wo die gegenüberliegenden Seiten parallel
+            sind.
+        </p>
+        <p>
+            Das beste Beispiel, welches wir für die Anwendung des
+            hier beschriebenen, vollkommen allgemeinen Hülfsmittels anführen
+            können, ist dieselbe Beziehung des allgemeinen Ortes
+            <!-- page 220 (PDF 237) -->
+            zu vier Geraden auf ein Viereck, von dem zwei gegenüberliegende
+            Seiten parallel sind, welche wir im <xref ref="ch8" text="custom">achten Abschnitt</xref>,
+            durch andere Betrachtungen geleitet, den Griechen zugeschrieben
+            haben.  Das wird sich zeigen, wenn wir uns nun durch eine
+            in ihren Grundzügen antike Analysis, in die wir allerdings
+            moderne Bezeichnungen, Begriffe und Erklärungen einführen, zu
+            ebenderselben Reduktion führen lassen.
+        </p>
+        <p>
+            Wir kehren zurück zu <xref ref="ch10-figure-32" text="custom">Fig. 32</xref><!-- XREF: ch8, Fig. 32 (first printed there, PDF 170; the page reprints it here) -->, in welcher <m>M</m> ein beliebiger
+            Punkt eines auf das Viereck <m>ABCD</m> bezogenen allgemeinen
+            Ortes zu vier Geraden ist.  Die Abstände von <m>BA</m> und <m>CD</m>
+            wollen wir parallel der <m>BC</m> rechnen und <m>x</m> und <m>z</m> nennen, und
+            die von <m>BC</m> und <m>AD</m> wollen wir parallel der <m>BA</m> rechnen und
+            <m>y</m> und <m>u</m> nennen.  Der Ort ist dann bestimmt durch die Gleichung
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch10-eq-trapez-1" number="yes">xz = \lambda\cdot yu,</mrow>
+            </md>
+            worin <m>\lambda</m> eine Konstante bedeutet.  <m>x</m> und <m>y</m> sind die Koordinaten
+            des Punktes <m>M</m> in einem Parallelkoordinatensystem mit
+            den Axen <m>BC</m> und <m>BA</m>.
+        </p>
+        <!-- Original: Fig. 32 (a reprint, with its original number, of the woodcut first printed in ch8, PDF 170; set in the text column of p. 220, PDF 237) -->
+        <figure xml:id="ch10-figure-32">
+            <caption/>
+            <image source="ch10-figure-4" width="50%">
+                <description>
+                    <p>
+                        An ellipse through the vertices of the quadrilateral <m>ABCD</m>: <m>A</m> at its left
+                        end, <m>B</m> at the bottom, <m>C</m> at the lower right and <m>D</m> at the right, with the
+                        horizontal chord <m>AD</m> produced to <m>P</m> beyond the ellipse; <m>D'</m> lies on
+                        <m>AD</m>.  <m>M</m> is a point of the ellipse at the upper right.  A line runs from <m>A</m>
+                        up to the right through <m>E</m>, <m>G</m>, <m>Q</m> and <m>M''</m> to <m>D''</m>, far outside the
+                        ellipse, and <m>D''</m> is joined through <m>D</m> to <m>C</m>.  The line from <m>M''</m> through
+                        <m>M</m> runs down to <m>C</m>; a line from <m>A</m> to <m>M</m> passes <m>M'</m>, where the line
+                        from <m>E</m> through <m>D'</m> to <m>C</m> crosses it.  A dotted line runs from <m>Q</m> past
+                        <m>M</m> and <m>D</m> to <m>P</m>, and another dotted line runs from the left part of the ellipse
+                        to <m>M</m>.  Lines join <m>A</m> to <m>B</m> and <m>B</m> to <m>C</m>, and a
+                        straight line runs from <m>C</m> up to the right, beyond the ellipse.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Nennt man nun die Punkte, in denen die Ordinate von <m>M</m>
+            die Linien <m>AD</m> und <m>AE</m> trifft, <m>P</m> und <m>Q</m>, so wird
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch10-eq-trapez-2" number="yes">u = PM = PQ - MQ.</mrow>
+            </md>
+            Da <m>-MQ</m> der Abstand des Punktes <m>M</m> von <m>AE</m>, parallel der
+            <m>BA</m> und mit Vorzeichen genommen, ist, so wollen wir den<!-- page 221 (PDF 238) -->selben
+            der besseren Übersicht wegen <m>u_1</m> nennen; aus der Figur
+            folgt:
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch10-eq-trapez-3" number="yes">PQ = \frac{D'E}{AE}\cdot x.</mrow>
+            </md>
+            Durch Einführung dieser Ausdrücke in <xref ref="ch10-eq-trapez-1" text="custom">(1)</xref> erhält man:
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="ch10-eq-trapez-4" number="yes">x\left(z - \lambda\frac{D'E}{AE}y\right) = \lambda\cdot yu_1.</mrow>
+            </md>
+            Wünscht man nun den zweigliedrigen Faktor zusammenzuziehen,
+            so kann man zunächst aus der Figur für <m>z</m> den Wert <m>\frac{D''M''}{CE}\cdot y</m>
+            ableiten und darauf dem zweiten Gliede den gleichen Nenner
+            dadurch verschaffen, daß man auf der Linie <m>AE</m> einen Punkt <m>G</m>
+            durch die Gleichung
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch10-eq-trapez-5" number="yes">\lambda\frac{D'E}{AE} = \frac{D''G}{CE}</mrow>
+            </md>
+            bestimmt.  Dieser Punkt ist, was indessen nicht unmittelbar
+            benutzt wird, ein Punkt des geometrischen Ortes.  Man findet
+            dann
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch10-eq-trapez-6" number="yes">z - \lambda\frac{D'E}{AE}y = \frac{D''M''}{CE}y - \frac{D''G}{CE}y = \frac{GM''}{CE}\cdot y = z_1,</mrow>
+            </md>
+            worin <m>z_1</m> den Abstand des Punktes <m>M</m> von der Linie <m>CG</m>,
+            parallel der <m>BC</m> gerechnet, bedeutet.  Dadurch ist die Gleichung
+            des Ortes umgeformt in
+            <md>
+                xz_1 = \lambda\cdot yu_1,
+            </md>
+            und dadurch ist derselbe als Ort zu vier Geraden auf das
+            <em>Trapez</em> <m>ABCG</m> bezogen.
+        </p>
+        <p>
+            Diese Analysis, welche wie man sieht genau der im <xref ref="ch8" text="custom">achten
+            Abschnitt</xref> vorgenommenen Umformung, der wir nur von vornherein
+            eine etwas allgemeinere Form gaben, entspricht, benutzt,
+            abgesehen von den Bezeichnungen, neben solchen Mitteln,
+            welche die Alten beherrschten, nur noch die Verallgemeinerung
+            durch Vorzeichen.  Diese letztere hat uns den Vorteil gebracht,
+            daß wir das vereinigt haben darstellen können, was die Alten
+            haben zerstückeln müssen, bringt aber im übrigen keine Veränderungen
+            hervor.  Gehen wir etwas weiter in der Benutzung
+            moderner Bezeichnungen, bringen <xref ref="ch10-eq-trapez-2" text="custom">(2)</xref> und <xref ref="ch10-eq-trapez-3" text="custom">(3)</xref> auf die Form
+            <md>
+                u = \alpha x + y - b,
+            </md>
+            <!-- page 222 (PDF 239) -->
+            und stellen <m>z</m> auf dieselbe Weise dar, so ist ersichtlich, daß
+            die vorgenommene Umformung, analytisch-geometrisch aufgefaßt,
+            die Umformung der Gleichung
+            <md>
+                <mrow>x(x + \gamma y - a) = \lambda\cdot y(\alpha x + y - b)</mrow>
+                <intertext>in</intertext>
+                <mrow>x[x + (\gamma - \lambda\alpha)y - a] = \lambda\cdot y(y - b)</mrow>
+            </md>
+            darstellt, also genau in dieselbe Gleichung, durch welche wir
+            ausgedrückt haben, daß die Zurückführung eines körperlichen
+            Ortes auf einen Ort zu den Seiten eines Trapezes sich im allgemeinen
+            bewerkstelligen läßt.
+        </p>
+        <p>
+            Der im <xref ref="ch8" text="custom">achten Abschnitt</xref> vorgenommene allgemeinere Übergang
+            von einem einbeschriebenen Viereck <m>ABCD</m> zu einem
+            anderen <m>ABCF</m>, das nicht notwendig ein Trapez zu sein
+            braucht, stimmt in ähnlicher Weise genau überein mit der
+            allgemeinen analytisch-geometrischen Umformung der Gleichung
+            <md>
+                <mrow>xz = \lambda\cdot yu</mrow>
+                <intertext>in</intertext>
+                <!-- Original: (8), after (6) with no (7) in this chapter; probably the label of the matching equation of ch8 -->
+                <mrow xml:id="ch10-eq-trapez-8">x(z - \lambda\alpha y) = \lambda\cdot y(u - \alpha x), \tag{8}</mrow>
+            </md>
+            wo <m>x</m>, <m>y</m>, <m>z</m>, <m>u</m> gewöhnliche abgekürzte Ausdrücke für die linken
+            Seiten der Gleichungen von geraden Linien sind, und wo sich
+            ähnliche Ausdrücke für <m>z - \lambda\alpha y</m> und <m>u - \alpha x</m> einführen lassen.
+        </p>
+    </paragraphs>
+
+    <p>
+        Die hier gegebene Zusammenstellung von antiken Methoden
+        zur Bestimmung von Örtern mit den wohlbekannten Gleichungsformen
+        der analytischen Geometrie darf nur nicht in der Weise
+        mißverstanden werden, als ob die Mathematiker jener Zeit mit
+        Konsequenz und immer gerade die bestimmten Wege verfolgt
+        haben sollten, welche wir hier im engen Anschluß an die
+        analytische Geometrie zusammengestellt haben.  Die verschiedenen
+        Arten des Verfahrens laufen einander nicht derartig
+        parallel, daß die Darstellung des einen sich in ein Schema
+        hineinpassen ließe, welches dem anderen angehört.  Das, was
+        wir durch die Zusammenstellung beabsichtigten, ist ein Überblick
+        von einem jetzt bekannten Gesichtspunkte aus über dasjenige,
+        was man im ganzen mit Bezug auf die Bestimmung von
+        Örtern durch die Mittel erreichen konnte, welche den Griechen
+        zu Gebote standen, und wir haben gesehen, daß dies
+        solchen Örtern gegenüber, deren Ordnung 2 nicht überschreitet,
+        <!-- page 223 (PDF 240) -->
+        dieselbe Vollständigkeit war, welche die analytische Geometrie
+        gewährt.  Daß die Griechen wirklich auch diese Mittel gebrauchten,
+        ist teils durch Beispiele gezeigt, teils folgt es daraus,
+        daß Mittel dieser Art nur in der Hand desjenigen entstehen,
+        der sie benutzt.
+    </p>
+    <p>
+        Was nun die <em>Leichtigkeit</em> betrifft, mit der diese Hülfsmittel
+        sich benutzen ließen, so darf man annehmen, daß man
+        die hier betrachteten bestimmten Darstellungsformen für Kegelschnitte
+        nicht in dem Grade zur augenblicklichen Verfügung hatte,
+        wie es bei demjenigen, der sich der analytischen Geometrie
+        bedient, mit den entsprechenden Formeln der Fall sein muß;
+        aber dafür leistete der größere Reichtum an Hülfsmitteln,
+        die man benutzte, Ersatz.  Es erforderte größere Übung sich
+        Fertigkeit im Gebrauche dieser Hülfsmittel zu erwerben, und
+        man hatte deshalb keinen so bestimmten, auch dem Anfänger
+        offenstehenden Königsweg <mdash/> um einen Ausdruck zu gebrauchen,
+        der Euklid in den Mund gelegt wird <mdash/>, wie ihn die
+        analytische Geometrie gerade für die Lösung bestimmt formulierter
+        Ortsprobleme gebahnt hat; aber für den geübten
+        Geometer waren wesentliche Schwierigkeiten nicht vorhanden,
+        und gerade der Mangel einer Heerstraße hat ihm mehr
+        Gelegenheit geboten sich auf dem Wege umzusehen, die einzelnen
+        Verbindungen des untersuchten Ortes mit der vorgelegten
+        Figur zu bemerken, zu sehen, durch welche Punkte
+        der Figur derselbe geht u. s. w.  Man betrachtete es nicht als
+        feststehende Regel, die Figur, welche untersucht werden sollte,
+        jedesmal und gleich auf ein reines System von Parallelkoordinaten
+        zurückzuführen, sondern man gebrauchte verwandte Darstellungsformen
+        mit einer gewissen Freiheit.  Deshalb wurde man
+        zwar weniger vertraut mit den bestimmten Kennzeichen, welche
+        mit Parallelkoordinaten verbunden sind; aber indem man sich
+        gleichwohl praktische Fertigkeit in der Benutzung der Vorteile
+        erwarb, welche Parallelkoordinaten darbieten, verband man
+        damit gleichzeitig Übung und Fertigkeit in der Benutzung der
+        komplicierteren Formen, unter denen die Koordinatensysteme
+        auftreten, um jede einzelne Frage, welche behandelt wurde,
+        zu vereinfachen.
+    </p>
+    <!-- page 224 (PDF 241) -->
+    <p>
+        In dieser Beziehung glichen die Methoden der Alten vielleicht
+        mehr der erweiterten analytischen Geometrie unseres
+        Jahrhunderts als der analytischen Geometrie von Descartes.
+        Namentlich dürfte bei der Zusammenziehung mehrerer Glieder
+        in ein einziges, welche die Untersuchungen der Alten auf diesem
+        Gebiete besonders charakterisiert, die Vertauschung eines Ausdrucks,
+        der linear aus den in gegebenen Richtungen gerechneten
+        Abständen eines Punktes von gegebenen Linien zusammengesetzt
+        wird, mit dem Abstande von einer neu eingeführten
+        festen Linie in ihren analytischen Anwendungen genau dasselbe
+        sein wie die Einführung <em>abgekürzter Ausdrücke</em> in der
+        modernen analytischen Geometrie.
+    </p>
+    <p>
+        Das wichtigste Beispiel hierfür ist die Reduktion eines
+        beliebigen körperlichen Ortes auf einen Ort zu vier Geraden,
+        wenn anders die Bedeutung, welche ich oben diesem Ort als
+        allgemeinem Hülfsmittel beigelegt habe, richtig ist.  Neben
+        diesem verdient auch der von den Alten benutzte <em>Ort zu
+        drei Geraden</em> besonders hervorgehoben zu werden, wenn
+        derselbe auch nur ein specieller Fall des vorhergehenden ist.
+        Die Darstellung eines Kegelschnittes als Ortes zu drei Geraden
+        fällt nämlich ganz zusammen mit der Darstellung desselben
+        durch die moderne analytische Geometrie in Dreieckskoordinaten
+        mittels der Gleichung
+        <md>
+            x_1 x_2 = \lambda x_3^2,
+        </md>
+        deren Brauchbarkeit bei der Untersuchung mannigfacher Eigenschaften
+        der Kegelschnitte bekannt genug ist.  Die Darstellung
+        eines vorgelegten Ortes unter dieser Form wird auch da, wo
+        sie sich bewerkstelligen läßt, ein rascheres Mittel zur Bestimmung
+        desselben sein, als wenn man ihn als Ort zu vier Geraden
+        darstellen wollte.  Auf diesem Wege würde man z. B.
+        zur Bestimmung des am Schlusse von Apollonius' drittem Buche
+        aufgestellten Ortes gelangen, wenn das <em>Ortsproblem</em> vorgelegt
+        wäre, den Ort für den Schnittpunkt <m>M</m> (Fig. 27<!-- XREF: ch6, Fig. 27 -->) der
+        Geraden <m>AM</m> und <m>CM</m> zu finden, welche durch zwei feste
+        Punkte <m>A</m> und <m>C</m> gehen und auf festen, durch <m>C</m> und <m>A</m> gehenden
+        Geraden die Stücke <m>CP</m> und <m>AQ</m> abschneiden, welche ein
+        Rechteck von gegebenem Inhalt bilden.  Die zu einer solchen
+        <!-- page 225 (PDF 242) -->
+        Bestimmung des Ortes dienende Analysis erhält man, wenn
+        man Apollonius' synthetischen Beweis für das aufgestellte Ortstheorem
+        umkehrt.
+    </p>
+    <p>
+        Noch ein Beispiel will ich dafür anführen, wie man die
+        Freiheit benutzte, die man sich dadurch bewahrte, daß man
+        nicht sofort eine ganze Untersuchung an ein bestimmtes System
+        von Parallelkoordinaten anknüpfte: man konnte jeden einzelnen
+        der Kegelschnitte, welche bei einer und derselben Aufgabe
+        angewandt werden sollten, auf ein besonderes Koordinatensystem
+        beziehen.  Auf diese Weise gelangt <em>Diokles</em>, wie wir
+        im <xref ref="ch11" text="custom">11ten Abschnitt</xref> genauer sehen werden, bei seiner bereits
+        erwähnten Kugelteilung zu einfacheren Darstellungen einer Ellipse
+        sowohl wie einer Hyperbel als diejenigen sind, die er durch Beziehung
+        auf ein einziges Koordinatensystem erlangt haben würde.
+    </p>
+    <p>
+        Im Verhältnis zu dem Gewicht, welches die Alten auf die
+        Bestimmung körperlicher Örter legten, und zu dem Umfange
+        der Mittel, welche sie, wie wir nachgewiesen zu haben glauben,
+        für die Bestimmung dieser Örter besaßen, bietet uns die überlieferte
+        Literatur nicht viele Angaben über bestimmte körperliche
+        Örter, welche die Alten untersucht haben.  Diesem Mangel würde
+        sicherlich in nicht unwesentlichem Grade begegnet sein, wenn uns
+        Pappus nur ebensolche Mitteilungen über <em>Aristäus</em>' <em>körperliche
+        Örter</em> wie über Apollonius' ebene Örter gemacht hätte.
+    </p>
+    <p>
+        Wahrscheinlich würde man in diesen solche verschiedenen
+        Formen für die Erzeugung eines Kegelschnittes durch projektivische
+        Büschel finden, wie die im <xref ref="ch8" text="custom">achten Abschnitt</xref> erwähnten
+        sind.  Es würde dann von Interesse sein zu sehen, teils in wie
+        weit man auf solche specielle Fälle aufmerksam war, die
+        einen besonderen Grad von Einfachheit darboten, teils wie
+        weit man umgekehrt in der ausdrücklichen Aufstellung allgemeiner
+        Formen für die Bedingungen, daß ein Ort körperlich
+        wird, gelangt war.
+    </p>
+    <p>
+        Eine Schrift, die uns vielleicht, wenn sie uns erhalten
+        wäre, einige Beispiele für antike Bestimmungen von Örtern
+        geliefert haben würde, ist die von Pappus erwähnte<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 636.</fn> Schrift
+        <!-- page 226 (PDF 243) -->
+        des <em>Eratosthenes</em> über Mittelgrößen.  Es werden nämlich,
+        als darin behandelt, gewisse <q>zu Mittelgrößen gehörige Kurven</q>
+        erwähnt<!-- Original: footnote 1 --><fn>Pappus, herausgegeben v. Hultsch, S. 652 und 662.</fn>, unter denen wenigstens einige körperlich gewesen
+        zu sein scheinen.  Ich werde später im <xref ref="ch14" text="custom">14ten Abschnitt</xref> einen
+        Versuch anstellen aus den vorliegenden Angaben herauszubringen,
+        was dies für Kurven gewesen sein können, und was die
+        erwähnte Schrift im ganzen enthalten haben kann.  Dabei
+        werde ich Gelegenheit haben durch einige Beispiele die Beschaffenheit
+        der Mittel zur Bestimmung von Örtern, welche ich
+        hier den Alten beigelegt habe, genauer ans Licht zu stellen.
     </p>
 </chapter>
