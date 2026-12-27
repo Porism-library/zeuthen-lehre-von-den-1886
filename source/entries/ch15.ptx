@@ -396,11 +396,11 @@
         von dem gegebenen verschiedenen Wert annimmt, wenn <m>M</m> der gesuchte
         Punkt ist und <m>N</m> ein anderer Punkt der Strecke <m>AC</m>, sowie
         <m>N'_1</m> der Schnittpunkt der Linien <m>PN</m> und <m>A'_1 M'_1</m>.  Das folgt nämlich
-        unmittelbar aus der aufgestellten Analysis, in der gezeigt ist, daß
+        unmittelbar aus der aufgestellten <em>Analysis</em>, in der gezeigt ist, daß
         die <em>einzigen möglichen</em> Lösungen durch Flächenanlegung bestimmt
         werden.  Die <em>synthetische</em> Begründung dafür, daß die als möglich
         angegebene Lösung <em>wirklich</em> den gestellten Bedindungen<!-- As printed: "Bedindungen" (for Bedingungen) --> genügt, ist
-        dagegen vollständig an ihrem Platz, da die <em>Analysis</em> nicht ausdrücklich
+        dagegen vollständig an ihrem Platz, da die Analysis nicht ausdrücklich
         so aufgestellt wird, daß man erkennen kann, daß jedes einzelne von
         ihren Gliedern sich umkehren lasse.</fn>.
     </p>
