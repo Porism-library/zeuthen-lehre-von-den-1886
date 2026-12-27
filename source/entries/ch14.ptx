@@ -96,7 +96,7 @@
         bestimmte Schnitt, der Verhältnisschnitt und der Flächenschnitt
         nicht zu betrachten, da <mdash/> wie wir hinsichtlich des ersten
         gesehen haben und hinsichtlich der beiden anderen im folgenden
-        Abschnitt sehen werden <mdash/> die Kenntnis der Diskussion dieser
+        Abschnitt<!-- XREF: ch15, Fünfzehnter Abschnitt --> sehen werden <mdash/> die Kenntnis der Diskussion dieser
         Aufgaben einen wesentlichen Teil der Voraussetzungen für die
         Anwendung der Lehre von den Kegelschnitten ausmacht.  Die
         vier letzten Bücher von <em>Apollonius'</em> Kegelschnitten geben
@@ -264,7 +264,7 @@
         Forderungen an die Darstellung konnten sowohl, wie wir gesehen
         haben und im Folgenden an mehr Beispielen<!-- Original: footnote 1 --><fn>
         Das am stärksten ausgeprägte Beispiel hierfür ist Apollonius' Schrift
-        über den <em>Verhältnisschnitt</em>,<!-- the comma's tail barely prints; it looks like a full stop --> die wir im folgenden Abschnitt besprechen
+        über den <em>Verhältnisschnitt</em>,<!-- the comma's tail barely prints; it looks like a full stop --> die wir im folgenden Abschnitt<!-- XREF: ch15, Fünfzehnter Abschnitt --> besprechen
         werden.</fn> sehen
         <!-- page 316 (PDF 333) -->
         werden, eine große Weitläufigkeit hervorrufen, als auch sehr
@@ -455,8 +455,8 @@
         des bezeichneten Gebietes ausgeführt sein sollen, so liegt mir
         daran, wo ich es vermag, Beispiele für die Beschaffenheit zu
         geben, welche diese meiner Meinung nach gehabt haben können.<!-- "können." is set in a bold type of another font -->
-        Das habe ich am Schlusse des vorhergehenden Abschnittes
-        gethan, und am Schlusse des folgenden werde ich umfassendere
+        Das habe ich am Schlusse des vorhergehenden Abschnittes<!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) -->
+        gethan, und am Schlusse des folgenden<!-- XREF: ch15, Fünfzehnter Abschnitt (its closing part) --> werde ich umfassendere
         Angaben machen.  Für den Augenblick werde ich mich bemühen
         etwas ähnliches zu erreichen, indem ich <em>den Versuch</em>
         mache anzugeben, was der Inhalt von <em>Eratosthenes'</em> <em>verlorener
@@ -566,7 +566,7 @@
         Örtern kann möglicherweise auch darin bestanden haben, daß Eratosthenes'
         Örter <em>ebene Kurven in verschiedenen Ebenen des</em>
         <!-- footnote continues at the foot of page 323 (PDF 340) -->
-        <em>Raumes</em> gewesen sind, so daß die Voraussetzungen hier räumlicher
+        Raumes gewesen sind, so daß die Voraussetzungen hier räumlicher
         Natur waren.  Dadurch würde man auch eine Erklärung für die Bemerkung
         haben, daß <em>Eratosthenes'</em> Schrift erst nach <em>Euklids</em>
         <em>Oberflächenörtern</em> gelesen werden solle.  Wenn man dann
@@ -1026,7 +1026,7 @@
         sollen, so hat der Diorismus in einer Bestimmung von Hyperbeln
         mit diesen Asymptoten, welche den Kegelschnitt <xref ref="ch14-eq-2"/> berühren,
         bestanden, und diese Bestimmung, welche unter die am Schlusse
-        des vorhergehenden Abschnittes berührten gehört, ist dadurch
+        des vorhergehenden Abschnittes<!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) --> berührten gehört, ist dadurch
         etwas vereinfacht worden, daß die Asymptoten, wie bereits
         angeführt, gleiche Winkel mit jeder der Axen des Kegelschnittes
         bilden.  Es ist deshalb natürlich, diese Axen als Koordinatenaxen
