@@ -1,0 +1,18 @@
+entry: ch10
+decisions:
+  - pdf_page: 224
+    pdf_pages: [224, 225, 227, 230, 232, 234, 235, 238, 239]
+    where: "§ 1 onward: every coefficient written \\alpha (y = αx + c, x + αy = b, y² = αx² + bx + C, αx² + βxy + γy² = D, u = αx + y − b, λα, ...)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints Greek α here, not Latin a. At 300 dpi, p. 224 sets the two side by side: 'ax + by + C = 0' has the Latin a with its upright stem, and 'y = αx + c' has the open α with a flicking tail and no stem. The same contrast shows on p. 234 (a in xy = a(2r − x), α beside β and γ in αx² + βxy + γy² = D) and on p. 239 (a in x + γy − a, α in αx + y − b). The author says on p. 224 that Greek letters stand for ratios and small Latin letters for lengths, and these coefficients are ratios. The conventions' rule describes how the two shapes differ. It does not make every a in a formula Latin. Only one of these nine pages had to be examined: the same contrast holds on all of them."
+  - pdf_page: 228
+    where: "Opening paragraph, \"Apollonius' erstem Buche [41]\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The text matches the page. [41] cites proposition I.41 of Apollonius' Conics, the primary work, not a numbered place in this book. No passage in ch3 (or ch4) carries the label 41, so there is no target for a link or an XREF comment."
+summary: "Codex's ten findings are all rejected: in every place they name, the scan prints Greek α (the author's sign for a ratio) beside a clearly different Latin a, and the [41] is a citation of Apollonius' Conics with no target in this book. Claude found nothing, and the transcription is unchanged."
