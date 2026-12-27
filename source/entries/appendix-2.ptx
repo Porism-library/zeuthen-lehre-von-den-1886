@@ -10,21 +10,19 @@
     <!-- The footnote mark 2) stands on "Mitteilungen" in the title; PreTeXt allows no footnote
          in a title, so the note hangs on the heading of the Greek column. -->
     <sidebyside widths="48% 48%" margins="0%" valign="top">
-        <stack>
-            <p>
-                <foreign xml:lang="el">Κωνικῶν ή.</foreign><fn xml:id="appendix-2-fn-1">Im ganzen folge ich hier der Ausgabe von <em>Hultsch</em>, S. 672<ndash/>678. Die in Eckklammern [ ] eingeschlossenen Stellen hält Hultsch für zweifelhaft, im wesentlichen wohl wegen der Schwierigkeiten, welche sie darbieten. Indessen fallen einige von diesen Schwierigkeiten fort durch die Änderungen und Erklärungen, die mir Dr. <em>Heiberg</em> bereitwilligst mitgeteilt hat und denen ich in meiner Übersetzung gefolgt bin.</fn>
-            </p>
-            <p>
-                <foreign xml:lang="el">Τὰ Εὐκλείδου βιβλία δʹ κωνικῶν Ἀπολλώνιος
-                ἀναπληρώσας καὶ προσθεὶς ἕτερα δʹ παρέδωκεν ή κωνικῶν τεύχη. Ἀρισταῖος δέ,
-                ὃς γέγραφε τὰ μέχρι τοῦ νῦν ἀναδιδόμενα στερεῶν τόπων τεύχη έ συνεχῆ τοῖς
-                κωνικοῖς, ἐκάλει [καὶ οἱ πρὸ Ἀπολλωνίου] τῶν τριῶν κωνικῶν γραμμῶν τὴν μὲν
-                ὀξυγωνίου, τὴν δὲ ὀρθογωνίου, τὴν δὲ ἀμβλυγωνίου κώνου τομήν. ἐπεὶ δ' ἐν
-                ἑκάστω τῶν τριῶν τούτων κώνων διαφόρως τεμνομένων</foreign>
-                <!-- The page prints no iota subscripts (ἑκάστω here; τῆ, τομῆ, τετραγώνω on page 507); kept as printed. -->
-                <!-- "τεμνο-" / "μένων" is divided across the page turn; the whole word is kept here. -->
-            </p>
-        </stack>
+        <p>
+            <foreign xml:lang="el">Κωνικῶν ή.</foreign><fn xml:id="appendix-2-fn-1">Im ganzen folge ich hier der Ausgabe von <em>Hultsch</em>, S. 672<ndash/>678. Die in Eckklammern [ ] eingeschlossenen Stellen hält Hultsch für zweifelhaft, im wesentlichen wohl wegen der Schwierigkeiten, welche sie darbieten. Indessen fallen einige von diesen Schwierigkeiten fort durch die Änderungen und Erklärungen, die mir Dr. <em>Heiberg</em> bereitwilligst mitgeteilt hat und denen ich in meiner Übersetzung gefolgt bin.</fn>
+            <!-- Original: "Κωνικῶν ή." stands on a line of its own above the Greek column. It is run in here, since a panel
+                 of two paragraphs needs an element the book's checks do not allow. -->
+            <foreign xml:lang="el">Τὰ Εὐκλείδου βιβλία δʹ κωνικῶν Ἀπολλώνιος
+            ἀναπληρώσας καὶ προσθεὶς ἕτερα δʹ παρέδωκεν ή κωνικῶν τεύχη. Ἀρισταῖος δέ,
+            ὃς γέγραφε τὰ μέχρι τοῦ νῦν ἀναδιδόμενα στερεῶν τόπων τεύχη έ συνεχῆ τοῖς
+            κωνικοῖς, ἐκάλει [καὶ οἱ πρὸ Ἀπολλωνίου] τῶν τριῶν κωνικῶν γραμμῶν τὴν μὲν
+            ὀξυγωνίου, τὴν δὲ ὀρθογωνίου, τὴν δὲ ἀμβλυγωνίου κώνου τομήν. ἐπεὶ δ' ἐν
+            ἑκάστω τῶν τριῶν τούτων κώνων διαφόρως τεμνομένων</foreign>
+            <!-- The page prints no iota subscripts (ἑκάστω here; τῆ, τομῆ, τετραγώνω on page 507); kept as printed. -->
+            <!-- "τεμνο-" / "μένων" is divided across the page turn; the whole word is kept here. -->
+        </p>
         <p>
             Indem er Euklids vier Bücher über Kegelschnitte vervollständigte und vier andere
             hinzufügte, lieferte Apollonius acht Bücher über Kegelschnitte. Aristäus, der die
