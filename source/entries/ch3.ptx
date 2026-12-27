@@ -1,8 +1,969 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 3. Apollonius' erstes Buch über die Kegelschnitte -->
+<!-- Printed heading: "Dritter Abschnitt." with the subtitle below it in sans-serif type; the chapter begins partway down p. 63. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("6ten") are written on the line. -->
+<!-- Numbers in square brackets ([11], [Satz 34]) are the numbers of Apollonius' propositions, as printed. -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Apollonius' erstes Buch über die Kegelschnitte</title>
+
+    <!-- page 63 (PDF 80) -->
     <p>
-        Not yet transcribed (printed pages 63-85).
+        <em>Descartes</em> ist wohl kaum der einzige, der den Eindruck
+        empfangen hat<!-- Original: footnote 1 --><fn><pubtitle>Geometrie</pubtitle>, herausgegeben von van Schooten, S. 7.</fn>, daß <q>schon die Reihenfolge der Sätze bei
+        den Alten zur Genüge zeigt, daß sie keine wirkliche Methode
+        besaßen sie alle zu finden, sondern daß sie nur diejenigen
+        sammelten, welche ihnen zufällig einfielen</q>.  Es ist wohl möglich,
+        daß für die Hervorrufung einer solchen Auffassung, namentlich
+        was die Lehre von den Kegelschnitten betrifft, das erste
+        Buch des Apollonius, welches die Grundzüge dieser Lehre enthält,
+        nicht eben wenig beigetragen haben kann<!-- Original: footnote 2 --><fn>Descartes kann vielleicht sogar geglaubt haben sich auf den Anfang
+        von Apollonius' eigener Vorrede zu stützen (vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>).</fn>.  Das Buch
+        beginnt nämlich mit der Betrachtung von Kegelschnitten auf
+        dem Kegel selbst; darauf werden verschiedene planimetrische
+        <!-- page 64 (PDF 81) -->
+        Untersuchungen über Tangenten, konjugierte Durchmesser u.s.w.
+        vorgenommen, und am Schlusse des Buches kehrt man wieder
+        zu der stereometrischen Betrachtung zurück, die wiederum in
+        den folgenden Büchern verlassen wird.
+    </p>
+    <p>
+        Wer genauer zusieht, wird indessen gerade das Gegenteil
+        eines planlosen Zusammenhäufens von Sätzen entdecken.  Von
+        Anfang bis Ende wird ein bestimmtes Ziel verfolgt.  Es werden
+        die Sätze mitgenommen, welche notwendig sind um dies Ziel
+        zu erreichen, und die Untersuchungen, deren man bedurfte
+        um diesen Sätzen eine so minutiöse Begründung zu geben, wie
+        die Alten sie verlangten.  Dadurch werden Resultate gewonnen,
+        welche sowohl an und für sich als auch als Grundlage
+        für die weiter gehenden planimetrischen Untersuchungen der
+        folgenden Bücher bedeutungsvoll sind; aber für den Augenblick
+        dienen sie als Mittel um vollständig zu begründen, daß <em>die
+        Ellipsen, Parabeln und Hyperbeln, welche man
+        durch Betrachtung aller möglichen Schnitte an allen
+        Kreiskegeln erhält, identisch mit denen sind, welche
+        man als Schnitte an Umdrehungskegeln erhält</em>.
+    </p>
+    <p>
+        Das wollen wir zeigen, indem wir einen vorläufigen Überblick
+        über den Inhalt des Buches und den Zusammenhang
+        zwischen seinen verschiedenen Teilen geben.
+    </p>
+    <p>
+        Nach Definitionen, die sich auf Kreiskegel und Kegelschnitte
+        beziehen, und nach einigen Sätzen [1<ndash/>3] über die Lage gerader
+        Linien mit Beziehung auf Kegel und über Schnitte durch
+        die Spitze werden [in den Sätzen 4 und 5] die beiden Reihen
+        von Kreisschnitten an einem schiefen Kegel dargestellt.  In 6
+        wird gezeigt, daß alle Sehnen des Kegels, welche einer Linie in
+        der Ebene der kreisförmigen Grundfläche parallel sind, von
+        einer gewissen Ebene halbiert werden.  Diese Ebene geht durch
+        die Axe des Kegels <mdash/> unter Axe die Linie verstanden, welche
+        den Scheitel mit dem Mittelpunkt der Grundfläche verbindet <mdash/>,
+        und ihre Spur in der Ebene der Grundfläche steht auf der
+        Linie senkrecht.  In 7 wird dies benutzt um zu beweisen, daß
+        eine gewisse Reihe paralleler Sehnen <em>in einem beliebigen
+        ebenen Schnitt eines Kegels</em> von der Durchschnittslinie
+        der Schnittebene mit einer gewissen durch die Axe gelegten
+        <!-- page 65 (PDF 82) -->
+        Ebene halbiert wird.  Es wird ausdrücklich bemerkt, daß der gefundene
+        Durchmesser nur dann senkrecht auf den entsprechenden
+        Sehnen steht, entweder wenn der Kegel gerade ist, oder wenn
+        die Ebene durch die Axe die Symmetrieebene ist, während derselbe
+        in anderen Fällen schiefe Winkel mit den Sehnen bildet.
+        Es beruht also, wie auch von <em>Housel</em><!-- Original: footnote 1 --><fn><pubtitle>Liouvilles Journal</pubtitle>, 2. Reihe, T. III, S. 155.</fn> gezeigt ist, auf einem
+        Mißverständnis, wenn <em>Chasles</em>, dessen Hauptuntersuchungen
+        in der alten Geometrie auf einen anderen Punkt gerichtet
+        waren, und die verschiedenen Schriftsteller, welche Chasles blind
+        gefolgt sind, meinen, daß Apollonius sich nur mit dem erwähnten
+        Ausnahmefalle, in welchem die Winkel rechte waren, beschäftigte.
+        Wir haben gesehen, daß man diese einfacheren Fälle
+        auch zur Zeit des Archimedes kannte.
+    </p>
+    <p>
+        Nach einigen vorbereitenden Sätzen [8<ndash/>10)<!-- As printed: opening square bracket, closing round bracket. --> geht Apollonius
+        dann dazu über, die Gleichungen für die ebenen Schnitte <mdash/>
+        ausgedrückt durch Worte und Figuren auf die im ersten Abschnitt
+        angegebene Weise <mdash/> abzuleiten, indem er den gefundenen
+        Durchmesser zur Abscissenaxe, und die Hälften der
+        von demselben halbierten Sehnen zu Ordinaten nimmt.  Der
+        Anfangspunkt ist einer von den Durchschnittspunkten dieses Durchmessers
+        mit der Kegelfläche.  Derselbe ist <m>Z</m> genannt in unseren
+        <xref ref="ch3-figure-12" text="custom">Figuren 12</xref> und <xref ref="ch3-figure-13" text="custom">13</xref>, welche nur das
+        darstellen, was in der durch die Axe
+        gelegten Ebene, die den Durchmesser
+        enthält, liegt; <m>AB</m> und <m>AC</m>
+        sind Seitenlinien des Kegels, <m>BC</m> die
+        Durchschnittslinie mit der Grundfläche.
+    </p>
+    <!-- Original: Fig. 12 (set beside the text) -->
+    <figure xml:id="ch3-figure-12">
+        <caption/>
+        <image source="ch3-figure-12" width="25%">
+            <description>
+                <p>
+                    A triangle <m>ABC</m> with <m>A</m> at the top, <m>C</m> at the lower left and <m>B</m> at the
+                    lower right, <m>CB</m> horizontal.  A point <m>Z</m> on <m>AC</m>; from <m>Z</m> a solid line runs
+                    parallel to <m>AB</m> down to <m>CB</m>, and a dashed line runs parallel to <m>CB</m> across to the
+                    point <m>Y</m> on <m>AB</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Ist nun, wie in <xref ref="ch3-figure-12" text="custom">Fig. 12</xref>, der Durchmesser parallel der
+        Seitenlinie <m>AB</m>, so erhält der Schnitt die Gleichung
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch3-eq-1" number="yes">y^2 = px, \text{ worin } p = AZ\cdot\frac{BC^2}{AB\,.\,AC}.</mrow>
+        </md>
+        Die Kurve heißt dann eine <em>Parabel</em> [Satz 11].
+    </p>
+    <p>
+        <!-- page 66 (PDF 83) -->
+        Wenn zweitens, wie in <xref ref="ch3-figure-13" text="custom">Fig. 13</xref>, der Durchmesser die Verlängerung
+        der Erzeugenden <m>AB</m> in <m>T</m> schneidet, so erhält der
+        Schnitt die Gleichung
+        <md>
+            <!-- Original: (2), one number for both lines, joined by a brace on the right -->
+            <mrow xml:id="ch3-eq-2" number="yes">\left.\begin{aligned} \amp y^2 = px + \frac{p}{a}\,x^2, \\ \text{wo}\qquad \amp ZT = a \quad\text{und}\quad \frac{p}{a} = \frac{CD\,.\,DB}{AD^2}, \end{aligned}\right\}</mrow>
+        </md>
+        wenn <m>AD</m> der <m>ZT</m> parallel gezogen ist.  Die Kurve heißt dann
+        eine <em>Hyperbel</em> [12].
+    </p>
+    <p>
+        Wenn endlich der Durchmesser die Erzeugende <m>AB</m> selbst
+        in <m>T</m> schneidet, so erhält man die Gleichung
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch3-eq-3" number="yes">y^2 = px - \frac{p}{a}\,x^2,</mrow>
+        </md>
+        wo <m>a</m> und <m>p</m> ebenso wie bei der Hyperbel bestimmt werden.
+        In diesem Falle heißt die Kurve eine <em>Ellipse</em> [13].
+    </p>
+    <!-- Original: Fig. 13 -->
+    <figure xml:id="ch3-figure-13">
+        <caption/>
+        <image source="ch3-figure-13" width="45%">
+            <description>
+                <p>
+                    A triangle <m>ABC</m>, with the vertex <m>A</m> at the top and the base <m>CB</m> horizontal,
+                    inscribed in a large dashed circle.  A line from <m>T</m>, above and to the left of <m>A</m> on
+                    the extension of <m>BA</m>, runs down through <m>U</m> and through <m>Z</m> on <m>AC</m> to the base
+                    <m>CB</m>.  A line from <m>A</m> parallel to it meets <m>CB</m> at <m>D</m> and the large circle
+                    again at <m>E</m> below the base.  A smaller dashed circle passes through <m>T</m>, <m>A</m> and
+                    <m>Z</m>; a dashed horizontal line runs from <m>A</m> through <m>U</m> to the point <m>V</m> on the
+                    small circle.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Apollonius leitet diese Sätze <mdash/> Gleichungen in unserer
+        Sprache <mdash/> mit Hülfe ähnlicher Dreiecke ab, etwa so, wie man
+        es noch heutigen Tags thun könnte.  Es ist übrigens zu beachten,
+        daß die Gleichungen der Ellipse und Hyperbel mit den
+        <!-- page 67 (PDF 84) -->
+        dazu gehörigen Konstantenbestimmungen fast unmittelbar aus
+        dem Hülfssatz (vergl. den vorhergehenden Abschnitt S. 51<!-- XREF: ch2, page 51 (PDF 68), Archimedes' auxiliary theorem (Hülfssatz) on sections of a cone (probably) -->) hervorgehen,
+        welchen Archimedes auf den specielleren Fall anwandte,
+        daß der Schnitt senkrecht zur Symmetrieebene (also
+        auch senkrecht zur Ebene der Figur) geführt war.
+    </p>
+    <p>
+        Zu der ersten Abteilung des ersten Buches wollen wir noch
+        die Sätze 14<ndash/>16 rechnen, wodurch wir zur Übereinstimmung
+        mit der Einteilung gelangen, welche Apollonius selbst angiebt,
+        indem er vor Satz 17 eine neue Reihe von Definitionen einführt.
+        In Satz 14 wird gezeigt, daß die beiden Äste desselben hyperbolischen
+        Schnitts, welche durch Erweiterung der Kegelfläche
+        über ihren Scheitel hinaus erhalten werden (<foreign xml:lang="el">τομαὶ ἀντικείμεναι</foreign>),
+        kongruent sind.  In 15 wird gezeigt, daß die Gleichung für eine
+        Ellipse dieselbe Form behält, wenn man den Durchmesser und
+        die Sehnen mit <em>dem</em> Durchmesser und <em>den</em> Sehnen vertauscht,
+        welche den gegebenen Sehnen und dem gegebenen Durchmesser
+        beziehungsweise parallel sind, und in 16, daß auch bei der Hyperbel
+        eine durch den Mittelpunkt (die Mitte des Durchmessers)
+        parallel den Sehnen gezogene Linie (<q>der zweite Durchmesser</q>
+        der Kurve) die dem gegebenen (<q>ersten</q>) Durchmesser parallelen
+        Sehnen halbiert.  Hier sehen wir zum ersten Male einen Satz
+        aufgestellt, <em>in welchem die von den beiden Hyperbelästen
+        gebildete Kurve als ein Ganzes behandelt wird</em>,
+        eine Auffassung, welche vorläufig für die Zusammenstellung der
+        Eigenschaften der Ellipse und Hyperbel bedeutungsvoll ist, und
+        von der Apollonius später noch wichtigere Anwendungen macht,
+        wenn er auch in seiner Benennung fortfährt die beiden zusammengehörigen
+        Äste als zwei verschiedene Kurven zu betrachten.
+        Das, was er eine Hyperbel nennt, ist stets nur ein
+        Hyperbelast.
+    </p>
+    <p>
+        Eine Ellipse, Parabel oder Hyperbel ist hier planimetrisch
+        bestimmt als eine Kurve, welche in einem System
+        von Parallelkoordinaten mit einem beliebigen Winkel zwischen
+        den Axen durch die Gleichung <xref ref="ch3-eq-3"/>, <xref ref="ch3-eq-1"/> oder <xref ref="ch3-eq-2"/> dargestellt
+        wird.  Abgesehen von der Bestimmung der Lage dieser
+        Kurven scheinen dieselben also von drei Konstanten abzuhängen,
+        nämlich jenem Winkel, <m>p</m> und <m>a</m>.  Nun wußte Apollonius<!-- page 68 (PDF 85) --><!-- "Apol-" ends p. 67 and "lonius" begins p. 68, where the footnote mark and the footnote are --><!-- Original: footnote 1 --><fn>
+        Wir reden hier unter der Voraussetzung, daß Apollonius der <em>erste</em>
+        gewesen ist, der alle möglichen Schnitte an Kreiskegeln untersucht
+        hat.  Sollte dies nicht der Fall gewesen sein, so würde ihm dadurch
+        nur die Aufführung des hier geschilderten systematischen Baues erleichtert
+        worden sein.</fn>
+        aber aus <em>der Lehre von den konjugierten
+        Durchmessern</em>, welche, wie im vorhergehenden Abschnitt
+        erwähnt, bekannt war, daß die vor seiner Zeit untersuchten
+        Kurven, welche Schnitte an geraden Kegeln sind und durch
+        Gleichungen derselben Form für rechtwinklige Koordinaten bestimmt
+        werden, unendlich viele Paare konjugierter Durchmesser
+        haben, und daß sie mit deren Hülfe auch auf unendlich viele
+        Arten durch Gleichungen derselben Form für schiefwinklige Koordinaten
+        dargestellt werden können.  Wenn er also nur eine
+        Abhandlung schriebe, wobei er die vorhin erwähnte Lehre von
+        den konjugierten Durchmessern als bekannt voraussetzen dürfte,
+        und eine genauere Bestimmung der beliebigen Schnitte an schiefen
+        Kegeln geben wollte, deren Gleichungen er nun gefunden hat,
+        so würde er sofort die erwähnte Lehre benutzen können um
+        nachzuweisen, daß auch umgekehrt die durch die gefundenen
+        Gleichungen bestimmten Kurven <em>immer</em> unter die früher untersuchten
+        gehören.  Er schreibt indessen keine Abhandlung sondern
+        ein Lehrbuch, wobei er nichts über die Kurven als bekannt
+        voraussetzen darf.  Er muß deshalb, bevor er das endliche
+        Ziel des ersten Buchs erreichen kann, von den gefundenen
+        Gleichungen ausgehen und auf Grundlage dieser die Lehre
+        von den konjugierten Durchmessern aufbauen, welche wahrscheinlich
+        im voraus etwa ebenso ausgeführt gewesen ist, aber
+        auf Grundlage derselben Gleichungen in <em>rechtwinkligen</em>
+        Koordinaten.  Nur dadurch kann er zeigen, daß die dargestellten
+        Kurven <em>immer</em> ein rechtwinkliges Paar konjugierter Durchmesser
+        (<q>Axen</q>) haben, und daß sie sich deshalb immer auf
+        Umdrehungskegel legen lassen.  Bei der Entwicklung der Lehre
+        von den konjugierten Durchmessern werden indessen Tangentenbestimmungen
+        und andere Hülfsuntersuchungen benutzt, und
+        so findet der folgende Inhalt des ersten Buchs, den wir nun
+        besprechen wollen, seine Erklärung.
+    </p>
+    <p>
+        <!-- page 69 (PDF 86) -->
+        Auf die oben erwähnten neuen Definitionen folgt eine Reihe
+        von Sätzen [17<ndash/>31], welche wir nicht genauer wiederzugeben
+        brauchen.  Die meisten derselben enthalten nämlich nur solche
+        Angaben über die Lage gerader Linien in Beziehung auf die
+        Kurven und dadurch indirekt über die Richtung von deren
+        Konkavität, welche sich unmittelbar aus einer Figur entnehmen
+        lassen, und deren nähere Begründung, wenn sie auf solche Weise
+        einmal gefunden waren, nachher keine Schwierigkeit geboten haben
+        kann.  Dieselben würden nur einen neuen Beweis für die Sorgfalt
+        abgeben, welche die Griechen auf eine vollständige Beweisführung
+        verwandten.  Die übrigen Sätze, namentlich 20 und 21,
+        enthalten nur die Umwandlung der Darstellung der Kegelschnitte
+        in die Form, mit der unsere Leser schon bei Gelegenheit unserer
+        Erwähnung des Archimedes bekannt geworden sind, wenn wir uns
+        auch damals vorzugsweise an rechtwinklige Koordinaten hielten.
+    </p>
+    <p>
+        In 32<ndash/>40 folgen demnächst Bestimmungen von <em>Tangenten</em>.
+        Die Tangente im Endpunkte des Durchmessers, welcher zur
+        Abscissenaxe genommen ist und den wir <em>den Durchmesser</em>
+        nennen können, da<!-- a speck after "da" on the page; no comma read --> er und der ihm konjugierte Durchmesser
+        die einzigen bis jetzt bekannten sind, ist den Ordinaten parallel
+        [32].  Die Tangente in einem Punkte der Parabel, welcher
+        nicht auf dem Durchmesser liegt, wird dadurch bestimmt, daß
+        der Anfangspunkt die Mitte zwischen den Punkten wird, in
+        denen Tangente und Ordinate desselben Kurvenpunktes den
+        Durchmesser schneiden.  33 enthält den Satz, daß die so bestimmte
+        Linie Tangente ist, und 35 den umgekehrten, daß eine
+        Tangente immer diese Eigenschaft hat.  Bei der Ellipse und
+        Hyperbel, welche zusammen behandelt werden, wird dieselbe
+        Bestimmung dadurch vorgenommen, daß der Durchmesser von
+        Tangente und Ordinate desselben Kurvenpunktes harmonisch<!-- Original: footnote 1 --><fn>Doch braucht Apollonius diesen Ausdruck nicht.</fn>
+        geteilt wird [34 und 36].  Für diese Bestimmung folgen in
+        37<ndash/>40 andere Ausdrücke, welche wir am Schlusse dieses Abschnitts
+        genauer auseinandersetzen werden.  Mittels dieser wird
+        nicht nur für die Ellipse, sondern auch für die <em>Hyperbel</em> die
+        durch die Proportion
+        <!-- page 70 (PDF 87) -->
+        <md>
+            \frac{p}{a} = \frac{b^2}{a^2}
+        </md>
+        bestimmte Größe <m>b</m> benutzt, welche auf dem konjugierten Durchmesser
+        so abgetragen wird, daß ihre Mitte auf den Mittelpunkt
+        der Kurve fällt.  Die so begrenzte Strecke betrachtet Apollonius
+        in Folge der eben erwähnten neuen Definitionen, welche er erst
+        an dieser Stelle benutzt, als die <em>Länge</em> des konjugierten
+        <em>Durchmessers, der die Kurve nicht schneidet</em>.  Er
+        wendet also dasselbe Mittel an, welches jetzt benutzt wird, um
+        Gleichartigkeit der Sätze zustande zu bringen.  Die Einführung
+        dieser Hülfsgröße <m>b</m> setzt Apollonius in den Stand, nicht nur
+        für die Ellipse <mdash/> wo er das im Grunde schon früher im Beweise
+        für 15 gethan hat <mdash/> sondern [in 41] auch für die Hyperbel
+        der Darstellung der Kurve eine Form zu geben, welche
+        algebraisch durch die Mittelpunktsgleichung, bezogen auf zwei
+        Durchmesser, ausgedrückt werden würde.
+    </p>
+    <p>
+        Die Bestimmungen der Tangenten werden ferner benutzt
+        um [in Satz 42<ndash/>51] zu zeigen, daß jede Parallele zu dem
+        gegebenen Durchmesser der Parabel und jede Linie durch den
+        Mittelpunkt der Ellipse oder Hyperbel ganz dieselben Eigenschaften
+        hat, entweder wie der gegebene Durchmesser, indem
+        die zugehörigen Sehnen dann der Tangente in seinem Schnittpunkte
+        (seinen Schnittpunkten) mit der Kurve parallel sind,
+        oder, wenn er die Kurve, die dann eine Hyperbel ist, nicht
+        schneidet, wie der ursprüngliche zweite Durchmesser.
+    </p>
+    <p>
+        42<ndash/>45 enthalten einige hierzu dienende vorbereitende Umformungen
+        der Darstellung der Kurven.  In 46<ndash/>48 wird bewiesen,
+        daß der neue Durchmesser die zugehörigen Sehnen
+        halbiert, und in 49<ndash/>51 wird gezeigt, daß die Kurven, wenn
+        sie auf die neuen Durchmesser und deren Sehnen bezogen
+        werden, auf ganz dieselbe Weise dargestellt werden wie damals,
+        als sie auf die ursprünglichen bezogen waren, nämlich durch
+        die Eigenschaften, welche wir durch die Gleichungen <xref ref="ch3-eq-1"/>, <xref ref="ch3-eq-2"/>
+        und <xref ref="ch3-eq-3"/> ausgedrückt haben.  Im folgenden Abschnitt werden wir
+        uns genauer mit den Operationen beschäftigen, durch welche
+        dies erreicht wird.  Hier begnügen wir uns mit dem Resultat
+        und wollen nur noch hinzufügen, daß der dem neuen Durchmesser
+        <!-- page 71 (PDF 88) -->
+        entsprechende Wert <m>p'</m> des <em>Parameters</em> <mdash/> welchen
+        Namen wir der von Apollonius auf andere Weise bezeichneten
+        Konstanten geben wollen, obgleich dieselbe nur für rechtwinklige
+        Koordinaten der eigentliche Parameter ist <mdash/> auf folgende
+        für alle Kegelschnitte gleichartige Weise bestimmt wird.
+    </p>
+    <!-- Original: Fig. 14 -->
+    <figure xml:id="ch3-figure-14">
+        <caption/>
+        <image source="ch3-figure-14" width="40%">
+            <description>
+                <p>
+                    An arc of a conic opening to the right, through <m>E</m> at the top and <m>B</m> on a horizontal
+                    line <m>DBFO</m>.  The tangent at <m>E</m> runs down to the left to <m>D</m> and crosses at
+                    <m>J</m> the vertical tangent at <m>B</m>, which is extended up to <m>L</m>; the line <m>LE</m>
+                    continues down to <m>O</m>.  <m>EF</m> is perpendicular to <m>BO</m>.  A circle on <m>EO</m> as
+                    diameter passes through <m>F</m>; a line from <m>F</m> crosses <m>EO</m> at <m>M</m> and
+                    <m>G</m> and runs on, dashed, to <m>F'</m> on the dashed continuation of the circle.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Es sei <m>B</m> (<xref ref="ch3-figure-14" text="custom">Fig. 14</xref>) der ursprüngliche Anfangspunkt, <m>E</m> der
+        neue, <m>J</m> der Schnittpunkt der Tangenten in diesen Punkten, <m>D</m>
+        und <m>L</m> die Punkte, in denen diese Tangenten die durch <m>B</m> und
+        <m>E</m> gezogenen Durchmesser schneiden; dann ist
+        <md>
+            <mrow xml:id="ch3-eq-pprime">p' = 2\frac{EJ}{EL}\cdot ED.</mrow>
+        </md>
+    </p>
+    <p>
+        Daß Apollonius drei Sätze für diese Transformation benutzt,
+        beruht darauf, daß er erst die Parabel behandelt, dann
+        den Fall, wo <m>B</m> und <m>E</m> auf derselben Ellipse oder demselben
+        Hyperbelast liegen, und endlich den, wo sie auf verschiedenen
+        Hyperbelästen liegen.
+    </p>
+    <p>
+        Nun ist Apollonius endlich so weit gekommen, daß er zu
+        dem Nachweise übergehen kann, daß die durch die Gleichungen
+        <xref ref="ch3-eq-1"/>, <xref ref="ch3-eq-2"/> und <xref ref="ch3-eq-3"/> dargestellten Schnitte an schiefen Kegeln dieselben
+        Kurven sind, welche auf dieselbe Weise durch rechtwinklige
+        Koordinaten dargestellt und durch Schnitte an Umdrehungskegeln
+        hervorgebracht werden können.  Er hält sich
+        <!-- page 72 (PDF 89) -->
+        sogar für so gut vorbereitet, daß er um das letztere zu beweisen
+        sich unmittelbar die Aufgabe [52<ndash/>55] stellt: eine Parabel,
+        Hyperbel oder Ellipse <q><em>zu finden</em></q>, wenn die Lage des Anfangspunktes
+        und des Durchmessers, die zugehörige Ordinatenrichtung
+        samt der Länge des Parameters und für Ellipse und
+        Hyperbel zugleich die Länge des Durchmessers gegeben sind,
+        also mit anderen Worten, wenn die Kurve durch ihre Gleichung
+        gegeben ist.  Aus der Lösung ist nämlich ersichtlich, daß eine
+        solche Kurve <q>zu finden</q> bedeutet, dieselbe als Schnitt eines
+        Umdrehungskegels zu bestimmen.  In Wirklichkeit zeigt sich
+        indessen, daß diese für jede von den drei Kurven einzeln gestellte
+        Aufgabe aus zwei Aufgaben besteht, die jede für sich
+        gelöst werden.  Apollonius beginnt nämlich mit der Annahme,
+        daß die Ordinaten rechte Winkel mit dem Durchmesser bilden,
+        und löst die Aufgabe für diesen Fall, bei dem er allerdings
+        nicht in der Lage ist von den vorhergehenden planimetrischen
+        Untersuchungen Gebrauch zu machen.  Demnächst zeigt er,
+        wie andere Fälle sich auf diesen zurückführen lassen, da
+        man stets einen Durchmesser konstruieren kann, der auf den
+        zugehörigen Ordinaten senkrecht steht.  Wenn dieses wichtige
+        Faktum auch nicht in Form eines Theorems oder eines besonderen
+        Problems aufgestellt ist, so geht die Bedeutung, die
+        er demselben beilegt, aus der Sorgfalt hervor, mit der er diese
+        Bestimmung einer Axe vorbereitet hat.
+    </p>
+    <p>
+        Diese letztere Bestimmung, mit der wir hier beginnen
+        wollen, stützt sich auf die oben (<xref ref="ch3-figure-14" text="custom">Fig. 14</xref>) mitgeteilte Bestimmung
+        des Parameters <m>p'</m>, welcher zu dem Durchmesser durch den
+        Punkt <m>E</m> gehört.  Dieser Durchmesser und der zugehörige Parameter
+        <m>p'</m> werden nun als gegeben betrachtet, während der
+        Durchmesser durch <m>B</m> eine Axe sein und also auf der Tangente
+        in <m>B</m> senkrecht stehen soll.  Wir wollen hinsichtlich der Ellipse,
+        um uns an die vorliegende Figur halten zu können, die Analysis
+        wiedergeben, welche der von Apollonius synthetisch dargestellten
+        Lösung [54] entspricht, und die Ordinate <m>EF</m> von <m>E</m> an die
+        Axe <m>OB</m> ziehen, sowie <m>FG</m> parallel der Tangente <m>DE</m>.  Dann wird
+        <md>
+            p' = 2\frac{EJ}{EL}\cdot ED = \frac{FG}{GE}\cdot\frac{FG}{GO}\cdot a',
+        </md>
+        <!-- page 73 (PDF 90) -->
+        wo wir den Halbmesser <m>OE = \frac{a'}{2}</m> gesetzt haben.  Um die Axe
+        <m>OB</m> zu bestimmen kommt es also nur darauf an auf dem Halbkreise
+        über <m>OE</m> als Durchmesser einen solchen Punkt <m>F</m> zu
+        bestimmen, daß <m>\frac{FG^2}{GE\,.\,GO}</m> den gegebenen Wert <m>\frac{p'}{a'}</m> erhält.
+    </p>
+    <p>
+        Apollonius sagt, <em>daß</em> man dies thun soll.  Wenn er nicht
+        sagt <em>auf welche Weise</em> man es thun soll, so muß der Grund
+        dafür der sein, daß er es für so einfach hält, daß ein genauerer
+        Hinweis, der überdies die Darstellung weitläufig machen würde,
+        überflüssig wäre.  Eine Lösung dieser Nebenaufgabe ließe sich
+        dadurch finden, daß man sich <m>FG</m> bis zum zweiten Schnittpunkt
+        <m>F'</m> mit dem Kreise verlängert denkt.  Dann wird nämlich
+        <m>\frac{FG^2}{EG\,.\,GO} = \frac{FG}{GF'}</m>.  Die Sehne <m>FF'</m> soll also in einer gegebenen
+        Richtung so gezogen werden, daß sie von dem Durchmesser
+        <m>EO</m> nach dem gegebenen Verhältnis <m>\frac{p'}{a'}</m> geteilt wird.  Da die
+        Mitte <m>M</m> der Sehne auf einem anderen bekannten Durchmesser
+        liegen muß und<!-- a speck after "und" on the page; no comma read --> das Verhältnis <m>\frac{FG}{MG} = \frac{2p'}{p' - a'}</m> auch bekannt
+        wird, so läßt diese Aufgabe sich leicht lösen.  Daß Apollonius
+        wirklich so verfahren ist, wird dadurch wahrscheinlich, daß er
+        am Schlusse des zweiten Buches eine ähnliche Aufgabe auf ähnliche
+        Weise gelöst hat.  (Vergl. Ende des <xref ref="ch5" text="custom">5ten Abschnitts</xref>, Fig. 24<!-- XREF: ch5, Fig. 24 (printed there as Fig. 24 a and Fig. 24 b, PDF 130) -->).
+    </p>
+    <p>
+        Es ist leicht ersichtlich, daß Apollonius' Lösung mit derjenigen
+        übereinstimmt, welche man findet, wenn man auf
+        einander senkrechte Sehnen sucht, welche einen Punkt der
+        Kurve mit den Endpunkten des gegebenen Durchmessers verbinden;
+        nur würde man dann diesen ganzen Durchmesser und
+        nicht seine Hälfte zum Durchmesser des Hülfskreises nehmen.
+    </p>
+    <p>
+        Die Aufgabe wird ganz auf dieselbe Weise für die Hyperbel
+        gelöst [53].  Für die Parabel wird sie, wenn wir dieselben
+        Bezeichnungen wie in <xref ref="ch3-figure-14" text="custom">Fig. 14</xref><!-- Original: footnote 1 --><fn>Vergleiche im Folgenden Fig. 21<!-- XREF: ch4, Fig. 21 -->.</fn> benutzen, wo dann die Durchmesser
+        durch <m>B</m> und <m>E</m> mit Parallelen zu vertauschen sind,
+        <!-- page 74 (PDF 91) -->
+        dadurch gelöst, daß die Senkrechte auf <m>ED</m> in <m>D</m> den Durchmesser
+        durch <m>E</m> in einem solchen Punkte <m>H</m> schneiden muß,
+        daß <m>EH = \frac{p'}{2}</m>.  Der Punkt <m>D</m> und dadurch die Axe <m>DB</m> lassen
+        sich dann leicht bestimmen.
+    </p>
+    <p>
+        Was demnächst Apollonius' Bestimmung eines durch einen
+        gegebenen Kegelschnitt gelegten Umdrehungskegels betrifft, wenn
+        die Axe und ihr zugehöriger Parameter <m>p</m> gefunden sind, so
+        wird diese für die Parabel leicht aus dem durch <xref ref="ch3-eq-1"/> gegebenen
+        Ausdruck für <m>p</m> gewonnen.  In solchem Falle muß man, wenn
+        <m>ZY</m> parallel <m>CB</m> gezogen ist, <m>AZ = AY</m> haben <mdash/> was nicht
+        der Fall ist in <xref ref="ch3-figure-12" text="custom">Fig. 12</xref>, die im übrigen anzuwenden ist <mdash/>, und
+        man erhält dann <m>ZY^2 = p\,.\,AZ</m>.  Wählt man also <m>AZ</m> beliebig
+        <mdash/> doch, wie Apollonius ausdrücklich bemerkt, größer als
+        <m>\frac{p}{4}</m> <mdash/> so ist Dreieck <m>AZY</m> vollkommen bestimmt.
+    </p>
+    <p>
+        Die Lösung, welche Apollonius für dieselbe Aufgabe betreffs
+        der Ellipse und Hyperbel giebt, läßt sich an die Bestimmung
+        des Parameters in den Formeln <xref ref="ch3-eq-2"/> und <xref ref="ch3-eq-3"/> sowie an <xref ref="ch3-figure-13" text="custom">Fig. 13</xref>,
+        in der wir aus dieser Veranlassung die punktierten Linien hinzugefügt
+        haben, anschließen.  Von disen<!-- As printed: "disen" for "diesen". --> ist <m>AU</m> parallel <m>BC</m>.  Man
+        hat zufolge <xref ref="ch3-eq-2"/> und des oft erwähnten Archimedischen Hülfssatzes
+        (S. 51<!-- XREF: ch2, page 51 (PDF 68), Archimedes' auxiliary theorem (Hülfssatz) on sections of a cone (probably) -->)
+        <md>
+            \frac{p}{a} = \frac{CD\,.\,DB}{AD^2} = \frac{UA^2}{ZU\,.\,UT}.
+        </md>
+        Soll nun der Kegel ein Umdrehungskegel sein, so muß man
+        <mdash/> <em>was in <xref ref="ch3-figure-13" text="custom">Fig. 13</xref> nicht der Fall ist</em><!-- Original: footnote 1 --><fn>
+        Der Grund, weshalb wir dessenungeachtet diese Figur beibehalten,
+        ist der, daß dadurch teils der Anschluß an die im voraus entwickelte
+        Lehre von Schnitten an beliebigen Kreiskegeln deutlicher
+        wird, teils die Figur zeigt, daß dieselbe Lösung sich auch anwenden
+        lassen würde, wenn die Aufgabe die allgemeinere wäre: durch einen
+        gegebenen Kegelschnitt einen schiefen Kreiskegel zu legen, der einem
+        gegebenen ähnlich ist.  Indem dann nämlich außer <m>\angle TAZ</m> auch
+        <m>\angle TAV = \angle ABC</m> gegeben ist, wird dadurch der Punkt <m>V</m> vollkommen
+        bestimmt.  Auf diesen Umstand, der hier, wo es eben darauf
+        ankommt einen <em>geraden</em> Kegel zu erhalten,<!-- the comma's tail barely prints; it looks like a full stop --> ohne Bedeutung ist,
+        werden wir durch eine Bemerkung in unserer Besprechung von Apollonius'
+        sechstem Buche zurückkommen.  Man vergl. den <xref ref="ch17" text="custom">17ten Abschnitt</xref>.</fn> <mdash/> <m>AB = AC</m> haben,
+        <!-- page 75 (PDF 92) -->
+        und die Linie <m>AU</m> halbiert dann den Nebenwinkel vom Scheitelwinkel
+        <m>CAB</m> des Kegels.  Läßt man die Größe, über welche
+        man auch in diesem Falle frei darf disponieren können, den
+        Scheitelwinkel des Kegels sein, so muß der Scheitel <m>A</m> des
+        Kegels auf einem durch diesen Winkel bestimmten Kreise über
+        der Axe <m>TZ</m> des Kegelschnitts als Sehne liegen, und zwar
+        muß er auf dem einen oder anderen der beiden Bogen <m>ZT</m>
+        liegen, je nachdem die Kurve eine Ellipse oder eine Hyperbel
+        sein soll.  Die Linie <m>AU</m> muß die Mitte <m>V</m> des Bogens
+        treffen, welcher in beiden Fällen außerhalb des Kegels
+        fällt.  Der Punkt <m>V</m> ist dann bestimmt, und wenn man aus
+        dem soeben gefundenen Ausdruck für <m>\frac{p}{a}</m> den Wert <m>\frac{UA}{VU}</m> ableitet,
+        so läßt die durch den Punkt <m>V</m> gehende Linie <m>VUA</m> und
+        dadurch der Scheitel <m>A</m> des gesuchten Kegels sich leicht bestimmen.
+    </p>
+    <p>
+        Auf diese Weise löst Apollonius seine Aufgabe, doch ohne
+        hier zu sagen, daß man durch Einführung des Kreises <m>ZAT</m>
+        dem Scheitelwinkel des Kegels eine gegebene Größe beilegt.
+        Dagegen versäumt er nicht anzuführen, daß es bei der Konstruktion
+        der Hyperbel notwendig ist den Kreis über <m>TZ</m> so zu
+        wählen, daß das Verhältnis zwischen dem Abstand des Punktes
+        <m>V</m> von <m>TZ</m> und der Höhe des Kreisabschnitts <m>TAZ</m> nicht größer
+        als <m>\frac{a}{p}</m> ist.  Die ganze Behandlung ist, wie sich später zeigt, ein
+        dem Bedürfnis des Augenblicks angepaßter Auszug aus einer
+        selbständigen Behandlung der Aufgabe: durch einen gegebenen
+        Kegelschnitt einen Umdrehungskegel zu legen, der einem gegebenen
+        ähnlich ist; erst im 6ten Buch findet Apollonius Gelegenheit
+        diese Aufgabe vollständig in der Form zu behandeln,
+        welche die Alten bei Konstruktionsaufgaben und deren Lösungen
+        zu beobachten pflegten.
+    </p>
+    <p>
+        <em>Housel</em>, der dem Apollonius keinen bestimmten Plan hinsichtlich
+        der Abfassung des ersten Buches beizulegen scheint und
+        deshalb den hier besprochenen Lösungen der Aufgaben 52<ndash/>55
+        nicht dieselbe Bedeutung zuschreibt wie wir, betrachtet diese Aufgaben
+        nur als Umkehrungen derjenigen am Anfange des Buches,
+        <!-- page 76 (PDF 93) -->
+        wo es darauf ankam die Beschaffenheit gegebener Schnitte an
+        gegebenen Kegeln zu finden<!-- Original: footnote 1 --><fn>
+        <!-- "Liouville's" is letter-spaced on the page. -->
+        <pubtitle>Liouville's Journal</pubtitle>, 2. Reihe, T. III, S. 160.  Housel hat in jedem
+        Falle Apollonius mißverstanden, wenn er sagt, daß derselbe diese
+        Kurven auf einen Kegel legt, der ein gerader wird, wenn die Axen
+        rechtwinklig sind; er legt dieselben nämlich in allen Fällen auf einen
+        geraden Kegel.  Die Bemerkung, daß die hier gelösten umgekehrten
+        Aufgaben im Grunde dieselben sind wie die direkten, deutet auch auf
+        eine oberflächliche Betrachtung der mitgeteilten Lösungen.  Housels
+        abweichende Auffassung kann sich also <em>nur</em> auf die etwas unklare
+        Form stützen, in der Apollonius die Aufgaben stellt.  In den folgenden
+        Zeilen erwähnt Housel allerdings, daß Apollonius <q>die Form der Kurven
+        durch Betrachtung der rechtwinkligen Axen zu präcisieren sucht</q>;
+        aber er scheint vollständig zu übersehen, daß schon hier eine exakte
+        Bestimmung derselben und dadurch ein exakter Beweis für ihre
+        Existenz gegeben wird.  Nach einer Äußerung von Housel S. 163 bei
+        Besprechung des zweiten Buchs würde dieser Beweis erst im 7ten Buche
+        gegeben sein.</fn>.  Hiernach sollte es also nur die
+        Absicht des Apollonius gewesen sein Kegel, gerade oder schiefe,
+        zu finden, welche durch gegebene Kegelschnitte gehen.  Für
+        eine solche Auffassung spricht vielleicht der Umstand, daß
+        Apollonius die Aufgabe so formuliert, wie wir erwähnt haben:
+        eine Parabel, Hyperbel oder Ellipse <em>zu finden</em>, wenn u.s.w.
+        Denn da er ursprünglich in 11<ndash/>13 diese Namen so eingeführt
+        hat, daß dieselben sich mit gleichem Rechte auf Schnitte an
+        schiefen und an geraden Kegeln anwenden lassen, und da die
+        Identität dieser Schnitte erst aus der Art hervorgeht, wie er
+        die Aufgaben 52<ndash/>55 löst, so bedeuten die gestellten Aufgaben
+        dem Wortlaute nach nur: <q>irgend einen Kreiskegel durch die
+        durch ihre Gleichung bestimmte Kurve zu legen</q>.
+    </p>
+    <p>
+        Hätte Apollonius nun wirklich nichts anderes beabsichtigt,
+        so erscheint es mir am wahrscheinlichsten, daß er die umgekehrten
+        Aufgaben gleich nach den direkten gelöst haben
+        würde, und dazu würde ihn eine vereinigte Anwendung der
+        stereometrischen Betrachtungsweise im Anfange des Buches und
+        solcher Operationen wie die sind, welche wirklich zur Auflösung
+        der Aufgaben 52<ndash/>55 in den speciellen Fällen, wo das gegebene
+        Koordinatensystem rechtwinklig ist, angewendet werden, befähigt
+        haben.  Was er aber auch beabsichtigt haben mag, so steht
+        <!-- page 77 (PDF 94) -->
+        doch fest, daß er nicht nur die Aufgaben auf eine Weise löst,
+        welche allein durch die vorhergehende planimetrische Entwicklung
+        ermöglicht wird, sondern auch daß es ihm faktisch gelungen ist
+        zu beweisen, daß es an schiefen Kegeln keine anderen Schnitte
+        giebt als an geraden und daß alle Kegelschnitte Axen haben.
+        <em>Selbst wenn</em> ich also darin Unrecht haben sollte, daß die
+        Notwendigkeit diese letzten Beweise zu fordern dem Apollonius
+        während der ganzen Abfassung des ersten Buchs vollkommen
+        klar vor Augen gestanden habe, so ist doch <em>einmal</em> die Aufeinanderfolge
+        der Sätze in diesem Buche erklärt, und <em>zweitens</em>
+        die erwähnte notwendige Forderung <em>faktisch</em> erfüllt.  Daß dies
+        letztere, das überdies so ganz mit der Stringenz der Alten übereinstimmt,
+        nur auf einem Zufall beruhen sollte, halte ich indessen
+        für unannehmbar.
+    </p>
+    <!-- A wider space, with no heading, separates the next paragraph on the page. -->
+    <p>
+        Indem wir also nachgewiesen haben, daß <em>Apollonius</em>
+        in seinem ersten Buche einen Stoff, der zum großen Teil im
+        voraus bekannt war, nach einem klaren und bestimmten Plan
+        geordnet hat, so ist es offenbar vollkommen unrichtig mit
+        Descartes aus dieser <em>Ordnung</em> schließen zu wollen, daß dieser
+        Stoff, welcher die wesentlichste Grundlage für die in den
+        folgenden Büchern weiter entwickelte Lehre von den Kegelschnitten
+        in sich begreift, einem glücklichen Ausgang planlosen
+        Forschens zu verdanken, und nicht auf bestimmte Methoden
+        gestützt gewesen sei.  Im Gegenteil, wenn man diesen Plan
+        genau ins Auge faßt, so zeigt es sich, daß Apollonius nicht
+        nur im einzelnen gesehen hat, wie der eine Satz aus dem
+        anderen folgte, sondern daß er auch ein offenes Auge für den
+        inneren Zusammenhang zwischen den Hülfsmitteln gehabt hat,
+        welche in den verschiedenen Beweisen benutzt werden.  Diese
+        Hülfsmittel sind dadurch für ihn <em>Methoden</em> gewesen, welche
+        er auch bei anderen Untersuchungen gebrauchen konnte, und
+        wir werden sehen, daß er davon auch Gebrauch macht.  Zum
+        großen Teil sind es wahrscheinlich dieselben Methoden gewesen,
+        welche seine Vorgänger zur Ableitung der vor seiner Zeit bekannt
+        gewesenen Resultate benutzt haben, und welche sie zum
+        Teil gleichzeitig entwickelten, während sie sie in solcher Weise
+        <!-- page 78 (PDF 95) -->
+        anwandten.  Abgesehen von der alle mathematische Untersuchung
+        umfassenden analytischen Methode und der Darstellung solcher
+        hierher gehörigen allgemeinen Hülfsmittel wie die sind, welche
+        sich in Euklids <pubtitle>Data</pubtitle> finden, scheinen die Griechen indessen
+        nicht den bedeutungsvollen Schritt gethan zu haben <em>diese
+        Methoden</em> und die Regeln für ihre Anwendung <em>ausdrücklich
+        aufzustellen</em>.  Man wird sich also durch den häufigen
+        Gebrauch diese Regeln angeeignet haben.  Wir dagegen können
+        um so viel leichter die wichtigsten der angewandten Methoden
+        herausfinden und hervorheben, als dieselben unter diejenigen
+        gehören, welche später in der <em>analytischen Geometrie</em> bestimmt
+        formuliert worden sind.
+    </p>
+    <p>
+        Was zuerst in die Augen fällt, und was wir nicht nur bei
+        Apollonius antreffen, sondern auch bei Archimedes gefunden
+        haben, ist der <em>Gebrauch von Koordinaten</em>.  Wir haben
+        gesehen, daß diese ganz wie heutigen Tages zur Bestimmung
+        von Punkten gebraucht wurden, und daß eine Kurve durch
+        solche, geometrisch ausgedrückte Eigenschaften aller ihrer Punkte
+        dargestellt wird, welche nach unserer Darstellung im ersten Abschnitt
+        für die Griechen dasselbe waren, wie Gleichungen für uns.
+    </p>
+    <p>
+        Ferner zeigte sich bei unserem Überblick über das erste
+        Buch des Apollonius, daß er, um die Beschaffenheit einer gewissen
+        Kurve, nämlich eines Schnitts an einem schiefen Kegel,
+        zu finden, <em>die Gleichung derselben</em> in einem gewissen
+        Koordinatensystem (im allgemeinen in einem schiefwinkligen)
+        <em>suchte</em>, und darauf, indem er aus der gefundenen Gleichung
+        diejenige ableitete, welche dieselbe Kurve in einem anderen
+        (rechtwinkligen) Koordinatensystem darstellte, zur Kenntnis gelangte,
+        daß dieselbe unter im voraus <em>bekannte Kurvenarten</em>
+        gehörte.  Endlich haben wir erwähnt, daß die <em>für eine
+        Kurve gefundene Gleichung direkt benutzt wird</em> um
+        ihre Tangenten zu bestimmen und neue Eigenschaften abzuleiten.
+        Bei diesen Untersuchungen wurde von einem beliebigen Durchmesser
+        und dem zu ihm gehörigen Sehnensystem ausgegangen;
+        aber es steht der Annahme nichts im Wege, daß man früher
+        eine der Axen der Kurve auf dieselbe Weise benutzt habe.
+        Eine solche Annahme stimmt damit, daß Apollonius in seiner
+        <!-- page 79 (PDF 96) -->
+        Vorrede ausdrücklich nur den Anspruch erhebt, in den ersten
+        Büchern früher bekannte Dinge vollständiger und allgemeiner
+        zu behandeln<!-- Original: footnote 1 --><fn>Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn>.
+    </p>
+    <p>
+        Alles hier angeführte stimmt vollkommen mit den Methoden
+        der Gegenwart überein.  Der Unterschied macht sich erst geltend
+        bei der Behandlung von Einzelheiten, welche jetzt durch
+        algebraische Umformungen erfolgt, während die Alten auf geometrische
+        Operationen angewiesen waren.  Ein Teil von diesen
+        gehört indessen unter die im ersten Abschnitt besprochene
+        geometrische Algebra, wodurch der Gedankengang, der sich
+        durch die geometrischen Operationen hindurchzieht, oft derselbe
+        wird wie der, welchen wir in der Zeichensprache der Algebra
+        ausdrücken.  Deshalb werden wir auch in der folgenden Auseinandersetzung
+        über die Beweisführung in Apollonius' erstem
+        Buche, die wir bei unserem Überblick über dessen Inhalt nicht
+        mitnehmen konnten oder die wir anzudeuten uns begnügen
+        mußten, von dieser Zeichensprache zur Abkürzung der Darstellung
+        durchgehends Gebrauch machen.
+    </p>
+    <p>
+        Wir wollen damit beginnen zu zeigen, wie Apollonius die
+        in unserem <xref ref="ch1" text="custom">ersten Abschnitt</xref> bei den <xref ref="ch1-figure-6" text="custom">Figuren 6</xref> und <xref ref="ch1-figure-7" text="custom">7</xref> erwähnte
+        geometrische Darstellung der Gleichungen der Kegelschnitte,
+        die wir zusammenfassend folgendermaßen schreiben können
+        <md>
+            <!-- Original: (4).  The letter before x is Greek alpha by its shape (open loop with a flicked tail, no stem), here and below. -->
+            <mrow xml:id="ch3-eq-4" number="yes">y^2 = px + \alpha x^2 = x(p + \alpha x) = xY,</mrow>
+        </md>
+        worin <m>Y = p + \alpha x</m> die unter rechtem Winkel errichtete Ordinate
+        der Hülfslinie <m>BE</m> bedeutet, zur Bestimmung des Durchschnitts
+        der Kurve mit einer gegebenen, durch den Anfangspunkt
+        gehenden Linie verwendet.  Nimmt man an, daß diese gegebene
+        gerade Linie durch den Punkt <m>(x_1, y_1)</m> geht, und nennt
+        man ihre zur Abscisse <m>x</m> gehörige Ordinate <m>y'</m>, so erhält man
+        <m>\frac{y'}{x} = \frac{y_1}{x_1}</m>, und folglich <m>\frac{y'^2}{x} = \frac{{y_1}^2}{{x_1}^2}\cdot x</m>, welcher Ausdruck gleich <m>Y'</m>
+        gesetzt wird.  Wird nun ein Punkt <m>(x, Y')</m> in das rechtwinklige
+        Hülfskoordinatensystem eingeführt, so wird derselbe eine gerade
+        Linie, welche durch den Anfangspunkt geht, durchlaufen.  Da,
+        für dasselbe <m>x</m>, aus <m>Y = Y'</m> sich <m>y = y'</m> ergiebt, so erhält der
+        <!-- page 80 (PDF 97) -->
+        Schnittpunkt dieser Linie mit der ersten Hülfslinie dieselbe
+        Abscisse wie der gesuchte Schnittpunkt.  Dieser wird dann so
+        bestimmt, wie <xref ref="ch3-figure-15" text="custom">Fig. 15</xref> für die Ellipse zeigt, wo <m>G</m> der gegebene
+        Punkt <m>(x_1, y_1)</m> ist, <m>CH = \frac{CG^2}{AC}</m> abgetragen ist, und die Bezeichnungen
+        im übrigen dieselben sind wie an <xref ref="ch1-figure-6" text="custom">Fig. 6</xref>.  Die
+        Hülfslinien sind dann <m>BE</m> und <m>AH</m>, deren Durchschnittspunkt <m>J</m>
+        mit Hülfe der Ordinaten <m>JL</m> und <m>LK</m> den gesuchten Punkt <m>K</m>
+        bestimmt, in dem der Kegelschnitt die Linie <m>AG</m> schneidet.
+    </p>
+    <!-- Original: Fig. 15 -->
+    <figure xml:id="ch3-figure-15">
+        <caption/>
+        <image source="ch3-figure-15" width="40%">
+            <description>
+                <p>
+                    An ellipse with the horizontal diameter <m>AB</m>; <m>L</m> and <m>C</m> lie on <m>AB</m> near
+                    <m>A</m>.  From <m>A</m> a line <m>AT</m> rises steeply above the ellipse, and a line from
+                    <m>A</m> through the point <m>K</m> of the ellipse runs up to <m>G</m>.  A line from <m>G</m>
+                    through <m>D</m> on the ellipse and <m>C</m> runs down to <m>H</m> far below; vertical lines
+                    hang from <m>A</m> to <m>E</m> and from <m>K</m> through <m>L</m> to <m>J</m>.  The line
+                    <m>BE</m> crosses <m>CH</m> at <m>F</m> and passes through <m>J</m>, where it meets the line
+                    <m>AH</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die Abscisse des Schnittpunktes <m>K</m> ist also wie in der analytischen
+        Geometrie als der Wert von <m>x</m> bestimmt, für welchen
+        der Kegelschnitt und die gegebene Gerade dieselbe Ordinate
+        erhalten.  Nur ist die mittels Division durch <m>x</m> erhaltene Gleichung
+        ersten Grades <em>graphisch</em> durch die beiden Hülfslinien
+        gelöst.
+    </p>
+    <p>
+        Die hier gegebene Bestimmung des Schnittpunktes zwischen
+        dem Kegelschnitt und einem durch den Anfangspunkt gehenden
+        <!-- page 81 (PDF 98) -->
+        Geraden wird [in 32] benutzt um zu beweisen, daß die Tangente
+        im Endpunkte eines Durchmessers, der als Anfangspunkt
+        genommen ist, den zum Durchmesser gehörigen Sehnen parallel
+        ist.  Es ist allerdings früher [in 17] bewiesen, daß diese Parallele,
+        <m>AT</m> in <xref ref="ch3-figure-15" text="custom">Fig. 15</xref>, nur den Anfangspunkt mit der Kurve
+        gemeinsam hat und im übrigen außerhalb derselben liegt; aber
+        daraus folgt nicht mit Notwendigkeit, daß dieselbe eine Tangente
+        ist, denn es ließe sich ja auch denken, daß die Kurve
+        eine Spitze habe.  Deshalb beweist Apollonius [in 32], daß
+        keine Gerade zwischen <m>AT</m> und die Kurve fallen kann.  Der
+        Versuch eine solche <m>AG</m> zu ziehen erweist sich nämlich dadurch
+        als unmöglich, daß man auf dieser den Punkt <m>K</m> bestimmen
+        kann, welcher nicht außerhalb der Kurve liegt.
+    </p>
+    <p>
+        Ganz anders verfährt Apollonius [in 33<ndash/>36] bei Bestimmung
+        der Tangente in einem Punkte <m>(x, y)</m>, welcher nicht auf dem
+        Durchmesser liegt, wobei man zu beachten hat, daß es noch
+        nicht bewiesen ist, daß durch jeden Punkt der Kurve ein
+        Durchmesser mit denselben Eigenschaften wie der gegebene
+        geht.  Bezeichnet man die laufenden Koordinaten der Tangente
+        in <m>(x, y)</m> mit <m>x'</m> und <m>y'</m>, so wird die Tangente dadurch bestimmt,
+        daß man für alle anderen Punkte der Tangente als
+        eben den Berührungspunkt haben muß:
+        <md>
+            \frac{y'^2}{x' + \dfrac{\alpha}{p}\,x'^2} \gt \frac{y^2}{x + \dfrac{\alpha}{p}\,x^2}.
+        </md>
+    </p>
+    <p>
+        Für die Parabel, wo <m>\alpha = 0</m>, läßt sich leicht beweisen,
+        daß diese Bedingung von der Linie erfüllt wird, welche den
+        Durchmesser in demselben Abstand <m>x</m> vom Anfangspunkt wie
+        die Ordinate des Punktes schneidet, aber auf der entgegengesetzten
+        Seite.  Für diese Linie erhält man nämlich
+        <md>
+            <mrow>\amp \frac{y'^2}{(x + x')^2} = \frac{y^2}{4x^2},</mrow>
+            <mrow>\text{aber}\qquad \amp \frac{y'^2}{4xx'} \gt \frac{y'^2}{(x + x')^2},</mrow>
+            <mrow>\text{da}\qquad \amp xx' \lt \left(\frac{x + x'}{2}\right)^2,</mrow>
+            <mrow>\text{mithin}\qquad \amp \frac{y'^2}{x'} \gt \frac{y^2}{x}.</mrow>
+        </md>
+        <!-- page 82 (PDF 99) -->
+        Daß <m>xx' \lt \left(\frac{x + x'}{2}\right)^2</m>, oder daß ein Rechteck, dessen
+        Seiten eine gegebene Summe haben, seinen größten Wert
+        erhält, wenn die Seiten gleich groß sind, ist bei Euklid VI, 27
+        bewiesen, wo, wie wir im ersten Abschnitt gesehen haben, die
+        Bedingung für die Lösbarkeit der Gleichung <m>ax - x^2 = b^2</m> angegeben
+        wird.
+    </p>
+    <p>
+        Durch Benutzung eines besonderen Kunstgriffs wird Apollonius
+        in den Stand gesetzt diesen Satz auch zur Bestimmung
+        der Tangente in einem Punkte <m>D</m> einer Ellipse oder Hyperbel
+        anzuwenden.  Die aufgestellte Bedingung läßt sich mit den
+        Bezeichnungen, welche <xref ref="ch3-figure-16" text="custom">Fig. 16</xref> enthält, ausdrücken durch
+        <md>
+            <mrow>\amp \frac{C'D'^2}{AC'\,.\,C'B} \gt \frac{CD^2}{AC\,.\,CB},</mrow>
+            <mrow>\text{oder}\qquad \amp \frac{EC'^2}{AC'\,.\,C'B} \gt \frac{EC^2}{AC\,.\,CB}.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 16 (set in the middle of the sentence, between "Hyperbel" and "anzuwenden") -->
+    <figure xml:id="ch3-figure-16">
+        <caption/>
+        <image source="ch3-figure-16" width="40%">
+            <description>
+                <p>
+                    A tilted ellipse cut by the horizontal line <m>EB</m>, which meets the ellipse at <m>A</m> and
+                    <m>B</m> and passes through <m>C</m>, <m>C'</m> and <m>O</m> between them.  The tangent at the
+                    point <m>D</m> of the ellipse runs from <m>E</m> up to <m>G</m>.  Parallel lines rise from
+                    <m>C</m> to <m>D</m> and from <m>C'</m> to <m>D'</m> on the tangent; a dashed parallel runs from
+                    <m>O</m> to <m>G</m>, and a dashed horizontal line from <m>D</m> meets it at <m>F</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Nun weiß man, wenn 4 Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> einer Geraden
+        von einem Punkte <m>P</m> auf eine der <m>PD</m> parallele Gerade projiciert
+        werden und <m>A_1</m>, <m>B_1</m>, <m>C_1</m> die Projektionen von <m>A</m>, <m>B</m>, <m>C</m>
+        sind, daß dann
+        <md>
+            \frac{AC\,.\,BD}{BC\,.\,AD} = \frac{A_1C_1}{B_1C_1}.
+        </md>
+    </p>
+    <p>
+        Darf man annehmen, daß Apollonius diesen speciellen Fall
+        des Satzes von der Unveränderlichkeit des anharmonischen
+        <!-- page 83 (PDF 100) -->
+        Verhältnisses durch Projektion gekannt habe, so wird der
+        Gedankengang in seinem etwas weitläufigen Beweise einfach
+        genug.  Er wird dann folgendermaßen überlegt haben.  Wenn
+        in <xref ref="ch3-figure-16" text="custom">Fig. 16</xref> die Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>C'</m> von einem Punkte <m>P</m> auf
+        eine der <m>PE</m> parallele Gerade in den Punkten <m>A_1</m>, <m>B_1</m>, <m>C_1</m>, <m>C'_1</m>
+        projiciert werden, so ergiebt die aufgestellte Relation, die sich
+        auf die Form
+        <md>
+            \frac{AC\,.\,EC'}{AC'\,.\,EC} \gt \frac{C'B\,.\,EC}{CB\,.\,EC'}
+        </md>
+        bringen läßt, daß
+        <md>
+            A_1C_1\,.\,C_1B_1 \gt A_1C'_1\,.\,C'_1B_1.
+        </md>
+    </p>
+    <p>
+        Der Punkt <m>C_1</m> wird nach dem eben citierten Satze bei
+        Euklid dieser Bedingung für ein Maximum genügen, wenn <m>C_1</m>
+        die Mitte von <m>A_1B_1</m> ist, also wenn <m>A_1C_1 = C_1B_1</m>.  Ein wiederholter
+        Gebrauch des Hülfssatzes über Projektion giebt dann, daß
+        <md>
+            \frac{AC\,.\,EB}{CB\,.\,EA} = \frac{A_1C_1}{C_1B_1} = 1,
+        </md>
+        oder daß <m>C</m> und <m>E</m> einander harmonisch zugeordnet sind mit
+        Beziehung auf <m>A</m> und <m>B</m>.
+    </p>
+    <p>
+        Apollonius nimmt [Satz 34] <m>D</m> zum Projektionscentrum
+        und projiciert auf eine durch <m>A</m> zur <m>DE</m> gezogene Parallele.
+        Abgesehen von der synthetischen Form weicht sein Beweis
+        dafür, daß die auf die angegebene Weise bestimmte Linie <m>ED</m>
+        wirklich eine Tangente ist, von der hier mitgeteilten analytischen
+        Ableitung desselben nur dadurch ab, daß er nicht den Hülfssatz
+        über Projektion citiert, sondern dessen zweimalige Anwendung
+        mit Hülfe ähnlicher Dreiecke beweist, und diese Beweise
+        einen Teil seiner eigenen Beweisführung ausmachen läßt<!-- Original: footnote 1 --><fn>
+        Das hahe<!-- As printed: "hahe" for "habe". --> ich genauer nachgewiesen durch ein Referat des Beweises
+        in <pubtitle>Tidsskrift for Mathematik</pubtitle>, 1882, S. 98.  <em>Housels</em> Wiedergabe des
+        Beweises (<pubtitle>Liouville</pubtitle>, 2. Reihe, T. III, S. 158) hat fast garnichts mit
+        Apollonius' eigener Beweisführung gemein.</fn>.
+        Die Entstehung des ziemlich weitläufigen Beweises läßt sich
+        leicht durch die Annahme erklären, daß der Verfasser desselben
+        selbst den erwähnten Hülfssatz gekannt hat, diesen aber nicht
+        bei seinen Lesern als bekannt hat voraussetzen dürfen.
+    </p>
+    <!-- page 84 (PDF 101) -->
+    <p xml:id="ch3-p84-harmonic">
+        Für die Richtigkeit dieser Annahme spricht das, was wir
+        sonst über die Kenntnis desselben Hülfssatzes im Altertum
+        wissen.  Derselbe kommt ebensowohl wie der <mdash/> nach der
+        modernen Auffassung unendlich ferner Punkte <mdash/> allgemeinere
+        Satz über die Unveränderlichkeit des anharmonischen Verhältnisses
+        durch Projektion unter den Hülfssätzen des Pappus zu
+        <em>Euklids Büchern über die Porismen</em><!-- Original: footnote 1 --><fn>11ter Hülfssatz, Pappus, Buch VII, 137.</fn> vor, und es läßt
+        sich kaum bezweifeln, daß er unter der einen oder andern
+        Form in diesem Werke zu finden gewesen ist<!-- Original: footnote 2 --><fn>
+        Es ist allerdings etwas schwierig aus den Hülfssätzen des Pappus auf
+        das zu schließen, was sich in dem Werk<!-- a speck after "Werk" on the page; not read as punctuation --> zu dem sie gehören, findet;
+        denn Pappus fügt sie ja eben hinzu, weil er ihre Beweise im Werke
+        vermißt.  Aus den Kommentaren des Pappus zu Schriften, die wir
+        kennen, kann man indessen schließen, daß auch sonst in der Regel
+        Pappus' <em>Sätze</em> selbst im Hauptwerke benutzt sind, indem sie entweder
+        in derselben oder in einer anderen Form als bekannt betrachtet, oder
+        etwas anders als bei Pappus bewiesen werden.</fn>.  Dann ist es
+        ganz natürlich anzunehmen, daß Apollonius den benutzten
+        Hülfssatz aus den <em>Porismen</em> gekannt hat; aber da er dieses
+        Werk nicht direkt benutzt, so ist sein angeführter Beweis entstanden.
+        Im übrigen kann dieser Beweis oder doch der Grundgedanke
+        desselben auch direkt Euklid angehören und in seinen
+        Büchern über die Kegelschnitte dargestellt gewesen sein.
+    </p>
+    <p>
+        Apollonius formt [in 37<ndash/>40] die Bestimmung der Tangente
+        um mit Hülfe der jetzt gebräuchlichen Umformungen der Relation
+        zwischen vier harmonischen Punkten, die sich leicht durch
+        das im zweiten Buch der Elemente benutzte Verfahren ausführen
+        lassen.  Ist also <m>O</m> der Mittelpunkt, so findet er (<xref ref="ch3-figure-16" text="custom">Fig. 16</xref>), daß
+        <md>
+            <!-- Original: (I) -->
+            <mrow xml:id="ch3-eq-I">OC\,.\,OE = OA^2 = \left(\frac{a}{2}\right)^2, \tag{I}</mrow>
+        </md>
+        woraus man ferner durch Subtraktion von <m>OC^2</m> findet:
+        <md>
+            <!-- Original: (II) -->
+            <mrow xml:id="ch3-eq-II">OC\,.\,CE = AC\,.\,CB, \tag{II}</mrow>
+        </md>
+        also zufolge der Gleichung der Kurve, daß
+        <md>
+            <!-- Original: (III) -->
+            <mrow xml:id="ch3-eq-III">CD^2 = \frac{p}{a}\,.\,OC\,.\,CE, \tag{III}</mrow>
+        </md>
+        <!-- page 85 (PDF 102) -->
+        eine Relation, deren Anwendung bei der Transformation von
+        Koordinaten wir bald kennen lernen werden.
+    </p>
+    <p>
+        Zieht man ferner den den Ordinaten parallelen Durchmesser,
+        dessen Länge <m>b</m> <mdash/> für die <em>Hyperbel durch Definition</em> <mdash/>
+        bestimmt ist durch
+        <md>
+            \frac{p}{a} = \frac{b^2}{a^2},
+        </md>
+        und schneidet dieser (<xref ref="ch3-figure-16" text="custom">Fig. 16</xref>) die Tangente <m>ED</m> in <m>G</m> und die
+        der <m>AB</m> parallele Gerade <m>DF</m> in <m>F</m>, so läßt sich die Gleichung
+        <xref ref="ch3-eq-III" text="custom">(III)</xref> durch Benutzung ähnlicher Dreiecke folgendermaßen umformen:
+        <md>
+            <!-- Original: (IV) -->
+            <mrow xml:id="ch3-eq-IV">\frac{b^2}{a^2} = \frac{p}{a} = \frac{CD^2}{OC\,.\,CE} = \frac{OF\,.\,OG}{OC\,.\,OE} = \frac{OF\,.\,FG}{OC^2}, \tag{IV}</mrow>
+        </md>
+        und hieraus erhält man, da <m>OC = FD</m>, teils unmittelbar
+        <md>
+            <!-- Original: (III b) -->
+            <mrow xml:id="ch3-eq-IIIb">FD^2 = \frac{a}{p}\,.\,OF\,.\,FG, \tag{III b}</mrow>
+        </md>
+        teils durch Benutzung von <xref ref="ch3-eq-I" text="custom">(I)</xref>
+        <md>
+            <!-- Original: (I b) -->
+            <mrow xml:id="ch3-eq-Ib">OF\,.\,OG = \left(\frac{b}{2}\right)^2. \tag{I b}</mrow>
+        </md>
+    </p>
+    <p>
+        Für die Ellipse folgen diese letzten Gleichungen eigentlich
+        unmittelbar aus den entsprechenden <xref ref="ch3-eq-I" text="custom">(I)</xref> und <xref ref="ch3-eq-III" text="custom">(III)</xref>, da Apollonius
+        bereits früher [in 16] die Vertauschung des Durchmessers der
+        Ellipse mit dem konjugierten gezeigt hat.  Für die Hyperbel
+        dagegen haben dieselben größere Bedeutung und werden im
+        zweiten Buche beim Studium konjugierter Hyperbeln benutzt.
+    </p>
+    <p>
+        Noch bleibt uns übrig klar zu legen, wie Apollonius den
+        Satz ableitet, daß die Kegelschnitte unendlich viele Durchmesser
+        mit denselben Eigenschaften wie die ursprünglich gegebenen
+        haben.  Das erreicht er durch Umwandlungen der geometrischen
+        Form der Gleichungen für die Kurven und durch den Übergang
+        zu neuen Koordinatensystemen.  Die hierher gehörigen Operationen
+        haben indessen eine so weitreichende Bedeutung in der
+        antiken Lehre von den Kegelschnitten, daß sie zusammengefaßt
+        im <xref ref="ch4" text="custom">nächsten Abschnitt</xref> behandelt werden müssen; in diesem
+        werden dann auch andere noch nicht erwähnte Beweise, die
+        sich im ersten Buch des Apollonius finden und deren Kenntnis
+        von Bedeutung ist, ihre Darstellung finden.
     </p>
 </chapter>
