@@ -1,8 +1,613 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 21. Erster Ursprung der Lehre von den Kegelschnitten -->
+<!-- Printed heading: "Einundzwanzigster Abschnitt." with the subtitle below it in sans-serif type, low on page 455, after the end of the twentieth Abschnitt. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; book and journal titles printed without quotes are <pubtitle>. -->
 <chapter xml:id="ch21" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Erster Ursprung der Lehre von den Kegelschnitten</title>
+
+    <!-- page 455 (PDF 472) -->
     <p>
-        Not yet transcribed (printed pages 455-469).
+        Im Vorhergehenden war es unser Hauptziel die griechische
+        Lehre von den Kegelschnitten in ihrer vollendetsten Gestalt
+        darzustellen, so wie sie uns bei Apollonius und, in Bezug
+        <!-- page 456 (PDF 473) -->
+        auf einige Untersuchungen, zu denen Apollonius keinen neuen
+        Beitrag geliefert hat, bei Archimedes entgegentritt.  Wir bemühten
+        uns klarzustellen, <em>was</em> man wußte, <em>wie</em> man es begründete
+        und <em>wozu</em> man es zu benutzen verstand.  Indem
+        wir mit Rüchsicht<!-- As printed: "Rüchsicht" --> auf die Begründung von solchen Darstellungsformen
+        absahen, die nur der schriftlichen Behandlung wegen
+        ausgearbeitet zu sein scheinen und in keinem notwendigen
+        Zusammenhang mit dem zu Grunde liegenden fruchtbaren Gedankengang
+        stehen, glauben wir auch oftmals das Wesentliche
+        der Wege, welche zu so großen Resultaten geführt haben,
+        dargelegt, also <em>geometrische</em> Beiträge zur Kenntnis der <em>Entwicklung</em>
+        geliefert zu haben, welche die Lehre von den Kegelschnitten
+        bei den Griechen genommen hat.
     </p>
+    <p>
+        Dagegen habe ich zu einer eigentlich <em>historischen</em> Darstellung
+        dieser Entwicklung, die auch die zeitliche Aufeinanderfolge
+        der verschiedenen Fortschritte hätte beleuchten müssen,
+        kaum andere Beiträge geliefert als Untersuchungen über das,
+        was sich bei Apollonius als neu vorfand und was vor ihm
+        entweder durch Einzeluntersuchungen oder durch solche umfassende
+        Werke wie Euklids Kegelschnitte und Aristäus' körperliche
+        Örter bekannt war.  Diese Untersuchungen waren für
+        mich notwendig, um das, was ich bei Apollonius vorfand,
+        richtig zu würdigen.  Sie brachten mich dahin, dem Apollonius
+        einen wichtigen Fortschritt in der Auffassung der Kegelschnitte
+        zuzuschreiben, nämlich die konsequente Durchführung einer
+        gleichzeitigen Betrachtung der beiden Äste einer Hyperbel.  Es
+        mußte dahin gestellt bleiben, ob Apollonius zuerst solche
+        Schnitte an schiefen Kegeln, deren Ebenen nicht senkrecht auf
+        der Symmetrieebene stehen, untersuchte <mdash/> oder wenigstens
+        die Untersuchung derselben durchführte <mdash/> oder ob auch Archimedes
+        in der Einleitung zu der Schrift über Konoide und
+        Sphäroide an diese Schnitte dachte.  Ferner wurde nachgewiesen
+        oder wahrscheinlich gemacht, daß nicht nur solche elementare
+        Theorien wie die Lehre von den konjugierten Durchmessern,
+        von Tangenten, Asymptoten und Brennpunkten, sondern auch
+        die Erzeugung der Kegelschnitte als Örter zu vier Geraden und
+        die Umformungen dieser Erzeugungsart, ferner der Potenzsatz,
+        <!-- page 457 (PDF 474) -->
+        der Satz über Polaren, die einfachsten Erzeugungen der Kegelschnitte
+        durch Tangenten und vor allem eine Menge von Anwendungen
+        zur Bestimmung körperlicher Örter und Lösung
+        körperlicher Aufgaben vor Apollonius bekannt waren, soweit
+        dieselben sich ohne Benutzung der beiden Hyperbeläste aufstellen
+        und beweisen lassen.  Die eigenen bedeutenden Entdeckungen
+        des Apollonius fallen zum Teil innerhalb dieses im
+        voraus gegebenen Rahmens, so seine Konstruktion der Normalen
+        mit zugehörigem Diorismus, seine Bestimmung der Relationen
+        zwischen den Längen konjugierter Durchmesser u. s. w.
+    </p>
+    <p>
+        Daß man, wenn ein solcher Rahmen gegeben ist, denselben
+        auszufüllen sich bemüht, ist verständlich genug; aber
+        in rein historischer Beziehung würde es von größerem Interesse
+        sein, das Entstehen eines solchen Rahmens zu beobachten.
+        Deshalb ist es von Bedeutung, die Geschichte der
+        Lehre von den Kegelschnitten weiter zurück zu verfolgen und
+        zu untersuchen, wie diese Lehre zu der Gestalt gelangte,
+        die sie zu Euklids Zeit teils besaß, teils erhielt.  Für eine
+        solche Untersuchung giebt es aber außerordentlich wenig Hülfsmittel,
+        so wenig, daß man sie durch Vermutungen ergänzen
+        muß.  Diese Vermutungen jedoch finden mit Rücksicht auf
+        das allererste Auftreten der Lehre von den Kegelschnitten so
+        viel Anhalt, daß sie wohl verdienen angeführt zu werden.
+    </p>
+    <p>
+        Die vorhandenen Angaben beschränken sich 1) auf die
+        Tradition<!-- Original: footnote 1 --><fn xml:id="ch21-fn-tradition">
+        Diese tritt namentlich hervor in einem Briefe des <em>Eratosthenes</em>
+        über die Verdoppelung des Würfels, der in Eutokius' Kommentar zu
+        Archimedes' Schrift über die Kugel und den Cylinder (Archimedes,
+        Ausg. v. Heiberg, III, S. 102 ff.) mitgeteilt wird, sowie in Eutokius'
+        besonderer Darstellung von Menächmus' Verdoppelung (a. a. O., III,
+        S. 92<ndash/>98).  Eine Verdoppelung von Menächmus wird zugleich von
+        Plutarch berührt.  An einer von <em>Proklus</em> (Ausg. v. Friedlein, S. 111)
+        aufbewahrten Stelle bei <em>Geminus</em> wird Menächmus ausdrücklich als
+        Erfinder der Kegelschnitte bezeichnet.  Indessen führt <em>Cantor</em> eine
+        Stelle bei Plutarch an, nach der bereits <em>Demokritus</em> sich mit Kegelschnitten
+        beschäftigt haben soll (<pubtitle>Vorlesungen</pubtitle>, S. 164).</fn>, daß <em>Menächmus</em>, der Schüler von Plato und
+        Eudoxus, die Kegelschnitte gefunden und zur Verdoppelung des
+        Würfels angewandt habe, indem er die beiden mittleren
+        <!-- page 458 (PDF 475) -->
+        Proportionalen mittels der Schnittpunkte zwischen zwei von den
+        Kurven
+        <md>
+            <!-- Original: (1) -->
+            <!-- A raised speck stands after the final b; no punctuation is read there. -->
+            <mrow xml:id="ch21-eq-1" number="yes">x^2 = ay,\quad y^2 = bx,\quad xy = ab</mrow>
+        </md>
+        konstruierte, und 2) auf den in unserem <xref ref="ch2" text="custom">zweiten Abschnitt</xref>
+        erwähnten Umstand, daß man in älteren Zeiten nur Schnitte
+        betrachtete, die an Umdrehungskegeln durch senkrecht zu
+        einer Erzeugenden geführte Schnitte hervorgebracht wurden,
+        was Veranlassung zu den Namen gab, welche die Kegelschnitte
+        vor Apollonius hatten.
+    </p>
+    <p>
+        Die zweite von diesen beiden Angaben ist besonders
+        merkwürdig.  Sie enthält die Aufforderung, einer solchen Bestimmung
+        der Haupteigenschaften der erwähnten besonderen
+        Schnitte nachzuspüren, welche sich nicht mit gleicher Leichtigkeit
+        auf beliebige Schnitte an Umdrehungskegeln anwenden
+        läßt.  Ich habe denn auch versucht eine solche ausfindig zu
+        machen in der Hoffnung, auf diese Weise zu der ursprünglichen
+        Bestimmung der Kegelschnitte zu gelangen; aber wenigstens
+        hinsichtlich der Ellipse und Hyperbel ist diese Bemühung ohne
+        Resultat geblieben.  Die Ableitungen der planimetrischen Eigenschaften
+        der Schnitte, die ich habe finden können, waren alle
+        von solcher Beschaffenheit, daß ich zu keiner anderen Vorstellung
+        habe gelangen können, als daß man zu Menächmus'
+        Zeit, wo Eudoxus seine Verbesserungen in die Proportionslehre
+        eingeführt hatte und wo man solche Verallgemeinerungen vornahm
+        wie die der Flächenanlegungen sind, die sich in Euklids
+        sechstem Buche finden, sogleich hat bemerken müssen, daß
+        dieselben sich ebenso leicht anwenden ließen, wenn keiner der
+        Winkel zwischen der Schnittebene und den Erzeugenden in der
+        zur Schnittebene senkrechten Diametralebene ein Rechter war.
+        Daß dieser Umstand, trotz der beständig zunehmenden Beschäftigung
+        mit den Kegelschnitten, gerade bis zu Apollonius'
+        Zeit unbeachtet geblieben sein sollte, war mir geradezu undenkbar;
+        aber im <xref ref="ch2" text="custom">zweiten</xref> und <xref ref="ch19" text="custom">neunzehnten Abschnitt</xref> habe ich
+        denn auch nachgewiesen, daß dies nicht der Fall war.
+    </p>
+    <p>
+        Schon <em>die</em> Thatsache, daß man sich in der allerersten
+        Zeit damit begnügte Schnitte von Ebenen senkrecht zu einer
+        Erzeugenden zu behandeln, verlangt nach meiner Meinung eine
+        <!-- page 459 (PDF 476) -->
+        Erklärung.  Diese finde ich darin, daß man <em>es nicht als
+        seine Aufgabe betrachtete, ebene Schnitte an Kegelflächen
+        zu suchen, sondern daß man umgekehrt
+        eine Darstellung von Kurven suchte, von denen man
+        bereits Kenntnis besaß</em>.  Ein solches Ziel erreichte man
+        eben am besten durch eine vollkommen bestimmte und begrenzte
+        Form der Darstellung.
+    </p>
+    <p>
+        Diese Erklärung stimmt gut zu dem, was über die Verbindung
+        zwischen der Entdeckung der Kegelschnitte und der
+        Verdoppelung oder Multiplikation des Würfels mitgeteilt wird.
+        Wie bereits früher angeführt, wird berichtet, daß <em>Hippokrates</em>
+        von Chius die letztere auf die Konstruktion von zwei mittleren
+        Proportionalen <m>x</m> und <m>y</m> zwischen den gegebenen Strecken <m>a</m>
+        und <m>b</m> zurückgeführt habe.  Diese mittleren Proportionalen
+        werden bestimmt durch
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch21-eq-2" number="yes">\frac{a}{x} = \frac{x}{y} = \frac{y}{b}.</mrow>
+        </md>
+        Als man dies gefunden hatte, mußten die Bestrebungen darauf
+        ausgehen zwei geometrische Örter zu finden, deren Schnittpunkte
+        die Möglichkeit gewähren diese Konstruktion auszuführen.
+        Gewiß war man von Anfang an bemüht durch Umformung der
+        Proportionen solche Relationen zwischen <m>x</m> und <m>y</m> zu finden, die
+        sich durch Kreis und Gerade darstellen ließen, also zu der
+        gewöhnlichen geometrischen Konstruktion führten.
+    </p>
+    <p>
+        Zunächst boten sich dann die Verbindungen zwischen Abscisse
+        und Ordinate eines Punktes dar, die unmittelbar durch
+        die Proportionen <xref ref="ch21-eq-2" text="custom">(2)</xref> oder deren Umformungen <xref ref="ch21-eq-1" text="custom">(1)</xref> ausgedrückt
+        werden.  Eine genauere Prüfung der dadurch ausgedrückten
+        Verbindungen zwischen <m>x</m> und <m>y</m> zeigte indessen bald, daß diese
+        Örter keine Geraden oder Kreise sind.  Da auch Umformungen
+        und Kombinationen der Gleichungen nicht zu zwei solchen
+        Örtern führten, so kehrte man zu den Proportionen <xref ref="ch21-eq-2" text="custom">(2)</xref> als
+        den einfachsten Relationen zurück.  Diese wurden dann zum
+        Gegenstand einer immer eingehenderen Untersuchung gemacht.
+        Das<!-- a faint speck stands after "Das" --> Ziel dieser mußte darin bestehen herauszubringen, ob
+        sie nicht einen von Gerade und Kreis verschiedenen geometrischen
+        Ort darstellten, auf den man entweder vorher schon
+        <!-- page 460 (PDF 477) -->
+        getroffen war oder von dem man eine <em>geometrische</em> Definition
+        geben konnte.  Ohne eine derartige Definition würde man
+        nicht gewagt haben, die betreffenden Kurven als solche <em>aufzustellen</em>,
+        wenn auch die vorliegende Untersuchung es faktisch
+        mit sich brachte, dieselben auf Grundlage der in der
+        Gleichung gegebenen Definition zu studieren.  Das, was man
+        dem Menächmus zu verdanken hat, würde dann die geometrische
+        Bestimmung der fraglichen Kurven sein, und zwar als
+        Schnitte, die auf bestimmte Art an geraden Kegeln hervorgebracht
+        werden.  Es kam nur darauf an eine solche Bestimmung
+        zu erlangen als eine Art Bürgschaft dafür, daß man es
+        mit wirklichen Kurven zu thun habe; war dies geschehen, so
+        konnte<!-- a speck like a period stands after "konnte" --> man ruhig in der Anwendung der Gleichungen zur
+        weiteren Untersuchung dieser Kurven fortfahren.  Ob dieselben
+        sich auch auf andere Weise als Schnitte an Kegeln hervorbringen
+        ließen, war unwesentlich.
+    </p>
+    <p>
+        Diese stereometrische Bestimmung der Kurven, welche den
+        Relationen zwischen den beiden mittleren Proportionalen entspricht,
+        war, wie wir im <xref ref="ch11" text="custom">elften Abschnitt</xref> erwähnt haben, von
+        <em>Archytas</em> und <em>Eudoxus</em> vorbereitet.  Um wissen zu können,
+        wie weit diese Vorbereitung gelangt war, müßte man Eudoxus'
+        Lösung kennen.  Will man sich an Tannerys Hypothese hierüber<!-- Original: footnote 1 --><fn xml:id="ch21-fn-tannery-bordeaux">
+        <pubtitle>Mémoires de la Société de Bordeaux</pubtitle>, 2me<!-- "me" raised in the original --> série, T. II.</fn>
+        anschließen, so bestand dieselbe in einer Anwendung
+        von einer Projektion einer der Raumkurven, welche bei Archytas
+        Lösung<!-- As printed: "Archytas Lösung", without apostrophe --> benutzt werden.  Die Eigenschaften der Projektion
+        müßten dann zurückgeführt worden sein auf eine planimetrische
+        Bestimmung und auf eine Konstruktion der mittleren
+        Proportionalen mittels der Schnittpunkte zwischen dieser Kurve
+        und einem Kreise (der Spur von Archytas' Cylinder), und wenn
+        die Konstruktion auch an sich in nichts anderem bestand als
+        in einer Übertragung von Archytas' Konstruktion auf eine
+        Ebene mit Hülfe von Projektion und Schneidung, so müßte
+        man doch annehmen, daß sie unabhängig von jener und auf
+        planimetrischem Wege bewiesen worden sei.  Wenn hier also
+        auch eine Übertragung von Raumkurven und räumlichen
+        <!-- page 461 (PDF 478) -->
+        Konstruktionen auf die Ebene und auf planimetrische Bestimmungen
+        und Konstruktionen vorliegen mag, so wird dieselbe dennoch
+        Menächmus zum Vorbilde haben dienen können, wenn er umgekehrt
+        eine ihn befriedigende Bestimmung gewisser Kurven, deren
+        planimetrische Haupteigenschaften und planimetrische Anwendung
+        im voraus gegeben war, suchte und auf diesem stereometrischen
+        Wege fand<!-- Original: footnote 1 --><fn xml:id="ch21-fn-plato">
+        Wenn (vergl. Cantor, <pubtitle>Vorlesungen</pubtitle>, S. 201) gesagt wird, daß <em>Plato</em>
+        Archytas, Eudoxus und Menächmus getadelt habe, weil sie bei der
+        Verdoppelung des Würfels ihre Zuflucht zu mechanischen Arten des
+        Verfahrens genommen hätten, so erscheint dieser Tadel unbillig,<!-- the mark after "unbillig" is small and worn; read as a comma, since "unter" follows in lower case -->
+        unter anderem auch aus dem Grunde, weil weder die Konstruktion
+        von Archytas noch die Bestimmung von Kurven als Schnitten an Kegeln
+        sonderlich leicht mechanisch auszuführen ist.  Jedoch hatte Plato
+        einigen Grund zu seinem Tadel, <em>wenn</em> derselbe aussprach, daß die
+        erwähnten Männer nicht gewagt hätten die Kurven, welche sie benutzten
+        <mdash/> Menächmus namentlich die Parabel und Hyperbel <mdash/> als
+        ausreichend definiert durch die planimetrischen Grundeigenschaften zu
+        betrachten, die wir durch ihre Gleichungen und die Griechen auf
+        entsprechende Weise darstellen, sondern es für notwendig gehalten
+        hätten, denselben eine auf sinnlichen Vorstellungen ruhende Definition
+        zu geben, die doch bei der weiteren Untersuchung nicht benutzt
+        wurde.</fn>.
+    </p>
+    <p>
+        Diejenigen von den Kurven <xref ref="ch21-eq-1" text="custom">(1)</xref>, die sich am unmittelbarsten
+        als Kegelschnitte haben darstellen lassen und bei denen
+        die eigentümliche Erzeugung durch Schnitte, die senkrecht auf
+        einer Erzeugenden stehen, in der That einige Erleichterung<!-- Original: footnote 2 --><fn xml:id="ch21-fn-bretschneider">
+        In der Ableitung der Haupteigenschaften der verschiedenen Schnitte,
+        die ich hier dem Menächmus zuschreibe, weiche ich nicht wesentlich
+        ab von <em>Bretschneider</em>, <pubtitle>Die Geometrie und die Geometer vor Euklid</pubtitle>.</fn>
+        gewährt, sind die Parabeln.  Es sei (<xref ref="ch21-figure-78" text="custom">Fig. 78</xref>) <m>TKC</m> ein Axenschnitt
+        eines geraden und rechtwinkligen Kegels mit den<!-- As printed: "den" for "der" --> Spitze <m>T</m> und
+        <m>AP</m> sei die Spur einer Schnittebene, die senkrecht auf der
+        Erzeugenden <m>TK</m> steht.  Zwei Punkte der Kurve, in der diese
+        Ebene den Kegel schneidet, sind in <m>P</m> auf die Ebene der Figur
+        projiciert; den Abstand dieser Punkte von <m>P</m> wollen wir <m>y</m>
+        nennen, während <m>AP</m> gleich <m>x</m> ist.  Wenn <m>AI \parallel GPH \parallel KC</m>,
+        so hat man
+        <md>
+            <mrow>y^2 = GP\cdot PH = \sqrt{2}\cdot AP\cdot AI = \sqrt{2}\cdot x\cdot \sqrt{2}\cdot AL = 2AL\cdot x,</mrow>
+        </md>
+        <!-- page 462 (PDF 479) -->
+        wo <m>L</m> den Schnittpunkt zwischen der Axe des Kegels und der
+        Schnittebene bezeichnet.  Dann erhält der Schnitt die Gleichung
+        <md>
+            <mrow>y^2 = px,</mrow>
+        </md>
+        wo <m>p = 2AL = 2TA</m> konstant ist.  Umgekehrt läßt sich
+        <mdash/> und das betrachtete man gewiß als die Hauptsache <mdash/>
+        jede solche Kurve durch Abtragen von <m>TA = \frac{1}{2}p</m> auf die hier
+        angegebene Weise als Schnitt an einem geraden und rechtwinkligen
+        Kegel bestimmen.  Von der hier gegebenen Form der
+        Bestimmung hat der halbe Parameter der Parabel den Namen
+        erhalten, der sich noch bei Archimedes findet [<pubtitle>Über Konoide
+        und Sphäroide</pubtitle> 3 und anderswo]: <q>Das Stück bis zur Axe</q>,
+        d. h. der Abstand <m>AL</m> vom Scheitelpunkt <m>A</m> des Schnittes bis
+        zum Schnittpunkt <m>L</m> mit der Axe des Kegels.
+    </p>
+
+    <!-- Original: Fig. 78 (printed on page 462 inside the sentence above, between "die Hauptsache —" and "jede solche Kurve") -->
+    <figure xml:id="ch21-figure-78">
+        <caption/>
+        <image source="ch21-figure-78" width="50%">
+            <description>
+                <p>
+                    The axial section <m>TKC</m> of a right cone with a right angle at its vertex
+                    <m>T</m>, at the top: <m>TK</m> runs down to the left, <m>TC</m> down to the right,
+                    and the base <m>KC</m> is horizontal.  The axis of the cone falls vertically from
+                    <m>T</m> to <m>KC</m>.  From the point <m>A</m> on <m>TK</m> a line perpendicular to
+                    <m>TK</m> runs down to the right, crossing the axis at <m>L</m> and the horizontal
+                    <m>GH</m> at <m>P</m>, and ends on <m>KC</m>.  The horizontal <m>AI</m> joins
+                    <m>A</m> to <m>I</m> on <m>TC</m>; the horizontal <m>GH</m>, lower down, joins
+                    <m>G</m> on <m>TK</m> to <m>H</m> on <m>TC</m> and passes through <m>P</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Daß die dritte von den Kurven <xref ref="ch21-eq-1" text="custom">(1)</xref>, nämlich die auf ihre
+        Asymptoten bezogene Hyperbel, sich auch als ebener Schnitt
+        an einem Kegel darstellen läßt, hat man nicht so unmittelbar
+        erkennen können<!-- Original: footnote 1 --><fn xml:id="ch21-fn-tannery-allman">
+        In neu erschienenen Abhandlungen (<pubtitle>Bulletin des Sciences Math.</pubtitle> 1886,
+        S. 61 und <pubtitle>Hermathena</pubtitle>, V, S. 422) äußern <em>Tannery</em> und <em>Allman</em>
+        sogar Zweifel darüber, ob Menächmus dies überhaupt erkannt hat.
+        Doch wird man hier sehen, daß die Tradition über seine Benutzung
+        der Hyperbel geometrisch nicht unmöglich ist.</fn>.  Die Gleichung <q><m>xy =</m> constans</q> für die
+        auf ihre Asymptoten bezogene Hyperbel wird erst in Apollonius'
+        zweitem Buche gewonnen, nachdem die Sätze über Durchmesser
+        gefunden sind.  Am einfachsten erhält man diese Gleichung
+        aus dem Umstande, daß die Sehne, welche von einer
+        <!-- page 463 (PDF 480) -->
+        Hyperbel auf einer beliebigen Geraden abgeschnitten wird,
+        dieselbe Mitte hat wie die von den Asymptoten abgeschnittene
+        Sehne, und dieser Satz beruht wieder darauf, daß alle Reihen
+        von parallelen Sehnen geradlinige Durchmesser haben.  Indessen
+        ist es keineswegs leicht, diese Sätze für alle Sehnenrichtungen
+        aus der Darstellung der Kurve als eines Schnittes am Kegel
+        abzuleiten, und nichts deutet darauf hin, daß man eine solche
+        Ableitung vorgenommen habe.
+    </p>
+    <p>
+        Daher ist es wahrscheinlicher, daß man die Asymptotengleichung
+        aus der Axengleichung abgeleitet habe und umgekehrt,
+        und daß man dann, wie Archimedes und Apollonius thaten, die
+        Axengleichung mit der Erzeugung der Kurve als Schnitt an einem
+        Kegel in Verbindung gebracht habe.  Die Verbindung zwischen
+        der Asymptotengleichung und der Axengleichung ist nämlich,
+        besonders für die gleichseitige Hyperbel, sehr leicht zu erkennen,
+        nicht nur wenn man sich der modernen Darstellung derselben:
+        <md>
+            <mrow>x^2 - y^2 = (x - y)(x + y) = 2\cdot \frac{x - y}{\sqrt{2}}\cdot \frac{x + y}{\sqrt{2}}</mrow>
+        </md>
+        bedient, wo <m>\frac{x - y}{\sqrt{2}}</m> und <m>\frac{x + y}{\sqrt{2}}</m> die Abstände des Punktes <m>(x, y)</m>
+        von den Asymptoten sind, sondern auch wenn man den Gleichungen
+        ihre antike geometrische Form giebt.  In diesem Falle
+        läßt sich derselbe Übergang mit Hülfe von Euklid II, 8<!-- the 8 is printed slanted and partly broken --> oder
+        durch unmittelbare Benutzung einer Figur bewerkstelligen.  Sind
+        <m>ON</m> und <m>OR</m> (<xref ref="ch21-figure-79" text="custom">Fig. 79</xref>) die Asymptoten und <m>OA</m> die erste Axe
+        <!-- page 464 (PDF 481) -->
+        einer gleichseitigen Hyperbel, <m>OP = x</m> und <m>PM = y</m> die auf
+        diese bezogenen rechtwinkligen Koordinaten eines Kurvenpunktes
+        <m>M</m>, und sind die Linien <m>MN</m> und <m>MR</m> den Asymptoten
+        parallel, so ist
+        <md>
+            <mrow>\tfrac{1}{2}x^2 - \tfrac{1}{2}y^2 = \text{Viereck } OSMU = \text{Rechteck } ORMN,</mrow>
+            <mrow>\text{da}\qquad \triangle NMU = \triangle RSO.</mrow>
+        </md>
+    </p>
+
+    <!-- Original: Fig. 79 (printed at the foot of page 463, between "die erste Axe" and "einer gleichseitigen Hyperbel" on page 464) -->
+    <figure xml:id="ch21-figure-79">
+        <caption/>
+        <image source="ch21-figure-79" width="35%">
+            <description>
+                <p>
+                    One branch of an equilateral hyperbola, opening to the right, with its vertex
+                    <m>A</m> on a horizontal axis that runs from <m>A_1</m> at the far left through the
+                    centre <m>O</m>, <m>S</m> and <m>A</m> to <m>P</m> at the right.  The asymptote
+                    <m>ON</m> rises from <m>O</m> to the upper right; the other asymptote <m>OR</m>
+                    falls from <m>O</m> to the lower right.  From the point <m>M</m> of the curve the
+                    perpendicular <m>MP</m> drops to the axis and is continued upward to <m>U</m> on
+                    <m>ON</m>; <m>MN</m> is drawn parallel to <m>OR</m>, meeting <m>ON</m> at <m>N</m>,
+                    and <m>MR</m> parallel to <m>ON</m>, crossing the axis at <m>S</m> and meeting
+                    <m>OR</m> at <m>R</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Es kommt also nur darauf an herauszubringen, wie Menächmus
+        solche Schnitte an geraden Kegeln bestimmt haben
+        kann, welche die auf ihre Axen bezogene gleichseitige Hyperbel
+        <md>
+            <mrow>y^2 = x^2 - \tfrac{1}{4}a^2</mrow>
+        </md>
+        ergeben oder, was mit Rücksicht auf die in Euklids zweitem
+        Buche enthaltenen und zu Menächmus' Zeit wohl bekannten
+        Methoden und Resultate ganz gleichbedeutend war, die Hyperbel
+        <md>
+            <mrow>y^2 = x\cdot x_1,</mrow>
+        </md>
+        wenn <m>x</m> und <m>x_1</m> die Abstände des Fußpunktes <m>P</m> der Ordinate
+        von den durch <m>A_1O = OA = \frac{1}{2}a</m> bestimmten Scheitelpunkten
+        <m>A_1</m> und <m>A</m> bedeuten.
+    </p>
+    <p>
+        <m>TKC</m> (<xref ref="ch21-figure-80" text="custom">Fig. 80</xref>) möge den Axenschnitt eines Umdrehungskegels
+        darstellen, dessen Scheitelpunktswinkel <m>T</m> wir vorläufig
+        unbestimmt lassen; <m>AP</m> sei die Spur einer senkrecht zur Erzeugenden
+        <m>TA</m> gelegten Schnittebene und <m>A_1</m> der Schnittpunkt
+        dieser Spur mit der Erzeugenden <m>TC</m>.  Die in einem Punkte <m>P</m>
+        <!-- page 465 (PDF 482) -->
+        der Spur errichtete Ordinate <m>y</m> des Schnittes wird dann bestimmt
+        durch
+        <md>
+            <mrow>y^2 = GP\cdot PH,</mrow>
+        </md>
+        wenn <m>GH \parallel KC</m>.
+    </p>
+
+    <!-- Original: Fig. 80 (printed on page 464 inside the sentence above, between "vorläufig" and "unbestimmt lassen") -->
+    <figure xml:id="ch21-figure-80">
+        <caption/>
+        <image source="ch21-figure-80" width="40%">
+            <description>
+                <p>
+                    The axial section <m>TKC</m> of a cone of revolution, its vertex <m>T</m> above, its
+                    base <m>KC</m> horizontal.  The line from <m>A_1</m> at the upper left passes through
+                    <m>T</m> and runs down to <m>C</m>; another line from <m>A_1</m> passes through
+                    <m>A</m> on <m>TK</m>, <m>P</m>, <m>L</m> and <m>F</m>, down to <m>Q</m>.  A dashed
+                    circle passes through <m>A_1</m>, <m>A</m>, <m>T</m> and <m>S</m>, with <m>S</m>
+                    at its top; a dashed vertical from <m>S</m> through <m>T</m> continues as the axis
+                    of the cone down to <m>L</m>.  The horizontal <m>AI</m> joins <m>A</m> to
+                    <m>I</m> on <m>TC</m>; the horizontal <m>GH</m> joins <m>G</m> on <m>TK</m> to
+                    <m>H</m> on <m>TC</m> through <m>P</m>.  Vertical lines fall from <m>I</m> to
+                    <m>F</m> and, dashed, from <m>H</m> to <m>Q</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Um diesen Ausdruck weiter umzuformen, ziehe man
+        <m>AI \parallel KC</m>, sowie die Axe des Kegels <m>TL</m>, und parallel zu der
+        letzteren <m>IF</m> und <m>HQ</m>.  Dann findet man, da <m>G</m>, <m>A</m>, <m>H</m>, <m>Q</m> auf
+        einem Kreise liegen, daß
+        <md>
+            <mrow>y^2 = GP\cdot PH \amp = AP\cdot PQ = AP\cdot \frac{AF}{A_1A}\cdot A_1P</mrow>
+            <mrow>\amp = \frac{2AL}{A_1A}\cdot x\cdot x_1,</mrow>
+        </md>
+        wo <m>AP = x</m> und <m>A_1P = x_1</m> die Abstände des Fußpunktes <m>P</m>
+        der Ordinate von den festen Punkten <m>A</m> und <m>A_1</m> bedeuten.
+    </p>
+    <p>
+        Soll nun die dargestellte Hyperbel gleichseitig werden, so
+        muß <m>AL = \frac{1}{2}A_1A</m> sein.  Will man also eine Kegelfläche
+        durch eine gegebene gleichseitige Hyperbel legen <mdash/> und hierauf
+        kam es namentlich an <mdash/> so muß man auf der Verlängerung
+        der Axe <m>A_1A</m> über <m>A</m> hinaus <m>AL = \frac{1}{2}A_1A</m> abtragen und
+        darauf das bei <m>A</m> rechtwinklige Dreieck <m>A_1TA</m> so konstruieren,
+        daß <m>TL</m> den Nebenwinkel des Dreieckswinkels <m>T</m> halbiert.
+        Der um das Dreieck <m>A_1AT</m> beschriebene Kreis schneidet dann
+        <m>LT</m> in einem Punkte <m>S</m>, der auf der Mittelsenkrechten von
+        <m>A_1A</m> liegen muß.  Da Winkel <m>A_1ST</m> ein Rechter ist, so muß
+        der Punkt <m>S</m> ferner auf dem Kreise über <m>A_1L</m> als Durchmesser
+        liegen.  Somit ist <m>S</m> und dadurch wieder <m>T</m> bestimmt.
+    </p>
+    <p>
+        Diese Bestimmung einer gleichseitigen Hyperbel als Schnittes
+        an einem geraden Kegel läßt sich ebenso leicht auf eine beliebige
+        Hyperbel oder auf eine Ellipse anwenden; im letzten
+        Falle erhalten die verschiedenen Punkte eine etwas andere
+        Lage, aber alle Operationen bleiben dieselben.  Das konstante
+        Verhältnis <m>\frac{y^2}{xx_1}</m> erhält nur statt 1 den Wert <m>\frac{2AL}{A_1A}</m>, oder <m>AL</m>
+        wird der <em>halbe Parameter</em>.  Diese Konstante wird also für
+        die Ellipse und Hyperbel in vollkommener Übereinstimmung
+        mit dem Namen bestimmt, den sie oben, wie wir gesehen
+        haben, von Archimedes für die Parabel erhielt, nämlich als
+        <!-- page 466 (PDF 483) -->
+        <q><em>das Stück bis zur Axe</em></q>, d. h. das Stück vom Scheitelpunkt
+        <m>A</m> der Kurve bis zum Schnittpunkt mit der Axe der
+        Kegelfläche.  Für die Parabel ist diese Benennung eigentlich
+        nicht sehr bezeichnend; denn dasselbe Stück kommt auch
+        anderweitig in der Figur vor (vergl. <xref ref="ch21-figure-78" text="custom">Fig. 78</xref>), nämlich als das
+        Stück <m>TA</m>, welches der Schnitt auf der senkrecht auf ihm
+        stehenden Erzeugenden der Kegelfläche abschneidet, und auf
+        diese letztere Art wird in der That die Kegelfläche am leichtesten
+        bestimmt, die durch eine gegebene Parabel gehen soll.
+        Für die Ellipse und Hyperbel benutzt man dagegen <mdash/> wie wir
+        hinsichtlich der gleichseitigen Hyperbel, bei der <m>p = a</m>, gesehen
+        haben <mdash/> gerade den halben Parameter, um den Punkt <m>L</m>,
+        durch den die Axe des Kegels gehen muß, zu bestimmen.  Es
+        ist deshalb anzunehmen, daß Archimedes' Benennung für den
+        halben Parameter der Parabel auch bei der Ellipse und Hyperbel,
+        wo dieselbe bezeichnender ist als bei der Parabel,
+        Anwendung gefunden hat.
+    </p>
+    <p>
+        Die Annahme, daß bereits Menächmus alle drei Kurven
+        auf diese Weise bestimmt habe, stimmt vollkommen zu der Angabe,
+        daß er die <em>drei</em> Kegelschnitte gefunden habe<!-- Original: footnote 1 --><fn xml:id="ch21-fn-triade">
+        Die Menächmische Triade; Eutokius' Kommentar zu Archimedes, Ausg.
+        v. Heiberg, III, S. 112.</fn>.  Es ist
+        nicht unwahrscheinlich, daß die Ellipse vorher schon bei den
+        Griechen, in deren Baukunst der Cylinder so häufig vorkommt,
+        als <em>Cylinderschnitt</em> bekannt war.  Auf ein so frühzeitiges
+        Vorkommen, das schwerlich auf einfacherem Wege als auf dem
+        genannten möglich war, deutet vielleicht der Umstand, daß
+        die Ellipse ihren eigenen alten Namen (θυρεός)<!-- Original: footnote 2 --><fn xml:id="ch21-fn-thyreos">
+        Vergl. Heiberg, <pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>, S. 88, wo
+        diese Namengebung jedoch dem Menächmus zugeschrieben wird.</fn> hatte.  Menächmus
+        könnte also erkannt haben, daß diese im voraus bekannte
+        Kurve sich als Schnitt an Kegeln auf dieselbe Weise
+        bestimmen ließ, wie er Parabeln und die gleichseitige Hyperbel
+        bestimmt hatte.  Daß er bei Ableitung der Haupteigenschaften
+        der Schnitte im wesentlichen den hier beschriebenen Weg gegangen
+        ist, der abgesehen von der besonderen Lage der Schnitte
+        <!-- page 467 (PDF 484) -->
+        mit dem zusammenfällt, der später von Archimedes bei seinen
+        Untersuchungen über verschiedene Schnitte an schiefen Kegeln
+        und von Apollonius bei seinen allgemeineren Untersuchungen
+        eingeschlagen wurde, scheint mir zweifellos zu sein, da ein
+        solches Verfahren zu allen vorliegenden Angaben stimmt und
+        keine Spuren von anderen Herleitungen aufbewahrt sind.
+    </p>
+    <p>
+        Ist man nun wirklich bei der Bestimmung von Schnitten
+        senkrecht zu einer Erzeugenden eines geraden Kegels in der
+        angegebenen Weise verfahren, so ist es einleuchtend, daß
+        man sofort auch die Beschaffenheit eines beliebigen Schnittes
+        an einem geraden Kegel oder eines Schnittes senkrecht zur
+        Symmetrieebene eines schiefen Kegels finden mußte, <em>sobald
+        man nur auf die Idee kam danach zu fragen</em>.  Wenn
+        es mir auch gelungen ist dem Umstande, daß die Winkel bei <m>A</m>
+        Rechte sind, eine formale Bedeutung zu geben, so gewährt
+        die besondere Lage der Schnittebene dennoch keine wesentliche
+        Vereinfachung bei der Bestimmung der planimetrischen
+        Eigenschaften der Schnittkurven, sondern nur bei der Bestimmung
+        der zugehörigen Konstanten.  Sollte nun wirklich einige
+        Zeit vergangen sein, ehe man fand, daß allgemeinere Bestimmungen
+        der Lage der Schnitte nicht zu neuen Kurven führten,
+        so kann der Grund dafür nur der sein, daß man gar keinen
+        Wert darauf legte Eigenschaften ebener Schnitte am Kegel zu
+        kennen, sondern dieses stereometrische Mittel nur anwandte,
+        um gewissen Kurven, die auf Grundlage planimetrischer Eigenschaften
+        untersucht wurden, eine Definition zu geben, die man
+        für strenger geometrisch hielt.  Eine Veranlassung, ebene Schnitte
+        an Kreiskegeln im allgemeinen zu untersuchen, mußte die antike
+        Optik, d. h. Lehre von der Perspektive, wie wenig entwickelt
+        sie auch sein mochte, doch bald darbieten, und innerhalb der
+        oben angeführten Begrenzung konnten die Resultate dann nicht
+        ausbleiben.
+    </p>
+    <p>
+        Daß man die engere stereometrische <em>Definition</em> und
+        die <em>hieran sich anschließenden Benennungen</em> lange
+        festhielt, nachdem man gesehen hatte, daß dieselben Kurven
+        sich stereometrisch auch auf andere Art darstellen ließen,
+        erklärt sich ausschließlich durch die einfache Form, welche die
+        <!-- page 468 (PDF 485) -->
+        Konstantenbestimmung, wie wir gesehen haben, annimmt, wenn
+        die Schnitte senkrecht zu einer Erzeugenden eines geraden
+        Kegels geführt werden, da dann der halbe Parameter <q>das
+        Stück bis zur Axe</q> wird, und durch die damit zusammenhängende
+        einfache Art einen Kegel durch eine gegebene Kurve
+        zu legen.
+    </p>
+    <p>
+        Die alten Benennungen der Kurven finden sich, wie wir
+        hier und im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> erwähnt haben, noch bei Archimedes.
+        Die ihnen entsprechende definitionsmäßige Darstellung
+        der Kegelschnitte fand sich, wie aus Pappus' Erwähnung<!-- Original: footnote 1 --><fn xml:id="ch21-fn-anhang">
+        Vergl. <xref ref="appendix-2" text="custom">Anhang 2</xref>.</fn>
+        hervorzugehen scheint, noch in <em>Aristäus'</em> körperlichen
+        Örtern, wo sie recht wohl etwa dieselbe Form gehabt haben
+        kann, welche wir hier der Bestimmung von Menächmus gegeben
+        haben.
+    </p>
+    <p>
+        Dies kann durchaus zu dem Inhalt und den Zwecken
+        stimmen, die wir Aristäus' Büchern über körperliche Örter beigelegt
+        haben: Behandlung solcher geometrischen Örter in der
+        Ebene, die Kegelschnitte werden.  Hätte Aristäus im besonderen
+        eine stereometrische Untersuchung beabsichtigt, wie der Name
+        seiner Schrift vielleicht erwarten lassen könnte, so würde er
+        sicherlich über die eng begrenzte Weise, in der er die Örter
+        als Schnitte an Kegeln darstellte, hinaus gelangt sein.  Dagegen
+        ist es ganz natürlich, daß er seine Untersuchung über das
+        Vorkommen der Kegelschnitte als geometrischer Örter in der
+        Ebene mit dem Nachweise begonnen hat, daß die Kurven,
+        welche er behandelt, das Recht haben den Namen <sq>Kegelschnitte</sq>
+        zu führen.  Dafür war es ausreichend, daß er, von
+        den übrigen Darstellungsarten, die ihm möglicherweise bekannt
+        waren, absehend, sich mit einer <em>einzigen</em>, bestimmten begnügte
+        und zwar mit derjenigen, die von Anfang an der Bestimmung
+        der Kegelschnitte zu Grunde gelegt worden war.
+    </p>
+    <p>
+        Pappus scheint nach seinen Aussprüchen weiter zu gehen
+        und dem Aristäus die Einführung der Namen <sq>Schnitt eines
+        spitzwinkligen, rechtwinkligen und stumpfwinkligen Kegels</sq> beizulegen.
+        Indessen darf man auf dieses Zeugnis kein
+        <!-- page 469 (PDF 486) -->
+        sonderliches Gewicht legen.  Wenn Pappus in der Schrift des Aristäus,
+        die er kannte und die älter ist als die Schriften von
+        Euklid und Archimedes, in denen dieselben Benennungen vorkommen,
+        eine Darstellung der Erzeugungsart angetroffen hat,
+        welche diesen Namen zu Grunde liegt, so kann dies Grund
+        genug für ihn gewesen sein zu glauben, daß Aristäus diese
+        Namen eingeführt habe.
+    </p>
+    <p>
+        Indessen ist dieser Umstand von sehr geringer Bedeutung,
+        wenn es sich nur um die Namen selbst handelt; denn diese
+        haben sich jedenfalls an die vorher gebräuchlichen Erzeugungsarten
+        angeschlossen.  Daß zugleich mit den Namen auch die
+        entsprechenden eigentümlichen Erzeugungsarten, die überall
+        sonst <em>allen</em> älteren Schriftstellern zugeschrieben werden, erst
+        von Aristäus herrühren sollten, halte ich für unannehmbar.
+    </p>
+    <!-- The entry ends here; the heading "Zweiundzwanzigster Abschnitt." (ch22) follows on the same page. -->
 </chapter>
