@@ -1,8 +1,1427 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 14. Über verlorene Untersuchungen; eine Vermutung über Eratosthenes' Schrift über Mittelgrößen -->
+<!-- Printed heading: "Vierzehnter Abschnitt." with the subtitle below it in sans-serif type, partway down page 309 (PDF 326). -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("7ten", "2me") are written on the line. -->
+<!-- Line numbers of Hultsch's Pappus printed in small figures after a page ("S. 662, 17") are written in ordinary figures. -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über verlorene Untersuchungen; eine Vermutung über Eratosthenes' Schrift über Mittelgrößen</title>
+
+    <!-- page 309 (PDF 326) -->
     <p>
-        Not yet transcribed (printed pages 309-343).
+        Nachdem wir in Betreff der körperlichen Aufgaben <mdash/> wie
+        früher in anderen Beziehungen <mdash/> nachgewiesen zu haben glauben,
+        daß die Griechen weiter gelangt sein müssen als bis zu
+        den Resultaten und den Konstruktionen, über welche in den
+        aufbewahrten Schriften oder in solchen Schriften berichtet wird,
+        über deren Inhalt Angaben vorliegen, kehren wir nunmehr zu
+        der früher aufgestellten Frage zurück, wo denn die Ergebnisse
+        solcher weitergehenden Untersuchungen niedergelegt sind.
+    </p>
+    <p>
+        Für die körperlichen Aufgaben können wir vielleicht zum
+        Teil auf dasselbe Werk verweisen wie für die körperlichen
+        Örter, nämlich auf <em>Aristäus'</em> <sq><em>Körperliche Örter</em></sq>.  Aus
+        <em>Pappus'</em> allerdings etwas dunklen Angaben<!-- Original: footnote 1 --><fn>
+        <xref ref="appendix-2" text="custom">Anhang 2</xref> und S. 129, 130<!-- XREF: ch7, page 129 (PDF 146) and page 130 (PDF 147), the discussion of Pappus' statements on Euclid's and Aristaeus' works on conics (probably) -->.</fn> über das Verhältnis
+        zwischen <em>Euklids</em> Elementen der Kegelschnitte und
+        der angeführten Schrift, sowie daraus, daß diese Schrift in
+        <!-- page 310 (PDF 327) -->
+        <em>Pappus'</em> wohl geordnetem Verzeichnisse zu Anfang des 7ten
+        Buches<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 636.</fn> hinter <em>Apollonius'</em> Kegelschnitte gestellt ist, und
+        daraus, daß Pappus dieselbe ein Supplement zu der Lehre
+        von den Kegelschnitten<!-- Original: footnote 2 --><fn>Ausg. v. Hultsch, S. 672, 21.</fn> nennt, darf man schließen, daß sie
+        selbst die Elemente dieser Lehre nicht enthalten, vielmehr dieselben
+        in einem Umfange als bekannt vorausgesetzt hat, der
+        wenigstens etwas von dem Inhalte von Apollonius' drittem
+        Buche in sich begreifen mußte.  In Aristäus' fünf Büchern
+        ist also Raum für verschiedene Dinge gewesen.
+    </p>
+    <p>
+        Da der Zweck der <sq>körperlichen Örter</sq> ihre Anwendung auf
+        die Lösung von Aufgaben ist, so ist es nicht unwahrscheinlich,
+        daß etwas von diesem Raum für solche Anwendungen bestimmt
+        gewesen ist.  Ist auch möglicherweise ein Teil von
+        diesen auf Aufgaben beschränkt gewesen, die sich durch kubische
+        Gleichungen (die man damals, nach unserer Annahme,
+        allein als körperlich bezeichnete) ausdrücken ließen <mdash/> so spricht
+        doch der Umstand, daß, wie es scheint, etwas über den Ort
+        zu vier Geraden angeführt wurde, dafür, daß auch einige der
+        weiter gehenden Anwendungen, die das Studium dieses Orts
+        veranlaßt hatten, berücksichtigt sein konnten.  In Folge eben
+        dieses Studiums kann Aristäus auch einige sich hieran anschließende
+        Sätze über Involution, die sich auf die Kegelschnitte
+        bezogen, aufgestellt haben, die dann später Apollonius veranlaßten,
+        die Lehre von der Involution in der Schrift über den
+        bestimmten Schnitt einem umfassenderen Studium zu unterwerfen.
+    </p>
+    <p>
+        Indessen darf man nicht allzu viele von den Untersuchungen,
+        mit denen die Griechen sich, soweit man aus den
+        vorliegenden Angaben schließen kann, beschäftigt haben, dem
+        Aristäus zuweisen, unter anderem aus dem Grunde, weil
+        seine Schrift vor den meisten Arbeiten Euklids und vor allen
+        Schriften des Archimedes und Apollonius geschrieben ist.  Wenn
+        also Apollonius in den Büchern über den bestimmten Schnitt
+        die Lehre von der Involution mit der vollen Überzeugung von
+        <!-- page 311 (PDF 328) -->
+        ihrer Anwendbarkeit auf die Kegelschnitte, diese als Örter zu
+        vier Geraden dargestellt, untersucht hat, wo sind dann die Anwendungen
+        der in dieser Schrift gefundenen Resultate dargestellt
+        worden?  Wo haben wir die Behandlung solcher neuen
+        körperlichen Probleme (im weiteren Sinne) zu suchen, deren
+        Lösung und Diskussion durch die in seinen Kegelschnitten gefundenen
+        neuen Resultate möglich wurde?  Wir besitzen nicht
+        einmal eine Angabe über eine Schrift, in der eine neue Darstellung
+        der vollständigen Bestimmung des Orts zu vier Geraden
+        gegeben worden wäre, die doch nach seinen und Pappus' ausdrücklichen
+        Angaben erst von ihm möglich gemacht worden war.
+    </p>
+    <p>
+        Hierauf muß man zunächst antworten, daß kein Grund
+        vorliegt zu glauben, <em>Pappus</em> mache in seiner Aufzählung
+        <em>alle</em> Schriften aus den besten Tagen der griechischen Geometrie
+        namhaft, in denen die analytische Geometrie der Griechen
+        und ihre Anwendung auf die Lehre von den Kegelschnitten
+        und auf körperliche Aufgaben behandelt waren.  Er weist auf
+        die Bücher hin, nach denen die <em>Grundlage</em> für alle diese
+        Untersuchungen zu studieren sein würde<!-- Original: footnote 1 --><fn>
+        Daß es sich hier eben um eine Grundlage und nicht um eine Mitteilung
+        alles dessen, was man wußte, handelt, ersieht man aus den
+        ersten Worten des 7ten Buches, welche denen es zu lesen empfehlen,
+        die selbst befähigt werden wollen vorgelegte Probleme zu lösen.</fn>, hat also keine Veranlassung
+        auch über die verschiedenen Arbeiten zu berichten,
+        in denen hierher gehörige, ausführlichere Specialuntersuchungen
+        niedergelegt sein konnten.  Als solche Untersuchungen sind der
+        bestimmte Schnitt, der Verhältnisschnitt und der Flächenschnitt
+        nicht zu betrachten, da <mdash/> wie wir hinsichtlich des ersten
+        gesehen haben und hinsichtlich der beiden anderen im folgenden
+        Abschnitt<!-- XREF: ch15, Fünfzehnter Abschnitt --> sehen werden <mdash/> die Kenntnis der Diskussion dieser
+        Aufgaben einen wesentlichen Teil der Voraussetzungen für die
+        Anwendung der Lehre von den Kegelschnitten ausmacht.  Die
+        vier letzten Bücher von <em>Apollonius'</em> Kegelschnitten geben
+        allerdings, wie er selbst sagt, weitergehende Specialuntersuchungen,
+        aber sie sind wohl auch vorwiegend wegen ihrer Verbindung
+        mit den vier ersten Büchern, sowie wegen des berühmten
+        <!-- page 312 (PDF 329) -->
+        Namens ihres Verfassers in Pappus' Liste mit aufgenommen.
+        Aus demselben Grunde kann <em>Eratosthenes'</em> Schrift über
+        Mittelgrößen, deren Titel auch auf Specialuntersuchungen hinweist,
+        mit aufgenommen worden sein.  Daß andererseits derselbe
+        Grund Pappus nicht bewogen hat diejenigen von <em>Archimedes'</em>
+        Schriften aufzuführen, welche die Lehre von den Kegelschnitten
+        betreffen, muß darauf beruhen, daß diese Lehre
+        in Schriften, welche Quadratur sowie Kubatur der dadurch hervorgebrachten
+        Flächen und Körper behandeln, in einer anderen
+        Form und mit anderen Zielen auftritt als im <foreign xml:lang="el">τόπος ἀναλυόμενος</foreign>.
+    </p>
+    <p>
+        <em>Pappus</em> hat also nicht beabsichtigt Angaben über solche
+        Schriften zu machen, deren Inhalt über den des Lehrgebäudes
+        hinausging.  Auch sind gewiß diejenigen Schriften, welche
+        größere Forderungen an die Vorkenntnisse der Leser stellten, in
+        der Zeit des Rückschrittes unbeachtet geblieben und deshalb
+        in der Regel wohl nur in einzelnen Exemplaren in der alexandrinischen
+        Bibliothek aufbewahrt worden, und viele können
+        dann bei den Unglücksfällen, die diese betroffen haben, ganz
+        verloren gegangen sein.  Was die betrifft, die noch zu Pappus'
+        Zeit erhalten gewesen sein müssen, so begehen wir ihm gegenüber
+        keine Unbilligkeit, wenn wir annehmen, daß er nicht
+        einmal imstande gewesen sein würde, uns sonderliche Angaben
+        über die darin enthaltenen weitergehenden Untersuchungen zu
+        machen.  Die Tradition durch mündlichen Unterricht, die sich
+        durch die vielen Jahrhunderte erhalten haben kann, die ihn
+        von <em>Apollonius</em> trennen und aus denen kein selbständiger
+        Fortschritt auf diesem Gebiete zu unserer Kenntnis gelangt ist,
+        muß nämlich äußerst gering gewesen sein.  Pappus' Zeit, in
+        der man sich in der That Kenntnisse von dem und Einblicke
+        in das verschaffte, was die großen Mathematiker hervorgebracht
+        hatten, muß also eine Renaissancezeit gewesen sein, in der
+        diese Einsicht aus den Büchern der Alten geschöpft wurde.
+        Wie viel Geduld eine solche Arbeit erfordert hat, wird man
+        leicht verstehen, wenn man bedenkt, wie viel Schwierigkeit
+        das Studium der Schriftsteller des Altertums wenigstens anfänglich
+        den Mathematikern der Gegenwart verursacht, welche die
+        <!-- page 313 (PDF 330) -->
+        Resultate doch zum Teil kennen und die Beweise in eine
+        mathematische Sprache übersetzen können, mit der sie selbst
+        vertraut sind.  Nun hat Pappus gewiß während seiner Lehrzeit
+        von Lehrern Anleitung empfangen, die vor ihm das Studium
+        der alten Schriftsteller begonnen haben, so daß sein Eindringen
+        in diese nicht die Arbeit eines Einzelnen ist; aber da die Alten
+        gewöhnlich nur die strengen synthetischen Beweise geben,
+        höchstens zugleich Analysen in streng systematischen Formen,
+        aber keinen freieren Wink für das Verständnis und keine Angaben
+        darüber, wie man beim Unterrichte den geometrischen
+        Ideen Eingang bei den Schülern verschaffen könne, so ist es
+        immerhin aller Ehren wert, wenn Pappus und seine Zeitgenossen
+        es erreichten, in die notwendigsten Glieder des Lehrgebäudes
+        einzudringen und einige wenige weitergehende Untersuchungen
+        zu verstehen.  Dagegen hat man sicherlich vieles von dem,
+        was sich aus der alten, schöpferischen Zeit vorfand, als zu
+        schwierig liegen lassen müssen.  Dies ist vielleicht der Hauptgrund,
+        warum einige von <em>Archimedes'</em> bedeutendsten Arbeiten,
+        wie seine Schrift über Konoide und Sphäroide, an
+        keiner Stelle von Pappus erwähnt werden.
+    </p>
+    <p>
+        Wir besitzen auch direkte Zeugnisse dafür, daß andere
+        Schriftsteller als die in Pappus' Liste angeführten an der Lehre
+        von den Kegelschnitten gearbeitet haben, und diese Zeugnisse
+        sind alle auf eine so zufällige Weise hervorgetreten, daß es
+        wahrscheinlich noch viel mehr gegeben hat, als ausdrücklich
+        erwähnt werden.  Wenn wir also in <em>Apollonius'</em> Vorreden
+        die Namen von <em>Euklid</em>, <em>Konon</em> und <em>Nikoteles</em> angeführt
+        finden, so ist dies nur durch eine Kritik der von ihnen eingenommenen
+        Standpunkte veranlaßt, während er sonst die Arbeiten
+        der Vorgänger ganz im allgemeinen erwähnt ohne eine
+        einzelne namhaft zu machen.  Hinsichtlich der ersten Bücher
+        kann er dabei an die Werke von <em>Euklid</em> und <em>Aristäus</em> gedacht
+        haben, welche Pappus anführt; aber auch in den Vorreden
+        zu den späteren Büchern wird auf ungenannte Vorgänger hingewiesen.
+        Die Angaben über Auflösungen körperlicher Aufgaben,
+        die wir im Vorhergehenden aus <em>Pappus</em> und <em>Eutokius</em>
+        entnommen haben, sind alle entweder bei der Zusammenstellung
+        <!-- page 314 (PDF 331) -->
+        der verschiedenen Behandlungen der einfachsten hierher
+        gehörenden Aufgaben, nämlich der Dreiteilung des Winkels
+        und der Verdoppelung des Würfels, entstanden, oder sie haben
+        sich im besonderen an Aufgaben von Archimedes angeschlossen.
+        Nur aus diesem Grunde sind wir mit den angeführten Konstruktionen
+        von <em>Dionysodorus</em> und <em>Diokles</em> bekannt geworden.
+        Eutokius hat ferner, wie wir gesehen haben, ein
+        merkwürdiges altes Bruchstück hervorgezogen, weil es Archimedes'
+        Kugelteilung ergänzt; aber wie viele andere Schriften,
+        die ganz andere, ebenso wertvolle Angaben über die Art, wie
+        die Alten körperliche Aufgaben behandelten, enthielten, kann
+        er nicht unbeachtet gelassen haben?
+    </p>
+    <p>
+        Es kann also sehr wohl eine Litteratur gegeben haben, die
+        umfangreich genug war, um die weitergehenden Untersuchungen
+        zu umfassen, welche ein so vollständiges Lehrgebäude, wie das
+        in Apollonius vier ersten Büchern enthaltene, als Grundlage
+        nötig hatten und dasselbe deshalb selbst nach und nach entwickelten,
+        welche ferner solche Werkzeuge brauchten und deshalb
+        selbst ausbildeten wie die sind, welche wir in Euklids
+        Porismen und Apollonius' bestimmtem Schnitt fanden, und
+        welche endlich Verwendung für solche körperlichen Örter, wie
+        den Ort zu vier Geraden, hatten.  Nach Apollonius' Zeit kann
+        es eine Litteratur gegeben haben, die selbst ziemlich weitgehende
+        Anwendungen der verbesserten Hülfsmittel, die man ihm zu
+        verdanken hatte, enthielt.
+    </p>
+    <p>
+        Und doch glaube ich nicht, daß die Litteratur jener Zeit
+        einen auch nur annähernd so großen Teil der damals ausgeführten
+        Forscherarbeit enthalten haben wird, wie die Litteratur
+        unserer viel publicierenden Zeit von der Forscherarbeit der
+        Gegenwart enthält.  Man hat sich sicherlich damit begnügt,
+        vieles von dem, was man damals fand, seinen Schülern und
+        Freunden <em>mündlich</em> mitzuteilen oder den Aufgaben zu Grunde
+        zu legen, die man ihnen stellte.  Nur wer wie <em>Archimedes</em>
+        außerhalb Alexandrias lebte, war zu einer schriftlichen Mitteilung
+        aller seiner Entdeckungen gezwungen.  Er ist deshalb
+        nicht nur rascher bei der Hand gewesen dieselben zum Gegenstand
+        einer ausführlicheren Behandlung zu machen, sondern er
+        <!-- page 315 (PDF 332) -->
+        hat auch vor dieser Behandlung solche vorläufigen Mitteilungen
+        über seine Resultate schriftlich gegeben, welche ein alexandrinischer
+        Mathematiker seinen Freunden mündlich gegeben
+        haben würde.
+    </p>
+    <p>
+        Daß man thatsächlich in der Regel nicht rasch dazu hat
+        übergehen können seinen Untersuchungen schriftlichen Ausdruck
+        zu verleihen, schließe ich aus den Schwierigkeiten, welche die
+        Redaktion damals verursachen mußte.  Von diesen erhält man
+        eine Vorstellung durch diejenigen, welche das Lesen der Beweise
+        der Alten uns verursacht.  Diese Schwierigkeiten beruhen nicht
+        allein darauf, daß es uns an Übung hierin fehlt; denn wie
+        große Übung man sich auch erwerben mag, so wird man dennoch
+        immer viel leichter z. B. die Ableitung von Proportionen
+        aus einander übersehen, wenn man dieselben so schreibt wie
+        wir, als wenn man sie in Worten ausdrückt und in Worten ihren,
+        bei unserer Schreibweise in die Augen fallenden, gegenseitigen
+        Zusammenhang ausdrückt.  Noch weniger rühren sie davon her,
+        daß der Zusammenhang im Gedankengange der Alten in Wirklichkeit
+        weniger einfach ist; denn wenn man erst deutlich das
+        erfaßt hat, was das wesentliche in ihren Beweisen ist, so sind
+        diese gewöhnlich so einfach und natürlich, wie man nur wünschen
+        kann und wie man sie in unseren Tagen nur machen
+        kann.
+    </p>
+    <p>
+        Die Schwierigkeiten beim Lesen rühren von den weniger
+        guten Mitteln her, die man damals für schriftliche Darstellung
+        besaß, und von den steifen Formen, die man sich verpflichtet
+        fühlte seinen Beweisen zu geben, und diese Umstände müssen
+        dem Verfasser eine einigermaßen entsprechende Beschwerde
+        verursacht haben, wenn er auch bei der synthetischen Darstellung
+        vor dem Leser den wesentlichen Vorteil voraus hatte,
+        daß er im voraus wußte, worauf er hinaus wollte, was der
+        Leser erst gegen das Ende der Beweise erfährt.  Die formalen
+        Forderungen an die Darstellung konnten sowohl, wie wir gesehen
+        haben und im Folgenden an mehr Beispielen<!-- Original: footnote 1 --><fn>
+        Das am stärksten ausgeprägte Beispiel hierfür ist Apollonius' Schrift
+        über den <em>Verhältnisschnitt</em>,<!-- the comma's tail barely prints; it looks like a full stop --> die wir im folgenden Abschnitt<!-- XREF: ch15, Fünfzehnter Abschnitt --> besprechen
+        werden.</fn> sehen
+        <!-- page 316 (PDF 333) -->
+        werden, eine große Weitläufigkeit hervorrufen, als auch sehr
+        bedeutende faktische Schwierigkeiten bereiten.  Das erstere ist
+        nach unserer Annahme ein Hindernis gewesen für die direkte
+        Behandlung eines Kegelschnittes, der durch fünf Punkte gehen
+        soll, das letztere trat bei jedem Problem ein, dessen Diorismus
+        nicht unmittelbar einleuchtete; denn der Diorismus mußte in
+        der Regel eine schwierigere Aufgabe werden als die ursprüngliche
+        war, und diese durfte man überhaupt nicht stellen und
+        lösen ohne einen vollständigen Diorismus.
+    </p>
+    <p>
+        Hat nun auch die Überwindung dieser Schwierigkeit zu
+        wichtigen Resultaten <mdash/> wie in Apollonius' fünftem Buche <mdash/>
+        geführt, so kann doch in vielen anderen Fällen das Fehlen
+        eines Diorismus, der zu kompliciert gewesen wäre um an sich
+        selbst Interesse darbieten zu können, ein Hindernis für die
+        schriftliche Darstellung einer an und für sich bedeutungsvollen
+        Konstruktion gewesen sein.
+    </p>
+    <p>
+        Hätte man nun ebenso strenge formale Forderungen an
+        die Form der <em>mündlichen</em> Darstellung gestellt, ja, hätte man
+        <mdash/> was übrigens undenkbar ist <mdash/> seine eigene Gedankenarbeit
+        auf dieselbe Weise in Fesseln gelegt, so würde nirgendwo
+        Raum für die Vorbereitung gewesen sein, ohne welche das
+        überlieferte reiche Material niemals zustande gebracht und die,
+        mit Rücksicht auf den zu Grunde liegenden Gedankengang,
+        einfache Behandlungsweise niemals erreicht worden wäre.
+    </p>
+    <p>
+        Allerdings nehme ich an, daß die strengen logischen Formen,
+        durch welche man sich dagegen sicherte falsch zu überlegen
+        und in seiner Darstellung den Behauptungen eine andere
+        Ausdehnung zu geben als beabsichtigt war, einen wichtigen
+        Teil auch des mündlichen mathematischen Unterrichts ausgemacht
+        haben.  In der Zeit des Verfalls sind sie vielleicht sogar
+        die Hauptsache gewesen, aber in den guten Zeiten der griechischen
+        Mathematik, wo man die großen Fortschritte machte,
+        hat diese formale Seite den Nutzen gewährt, zu dem sie bestimmt
+        ist: den Gedanken die Klarheit zu verschaffen, die
+        notwendig ist um rasch und sicher zu überlegen, <em>ohne</em> jeden
+        Augenblick <em>ausdrücklich</em> an die Formen zu <em>denken</em>, welche
+        vor Irrtümern bewahren.
+    </p>
+    <!-- page 317 (PDF 334) -->
+    <p>
+        Der Mangel eines vollständigen Diorismus, der ausdrücklich
+        die Grenzfälle bestimmt, welche über Lösbarkeit und Unlösbarkeit
+        oder über die verschiedene Anzahl von Lösungen entscheiden,
+        kann kein Hindernis für die mündliche Mitteilung
+        einer an und für sich interessanten Konstruktion gewesen sein.
+        Die Mitteilung wird im Gegenteil eine Aufforderung an andere
+        gewesen sein, auch das ihrige zur Auffindung der Grenzbedingungen
+        beizutragen.  Selbst wo es als unzulässig betrachtet
+        wurde Aufgaben zu stellen, deren Lösung unmöglich werden
+        konnte, hätte man recht wohl ohne die genauen Grenzen für
+        die Lösbarkeit zu kennen der Aufgabe mündlich eine etwas
+        engere und deshalb ausreichende Begrenzung geben können,
+        vielleicht auch dadurch, daß man sie an eine vorgelegte Figur
+        anschloß.  Daß man sich indessen hiermit nicht begnügte, wird
+        durch <em>Apollonius'</em> viertes Buch bezeugt, das für körperliche
+        Aufgaben ganz dasselbe Mittel zur Herstellung der Übersichtlichkeit
+        giebt, mit dem man sich jetzt statt detaillierter Grenzbestimmungen
+        zu begnügen pflegt, nämlich die Bestimmung
+        des Maximums für die Anzahl der Lösungen.
+    </p>
+    <p>
+        Endlich will ich hier aufs neue daran erinnern, daß die
+        Schwierigkeiten für Verfasser und Leser, welche davon herrühren,
+        daß der erstere die Figur, an die sich der ganze Beweis knüpfte,
+        beschreiben, und der letztere diese Beschreibung an der fertigen
+        Figur verfolgen mußte, ganz fortfielen bei der mündlichen Mitteilung,
+        bei der man <em>die Figur vor den Augen der Zuhörer
+        entstehen ließ</em> und beständig auf die Punkte, Strecken und
+        Flächen zeigen konnte, mit denen man zu operieren hatte.
+    </p>
+    <p>
+        Noch freier war der Forscher bei seinen eigenen persönlichen
+        Untersuchungen; doch kommt das für uns an dieser
+        Stelle weniger in Betracht, wo gezeigt werden sollte, daß die
+        Wahrheiten und Methoden, welche nicht bloß Einzelne, sondern,
+        wie wir sagen müssen, die damalige Geometrie sich aneigneten,
+        und welche die Nebenuntersuchungen ausmachten, ohne welche
+        das eigentliche Lehrgebäude nicht zu so großer Vollkommenheit
+        hätte gelangen können, sich nicht auf das beschränkt haben
+        können, was in Schriften, seien diese nun erhalten oder nicht,
+        niedergelegt war.
+    </p>
+    <!-- page 318 (PDF 335) -->
+    <p>
+        Die mündliche Mitteilung kann zum Teil darin bestanden
+        haben, daß man die Resultate und Aufgaben Schülern oder
+        Freunden vorlegte, die sie dann selbst beweisen oder lösen
+        sollten.  Man konnte dann zugleich durch diese Beispiele mittels
+        leitender Winke seine Schüler in die Methoden einführen, von
+        denen eine allgemeine Darstellung sich schwer hätte geben
+        lassen, und die wir nun gewissermaßen hinter den überlieferten
+        Resultaten und hinter den geordneten Beweisen suchen müssen.
+        Andererseits ist gewiß vieles beim direkten mündlichen Unterricht
+        mitgeteilt worden.  So liegt die Annahme nahe, daß
+        Apollonius bei der Durchnahme von <em>Aristäus'</em> körperlichen
+        Örtern Gelegenheit gehabt habe seinen Schülern zu zeigen:
+        einmal die Vervollständigung der Bestimmung des Orts zu vier
+        Geraden und die Behandlung der mit diesem verwandten Örter,
+        ferner die an den Satz vom einbeschriebenen Viereck angeschlossenen
+        Anwendungen der in der Schrift über den bestimmten
+        Schnitt gegebenen Lehre von der Involution, sowie
+        endlich die Anwendung körperlicher Örter auf die Lösung einzelner
+        wichtiger Probleme.
+    </p>
+    <!-- A wider space than usual separates this paragraph from the next on page 318 (PDF 335). -->
+    <p>
+        Es wird also teils in verlorenen Schriften, in solchen, die
+        wir dem Namen nach kennen, und in solchen, die ganz in Vergessenheit
+        geraten sind, teils in zusammenhängenden mündlichen
+        Mitteilungen Raum und Gelegenheit genug für die umfassenden
+        Untersuchungen gewesen sein, deren Existenz wir sowohl aus
+        bestimmten Winken wie aus der großen Vollkommenheit der
+        überlieferten griechischen Lehre von den Kegelschnitten geschlossen
+        haben.  Ihrem Einfluß auf diese Lehre ist es zu danken,
+        daß diese Untersuchungen für uns nicht verloren gegangen sind,<!-- the comma's tail barely prints; it looks like a full stop -->
+        und man darf wohl annehmen, daß unsere moderne mathematische
+        Kultur, welche auf den Überlieferungen aus der antiken
+        aufgebaut ist, abgesehen davon, daß sie in manchen
+        Richtungen so viel weiter fortgeschritten ist, nun allmählich
+        auch das wiedererobert hat, was sie aus den verlorenen griechischen
+        Arbeiten würde haben gewinnen können.  Für das
+        volle Verständnis des eigentümlichen Wesens der griechischen
+        Geometrie, zu dem gegenwärtige Schrift einen Beitrag zu liefern
+        <!-- page 319 (PDF 336) -->
+        bestimmt ist, würden sie dagegen von der höchsten Bedeutung
+        sein.  Man fühlt sich deshalb angeregt einigen Ersatz in <em>Vermutungen</em>
+        zu suchen.
+    </p>
+    <p>
+        Indessen würden solche Vermutungen äußerst gefährlich
+        sein, wenn sie hinsichtlich der wesentlichen Beschaffenheit
+        der Gegenstände und der Mittel der Untersuchung über das
+        Gebiet hinausgreifen wollten, welches durch die überlieferten
+        oder von späteren Schriftstellern, die sie kannten, ausdrücklich
+        erwähnten Schriften angegeben wird.  Allerdings ist es nicht
+        unwahrscheinlich, daß man manchesmal auch über dies Gebiet
+        hinausgegangen ist; aber teils würden hierauf bezügliche Vermutungen
+        willkürlich und deshalb leicht irreführend sein, teils
+        haben solche Untersuchungen, die gar keine Frucht gereift
+        haben, durch die man sie entdecken könnte, kaum sonderliche
+        Bedeutung gehabt.  Anders verhält es sich, wenn die Vermutungen,
+        mögen sie sich auch mit Rücksicht auf Einzelheiten
+        höher erheben als die überlieferten Untersuchungen selbst,
+        sich doch nur innerhalb des durch diese bezeichneten Gebietes
+        bewegen.  Gerade weil dieses von viel geringerer Ausdehnung
+        war als das der heutigen Mathematik, darf man
+        annehmen, daß diejenigen, welche damals ihre Zeit der Mathematik
+        widmeten und durch ihre Leistungen im Dienste der
+        Civilisation dieses Gebiet erobert und gründlich befestigt haben,
+        sich eine große Vertrautheit mit demselben erwerben mußten.
+        Es spricht deshalb eine nicht geringe Wahrscheinlichkeit dafür,
+        daß man, wenn man Vermutungen über Untersuchungen aufstellt,
+        die ganz innerhalb dieses Gebietes liegen und sich
+        durchweg unmittelbar auf Sätze stützen, die damals bekannt
+        waren, auf Fragen treffen wird, die auch damals offene Fragen
+        waren.  Irreführend werden solche Vermutungen jedenfalls nicht
+        werden, solange man sich an solche Aufgaben hält, von denen
+        man, wenn sie auch möglicherweise niemals wirklich gestellt
+        worden sind, dennoch gewissermaßen eine Lösung von einem
+        griechischen Mathematiker, dem sie gestellt wurden, erwarten
+        konnte, da sie auf Wegen gelöst werden, die ganz und gar
+        den Alten zur Verfügung standen.  Solche Vermutungen werden
+        im Gegenteil eine deutlichere Vorstellung von der Brauchbarkeit
+        <!-- page 320 (PDF 337) -->
+        dieser Wege geben, eine Vorstellung, deren Verbreitung allerdings
+        ihre Bedeutung haben dürfte, wenn man bedenkt,
+        daß ein Mann von den größten Verdiensten um die Litteraturgeschichte
+        der griechischen Mathematik den vier ersten Büchern
+        von Apollonius' Kegelschnitten den äußerst bescheidenen und zu
+        ihrem Inhalt so wenig stimmenden Zweck hat beilegen können,
+        von der damaligen höheren Mathematik gerade das zu bringen,
+        was nötig war um bis zur Lösung der delischen Aufgabe, diese
+        mit einbegriffen, zu gelangen<!-- Original: footnote 1 --><fn>
+        Cantor, <pubtitle>Vorlesungen</pubtitle>, S. 294.</fn>.
+    </p>
+    <p>
+        Da ich außerdem dafür Sorge tragen muß, daß weder zu
+        viel noch zu wenig hineingelegt wird in meine Behauptungen
+        über die weitergehenden Untersuchungen, welche innerhalb
+        des bezeichneten Gebietes ausgeführt sein sollen, so liegt mir
+        daran, wo ich es vermag, Beispiele für die Beschaffenheit zu
+        geben, welche diese meiner Meinung nach gehabt haben können.<!-- "können." is set in a bold type of another font -->
+        Das habe ich am Schlusse des vorhergehenden Abschnittes<!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) -->
+        gethan, und am Schlusse des folgenden<!-- XREF: ch15, Fünfzehnter Abschnitt (its closing part) --> werde ich umfassendere
+        Angaben machen.  Für den Augenblick werde ich mich bemühen
+        etwas ähnliches zu erreichen, indem ich <em>den Versuch</em>
+        mache anzugeben, was der Inhalt von <em>Eratosthenes'</em> <em>verlorener
+        Schrift über Mittelgrößen</em> gewesen sein <em>kann</em>.
+    </p>
+    <p>
+        Die Angaben, welche hierüber vorliegen, sind so wenig
+        zahlreich und zugleich nach der Meinung der Textkritiker so
+        wenig zuverlässig, daß ich, wenn ich mich auch so genau wie
+        möglich an dieselben anschließe, vielleicht dennoch keine sonderliche
+        Aussicht habe das richtige zu treffen; aber jedenfalls
+        glaube ich, daß die <em>Bestimmungen geometrischer Örter</em>,
+        die ich vornehme, und die <em>Aufgabe</em>, die ich löse (die als
+        körperliche Aufgabe vorgelegt wird, aber sich schließlich als
+        eben ergiebt), ganz und gar unter das gehört, was die Alten
+        bewältigen konnten und auf ähnliche Weise behandelt haben
+        würden.
+    </p>
+    <p>
+        Zuerst will ich eine Annahme von P. <em>Tannery</em><!-- Original: footnote 2 --><fn>
+        <pubtitle>Mémoires de l'Académie de Bordeaux</pubtitle>.  2me série, T. III.</fn> berühren,
+        die darin besteht, daß Eratosthenes' Örter für Mittelgrößen
+        <!-- page 321 (PDF 338) -->
+        die Kurven sein sollten, die in einem trilinearen Koordinatensystem
+        durch Relationen zwischen zwei beliebigen Größen
+        und einer von deren Mittelgrößen dargestellt werden, also
+        durch die Gleichungen:
+        <md>
+            2y = x + z, \quad y^2 = xz, \quad y(x + z) = 2xz,
+        </md>
+        wo <m>y</m> die arithmetische, geometrische und harmonische Mittelgröße
+        zwischen <m>x</m> und <m>z</m> ist, und durch
+        <md>
+            x(x - y) = z(y - z), \quad x(x - y) = y(y - z),
+        </md>
+        wo <m>y</m> die subkonträre Mittelgröße zu der harmonischen oder
+        geometrischen ist<!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 84.</fn>.
+    </p>
+    <p>
+        Da sich sofort erkennen läßt, daß diese Relationen mit
+        Ausnahme der ersten, die eine gerade Linie darstellt Örter zu
+        drei oder vier Geraden ergeben, so ist es zu <em>Eratosthenes'</em>
+        Zeit nicht schwierig gewesen die Behandlung der in diesen
+        Relationen dargestellten Kurven ebenso weit zu führen, wie
+        man vor Apollonius die Bestimmung des Orts zu vier Geraden
+        führen konnte.  Der Umstand, daß eigentlich nur das, was
+        unter diese letzte allgemeine Aufgabe gehörte, überhaupt Schwierigkeiten
+        bereiten konnte, ist vielmehr ein Grund dagegen, daß
+        Eratosthenes Veranlassung gehabt haben sollte diesen Kurven
+        besondere Aufmerksamkeit zu schenken; jedenfalls erscheint
+        mir die Wahl derselben etwas willkürlich.
+    </p>
+    <p>
+        Die Stellen bei Pappus<!-- Original: footnote 2 --><fn>
+        Ausg. v. Hultsch, S. 662, 16 und 652, 8.  Die im Folgenden im Text
+        angegebenen Seiten beziehen sich auf diese Ausgabe.</fn>, an denen <em>Eratosthenes'</em>
+        Örter für Mittelgrößen erwähnt werden, gehören allerdings zu
+        denen, über deren Echtheit Hultsch einige Zweifel hegt; aber
+        jedenfalls sind dieselben doch wohl einem Manne zu verdanken,
+        der etwas über Eratosthenes' Schrift gewußt hat, und das
+        wenige, was man zu wissen bekommt, dürfte deshalb etwas Anspruch
+        auf Zuverlässigkeit machen können; im entgegengesetzten
+        Falle müßte man es auch als zweifelhaft betrachten, ob die
+        angeführte Schrift überhaupt etwas über Örter enthalten hat,
+        da darüber bei Pappus' erster und zuverlässiger Erwähnung
+        dieser Schrift (S. 636) nichts angegeben ist.
+    </p>
+    <!-- page 322 (PDF 339) -->
+    <p>
+        S. 662, 17 wird nach einer Auseinandersetzung über die
+        Einteilung der Örter in ebene, körperliche und lineare gesagt,
+        daß die erwähnten geometrischen Örter ihrer Art nach unter
+        die vorher genannten (<foreign xml:lang="el">προειρημένα</foreign>) gehören.  Es läßt sich nicht
+        erkennen, ob dabei an eine einzelne von diesen Arten gedacht
+        wird; da aber keine solche genannt wird, so ist es am wahrscheinlichsten,
+        daß sie zu allen dreien gehört haben.  Daß
+        einige der Örter Kegelschnitte gewesen sind, wird namentlich
+        dadurch wahrscheinlich, daß Eratosthenes' Schrift nach
+        der bei Pappus mitgeteilten Reihenfolge (S. 636) zuletzt gelesen
+        werden sollte, also nachdem man durch <em>Apollonius'</em> Kegelschnitte
+        und <em>Aristäus'</em> körperliche Örter sowohl mit der
+        Lehre von den Kegelschnitten im allgemeinen als auch mit dem
+        Auftreten der Kegelschnitte als körperlicher Örter bekannt geworden
+        war.  Neben diesen kann es ebene Örter für Mittelgrößen
+        und vielleicht lineare Örter gegeben haben; doch werden
+        diese letzteren kaum sonderlich untersucht worden sein, da
+        keine von den übrigen Schriften, welche Pappus der antiken
+        analytischen Geometrie zurechnet, über Formen des zweiten
+        Grades hinausgegangen zu sein scheint.
+    </p>
+    <p>
+        Der Grund dafür, daß die Örter für Mittelgrößen doch
+        hier sowohl wie S. 652 für sich genannt werden, scheint in der
+        folgenden Zeile 662, 18 angegeben zu werden und der gewesen
+        zu sein, daß die Voraussetzungen für diese Örter von einer
+        besonderen Beschaffenheit gewesen sind<!-- Original: footnote 1 --><fn>
+        Eine Lücke in dieser Zeile ließe sich vielleicht in der Weise ergänzen,
+        daß nur angeführt würde, die Örter könnten nach den verschiedenen
+        Voraussetzungen eben, körperlich oder linear werden.  Doch ist die
+        Ergänzung von Hultsch, der wir uns angeschlossen haben, insofern
+        wahrscheinlicher, als allerdings ein Grund für die besondere Aufstellung
+        dieser Örter vorhanden gewesen sein muß.</fn>.  Diese kann darin
+        bestanden haben, daß diese Örter nicht, wie der Ort zu vier
+        Geraden, an eine geradlinige Figur angeschlosen wurden, sondern
+        an einen im voraus gegebenen Kegelschnitt<!-- Original: footnote 2 (it runs on to the foot of page 323) --><fn>
+        Der Unterschied von anderen ebenen, körperlichen und linearen
+        Örtern kann möglicherweise auch darin bestanden haben, daß Eratosthenes'
+        Örter <em>ebene Kurven in verschiedenen Ebenen des</em>
+        <!-- footnote continues at the foot of page 323 (PDF 340) -->
+        Raumes gewesen sind, so daß die Voraussetzungen hier räumlicher
+        Natur waren.  Dadurch würde man auch eine Erklärung für die Bemerkung
+        haben, daß <em>Eratosthenes'</em> Schrift erst nach <em>Euklids</em>
+        <em>Oberflächenörtern</em> gelesen werden solle.  Wenn man dann
+        zugleich das festhielte, was ich als die Hauptsache bei meiner Vermutung
+        betrachte, nämlich den Zusammenhang zwischen dem Namen
+        der Schrift und der Theorie der Polaren, so könnte die Berührungskurve
+        zwischen einer Kugelfläche oder einer Fläche zweiter Ordnung
+        und einer umbeschriebenen Kegelfläche ein Ort für eine Mittelgröße
+        sein.  Diese Vermutung ist indessen aus verschiedenen Gründen weniger
+        wahrscheinlich als diejenige, welche hier vorgetragen werden soll.</fn>.
+    </p>
+    <!-- page 323 (PDF 340) -->
+    <p>
+        Eine zu dieser Auffassung der angeführten Stelle stimmende
+        Erklärung davon, was für Kurven die Örter für Mittelgrößen
+        waren, erhält man, wenn man beachtet, daß die Alten, wie
+        wir aus Apollonius' drittem Buche wissen, einen an einen
+        gegebenen Kegelschnitt angeschlossenen geometrischen Ort, auf
+        den der Name besonders gut passen würde, kannten, nämlich
+        die <em>Polare</em> eines Punktes mit Bezug auf den Kegelschnitt.
+        Nennen wir den Punkt <m>C</m> (<xref ref="ch14-figure-57" text="custom">Fig. 57</xref>), so wird eine durch ihn
+        gezogene Linie, welche den Kegelschnitt in <m>X</m> und <m>X'</m> schneidet,
+        eine gewisse Gerade, nämlich die Polare von <m>C</m>, in einem solchen
+        Punkte <m>H</m> schneiden, daß <m>CH</m> die mittlere harmonische
+        Proportionale zwischen <m>CX</m> und <m>CX'</m> wird.  Es lag also nahe,
+        die Polare <em>den Ort für die harmonische Mittelgröße</em>
+        zu nennen, und dann zugleich die Örter für die Endpunkte <m>A</m>
+        und <m>G</m> der <em>arithmetischen</em> und <em>geometrischen Mittelgröße</em>
+        zu suchen und denselben die entsprechenden Namen
+        zu geben.
+    </p>
+    <p>
+        Ist die Kurve eine Ellipse, so sieht man leicht, wenn man
+        sie als Parallelprojektion eines Kreises betrachtet, daß diese
+        beiden Kurven Ellipsen werden, welche der gegebenen ähnlich
+        sind.  Diese Methode war, wie man vielleicht aus Archimedes'
+        Schrift über Konoide und Sphäroide [4 und 5] schließen darf,
+        den Alten nicht ganz unbekannt; wahrscheinlich hat aber
+        Eratosthenes die Untersuchung planimetrisch durchgeführt, um
+        zugleich die Parabel und Hyperbel berücksichtigen zu können;
+        und bei der Hyperbel darf man, da Eratosthenes vor Apollonius
+        lebte, nur an einen solchen Hyperbelast denken, der
+        <!-- page 324 (PDF 341) -->
+        von Linien, die durch <m>C</m> gezogen werden, in zwei Punkten
+        geschnitten wird.
+    </p>
+    <!-- Original: Fig. 57 -->
+    <figure xml:id="ch14-figure-57">
+        <caption/>
+        <image source="ch14-figure-1" width="60%">
+            <description>
+                <p>
+                    Two intersecting ellipses: a smaller one through the points <m>C</m>, <m>Y</m>,
+                    <m>A</m> and <m>O</m>, and a larger one through <m>P</m>, <m>X</m>, <m>Q</m>
+                    and <m>X'</m>.  A straight line runs from <m>C</m> through <m>X</m>, <m>H</m>,
+                    <m>G</m> and <m>A</m> to <m>X'</m>; a parallel line runs from <m>P</m> towards
+                    <m>O</m>.  At the upper left, a short line through <m>U</m> and <m>K</m>; from
+                    <m>U</m> lines run to <m>C</m> and to <m>Y</m>, and from <m>K</m> a line runs
+                    down through <m>H</m> to the lower part of the larger ellipse.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Daß der geometrische Ort für den <q>arithmetischen Mittelpunkt</q>
+        <m>A</m> ein Kegelschnitt wird, der dem gegebenen perspektivisch
+        ähnlich ist und diametral entgegengesetzte Punkte in <m>C</m>
+        und dem Mittelpunkt <m>O</m> des gegebenen Kegelschnittes hat, wenn
+        die Kurve eine Ellipse oder Hyperbel ist, mußte sich leicht aus
+        dem Umstande ergeben, daß <m>CA</m> und <m>OA</m> konjugierten Durchmessern
+        oder Supplementarsehnen des gegebenen Kegelschnittes
+        parallel werden.  Vielleicht kann der Beweis eine Form, die
+        der analytisch-geometrischen näher steht, angenommen haben,
+        indem man direkt Ausdrücke für das Quadrat der dem Durchmesser
+        <m>CO</m> ensprechenden Ordinate von <m>A</m> suchte.  Auf solchem
+        Wege kann man dann auch den Fall behandelt haben,
+        wo die gegebene Kurve eine Parabel ist.
+    </p>
+    <p>
+        Der Ort für den <q>geometrischen Mittelpunkt</q> <m>G</m> kann dann
+        durch Benutzung des für <m>A</m> gefundenen Ortes ermittelt sein,
+        da die mittlere Proportionale <m>CG</m> zwischen <m>CX</m> und <m>CX'</m> zugleich
+        die mittlere Proportionale zwischen <m>CA</m> und <m>CH</m> ist.
+        Wir wollen nun in einem Koordinatensystem, in dem <m>CO</m> Abscissenaxe
+        und die an den Ort für <m>A</m> in <m>C</m> gezogene Tangente
+        <!-- page 325 (PDF 342) -->
+        Ordinatenaxe ist, die Ordinaten von <m>A</m> mit <m>x_1</m> und <m>y_1</m>, und
+        die von <m>G</m> mit <m>x</m> und <m>y</m> bezeichnen.  Man hat dann zuerst die
+        Gleichung des für <m>A</m> gefundenen Orts
+        <md>
+            y_1^2 = x_1(p + ax_1),
+        </md>
+        ferner
+        <md>
+            \frac{x}{x_1} = \frac{y}{y_1}
+        </md>
+        und
+        <md>
+            x^2 = kx_1,
+        </md>
+        worin <m>k</m> die Abscisse der Polare von <m>C</m> bedeutet.  Aus den
+        beiden ersten von diesen Gleichungen leitet man zunächst ab:
+        <md>
+            \frac{x}{y} = \frac{x_1}{y_1} = \frac{y_1}{p + ax_1} = \frac{ky_1}{pk + akx_1};
+        </md>
+        die beiden letzten ergeben aber:
+        <md>
+            \frac{k}{x} = \frac{x}{x_1} = \frac{y}{y_1},
+        </md>
+        mithin
+        <md>
+            ky_1 = xy.
+        </md>
+        Durch Einsetzen erhält man
+        <md>
+            \frac{x}{y} = \frac{xy}{pk + ax^2}
+        </md>
+        oder
+        <md>
+            y^2 = pk + ax^2.
+        </md>
+        Diese Gleichung stellt einen neuen Kegelschnitt dar, der den
+        beiden ersten perspektivisch ähnlich ist und seinen Mittelpunkt
+        in <m>C</m> hat (zwei parallele Geraden, wenn die gegebene Kurve
+        eine Parabel ist).
+    </p>
+    <p>
+        <!-- The constant written a here and in the formulas above: the isolated glyph of this line looks more like alpha; conventions.md takes a formula's a as Latin. -->
+        Da <m>a</m> nur ein konstantes Verhältnis ist, so kommt in dieser
+        Ableitung, wie wir sie hier geschrieben haben, nirgends ein
+        Ausdruck von höherem als dem zweiten Grade vor.  Ganz
+        derselbe Beweis hat sich also in der geometrisch-algebraischen
+        Form der Griechen führen lassen.  Daß wir in einem Beweise,
+        den Eratosthenes geführt haben soll, die Form der Gleichung
+        benutzen, die man Apollonius verdankt, ist unwesentlich, da
+        wir durch Archimedes wissen, daß diese Gleichung der Hauptsache
+        nach vorher bekannt war, und wir nicht beabsichtigt
+        haben im einzelnen Eratosthenes' Darstellungsform zu treffen.
+    </p>
+    <p>
+        Wir nehmen also an, daß die hier gefundenen beiden
+        Kegelschnitte entweder allein oder in Verbindung mit der Polare
+        <!-- page 326 (PDF 343) -->
+        von <m>C</m> und den höheren Kurven, welche die Örter für die
+        Endpunkte der subkonträren Mittelgrößen werden, <em>Eratosthenes'</em>
+        <em>Örter für Mittelgrößen</em> gewesen sind.  Indessen
+        liegt, wie bereits erwähnt, kein Grund vor zu glauben, daß
+        Eratosthenes genauer auf das Studium der letzten linearen
+        Örter eingegangen sei.
+    </p>
+    <p>
+        Seine beiden Bücher über Mittelgrößen werden noch an
+        einer anderen Stelle bei Pappus<!-- Original: footnote 1 --><fn>
+        Ausgabe von Hultsch, S. 672.  Wegen der Anwendung, die wir davon
+        machen werden, soll diese Stelle hier in Übersetzung mitgeteilt werden:
+        Diese ebenen (Aufgaben) also finden sich im <foreign xml:lang="el">τόπος ἀναλυόμενος</foreign>, welche
+        auch zuerst bewiesen (gelöst) sind, mit Ausnahme von Eratosthenes'
+        Mittelgrößen, die zuletzt kommen.  Aber nach den ebenen verlangt
+        die Ordnung die Lehre von den körperlichen.  Körperliche Aufgaben
+        nennt man aber nicht solche, welche an körperlichen Figuren vorgelegt
+        werden, sondern solche, welche, da sie nicht durch ebene (Örter?)
+        gelöst werden können, durch die drei konischen Linien gelöst werden,
+        so daß es notwendig ist zuerst über diese zu schreiben.  Über die Elemente
+        der Kegelschnitte waren aber zuerst die fünf Bücher Aristäus'
+        des älteren herausgegeben, in gedrängter Darstellung zum Gebrauch
+        für diejenigen, welche bereits imstande waren solche (Probleme? oder
+        Elemente?) aufzufassen.</fn> erwähnt, nämlich in dem
+        Bericht über Apollonius' Schrift über Einschiebungen.  Die Bedeutung
+        hiervon wird aber dadurch geschwächt, daß diese
+        Stelle von den Textkritikern, so namentlich auch von Hultsch,
+        für unecht gehalten wird.  Heiberg nimmt an<!-- Original: footnote 2 --><fn>
+        <pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>, S. 85.</fn>, daß die betreffenden
+        Zeilen von einer erklärenden Randbemerkung herrühren,
+        die zuerst von einem Herausgeber <em>hinter</em> dem Bericht
+        über die Schrift von den Einschiebungen angebracht wurde,
+        später aber von einem Abschreiber aus Versehen über die
+        beiden letzten Zeilen dieses Berichtes hinauf- und in den Text
+        bineingeschoben worden ist.  Das kann auch wohl zu dem
+        Hauptinhalt dieser Zeilen stimmen, der eine Erklärung der
+        vorher gegebenen Reihenfolge der Bücher, welche zu der antiken
+        analytischen Geometrie gehören, giebt und aussagt, daß die
+        bereits erwähnten Schriften die ebenen Aufgaben, die sich
+        mittels Zirkel und Lineal lösen lassen, behandelt haben, und
+        <!-- page 327 (PDF 344) -->
+        daß man nach diesen die körperlichen Aufgaben, deren Lösung
+        die Anwendung der Kegelschnitte verlangt, behandeln soll, daß
+        man aber doch, ehe man zu diesen übergehe, die Lehre von
+        den Kegelschnitten selbst kennen lernen müsse.
+    </p>
+    <p>
+        Selbst wenn diese Zeilen nun wirklich eingeschoben sein
+        sollten, so können wir doch die darin enthaltene Bemerkung,
+        wonach die Behandlung von <em>Eratosthenes'</em> Mittelgrößen,
+        obgleich sie bis zuletzt aufgeschoben ist, unter die ebenen Aufgaben
+        gehören sollte, nicht ganz unbeachtet lassen.  Da etwas
+        derartiges sich nämlich aus dem, was sich sonst bei Pappus
+        findet, nicht schließen läßt, so muß die betreffende Bemerkung
+        zum mindesten von einem Manne herrühren, der auf anderem
+        Wege etwas über Eratosthenes' Schrift wußte.
+    </p>
+    <p>
+        Indessen ist die hier gemachte Voraussetzung kaum die
+        einzig mögliche Erklärung des Umstandes, daß Angaben über
+        den Unterschied zwischen den bis dahin betrachteten ebenen
+        Aufgaben und körperlichen Aufgaben, für welche die folgenden
+        Schriften im <foreign xml:lang="el">τόπος ἀναλυόμενος</foreign> als Grundlage dienen sollen, in
+        die besondere Besprechung von Apollonius' Schrift über ebene
+        Einschiebungen hineingeraten ist.  Zur Aufstellung einer anderen
+        Erklärung wird man geführt, wenn man beachtet, daß die
+        erwähnten Zeilen allerdings, einerlei ob sie von Pappus oder
+        von einem seiner Herausgeber herrühren, später, wenigstens
+        an einer Stelle, etwas modificiert sein müssen.  Wenn dort
+        nämlich auf <q><em>Aristäus' Elemente der Kegelchnitte</em></q> hingewiesen
+        wird, so muß das auf einer Verwechslung mit desselben
+        Verfassers <em>körperlichen Örtern</em> beruhen.  Nun glaube
+        ich nicht, daß diese Verwechslung von dem ursprünglichen
+        Verfasser herrührt, der in der That Veranlassung hatte eine
+        Schrift über körperliche Örter zu citieren; denn gerade eine
+        solche ist für die Vorbereitung auf das Lösen körperlicher Aufgaben
+        erforderlich.  Da die vorhergehenden Worte indessen
+        unmittelbar nur sagen, daß zuerst über Kegelschnitte geschrieben
+        werden muß, so kann ein späterer Herausgeber dadurch
+        leicht veranlaßt worden sein zu übersehen, daß das citierte
+        Werk eigentlich nicht die Elemente der Kegelschnitte behandelt.
+    </p>
+    <!-- page 328 (PDF 345) -->
+    <p>
+        Ist nun diese Stelle bei Pappus der Gegenstand einer
+        späteren erläuternden Bearbeitung gewesen, so ist es möglich,
+        daß diese Bearbeitung, weil der Herausgeber Pappus' Text
+        nicht verstand, derselben die an und für sich recht verständliche
+        Gestalt gegeben hat, in der sie so schlecht an ihren Platz
+        in dem Bericht über Apollonius' Einschiebungen paßt, während
+        sie in ihrer ursprünglichen Gestalt sehr wohl hierher gepaßt
+        haben kann.
+    </p>
+    <p>
+        Ist das aber der Fall, oder kann man überhaupt diese
+        Zeilen an dem Platze lassen, für den der überlieferte Text
+        denselben wenigstens das Recht des faktischen Besitzes giebt,
+        so erfahren wir schon dadurch etwas mehr, nämlich daß die
+        ebene Aufgabe, welche in Eratosthenes' Schrift über Mittelgrößen
+        behandelt war, eine <em>Einschiebung</em> gewesen ist.
+    </p>
+    <p>
+        Viel mehr zu erfahren ist, wenn die hier aufgestellte Ansicht
+        das richtige trifft, deshalb schwierig, weil der ursprüngliche
+        Gedanke durch die Änderungen dann so verwischt ist,
+        daß der Text nur noch die allerbekanntesten Dinge enthält.
+        Ursprünglich dürfte er die Angabe enthalten haben, daß die
+        in Eratosthenes' Schrift gegebene ebene Einschiebung, nach der
+        angenommenen Ordnung des analytisch-geometrischen Lehrgebäudes,
+        erst nach den Schriften über körperliche Örter behandelt
+        wird; vielleicht ist dies zugleich begründet worden.
+        Die Reste einer solchen Begründung würden dann in der negativen
+        Bemerkung zu suchen sein, die <em>Pappus</em> sonst nicht zu
+        seiner Erklärung körperlicher Örter hinzufügt, daß diese <q><em>nicht
+        solche sind, welche an körperlichen Figuren vorgelegt
+        werden</em></q>.  Da man unter Aufgaben, welche körperliche
+        Figuren betreffen, gewiß auch solche rechnen würde,
+        welche die <q>Oberflächen körperlicher Figuren</q> (eine Bezeichnung
+        für die Kegelschnitte, die sich an mehreren Stellen bei
+        Pappus findet) betreffen, so wird hierdurch unter anderem
+        gesagt, daß eine Aufgabe nicht deshalb körperlich ist, weil sie
+        vorgelegte Kegelschnitte betrifft.
+    </p>
+    <p>
+        In voller Übereinstimmung hiermit würde man die <em>Behandlung
+        einer ebenen Einschiebung, welche sich
+        auf Kegelschnitte bezieht</em>, in Eratosthenes' Schrift über
+        <!-- page 329 (PDF 346) -->
+        Mittelgrößen verweisen können.  Verwirft man die eben aufgestellte
+        Erklärung der Stelle bei Pappus teilweise oder ganz,
+        so gerät man dadurch doch nicht in Streit mit dieser Annahme,
+        sondern raubt ihr nur einige von ihren Stützen.  Wenn man
+        der Stelle nur nicht <em>jede</em> Bedeutung absprechen will, so bleibt
+        die Angabe bestehen, daß in Eratosthenes' Schrift eine ebene
+        Aufgabe gelöst worden ist.  Diese <em>kann</em> dann um so mehr
+        eine Einschiebung gewesen sein, als die Griechen sich viel mit
+        diesen beschäftigten; und daß sie sich auf Kegelschnitte bezogen
+        hat, wird annehmbar durch das, was wir sonst über
+        eben diese Schrift gesagt haben, und womit die Aufgabe in
+        Zusammenklang gebracht werden sollte.  In der Art, wie dies
+        letztere geschieht, muß unsere Hypothese die ihr noch fehlende
+        Stütze suchen.
+    </p>
+    <p>
+        Die Aufgabe, deren Behandlung ich nach allem gesagten
+        in Eratosthenes' Schrift hineinlegen möchte, ist folgende: <em>Durch
+        einen Punkt eine gerade Linie zu ziehen, auf der
+        ein gegebener Kegelschnitt eine Sehne von gegebener
+        Länge abschneidet.</em>  Für die Griechen, die sich <mdash/> nachdem
+        sie wahrscheinlich früher Einschiebungen mechanisch ausgeführt
+        hatten <mdash/> so viel damit beschäftigten dieselben auf andere
+        Konstruktionsmittel zurückzuführen, und die zugleich die Kegelschnitte
+        so eingehend untersuchten, muß diese Aufgabe sehr
+        nahe gelegen haben.  Die Lösung wird auf eine Konstruktion
+        zurückgeführt, bei der, außer dem gegebenen Kegelschnitt, nur
+        Zirkel und Lineal Verwendung finden, und eine solche Konstruktion
+        würde, wie wir früher (S. 286<!-- XREF: ch13, page 286 (PDF 303), the passage on when Pappus counts a problem as plane (probably) -->) nachgewiesen haben,
+        die Aufgabe für Pappus als eben<!-- Original: footnote 1 --><fn>
+        Ich lasse es dahingestellt, ob man vielleicht einen Ausspruch in dieser
+        Richtung in den oben erwähnten Worten erblicken darf, daß <q>die
+        körperlichen Probleme nicht solche sind, welche an körperlichen Figuren
+        vorgelegt werden</q> (<foreign xml:lang="el">ὅσα ἐν στερεοῖς σχήμασι προτείνεται</foreign>).  Wenn
+        eine Aufgabe an solchen Figuren vorgelegt wird, so müssen nämlich
+        diese Figuren selbst auch vorgelegt werden; es wird also ausgesagt,
+        daß die Benutzung dieser die Aufgabe noch nicht körperlich macht.</fn> charakterisieren.  In welche
+        Verbindung dieselbe dessenungeachtet mit den körperlichen
+        Kurven gerät, die wir oben als Örter für Mittelgrößen aufgestellt
+        <!-- page 330 (PDF 347) -->
+        haben, wird aus der folgenden Auseinandersetzung hervorgehen.
+    </p>
+    <p>
+        Wir wollen annehmen, daß <m>XX'</m> in <xref ref="ch14-figure-57-repeat" text="custom">Fig. 57</xref> eine gegebene
+        Länge <m>2l</m> haben soll.  Die Hälfte derselben, <m>AX = l</m>, ist mittlere
+        Proportionale zwischen <m>AH</m> und <m>AC</m>.  Durch Benutzung
+        der geometrischen Örter für <m>A</m> und <m>H</m> ist die Aufgabe also
+        <em>vorläufig</em> darauf reduciert, durch einen Punkt <m>C</m> eines Kegelschnittes
+        eine gerade Linie <m>CHA</m> zu ziehen, welche den Kegelschnitt
+        zum zweiten Male in <m>A</m>, und eine Parallele zu der Tangente
+        in <m>C</m> in einem solchen Punkte <m>H</m> schneidet, daß die mittlere
+        <!-- Fig. 57 is printed again here, in the middle of this sentence; it is placed after the paragraph. -->
+        Proportionale zwisen <m>AC</m> und <m>AH</m> die gegebene Länge <m>l</m>
+        erhält.
+    </p>
+    <!-- Original: Fig. 57 (printed a second time, from the same block, on page 330) -->
+    <figure xml:id="ch14-figure-57-repeat">
+        <caption/>
+        <image source="ch14-figure-2" width="60%">
+            <description>
+                <p>
+                    The same drawing as Fig. 57 on page 324: two intersecting ellipses with the points
+                    <m>C</m>, <m>P</m>, <m>X</m>, <m>H</m>, <m>G</m>, <m>A</m>, <m>O</m>, <m>Q</m>,
+                    <m>Y</m> and <m>X'</m>, and the lines through <m>U</m> and <m>K</m> at the upper left.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Nennen wir die Koordinaten des Punktes <m>A</m>, bezogen auf
+        ein <em>rechtwinkliges</em> Koordinatensystem mit <m>C</m> als Anfangspunkt
+        und der Tangente in <m>C</m> als Ordinatenaxe, <m>x</m> und <m>y</m>, bezeichnen
+        wir ferner die bekannte Abscisse des Punktes <m>H</m>
+        mit <m>c</m>, und setzen wir <m>CA = r</m>, so ergiebt sich
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch14-eq-1" number="yes">\frac{AC^2}{AC\,.\,AH} = \frac{r^2}{l^2} = \frac{x}{x - c}.</mrow>
+        </md>
+        Wird nun der Kegelschnitt <m>(A)</m> als Ort zu drei Geraden auf
+        <!-- page 331 (PDF 348) -->
+        die Abscissenaxe <m>CY</m> und auf die Tangenten <m>CU</m> und <m>YU</m>, die
+        an die Schnittpunkte der Abscissenaxe und des Kegelschnittes
+        gelegt sind, bezogen, so wird derselbe durch
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch14-eq-2" number="yes">y^2 = \lambda xx'</mrow>
+        </md>
+        bestimmt, worin <m>x'</m> den Abstand <m>AQ</m> des Punktes <m>A</m> von der
+        Tangente <m>UY</m>, parallel der Abscissenaxe gerechnet, bedeutet,
+        während <m>\lambda</m> ein auf gewöhnliche Weise gegebenes Verhältnis ist.
+        Wird nun in <xref ref="ch14-eq-1"/>
+        <md>
+            r^2 = x^2 + y^2 = x(x + \lambda x')
+        </md>
+        eingeführt, so ergiebt sich, daß die Hyperbel
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch14-eq-3" number="yes">(x - c)(x + \lambda x') = l^2</mrow>
+        </md>
+        durch den gesuchten Punkt <m>A</m> gehen muß.  Von dieser Hyperbel
+        ist die eine Asymptote, <m>x - c = 0</m>, gegeben (die Linie
+        <m>KH</m> in der Figur); die andere, <m>x + \lambda x' = 0</m>, welche durch
+        den Pol <m>U</m> von <m>CY</m> geht, läßt sich leicht konstruieren (die
+        Linie <m>KU</m>), und die Fläche <m>l^2</m> des konstanten Rechtecks ist
+        gegeben.
+    </p>
+    <p>
+        Die Hyperbel ist also bestimmt.  Bei der Ausführung dieser
+        Bestimmung hat es den griechischen Mathematikern, die so
+        sorgfältig in ihren Untersuchungen waren, kaum entgehen
+        können, daß die beiden Asymptoten gleiche Winkel mit jeder
+        der Axen des gegebenen Kegelschnittes <xref ref="ch14-eq-2"/> bilden.  Das hat
+        man beweisen können durch Betrachtung der Schnittpunkte
+        zwischen dem Kegelschnitt und einer Parallelen zu der Geraden
+        <m>x + \lambda x' = 0</m>, die offenbar selbst den Kegelschnitt nicht schneidet.
+        Aus der Gleichung <xref ref="ch14-eq-2"/> dieses Kegelschnittes und aus der Gleichung
+        der Parallelen
+        <md>
+            x + \lambda x' = k
+        </md>
+        hat man ableiten können, daß der Kreis
+        <md>
+            y^2 = kx - x^2,
+        </md>
+        welcher die Ordinate in <m>C</m> berührt, durch die beiden Schnittpunkte
+        geht.  Hieraus folgt wieder, daß der Schnittpunkt der
+        Ordinatenaxe mit der erwähnten Parallelen dieselbe Potenz in
+        diesen beiden Richtungen mit Beziehung auf den Kegelschnitt
+        erhält.  Nach dem Potenzsatze muß dann dasselbe für jeden
+        <!-- page 332 (PDF 349) -->
+        Punkt der Ebene stattfinden, und die beiden Richtungen müssen
+        dann gleiche Winkel mit den Axen bilden.
+    </p>
+    <p>
+        Zu einer anderen Konstruktion der Schnittpunkte zwischen
+        dem Kegelschnitt <xref ref="ch14-eq-2"/> und der Hyperbel <xref ref="ch14-eq-3"/> gelangt man durch
+        Addition ihrer Gleichungen.  Man erhält dann
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch14-eq-4" number="yes">r^2 = l^2 + c(x + \lambda x');</mrow>
+        </md>
+        diese Gleichung stimmt überein mit der analytisch-geometrischen
+        Bestimmung eines Kreises, welche die Alten, wie wir aus Apollonius'
+        ebenen Örtern gesehen haben, kannten.  (Vergl. S. 209<!-- XREF: ch10, page 209 (PDF 226), the analytic determination of a circle in Apollonius' plane loci (probably) -->).
+    </p>
+    <p>
+        Durch seine Schnittpunkte mit dem Ort <xref ref="ch14-eq-2"/> für die arithmetischen
+        Mittelgrößen bestimmt dieser Kreis die Mitten <m>A</m>
+        der gesuchten Sehnen, die sich dann durch diese Punkte und <m>C</m>
+        ziehen lassen.  Indessen wird bei dieser Konstruktion noch der
+        Kegelschnitt <xref ref="ch14-eq-2"/> benutzt, der nicht vorgelegt ist, sondern erst
+        konstruiert werden muß.  Derselbe ist aber dem ursprünglich
+        gegebenen perspektivisch ähnlich, sogar auf zwei Arten.  Benutzt
+        man eine von diesen, so erhält man die Punkte des
+        ursprünglichen, vollständig gegebenen Kegelschnittes, welche
+        den gesuchten Punkten <m>A</m> entsprechen, als die Durchschnittspunkte
+        zwischen diesem und einem neuen Kreise, und nun
+        wiederum lassen sich die entsprechenden Punkte <m>A</m> leicht
+        mittels Zirkel und Lineal konstruieren.
+    </p>
+    <p>
+        Damit indessen die hier beschriebene Konstruktion nicht
+        nur ausgeführt werden, sondern auch Aufnahme in eine durchgeführte
+        antike Schrift finden konnte, war es notwendig, daß
+        man zugleich den zugehörigen <em>Diorismus</em> aufgestellt hatte.
+        Da der Mittelpunkt des Kreises <xref ref="ch14-eq-4"/> unabhängig von der gegebenen
+        Länge <m>l</m>, die nur Einfluß auf den Radius hat, bestimmt
+        wird, so kann man, nachdem man den Mittelpunkt gefunden
+        hat, mit Hülfe von Apollonius' fünftem Buche die Grenzwerte
+        für den Radius bestimmen, wenn der Kreis <xref ref="ch14-eq-4"/> den Ort <xref ref="ch14-eq-2"/>
+        für die arithmetische Mittelgröße schneiden soll, und dadurch
+        die Grenzwerte für <m>l</m>.  Indessen stand dies Hülfsmittel dem
+        Eratosthenes, der älter war als Apollonius, nicht zur Verfügung.
+    </p>
+    <p>
+        Der Diorismus, der in der synthetischen Darstellung vor
+        der Konstruktion angegeben werden mußte, braucht übrigens
+        <!-- page 333 (PDF 350) -->
+        nicht an den Kreis angeschlossen worden zu sein, durch den
+        nach unserer Annahme die Konstruktion durchgeführt wurde,
+        sondern kann sich eben so gut auf die Anwendung der Hyperbel
+        <xref ref="ch14-eq-3"/> gestützt haben, deren Schnittpunkte mit dem Kegelschnitt
+        <xref ref="ch14-eq-2"/> sich als das nächstliegende Konstruktionsmittel darboten.
+        Da die Asymptoten <m>KH</m> und <m>KU</m> der Hyperbel unabhängig
+        von der Strecke <m>l</m> sind, deren Grenzen bestimmt werden
+        sollen, so hat der Diorismus in einer Bestimmung von Hyperbeln
+        mit diesen Asymptoten, welche den Kegelschnitt <xref ref="ch14-eq-2"/> berühren,
+        bestanden, und diese Bestimmung, welche unter die am Schlusse
+        des vorhergehenden Abschnittes<!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) --> berührten gehört, ist dadurch
+        etwas vereinfacht worden, daß die Asymptoten, wie bereits
+        angeführt, gleiche Winkel mit jeder der Axen des Kegelschnittes
+        bilden.  Es ist deshalb natürlich, diese Axen als Koordinatenaxen
+        zu betrachten.
+    </p>
+    <!-- Original: Fig. 58 -->
+    <figure xml:id="ch14-figure-58">
+        <caption/>
+        <image source="ch14-figure-3" width="35%">
+            <description>
+                <p>
+                    An ellipse with its major axis drawn horizontally; <m>L</m> marks the centre on the
+                    axis, and <m>D</m> and <m>E</m> are points on the axis to its right, <m>E</m> near the
+                    right end.  Two lines rise from <m>D</m> and <m>E</m> and meet at <m>K</m> above the
+                    ellipse.  A tangent to the ellipse touches it at <m>M</m> and meets the line
+                    <m>DK</m> at <m>T</m> and the line <m>EK</m> at <m>S</m>; short vertical lines drop
+                    from <m>T</m>, <m>M</m> and <m>S</m> to the axis.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wir können annehmen (<xref ref="ch14-figure-58" text="custom">Fig. 58</xref>), daß die beiden Asymptoten
+        <m>KD</m> und <m>KE</m>, auf dieses Koordinatensystem bezogen, die
+        Gleichungen
+        <md>
+            x = ay + d \quad \text{und} \quad x = -ay + e
+        </md>
+        erhalten.  Der Berührungspunkt <m>M</m> mit der Hyperbel muß die
+        Mitte des Stückes <m>ST</m> der Tangente sein, welches zwischen
+        den Asymptoten abgeschnitten wird.  Bezeichnen wir die Koordinaten
+        von <m>M</m> mit <m>x</m> und <m>y</m>, und die Abscisse des Schnittpunktes
+        zwischen der Tangente und der Abscissenaxe mit <m>x'</m>,
+        so haben wir ferner in der Besprechung von Apollonius' erstem
+        Buche (S. 84<!-- XREF: ch3, page 84 (PDF 101), the relation between the abscissa of a point of contact and that of the tangent's foot (probably) -->) gesehen, daß
+        <!-- page 334 (PDF 351) -->
+        <md>
+            y^2 = \pm\frac{p}{a}x(x' - x).
+        </md>
+        Wir erhalten also, wenn wir die Koordinaten von <m>S</m> und <m>T</m>
+        mit <m>x_1</m>, <m>y_1</m> und <m>x_2</m>, <m>y_2</m> bezeichnen, folgende Reihe von Proportionen:
+        <md>
+            <mrow>\pm\frac{px}{ay} \amp = \frac{y}{x' - x} = \frac{y_1}{x' - e + ay_1} = \frac{y_2}{x' - d - ay_2}</mrow>
+            <mrow>\amp = \frac{y_1 + y_2}{2x' - e - d - a(y_2 - y_1)} = \frac{y_2 - y_1}{e - d - a(y_1 + y_2)}.</mrow>
+        </md>
+        Da nun <m>y_1 + y_2 = 2y</m>, so ergiebt sich aus der Gleichheit des
+        zweiten und vorletzten Verhältnisses, daß
+        <md>
+            y_2 - y_1 = \frac{1}{a}(2x - e - d);
+        </md>
+        setzt man diesen Wert von <m>y_2 - y_1</m> in das letzte Verhältnis
+        ein, so folgt aus der Gleichheit des ersten und letzten Verhältnisses,
+        daß
+        <md>
+            \pm\frac{px}{ay} = \frac{2x - e - d}{a(e - d - 2ay)} = \frac{x - \frac{e + d}{2}}{a^2\left(\frac{e - d}{2a} - y\right)}.
+        </md>
+        Diese Gleichung zeigt, daß der Punkt <m>M</m> oder <m>(x, y)</m> auf einer
+        gleichseitigen Hyperbel liegen muß, deren Asymptoten sowohl
+        den Axen des hier vorgelegten Kegelschnittes, den wir früher
+        durch die Gleichung <xref ref="ch14-eq-2"/> darstellten, als denjenigen der Hyperbelreihe
+        <xref ref="ch14-eq-3"/> parallel sind.
+    </p>
+    <p>
+        Da die hier entwickelten Operationen mit Proportionen
+        sich in allen Stücken an der Figur verfolgen lassen, so haben
+        sie auch den Alten keine Schwierigkeiten bereiten können.  Da
+        die Alten zugleich die Glieder überall so viel wie möglich
+        zusammenzogen, so werden sie bemerkt haben, daß in dem
+        letzten Verhältnis <mdash/> wie unsere Umformung zeigt <mdash/> Zähler
+        und Nenner, abgesehen von dem Faktor <m>a^2</m>, die Koordinaten
+        von <m>M</m>, bezogen auf parallele Axen durch den Mittelpunkt <m>K</m>
+        der Hyperbelreihe, darstellen, daß also die gefundene gleichseitige
+        Hyperbel durch diesen Punkt geht.  Daß dieselbe durch
+        den Mittelpunkt <m>L</m> des Kegelschnittes <xref ref="ch14-eq-2"/> geht, ist unmittelbar
+        ersichtlich.
+    </p>
+    <!-- page 335 (PDF 352) -->
+    <p>
+        In der geometrischen Form, welche die Alten den Beweisen
+        für diese Resultate geben mußten, wird es deutlich hervorgetreten
+        sein, daß <m>K</m> und <m>L</m> jeder auf einem besonderen
+        Hyperbelaste liegen, wenn die Kurve <xref ref="ch14-eq-2"/> eine Ellipse ist, aber
+        auf demselben Aste, wenn sie eine Hyperbel ist.  Das kann um
+        so weniger unbeachtet geblieben sein, als die beiden Hyperbeläste
+        von den Alten als zwei verschiedene Kurven betrachtet
+        wurden, die aber beide bei dem vorliegenden Diorismus von
+        Bedeutung werden konnten.
+    </p>
+    <p>
+        Die so gefundene gleichseitige Hyperbel wird durch ihre
+        Schnittpunkte mit dem Kegelschnitt <xref ref="ch14-eq-2"/> (dem Ort für die arithmetischen
+        Mittelgrößen) dessen Berührungspunkte mit Hyperbeln
+        der Reihe <xref ref="ch14-eq-3"/> bestimmen.  Diese Punkte werden die Mitten <m>A</m>
+        derjenigen Sehnen des ursprünglich gegebenen Kegelschnittes
+        sein, welche die Maxima oder Minima unter denen sind, die
+        sich durch den gegebenen Punkt <m>C</m> ziehen lassen.  Hier stellt
+        es sich aber als notwendig heraus, die Beschaffenheit der
+        Schnittpunkte zwischen dem Kegelschnitt <xref ref="ch14-eq-2"/> und der gefundenen
+        gleichseitigen Hyperbel zu untersuchen und zu entscheiden,
+        welche Schnittpunkte den Maximis, welche den Minimis von <m>2l</m>
+        entsprechen, sowie welche von diesen absolut, welche relativ sind.
+    </p>
+    <p>
+        <em>Eratosthenes</em> kann sich hier mit einer Beantwortung
+        begnügt haben, die zwar nicht vollständig war, dafür aber auch
+        keine unüberwindlichen Schwierigkeiten verursachte.
+    </p>
+    <p>
+        Die erste Einteilung der Aufgabe beruht darauf, ob der
+        gegebene Punkt <m>C</m> innerhalb oder außerhalb des gegebenen
+        Kegelschnittes liegt, und davon hängt es wieder ab, ob die
+        Polare von <m>C</m>, <m>x = c</m>, welche die eine Asymptote der Hyperbeln
+        <xref ref="ch14-eq-3"/> ist, außerhalb des Orts <xref ref="ch14-eq-2"/> für die arithmetischen
+        Mittelgrößen liegt oder ob sie diesen Ort schneidet; er selbst
+        schneidet keinenfalls die andere Asymptote <m>x + \lambda x' = 0</m>.  Wir
+        werden den besten Überblick erhalten, wenn wir sogleich
+        (<xref ref="ch14-figure-59" text="custom">Fig. 59</xref>, in der die aus <xref ref="ch14-figure-57" text="custom">Fig. 57</xref> und <xref ref="ch14-figure-58" text="custom">58</xref> herübergenommenen
+        Buchstaben ihre Bedeutung behalten) den schwierigsten Fall
+        betrachten, nämlich den, wo Punkt <m>C</m> innerhalb des gegebenen
+        Kegelschnittes liegt und dieser eine Ellipse ist, wo also der
+        Kegelschnitt <xref ref="ch14-eq-2"/> gleichfalls eine Ellipse ist (<m>CA_1OA_3A_2A_4</m> in
+        <!-- page 336 (PDF 353) holds Fig. 59 alone; the figure is placed after this paragraph. -->
+        <!-- page 337 (PDF 354) -->
+        der Figur), die keine von den Asymptoten <m>KS</m> und <m>KT</m> der
+        Hyperbeln <xref ref="ch14-eq-3"/> schneidet.  Diese Hyperbeln wollen wir <m>h</m>, und
+        die letztgenannte Ellipse <m>(A)</m> nennen.
+    </p>
+    <!-- Original: Fig. 59 (a page of its own, page 336, PDF 353) -->
+    <figure xml:id="ch14-figure-59">
+        <caption/>
+        <image source="ch14-figure-4" width="55%">
+            <description>
+                <p>
+                    Two lines meet at <m>K</m> at the bottom and open upwards; points <m>T</m> on the
+                    left line and <m>S</m> on the right one.  The vertical bisector of the angle runs up
+                    from <m>K</m> through <m>A_2</m>, <m>L</m> and <m>A_1</m> to <m>N</m>; <m>U</m> lies just
+                    above <m>K</m> to its right.  A large thin ellipse through <m>O</m>, and inside the
+                    angle a heavy ellipse with vertices <m>A_1</m> at the top and <m>A_2</m> at the bottom,
+                    passing through <m>C</m>, <m>A_4</m> and <m>A_3</m>.  Hyperbola branches marked
+                    <m>h_1</m> touch the heavy ellipse at <m>A_1</m>; branches <m>h_2</m>, <m>h_3</m>,
+                    <m>h_4</m> run close to the sides of the angle.  A heavy curve, the equilateral
+                    hyperbola, runs across through <m>A_4</m>, a point <m>J</m> and <m>A_3</m>, and down
+                    the bisector to <m>K</m>.  A line joins <m>C</m> and <m>Y</m>, and lines join <m>J</m>
+                    to <m>A_1</m> and to <m>C</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Da die Axen der Hyperbeln <m>h</m> den Asymptoten der gleichseitigen
+        Hyperbel parallel sind, so ist klar, daß keine von
+        diesen die gleichseitige Hyberbel außer in <m>K</m> schneidet.  Die
+        Halbierungslinie <m>KN</m> des Winkels <m>SKT</m>, in dem die Ellipse <m>(A)</m>
+        und die Äste der Hyperbeln <m>h</m>, auf die es ausschließlich ankommt,
+        liegen, wird also die innerhalb dieses Winkels liegenden
+        Teile der Äste der gleichseitigen Hyperbel trennen.  Wenn nun
+        derjenige von diesen, der durch <m>K</m> geht, die Ellipse <m>(A)</m> schneidet,
+        so werden die Hyperbeln (<m>h_2</m> und <m>h_3</m> in <xref ref="ch14-figure-59" text="custom">Fig. 59</xref>), welche die
+        Ellipse in den Schnittpunkten <m>A_2</m> und <m>A_3</m> berühren, dieselbe
+        notwendigerweise zugleich in zwei Punkten schneiden; denn
+        die Punkte dieser Hyperbeln, die symmetrisch zu <m>A_2</m> und <m>A_3</m>
+        mit Beziehung auf die Hauptaxe <m>KN</m> der Hyperbeln liegen,
+        fallen innerhalb der Ellipse <m>(A)</m>, da deren Axe der <m>KN</m> parallel
+        ist und den zweiten Ast der gleichseitigen Hyperbel schneidet
+        (nämlich im Mittelpunkt <m>L</m> der Ellipse).  Die Werte <m>2l_2</m> und
+        <m>2l_3</m> der eingeschobenen Sehne <m>2l</m>, welche den Hyperbeln <m>h_2</m>
+        und <m>h_3</m> entsprechen (vergl. Gleichung <xref ref="ch14-eq-3"/>), gehören also jede
+        noch zwei anderen, durch <m>C</m> gezogenen Sehnen an und können
+        folglich nur ein relatives Maximum und ein relatives Minimum
+        darstellen.  Auf ähnliche Weise ergiebt sich, daß die Schnittpunkte
+        <m>A_1</m> und <m>A_4</m> mit dem Ast der gleichseitigen Hyperbel,
+        der durch <m>L</m> geht, ein absolutes Maximum und ein absolutes
+        Minimum bestimmen.
+    </p>
+    <p>
+        Da es bestimmt ein absolutes Maximum und ein absolutes
+        Minimum geben muß, so schneidet der letztgenannte Zweig die
+        Ellipse in zwei und nur in zwei Punkten, woraus wir schließen
+        können, daß der durch <m>K</m> gehende Ast sie entweder in zwei
+        Punkten schneidet, oder berührt, oder ganz außerhalb ihr liegt.
+        Daß nur diese Fälle eintreten können, hat sich auch zu Eratosthenes'
+        Zeit leicht nachweisen lassen; da aber das genaue
+        Kennzeichen des Übergangsfalles durch eine Gleichung sechsten
+        Grades ausgedrückt wird, so dürfen wir nicht annehmen, daß
+        Eratosthenes dasselbe hat bestimmen können.
+    </p>
+    <!-- page 338 (PDF 355) -->
+    <p>
+        Er kann sich dann <em>entweder</em> damit begnügt haben durch
+        ausschließliche Anwendung des durch <m>L</m> gehenden Hyperbelastes
+        das zu bestimmen, was sicherlich für die Griechen das
+        unentbehrlichste war, nämlich die Grenzen, innerhalb deren
+        die Lösung der Aufgabe im ganzen möglich ist, <em>oder</em> er kann
+        zugleich hieran eine fernere Einteilung in Fälle mit 2, 3, 4 Auflösungen
+        einfach dadurch angeschlossen haben, daß er die
+        entsprechenden Lagen des durch <m>K</m> gehenden Hyperbelastes
+        mit Beziehung auf den Kegelschnitt angab.
+    </p>
+    <p>
+        Ist die gegebene Kurve eine Parabel oder ein Hyperbelast,
+        so fällt das absolute Maximum fort, während das absolute Minimum
+        auch dann noch durch den Ast der gleichseitigen Hyperbel
+        bestimmt wird, der nicht durch <m>K</m> geht.  Liegt der Punkt <m>C</m>
+        außerhalb des gegebenen Kegelschnittes, schneidet also die
+        Linie <m>x = c</m> den Kegelschnitt <m>(A)</m>, so fällt das absolute Minimum
+        fort.  Im übrigen läßt sich das, was über den ausführlicher
+        behandelten Fall gesagt ist, direkt auf diese Fälle übertragen.
+    </p>
+    <p>
+        Dafür, daß Eratosthenes, wie ich soeben bemerkte, die
+        Bedingung für die Berührung zwischen dem Kegelschnitt <m>(A)</m>
+        und der gleichseitigen Hyperbel nicht aufgestellt haben kann,
+        würde sich noch ein anderer Grund ergeben, nämlich der, daß
+        er dann, wenn auch auf einem anderen Wege, dem Hauptinhalt
+        von Apollonius' fünftem Buche vorgegriffen haben würde.
+        Wir haben nämlich gesehen, daß die Mitten <m>A</m> der durch
+        einen Punkt <m>C</m> gezogenen Sehnen von gegebener Länge statt
+        durch eine Hyperbel <m>h</m> auch durch einen Kreis (Gleichung <xref ref="ch14-eq-4"/>)
+        gefunden werden können, bei dem die Lage des Mittelpunktes
+        unabhängig von der Länge <m>2l</m> ist.  Die Punkte <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m>
+        müssen also auch Berührungspunkte zwischen dem Kegelschnitt
+        <m>(A)</m> und Kreisen mit einem gemeinsamen Mittelpunkt <m>I</m> sein,
+        das heißt Fußpunkte der von <m>I</m> aus gezogenen Normalen.  Die
+        durch diese Punkte gehende gleichseitige Hyperbel wird also
+        dieselbe wie die, welche die Fußpunkte der von <m>I</m> aus gezogenen
+        Normalen bestimmt.  Die Bedingung für die Berührung
+        dieser Hyperbel mit dem Kegelschnitt <m>(A)</m> ist also dieselbe wie
+        <!-- page 339 (PDF 356) -->
+        die Bedingung dafür, daß <m>I</m> auf die Evolute des Kegelschnittes
+        <m>(A)</m> fällt.
+    </p>
+    <p>
+        Indessen enthielt dieser selbe Umstand, <em>nachdem</em> Apollonius
+        den Diorismus zur Bestimmung der Normalen durchgeführt
+        hatte, eine Aufforderung diesen Diorismus zu benutzen,
+        um den Übergangsfall zu finden zwischen solchen Lagen des
+        festen Punktes <m>C</m> in der hier behandelten Aufgabe, für welche
+        ein relatives Maximum und ein relatives Minimum der Sehnenlängen
+        existiert, und solchen, wo dies nicht der Fall ist.  Sucht
+        man namentlich die Punkte <m>C</m> auf einem Durchmesser des
+        gegebenen Kegelschnittes auf, welche diese Übergangslage einnehmen,
+        so läßt dieses Problem sich leicht zurückführen auf
+        die Bestimmung entsprechender Werte der Größe <m>c</m>, welche
+        dem auf diesem Durchmesser gerechneten Abstand von <m>C</m> bis
+        zu seiner Polare mit Beziehung auf den gegebenen Kegelschnitt
+        zukommen.  Da nun der Kreis, der durch seine Schnittpunkte
+        mit dem Kegelschnitt <m>(A)</m> die Mitte <m>A</m> der gesuchten, durch <m>C</m>
+        gehenden Sehne bestimmen sollte, die Gleichung <xref ref="ch14-eq-4"/>
+        <md>
+            x^2 + y^2 = l^2 + c(x + \lambda x')
+        </md>
+        hat, wo <m>x + \lambda x' = 0</m> die Gleichung einer geraden Linie <m>KS</m>
+        ist, so sieht man, daß der Kreismittelpunkt <m>I</m>, wenn <m>c</m> unbekannt
+        ist, auf einer Geraden liegt, die senkrecht auf der eben
+        genannten steht.  Die Lagen des Punktes <m>I</m>, welche den gesuchten
+        Grenzwerten von <m>c</m> entsprechen, sind also die Schnittpunkte
+        dieser Linie mit der Evolute.
+    </p>
+    <p>
+        Hat man nun, während die Evolute in Apollonius' eigener
+        Arbeit nur indirekt vorkommt, dieselbe nach seiner Zeit als
+        eine selbständige und zusammenhängende Kurve gezeichnet und
+        ausgezogen, so kann man auf diesem Wege zu einer graphischen
+        Bestimmung der Grenzen gelangt sein.  Ohne Einführung der
+        Evolute hat man dagegen auch auf diesem Wege nicht weiter
+        gelangen können als bis zu der Gleichung vom 6ten Grade, die
+        sich natürlicherweise auch hier nicht vermeiden ließ, und deren
+        bloße Darstellung zu große Schwierigkeiten darbot, als daß
+        wir ohne positive Gründe den Griechen die Bildung derselben
+        zuschreiben dürften.
+    </p>
+    <!-- page 340 (PDF 357) -->
+    <p>
+        Diese Schwierigkeiten konnen sich indessen erst dann darbieten,
+        wenn man die hier beabsichtigte Bestimmung wirklich
+        vorzunehmen versuchte.  Daß bereits <em>Apollonius</em> versucht
+        hat das Normalenproblem in einer Form zu behandeln, in der
+        die Durchführung seines Diorismus eine Aufstellung der Gleichung
+        enthalten würde, welche die Schnittpunkte der Evolute
+        mit einer beliebigen Geraden bestimmt, können wir aus seiner
+        Vorrede zum fünften Buche<!-- Original: footnote 1 --><fn>Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> ersehen, in der er sagt, daß er
+        beabsichtigt habe dieses Problem auf einen beliebigen Durchmesser
+        zu beziehen.  In der Grenzbestimmung nämlich würde
+        die Evolute dadurch wahrscheinlich auf diesen und seinen
+        konjugierten Durchmesser bezogen worden sein.  Da Apollonius
+        gerade die Anwendung auf Einteilung und Diorismus der Aufgaben
+        vor Augen hatte, so ist es nicht undenkbar, daß ein solches
+        Bestreben gerade auf die hier behandelte Aufgabe Rücksicht
+        genommen hat, einerlei ob diese etwas mit Eratosthenes' Mittelgrößen
+        zu thun hatte oder nicht.
+    </p>
+    <p>
+        Vielleicht wird man aus dem Umstande, daß die Griechen
+        den Teil des Diorismus, der die Möglichkeit relativer Maxima
+        und Minima betraf, nicht in einer Form, wie sie sie sonst
+        zu erreichen strebten, durchführen konnten, schließen, daß
+        das hier beschriebene Problem nicht zum Gegenstand einer veröffentlichten
+        Schrift habe gemacht werden können, die Jahrhunderte
+        hindurch bewahrt worden ist.  Sollte ich aus diesem
+        oder aus anderen Gründen in meiner allerdings etwas gewagten
+        Hypothese über den Inhalt von <em>Eratosthenes'</em> Schrift Unrecht
+        haben, so würden dennoch die angeführten Untersuchungen
+        über die Behandlungsart, welche der erwähnten Aufgabe durch
+        die Griechen zu Teil werden konnte, nicht verloren sein.  Sie
+        würden immer noch zur Erläuterung einer meiner Behauptungen
+        dienen, indem sie ein Beispiel für eine Arbeit geben,
+        welche die griechischen Mathematiker auszuführen imstande
+        waren und wahrscheinlich auf Wegen, die von den von mir
+        eingeschlagenen nicht sehr verschieden waren, ausgeführt haben,
+        welche aber nicht aufbewahrt worden ist, weil der Diorismus
+        <!-- page 341 (PDF 358) -->
+        sich nicht so vollständig, wie verlangt wurde, durchführen
+        ließ.
+    </p>
+    <p>
+        Für diejenigen nämlich, welche sich so viel wie die griechischen
+        Mathematiker mit Einschiebungen und Kegelschnitten
+        beschäftigten, lag die behandelte Aufgabe <mdash/> wie bereits bemerkt
+        <mdash/> zu nahe, als daß sie sie hätten unbeachtet lassen
+        können, und die benutzten Hülfsmittel gehören zu sehr zu
+        denen, welche jene mit Sorgfalt entwickelt haben und welche
+        wir sie an anderen Stellen mit Sicherheit gebrauchen sehen,
+        als daß sie nicht etwa so weit in der Behandlung der Aufgaben
+        hätten gelangt sein sollen, als wir Eratosthenes haben
+        gelangen lassen.
+    </p>
+    <p>
+        Für die erfolgreiche Beschäftigung mit dieser Aufgabe kann
+        auch leicht der Umstand bestimmend gewesen sein, daß dieselbe
+        sich als eine Erweiterung der Aufgabe über die Einschiebung
+        einer Strecke zwischen zwei gerade Linien auffassen
+        läßt.  Wenn nun auch die Griechen diese Auffassung, nach
+        der zwei gerade Linien eine Grenzform für einen Kegelschnitt
+        bilden, nicht geteilt haben, so giebt der faktische Zusammenhang
+        dennoch Veranlassung zu einer entsprechenden Behandlung.
+        Namentlich lassen sich die Konstruktionen und Diorismen,
+        welche sich hier an einen Kegelschnitt angeschlossen haben,
+        unmittelbar auf Einschiebungen zwischen zwei gerade Linien
+        übertragen, allerdings mit einer einzigen Ausnahme.  Die Behauptung,
+        daß die Einschiebung sich als eine ebene Aufgabe
+        lösen läßt, wenn der Kegelschnitt gezeichnet vorgelegt wird,
+        gilt nicht für den Fall, wo der Kegelschnitt aus zwei Geraden
+        zusammengesetzt ist.  Will man nämlich in diesem Falle den
+        Ort <m>(A)</m> für die Mitten der eingeschobenen Sehnen, der eine
+        Hyperbel ist, als dem aus zwei Geraden gebildeten Kegelschnitt
+        ähnlich auffassen, so entspricht der Schnittpunkt dieser Geraden
+        allen Punkten der Ebene; dadurch schrumpft der Kreis, durch
+        dessen Schnittpunkte mit dem gegebenen Kegelschnitt die Aufgabe
+        gelöst werden sollte, in eben diesen Punkt zusammen;
+        die den Schnittpunkten ensprechenden Punkte des Kegelschnittes
+        <m>(A)</m> werden also nicht bestimmt.  Die Rücksicht auf
+        solche möglichen Ausnahmen ist vielleicht die Ursache, welche
+        <!-- page 342 (PDF 359) -->
+        überall die Alten zurückgeschreckt hat, die Behandlung der
+        Grenzfälle als in den allgemeinen Untersuchungen mit einbegriffen
+        zu betrachten.
+    </p>
+    <p>
+        Dadurch, daß ich die hier behandelte Aufgabe in die Zeit
+        vor Apollonius verlegt habe, ist es mir möglich geworden
+        dieselbe als Beispiel für die Aufgaben aufzustellen, an die
+        Apollonius in der Vorrede zum fünften Buche gedacht haben
+        kann; dieselbe kann aber zugleich als Erläuterung für die Vorrede
+        zum vierten Buche<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref> und S. 188<ndash/>189<!-- XREF: ch9, pages 188-189 (PDF 205-206), the discussion of the preface to Apollonius' fourth book (probably) -->.</fn> dienen.  Da jedenfalls nicht zwei
+        Hyperbeläste gegeben waren und bei der Lösung selbst nur
+        ein einzelner Hyperbelast oder ein Kreis benutzt wurde, so hat
+        <em>Konons</em> Satz über die Anzahl von Schnittpunkten zwischen
+        zwei Kegelschnitten, wobei schon ein einzelner Hyperbelast
+        als Kegelschnitt betrachtet wurde, Anwendung finden können.
+        <em>Nikoteles'</em> Einwand gegen die Anwendung dieses Satzes bei
+        Diorismen ist <em>entweder</em> dadurch hervorgerufen, daß für die
+        vollständige Auflösung einer Aufgabe die gleichzeitige Benutzung
+        von zusammengehörenden Hyperbelästen erforderlich sein konnte,
+        <em>oder</em> vielleicht dadurch, daß er auf Grund dessen, daß auch
+        zwei zusammengehörende Hyperbeläste höchstens vier Schnittpunkte
+        liefern können, es für unzulässig hielt ein Maximum
+        für die durch einen einzelnen Ast bestimmten Lösungen aufzustellen,
+        das doch in vielen Fällen gar nicht eintreten konnte.
+        Die gleichseitige Hyperbel in dem Diorismus der oben behandelten
+        Aufgabe hat als Beispiel für das eine oder andere
+        dienen können.  Daß Nikoteles sich damit begnügt hat die
+        Möglichkeit zu betrachten, daß <em>der eine</em> der beiden schneidenden
+        Kegelschnitte mit zusammengehörenden Hyperbelästen
+        vertauscht wird, kann davon herrühren, daß er den anderen
+        als vorgelegt betrachtet; zusammengehörende Hyperbeläste
+        werden nämlich nur da berücksichtigt, wo sie sich von selbst
+        darbieten.  Erst <em>Apollonius</em> nimmt volle Rücksicht darauf,
+        daß zu der vollständigen Lösung einer vorgelegten körperlichen
+        Aufgabe zwei Paare von zusammengehörenden Hyperbelästen
+        benutzt werden können, und er hebt hervor, daß die möglichst
+        <!-- page 343 (PDF 360) -->
+        große Anzahl der Schnittpunkte in allen drei Fällen ihren
+        Nutzen gewähren könne um zu bestimmen, wie viele Lösungen
+        eine Aufgabe in den verschiedenen Fällen, in die sie sich teilt,
+        erhalten kann.
     </p>
 </chapter>

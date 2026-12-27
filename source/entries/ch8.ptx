@@ -1,8 +1,1477 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 8. Der Ort zu vier Geraden (Fortsetzung); Zusammenhang mit Euklids Porismen -->
+<!-- Printed heading: "Achter Abschnitt." with the subtitle "Der Ort zu vier Geraden (Fortsetzung); Zusammenhang mit Euklids Porismen." below it in sans-serif type, partway down p. 150 after the end of the seventh Abschnitt. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "grofser"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Raised ordinal endings ("3tem") are written on the line.  Square brackets with numbers are the propositions of the ancient work under discussion, as printed. -->
+<!-- Products of segments printed with a dot (λ . CE, AC . BD) are written \cdot. -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Der Ort zu vier Geraden (Fortsetzung); Zusammenhang mit Euklids Porismen</title>
+
+    <!-- page 150 (PDF 167) -->
     <p>
-        Not yet transcribed (printed pages 150-184).
+        Da die Sätze in Apollonius' 3tem Buche uns als nicht recht
+        anwendbar auf die direkte Bestimmung des allgemeinsten Orts
+        zu vier Geraden erschienen, so haben wir uns in dem vorhergehenden
+        Abschnitt<!-- XREF: ch7, Siebenter Abschnitt --> damit begnügt dieselben auf den Fall anzuwenden,
+        wo die vier Geraden ein Trapez bilden.  Eine solche
+        <!-- page 151 (PDF 168) -->
+        Erklärung von Apollonius' Vervollständigung der vor seiner Zeit
+        bekannten Lösung dieser Ausgabe<!-- As printed: "Ausgabe" (round s, checked at 600 dpi), for "Aufgabe". --> ist doch nur haltbar unter
+        der Voraussetzung, daß wir annehmen dürfen, daß <em>damals
+        ein</em> <mdash/> vielleicht aus <em>Aristäus'</em> Büchern über körperliche
+        Örter <mdash/> <em>vollkommen bekannter Übergang von der
+        allgemeinen Aufgabe zu der existierte, wo die vier
+        Geraden ein Trapez bilden</em>.  Da man in Apollonius' drittem
+        Buche keine Hülfssätze findet, die sich bei diesem Übergange
+        gut benutzen lassen, so muß man zugleich annehmen, daß
+        derselbe von Apollonius' Vervollständigung unberührt geblieben
+        ist.
+    </p>
+    <p>
+        Wenn wir nun auch nicht mehr ganz direkte Mittel haben
+        um solchen Wegen nachzuspüren, wie sie die Alten wirklich bei
+        diesem Übergange gegangen sind, so wollen wir hier doch auch
+        nicht ganz im Finstern tappen.  Wir können nämlich Winke
+        benutzen, die in der Behandlung ähnlicher Aufgaben, welche
+        uns bei den Alten aufbewahrt sind, und in den Berichten über
+        verwandte Untersuchungen, welche wir bei den späteren Schriftstellern
+        des Altertums finden, enthalten sind.
+    </p>
+    <p>
+        Wir wollen damit beginnen auf die beiden Arten hinzuweisen,
+        wie die Parabel als Ort zu vier Geraden in Archimedes'
+        Buch über die Quadratur der Parabel auftritt, so wie
+        wir es am Schlusse des <xref ref="ch2" text="custom">zweiten Abschnittes</xref> nachgewiesen haben
+        (S. 61<!-- XREF: ch2, page 61 (PDF 78), the paragraph "Bei Apollonius werden wir in der Regel ..." with its display EZ·ZD = ET·ZA, EZ·ZC = EL·ZA (parabola as locus to four lines) -->).  Von den Vierecken, auf welche die Parabel hierbei
+        bezogen wird, ist das eine aus dem anderen dadurch entstanden,
+        daß zwei aneinander stoßende Seiten sich um ihre auf der
+        Parabel liegenden Schnittpunkte mit den beiden anderen gedreht
+        haben.  Es liegt dann nahe zu versuchen, ob dieselben Mittel,
+        welche benutzt sind um den Übergang in diesem sehr speciellen
+        Fall zu bewerkstelligen, wo der Punkt, um den die eine Seite
+        sich drehen sollte, unendlich fern war, sich nicht auch benutzen
+        lassen um im allgemeinen die hier angegebene Umformung
+        einer gegebenen Bestimmung eines Orts zu vier Geraden vorzunehmen.
+    </p>
+    <p>
+        Man wird hierdurch auf ein Verfahren hingewiesen, das
+        sich, wenn man dasselbe von einem modernen Gesichtspunkt
+        betrachtet, dadurch charakterisieren läßt, daß die projektivischen
+        <!-- page 152 (PDF 169) -->
+        Büschel, welche einen Kegelschnitt erzeugen, als solche
+        bestimmt werden, welche zwei gerade Linien in proportionale
+        Teile teilen.  Um klar zu machen, daß die Griechen ein solches
+        Verfahren benutzt haben können, werden wir dasselbe indessen
+        unabhängig von der berührten modernen Betrachtungsweise
+        darstellen.  Wenn dasselbe dadurch auch einen specielleren
+        Charakter annimmt, so wird es doch auch ziemlich verschiedene
+        Formen haben annehmen können, deren Abweichungen von
+        einander übrigens nicht sehr wesentlich sind.  Da wir nicht
+        wissen, welche von diesen die Griechen benutzt oder vorgezogen
+        haben, so können wir uns das einzige von <em>Euklids Porismen</em>
+        zum Vorbild nehmen, welches uns in seiner ursprünglichen
+        Gestalt aufbewahrt ist<!-- Original: footnote 1, page 152 --><fn xml:id="ch8-fn-1">Pappus, Ausgabe von Hultsch, S. 656.</fn>.  Hinterher werden wir zeigen, daß
+        es kaum ganz zufällig ist, daß das erwähnte verloren gegangene
+        Werk gerade das darbietet, was hier benutzt werden soll.
+    </p>
+    <p>
+        Das überlieferte Porisma sagt aus, daß wenn man von zwei
+        gegebenen Punkten gerade Linien zieht, welche sich auf einer
+        der Lage nach gegebenen Geraden schneiden, und die eine auf
+        einer der Lage nach gegebenen Geraden ein gewisses Stück
+        von einem gegebenen Punkte an abschneidet, die andere auf
+        einer anderen Geraden ein Stück abschneiden muß, welches
+        [zu dem ersten] in einem gegebenen Verhältnis steht.
+    </p>
+    <p>
+        Derselbe Satz ist, wie wir sehen werden, auch richtig,
+        wenn die erste gegebene Gerade mit einem Ort zu vier Geraden
+        vertauscht wird, und wenn die beiden festen Punkte beliebige
+        Punkte von diesem sind.  Um indessen zuerst nur die Umformung
+        dieses Orts zu bewerkstellen, welche wir hier vor Augen
+        haben, wollen wir (<xref ref="ch8-figure-32" text="custom">Fig. 32</xref>) als die beiden festen Punkte die
+        gegenüberliegenden Ecken <m>A</m> und <m>C</m> des Vierecks <m>ABCD</m>, auf
+        welches der Ort bezogen wird, annehmen, und wollen die Geraden,
+        auf denen die Stücke abgeschnitten werden, parallel zu
+        den von diesen Ecken ausgehenden Seiten <m>AB</m> und <m>CB</m> ziehen.
+        Es seien dies die durch <m>C</m> und <m>A</m> gezogenen Geraden <m>CE</m>
+        und <m>AE</m>.  Wir wollen annehmen, daß <m>AD</m> und die von <m>A</m>
+        bis an einen Kurvenpunkt <m>M</m> gezogene Gerade die <m>CE</m> in <m>D'</m>
+        <!-- page 153 (PDF 170) -->
+        und <m>M'</m> schneiden, während <m>CD</m> und <m>CM</m> die <m>AE</m> in <m>D''</m> und
+        <m>M''</m> schneiden.
+    </p>
+    <!-- Original: Fig. 32 (set across the page between "parallel" and "der BC" in the paragraph below, p. 153) -->
+    <figure xml:id="ch8-figure-32">
+        <caption/>
+        <image source="ch8-figure-32" width="50%">
+            <description>
+                <p>
+                    An oval curve (a conic) through the points <m>A</m> at the far left, <m>B</m> at the
+                    bottom, <m>C</m> at the lower right, <m>D</m> at the right, <m>M</m> at the upper right
+                    and <m>G</m> at the top.  The quadrilateral <m>ABCD</m> is drawn: <m>AB</m> and
+                    <m>BC</m> as chords, <m>AD</m> as a nearly horizontal line which goes on past <m>D</m> to
+                    <m>P</m>.  Through <m>A</m> a line parallel to <m>BC</m> runs up to the right through
+                    <m>E</m>, <m>G</m>, <m>Q</m> and <m>M''</m> to <m>D''</m> far outside the curve; the line
+                    from <m>C</m> through <m>D</m> meets it at <m>D''</m>.  Through <m>C</m> a line parallel
+                    to <m>AB</m> runs up to <m>E</m>, crossing <m>AD</m> at <m>D'</m> and the line <m>AM</m> at
+                    <m>M'</m>.  <m>CM</m> is drawn and produced to <m>M''</m>.  A straight line touches the
+                    curve at <m>C</m> and runs off to the right.  Dashed lines run from <m>A</m> towards
+                    <m>M</m>, from <m>M</m> through <m>Q</m> and from <m>M</m> down past <m>P</m> to the
+                    tangent at <m>C</m>; a further dashed line runs from a point of <m>AB</m> up towards
+                    <m>M</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Rechnen wir nun bei der Bestimmung des geometrischen
+        Orts die Abstände des Punktes <m>M</m> von <m>AB</m> und <m>CD</m> parallel
+        der <m>BC</m> und seine Abstände von <m>BC</m> und <m>AD</m> parallel der <m>BA</m>,
+        so wird das Verhältnis zwischen den Abständen von <m>CD</m> und
+        <m>BC</m> gleich <m>\dfrac{D''M''}{CE}</m>, und das Verhältnis zwischen den Abständen
+        von <m>AB</m> und <m>DA</m> gleich <m>\dfrac{AE}{D'M'}</m>.  Daß das Verhältnis zwischen
+        den Rechtecken aus den Abständen von den gegenüberliegenden
+        Seiten von <m>ABCD</m> gleich <m>\lambda</m> wird, läßt sich also ausdrücken
+        durch
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch8-eq-1" number="yes">\frac{D''M''}{D'M'} = \lambda\cdot\frac{CE}{AE} = \mu,</mrow>
+        </md>
+        wo <m>\mu</m> eine neue von der Lage des Punktes <m>M</m> auf der Kurve
+        unabhängige Konstante ist.
+    </p>
+    <p>
+        Ist, wie es nach unserer Annahme der Fall war, die
+        Konstante <m>\lambda</m> durch einen Punkt <m>F</m> des geometrischen Orts bestimmt,
+        so erhält man unmittelbar anstatt <xref ref="ch8-eq-1" text="custom">(1)</xref>
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch8-eq-2" number="yes">\frac{D''M''}{D'M'} = \frac{D''F''}{D'F'} = \frac{F''M''}{F'M'},</mrow>
+        </md>
+        worin <m>F'</m> und <m>F''</m> die Schnittpunkte von <m>AF</m> und <m>CF</m> mit <m>CE</m>
+        und <m>AE</m> bedeuten.
+    </p>
+
+    <!-- page 154 (PDF 171) -->
+    <p>
+        Daß auch das letzte Verhältnis in <xref ref="ch8-eq-2" text="custom">(2)</xref>, welches aus den
+        beiden anderen abgeleitet ist, konstant bleibt, wenn <m>M</m> sich
+        auf dem betrachteten Ort bewegt; zeigt, daß dieser auch Ort
+        zu den vier Seiten des einbeschriebenen Vierecks <m>ABCF</m> ist.
+    </p>
+    <p>
+        Da wir hierbei nur die Definition des Orts zu vier Geraden
+        benutzt und sonst keinerlei Rücksicht auf dessen Beschaffenheit
+        genommen haben <mdash/> abgesehen davon, daß wir die Vierecke
+        einbeschrieben <em>genannt</em> haben <mdash/> so ist bei dieser Umformung
+        kein Bedarf für irgendwelche Ausdehnung von einem einfachen
+        Kegelschnitt (in antikem Sinne) auf zwei zusammengehörige
+        Hyperbeläste gewesen.
+    </p>
+    <p>
+        Um den Satz von dem in einen Kegelschnitt beschriebenen
+        Viereck von einem Trapez auf ein beliebiges Viereck ausdehnen
+        zu können, und um umgekehrt die Bestimmung eines beliebigen
+        Orts zu vier Geraden auf ein solches zurückzuführen, in dem
+        zwei gegenüberliegende Seiten parallel sind, braucht man nur
+        den Fall betrachtet zu haben, wo eine von den Linien <m>AD</m>
+        oder <m>AF</m> mit <m>AE</m> zusammenfällt.
+    </p>
+    <p>
+        Haben die Alten nun wirklich, wie wir annehmen, diese
+        Umformung benutzt, so ist kein großer Sprung nötig gewesen
+        um auch folgende Erweiterung des citierten Euklidischen Porismas
+        auf Kegelschnitte zu finden:
+    </p>
+    <p>
+        Wenn man von zwei festen Punkten eines Kegelschnittes
+        gerade Linien an einen (beweglichen) Punkt desselben zieht, so
+        werden diese auf zwei Geraden, von denen die eine willkürlich
+        gewählt werden kann, proportionale Stücke abschneiden.
+    </p>
+    <p>
+        Die beiden Geraden brauchen nämlich, wenn <m>A</m> und <m>C</m> die
+        Punkte sind,<!-- The page shows a comma after "sind" with a stray speck above it, so that it looks like a colon; read as a comma. --> nur parallel <m>BA</m> und <m>BC</m> zu sein.  Nun lassen
+        sich ebenso gut wie <m>D</m> auch <m>A</m>, <m>B</m> und <m>C</m> mit neuen Punkten
+        der Kurve vertauschen.  Folglich können die gegebenen Punkte
+        <m>A</m> und <m>C</m> beliebige Punkte der Kurve werden, und <m>AE</m> kann
+        eine beliebige Richtung erhalten.
+    </p>
+    <p>
+        Es sprechen in der That Gründe dafür, daß die Alten
+        dieses Porisma gekannt haben oder das daran geknüpfte Theorem,
+        welches sich dadurch vom Porisma unterscheiden würde,
+        daß es ausdrücklich die Bestimmung der Linien ausspricht,
+        auf denen die Stücke abgeschnitten werden.
+    </p>
+
+    <!-- page 155 (PDF 172) -->
+    <p>
+        Zu dieser Annahme wird man zunächst dadurch geführt,
+        daß man erwarten darf, daß die Alten, indem sie sich mit
+        dem citierten elementaren Porisma bei Euklid beschäftigten,
+        sich auch gefragt haben, ob <em>umgekehrt</em> der geometrische Ort
+        für die Durchschnittspunkte zwischen geraden Linien, welche,
+        durch feste Punkte gezogen, proportionale Stücke auf festen
+        Geraden abschneiden, immer eine gerade Linie ist.
+    </p>
+    <p>
+        Die Antwort mußte verneinend ausfallen; aber die Griechen
+        haben, da sie den Ort zu vier Geraden kannten, nicht unterlassen
+        können zu bemerken, daß hier ein solcher vorlag.  Dadurch
+        ist die Erweiterung des Porismas zu einem Ort zu vier
+        Geraden gegeben, und damit der bereits dargestellte einfache
+        Weg zur Umformung dieses Orts, der ein notwendiges Glied
+        in der vollständigen Bestimmung desselben war.
+    </p>
+    <p>
+        Doch glaube ich eher, daß die Verbindung umgekehrt
+        gewesen ist.  Man hat beim Studium des Orts zu vier Geraden
+        oder bei Untersuchungen über Kegelschnitte die Umformung
+        des Vierecks auf dem angegebenen Wege gefunden, und man
+        hat dann die Beobachtung gemacht, daß die in dem so entstehenden
+        Porisma gegebene Bestimmung der Punkte eines
+        Kegelschnittes sich zugleich auf die Punkte einer Geraden anwenden
+        ließ.  Diese Auffassung wird bestätigt, wenn wir
+        untersuchen, auf welchen anderen Wegen als den hier beschriebenen
+        es überhaupt möglich gewesen sein kann die Umformung
+        vorzunehmen, welche uns beschäftigt.
+    </p>
+    <p>
+        Die Bestimmung eines Punktes <m>M</m> als auf dem Ort zu den
+        Seiten des Vierecks <m>ABCD</m> belegen, der durch einen Punkt <m>F</m>
+        gehen soll, <em>ist</em> an sich ein Ausdruck für die Gleichheit dessen,
+        was man jetzt anharmonische Verhältnisse nennt:
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch8-eq-3" number="yes">A(BDFM) = C(BDFM).</mrow>
+        </md>
+    </p>
+    <p>
+        Daß diese Gleichung ein einfacher und ziemlich unmittelbarer
+        Ausdruck hierfür ist, sieht man daraus, daß umgekehrt
+        der Satz vom einbeschriebenen Viereck sich ohne weiteres aus
+        derselben herauslesen läßt, wenn man auf die gewöhnliche
+        Weise die anharmonischen Verhältnisse durch die <em>sinus</em> der
+        Winkel ausdrückt, und diese wieder mit Verhältnissen zwischen
+        Strecken vertauscht.
+    </p>
+
+    <!-- page 156 (PDF 173) -->
+    <p>
+        Der Übergang vom einem<!-- As printed: "vom einem" (checked at 500 dpi). --> Viereck zu einem anderen muß
+        dann unter der einen oder anderen Form zusammengefallen
+        sein mit einer Umformung der aufgestellten Gleichheit anharmonischer
+        Verhältnisse in die Gleichheit der anharmonischen
+        Verhältnisse
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch8-eq-4" number="yes">A(BFDM) = C(BFDM)</mrow>
+        </md>
+        zwischen denselben Linien in anderer Reihenfolge genommen.
+        Diese Umwandelung muß vorgenommen sein, indem man zuerst
+        der Gleichheit einen vom Satz vom einbeschriebenen Viereck
+        verschiedenen Ausdruck gab, welcher die Umwandelung unmittelbarer
+        gestattete.
+    </p>
+    <p>
+        Am einfachsten wird dies ebenso wie in dem von uns
+        aufgestellten Beweise dadurch erreicht, daß man die Geraden
+        der beiden Büschel von solchen festen Geraden durchschneiden
+        läßt, welche von denselben in proportionale Teile geteilt werden.
+        Da man indessen nicht immer <em>zuerst</em> auf das verfällt, was
+        am einfachsten ist, so können die Alten möglicherweise auch
+        den Durchschnitt mit anderen Hülfslinien benutzt haben, wonach
+        die Gleichheit der anharmonischen Verhältnisse durch die Proportion
+        zwischen Rechtecken:
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="ch8-eq-5" number="yes">\frac{B'F'\cdot D'M'}{B'M'\cdot D'F'} = \frac{B''F''\cdot D''M''}{B''M''\cdot D''F''},</mrow>
+        </md>
+        oder durch eine Proportion ausgedrückt werden würde, welche
+        im modernen Sinne in dieser einbegriffen sein würde und
+        dadurch einfacher geworden wäre, daß einer oder zwei Punkte
+        sich bis ins Unendliche entfernt hätten.  In dem vorher geführten
+        Beweise war dies der Fall mit <m>B'</m> und <m>B''</m>.  Auf die
+        in ihrer allgemeinen Gestalt aus vier Rechtecken gebildete Proportion
+        kann man sehr leicht dadurch getroffen sein, daß man
+        z. B. die beiden Hülfslinien mit <m>FM</m> hat zusammenfallen lassen,
+        wodurch <m>F'</m> und <m>F''</m> mit <m>F</m>, <m>M'</m> und <m>M''</m> mit <m>M</m> zusammenfallen.
+        Die dadurch erhaltene Proportion:
+        <md>
+            <mrow>\frac{B''M\cdot D'M}{B'M\cdot D''M} = \frac{B''F\cdot D'F}{B'F\cdot D''F},</mrow>
+        </md>
+        welche das sogenannte <em>Theorem von Desargues</em> ausdrückt,
+        ist nämlich geradezu durch den Satz vom einbeschriebenen
+        <!-- page 157 (PDF 174) -->
+        Viereck ausgedrückt, wenn man die Abstände von den Seiten
+        in der Richtung <m>FM</m> rechnet, und wir werden im <xref ref="ch9" text="custom">nächsten
+        Abschnitt</xref> weiter begründen, daß die Alten diese Umformung
+        wirklich gekannt haben.
+    </p>
+    <p>
+        Wenn nun die Beziehung auf das gegebene Viereck auf
+        irgend eine Weise, d. h. durch irgend eine Wahl der Hülfslinien,
+        auf die Form <xref ref="ch8-eq-5" text="custom">(5)</xref> gebracht war, so hat diese Proportion
+        sich folgendermaßen weiter umformen lassen:
+        <md>
+            <mrow>\frac{B'F'\cdot D'M' - B'M'\cdot D'F'}{B'M'\cdot D'F'} = \frac{B''F''\cdot D''M'' - B''M''\cdot D''F''}{B''M''\cdot D''F''},</mrow>
+        </md>
+        oder
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="ch8-eq-6" number="yes">\frac{B'D'\cdot F'M'}{B'M'\cdot F'D'} = \frac{B''D''\cdot F''M''}{B''M''\cdot F''D''};</mrow>
+        </md>
+        dies ist ein Ausdruck für <xref ref="ch8-eq-4" text="custom">(4)</xref>, und es muß sich nachweisen
+        lassen, daß derselbe die Beziehung auf das Viereck <m>ABCF</m> in
+        ähnlicher Weise ausdrückt, wie die Proportion <xref ref="ch8-eq-5" text="custom">(5)</xref> die Beziehung
+        auf <m>ABCD</m>.  Die Zusammenziehung der Zähler mag allerdings
+        nach dem verschiedenen Vorzeichen in verschiedene Fälle zerlegt
+        sein, aber dieselbe ist nicht so schwierig<!-- Original: footnote 1, page 157 --><fn xml:id="ch8-fn-2">
+        Die dabei angewandte Relation
+        <!-- The next formula is printed as a display; PreTeXt allows no display in a footnote, so it is set inline. -->
+        <m>AC\cdot BD = AB\cdot CD + AD\cdot BC</m>
+        ist in der geometrischen Algebra durch die <xref ref="ch8-figure-33" text="custom">nebenstehende Figur</xref> dargestellt,
+        worin <m>A</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> dieselben Abstände haben wie <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, und
+        deren Anwendung man leicht verstehen wird, wenn wir die Relation
+        folgendermaßen schreiben:
+        <!-- The next formula is printed as a display of three lines, the second and third beginning with "="; PreTeXt allows no display in a footnote, so it is set inline. -->
+        <m>AC\cdot B'D' = AC\cdot B'C' + AC\cdot C'D' = AC\cdot B'C' + CD\cdot AC' = AD\cdot B'C' + CD\cdot AB'</m>,
+        und wenn man, wohlgemerkt, dieser Anleitung zur Umlegung der
+        Flächen in der Figur selbst folgt.</fn> wie viele von
+        denen, welche die Alten, wie man bei Pappus sehen kann,
+        haben ausführen können, ja von denen man, wenn Pappus
+        überhaupt Veranlassung gehabt hat dieselben als Hülfssätze für
+        <!-- page 158 (PDF 175) -->
+        das Verständnis der älteren Schriftsteller aufzustellen, vermuten
+        muß, daß die Alten es sogar für unnötig gehalten haben,
+        sie zu beweisen.
+    </p>
+    <!-- Original: Fig. 33 (set in the footnote to p. 157, at the right of its text, beside the words "die nebenstehende Figur") -->
+    <figure xml:id="ch8-figure-33">
+        <caption/>
+        <image source="ch8-figure-33" width="30%">
+            <description>
+                <p>
+                    A square with its lower left corner at <m>A</m>.  On its lower side lie, from left to
+                    right, the points <m>B</m> (marked by a short tick), <m>C</m> and <m>D</m>, the lower right
+                    corner.  On its left side lie, from the bottom up, <m>B'</m>, <m>C'</m> and <m>D'</m>, the
+                    upper left corner, at the same distances from <m>A</m> as <m>B</m>, <m>C</m>, <m>D</m>.  A
+                    vertical line rises from <m>C</m> to the top side, and horizontal lines run from
+                    <m>B'</m> and from <m>C'</m> to the right side, dividing the square into rectangles.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Ich glaube kaum, daß es denkbar ist, daß die Alten, um
+        den Übergang von der Beziehung eines Orts auf ein Viereck
+        zu dessen Beziehung auf ein anderes Viereck vorzunehmen,
+        sich anderer Mittel haben bedienen können als derjenigen,
+        welche (im modernen Sinne) in den hier angeführten einbegriffen
+        sind, welche also keinenfalls größere Schwierigkeiten
+        haben darbieten können.
+    </p>
+    <p>
+        Bei der Möglichkeit, auf mannigfaltige und besondere Arten
+        Hülfslinien zu wählen, kann dieser Beweis indessen eine Menge
+        verschiedener Formen angenommen haben.  Es bleibt also zu
+        untersuchen, ob man sich an einzelne von diesen Formen gehalten
+        oder ob man auch andere gekannt und angewandt hat,
+        wenn auch nicht gerade bei der Bestimmung des Orts zu vier
+        Geraden, so doch um eine größere Menge von Darstellungen
+        der Kegelschnitte und dadurch Mittel zu verschiedenen Untersuchungen
+        zu erhalten, namentlich um zu beweisen, daß vorgelegte
+        geometrische Örter Kegelschnitte sind.
+    </p>
+    <p>
+        Diese Frage ist, anders ausgedrückt, die, ob <em>die Griechen
+        andere Darstellungen von der Erzeugung eines Kegelschnittes
+        durch projektivische Büschel kannten und
+        anwendeten</em>, als diejenigen sind, welche man im Satze vom
+        einbeschriebenen Viereck hat.  Sie muß also mit einem Hinweise
+        auf die Erzeugung von dieser Art beantwortet werden,
+        auf die wir bereits am Schlusse von Apollonius' drittem Buche
+        [53<ndash/>56] gestoßen sind.  Die Relation, durch welche in dieser
+        die Projektivität der Büschel ausgedrückt wird, würde in <xref ref="ch8-eq-5" text="custom">(5)</xref>
+        einbegriffen sein, wenn man den Punkt <m>B</m> mit <m>A</m> und <m>D</m> mit <m>C</m>
+        hätte zusammenfallen lassen, sowie die Richtung der festen
+        Geraden so gewählt hätte, daß <m>B'</m> und <m>D''</m> ins Unendliche
+        fortrückten, d. h. parallel den Tangenten in <m>A</m> und <m>C</m>.
+    </p>
+    <p>
+        Da nun der hier erwähnte Satz sich ausdrücklich bei Apollonius
+        findet, so könnte es scheinen, als ob einige Veranlassung
+        gegeben sei, sich denselben der Bestimmung des Orts zu vier
+        Geraden zu Grunde gelegt zu denken.  Derselbe giebt in der
+        <!-- page 159 (PDF 176) -->
+        That <mdash/> wie wir schon im <xref ref="ch7" text="custom">vorigen Abschnitt</xref> bemerkt haben <mdash/>
+        unmittelbar den Ort zu <em>drei</em> Geraden.  Wenn ich nur wenig
+        geneigt bin denselben auch bei der Restitution des Orts zu vier
+        Geraden zu benutzen, so liegt das daran, weil auf Grund der
+        besonderen Form des hierzu gehörigen Vierecks <em>zwei</em> Übergänge
+        nötig sein würden um zu einem beliebigen Viereck zu
+        gelangen, und weil man, wenn man umgekehrt bei der Bestimmung
+        eines gegebenen Orts von einem beliebigen Viereck
+        ausgehen würde, Bestimmungen von Tangenten vornehmen
+        müßte, um denselben auf den in dem erwähnten Satze bestimmten
+        Ort zu drei Geraden zurückzuführen.  Der, welcher
+        die hiermit verbundenen Schwierigkeiten überwinden konnte,
+        würde nicht unterlassen haben zu bemerken, daß man das Ziel
+        rascher erreichen könnte, wenn man <mdash/> wie wir es gethan
+        haben <mdash/> das von Apollonius in der erwähnten Satzgruppe benutzte
+        Verfahren auf ein einbeschriebenes Trapez anwendete,
+        worauf nur éine weitere Umformung des Vierecks notwendig
+        ist.
+    </p>
+    <p>
+        Doch kann es immer noch wunderlich erscheinen, daß
+        Apollonius, wenn er den Ort zu vier Geraden im großen
+        und ganzen auf die Weise bestimmt hat, welche wir als die
+        nächstliegende bezeichnet haben, nicht lieber in seinem dritten
+        Buch die hierzu dienende Erweiterung des aufbewahrten Porismas
+        von Euklid (umgewandelt in ein Theorem) aufgeführt
+        hat als die in den Sätzen 53<ndash/>56 enthaltene Erzeugung von
+        Kegelschnitten.  Doch lassen sich hierfür verschiedene Gründe
+        denken.  Ich bin am meisten geneigt den Grund darin zu
+        suchen, daß er nur die Erweiterung einer einzelnen der im
+        voraus bekannten Erzeugungen von Kegelschnitten durch projektivische
+        Büschel auf den aus zwei Hyperbelästen zusammengesetzten
+        Kegelschnitt hat zeigen wollen, und dann die gewählt
+        hat, bei der diese Erweiterung am leichtesten vorzunehmen
+        war.  Da nämlich bei der in der Satzgruppe 53<ndash/>56 behandelten
+        Erzeugung nur zwei feste und ein beweglicher Punkt vorkommen,
+        so bedarf man hier zur Erweiterung des wahrscheinlich
+        im voraus bekannten Satzes über éinen Kegelschnitt [54]
+        nur zweier Sätze [55 und 56].  In dem oben über Kegelschnitte
+        <!-- page 160 (PDF 177) -->
+        ausgesprochenen Porisma (nmgewandelt<!-- As printed: "nmgewandelt" (a turned u), for "umgewandelt". --> in ein Theorem)
+        kommen dagegen <mdash/> abgesehen von dem zur Bestimmung von
+        Konstanten dienenden Punkte <m>F</m> <mdash/> im ganzen 5 Punkte des
+        Kegelschnittes (<m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>M</m>) vor, wodurch die Erweiterung
+        auf die beiden Hyperbeläste<!-- Original: footnote 1, page 160 --><fn xml:id="ch8-fn-3">
+        Die Veranlassung zu einer solchen Erweiterung ergiebt sich erst, wenn
+        das Porisma über <em>Kegelschnitte</em> ausgesprochen wird.  Um dasselbe
+        zur Umformung des noch nicht näher bestimmten <em>Orts zu vier
+        Geraden</em> anwenden zu können, war es also für Apollonius nicht
+        nötig eine solche Erweiterung vorzunehmen.</fn> bedeutend weitläufiger wird.
+    </p>
+    <p>
+        Wenn ich soeben von <q>den im voraus bekannten Erzeugungen
+        von Kegelschnitten durch projektivische Büschel</q> gesprochen
+        habe, so habe ich dabei bereits vorausgesetzt, einmal,
+        daß es mehrere derselben gab, und zweitens, daß man auch,
+        ohne dieselben wie wir unter den Begriff Projektivität zusammenfassen
+        zu können, eine klare Vorstellung von ihrem gegenseitigen
+        Zusammenhange hatte.  Die Berechtigung zu diesen
+        Voraussetzungen entnehme ich demselben Werke, welches mir
+        den Weg zur Umformung des einbeschriebenen Vierecks zeigte,
+        den ich zuerst als den annehmbarsten hingestellt habe, nämlich
+        aus <em>Euklids Porismen</em>.
+    </p>
+    <p>
+        Diese Schrift ist allerdings verloren, und <em>Pappus'</em> Angaben<!-- Original: footnote 2, page 160 --><fn xml:id="ch8-fn-4">Ausgabe von Hultsch, S. 648 ff.</fn>
+        über ihren Inhalt sind lange Zeit rätselhaft gewesen;
+        aber jetzt sind diese Rätsel der Hauptsache nach vollständig
+        gelöst, wenn sich auch immer noch über die Form der Porismen
+        streiten läßt, und die Untersuchungen über Einzelheiten
+        des Inhalts und den wahrscheinlichen Anlaß und Zweck der
+        Schrift nicht in allen Punkten abgeschlossen sind.  Bereits
+        <em>Robert Simson</em> deutete an, wie Pappus' Angaben zu erklären
+        seien; aber diese Erklärung ließ sich erst durchführen,
+        als die Wissenschaft im Begriff stand das Gebiet wiederzuerobern,
+        zu dem die Porismen gehörten, und das geschah dann
+        durch einen der Männer, welche bei der Arbeit auf diesem
+        Gebiete zu den ersten gehörten, nämlich durch <em>Michel Chasles</em>.
+        Dieser hat wie bekannt sogar eine Restitution von Euklids
+        <!-- page 161 (PDF 178) -->
+        verlorenem Werk<!-- Original: footnote 1, page 161 --><fn xml:id="ch8-fn-5">
+        M. Chasles, <pubtitle>Les trois livres de porismes d'Euclide, rétablis pour la
+        première fois d'après la notice et les lemmes de Pappus, et conformément
+        au sentiment de R. Simson sur la forme des énoncés de ces
+        propositions</pubtitle>.  Paris 1860.</fn> ausgearbeitet, die allerdings keinen Anspruch
+        auf volle Übereinstimmung in den Einzelheiten macht <mdash/> das
+        geht unter anderem daraus hervor, daß Chasles 220 Porismen
+        aufstellt, während das Werk nur 171 gehabt hat <mdash/>, die aber
+        zur Genüge die Durchführbarkeit der aufgestellten Erklärungen
+        und deren Übereinstimmung mit allen vorliegenden Angaben
+        zeigt.
+    </p>
+    <p>
+        Es darf also, ohne daß wir nötig hätten die Begründung
+        dafür zu wiederholen, zweierlei als feststehend betrachtet werden:
+        zunächst, daß Euklids Porismen ausgesprochen haben, daß
+        Punkte auf einer Geraden liegen, daß Gerade durch denselben
+        Punkt gehen und daß Punktreihen auf geraden Linien in solchen
+        Verbindungen stehen, welche mit größerem oder geringerem
+        Grade von Allgemeinheit das ausdrücken, was wir projektivisch
+        nennen; und demnächst auch, daß die Voraussetzungen,
+        unter denen dieses der Behauptung nach stattfindet, in den
+        beiden ersten Büchern über die Porismen aus Bedingungen
+        derselben Art zusammengesetzt sind.
+    </p>
+    <p>
+        Pappus' Worte, daß die Voraussetzungen <q>ganz speciell</q>
+        sind, könnten vielleicht die Befürchtung erwecken, daß in den
+        Porismen nur einzelne eng begrenzte Sätze dieser Art aufgestellt
+        worden seien.  Wenn wir indessen den weiteren Zusammenhang
+        dieser Worte berücksichtigen, daß sie nämlich <q>verschieden
+        sind, weil sie ganz speciell sind</q>, und ferner beachten,
+        daß Pappus 10 Porismen in éins<!-- Original: footnote 2, page 161 --><fn xml:id="ch8-fn-6">Ausgabe von Hultsch, S. 652.</fn> von sehr allgemeinem
+        Charakter zusammenzieht, so müssen wir annehmen, daß diese
+        Specialität entweder nur in der Verschiedenheit liegt oder in
+        der bei den Griechen gewöhnlichen Zerstückelung besteht, so
+        daß jedesmal mehrere Porismen <em>zusammengenommen</em> die
+        Voraussetzungen über die Lage der darin vorkommenden Punkte
+        und Geraden vollkommen allgemein machen.
+    </p>
+
+    <!-- page 162 (PDF 179) -->
+    <p>
+        Unter diesen Umständen sind zwei Folgerungen möglich:
+        <em>entweder</em> es hat direkt unter den Porismen solche gegeben,
+        welche ausdrückten, daß wenn zwei Strahlenbüschel zwei feste
+        gerade Linien in Punktreihen schneiden, welche einer gewissen
+        Relation der erwähnten Art (z. B. der, daß das Rechteck
+        aus den Abständen von zwei festen Punkten der Geraden
+        konstant ist) genügen, andere feste Geraden existieren müssen,
+        welche sie in Punktreihen schneiden, die einer anderen dieser
+        Relationen genügen (z. B. ähnlich sind); <em>oder</em> man muß,
+        wenn die Porismen verwickelter gewesen sind, bei ihrer Bildung
+        mit dieser Art von Übergängen vertraut gewesen oder
+        geworden sein.  Wenn also, wie wir gesehen haben, wenigstens
+        Apollonius eine Form [3tes Buch, 53<ndash/>56] für die Bestimmung
+        projektivischer Büschel, die einen Kegelschnitt hervorbringen,
+        kennt, so darf man schließen, daß er auch Euklids Porismen
+        benutzen konnte um dies durch andere Formen für die Relation
+        zwischen den Punktreihen auszudrücken, welche die Büschel
+        entweder auf denselben Hülfslinien, die er benutzt, oder auf
+        anderen bestimmen.  Berücksichtigt man nun die vielen Ausdrücke
+        für die Projektivität, die nach Pappus in Euklids Porismen
+        aufgestellt sein müssen, so erhält man dadurch ebenso
+        viele Bestimmungen von Kegelschnitten, hervorgebracht durch
+        solche Strahlenbüschel, deren Verbindung wir nun in die eine
+        zusammenfassen können, daß diese Büschel projektivisch sind.
+    </p>
+    <p>
+        Hierdurch erhalten wir zunächst eine Erklärung von Apollonius'
+        Äußerung in der <xref ref="appendix-1-section-whole-work" text="custom">Vorrede</xref>, daß sein drittes Buch, während
+        es gleichzeitig zur vollständigen Bestimmung des Orts zu drei
+        oder vier Geraden dient, überhaupt ausreichendere Mittel zur
+        Bestimmung und Diskussion körperlicher Örter gebe; denn jede
+        Form für die hier erwähnte Erzeugung ist ein Ortstheorem.
+        Wenn Apollonius sagt, daß diese Mittel zum Teil neu sind, so
+        hat man gewiß wie gewöhnlich vorzugsweise an die für die
+        Diskussion der Örter so wichtige Betrachtung zusammengehöriger
+        Hyperbeläste zu denken.  Abgesehen von diesen können dem
+        Verfasser der Porismen, der die Bestimmung des Orts zu vier
+        Geraden teilweise kannte, solche Erzeugungen der Kegelschnitte,
+        <!-- page 163 (PDF 180) -->
+        wie wir hier erwähnt haben, nicht fremd gewesen sein, und
+        Aristäus' Buch über körperliche Örter kann möglicherweise
+        verschiedene Beispiele hierfür enthalten haben.
+    </p>
+    <p>
+        Ferner bestätigt die allgemeine Betrachtung des Zusammenhangs
+        zwischen der Lehre von körperlichen Örtern und
+        Euklids Porismen die Richtigkeit der Anwendung, welche wir
+        von dem vollständig aufbewahrten Porisma gemacht haben.
+        Betrachtet man nämlich die verschiedenen Formen, unter denen
+        die Erzeugung durch projektivische Büschel sich überhaupt in
+        Übereinstimmung mit den Porismen ausdrücken läßt, so zeigt
+        das erwähnte Porisma deutlich, daß die Bestimmung der Büschel
+        durch Teilung gewisser Geraden in proportionale Teile nicht
+        vergessen sein kann.  Es kann also die Vermutung nicht ganz
+        unrichtig sein, welche wir zu Anfang dieses Abschnitts darüber
+        aufgestellt haben, wie die Alten den Übergang von einem
+        einbeschriebenen Viereck zu einem anderen, der ein notwendiges
+        Glied in ihrer vollständigen Bestimmung des Orts zu vier
+        Geraden gewesen ist, bewerkstelligt haben.
+    </p>
+    <p>
+        Das, worauf wir hier gebaut haben, ist teils die Gewißheit,
+        daß Apollonius den Ort zu vier Geraden vollständig,
+        seine Vorgänger denselben teilweise bestimmt haben, teils ist
+        es die letzte Satzgruppe in Apollonius' drittem Buche, teils
+        sind es endlich die vorliegenden zuverlässigen Angaben über
+        den Inhalt von Euklids Porismen.  Unsere Schlüsse gehen von
+        dem geometrischen Faktum aus, daß alle diese Untersuchungen
+        ihrem Inhalte nach genau zusammenhängen, und führen dann,
+        indem nur dieser Zusammenhang auf die nächstliegende Weise
+        benutzt wird, dahin, daß <em>die Alten die Erzeugung von
+        Kegelschnitten durch projektivische Büschel, abgesehen
+        von deren Zusammenfassung durch den Gattungsbegriff
+        Projektivität, vollständig gekannt haben</em>.
+    </p>
+    <p>
+        Durch Aufstellung dieses Resultats gehen wir freilich bedeutend
+        weiter, als <em>Chasles</em> nach seinen Aussprüchen über Nutzen
+        und Anwendung der Porismen zu urteilen thut.  In der Art der
+        Anwendung selbst ergiebt sich indessen keine große Abweichung
+        von dem, was er in dieser Angelegenheit sagt.  Er hebt eben
+        <!-- page 164 (PDF 181) -->
+        auch<!-- Original: footnote 1, page 164 --><fn xml:id="ch8-fn-7">M. Chasles, <pubtitle>Les trois livres de porismes d'Euclide</pubtitle>, S. 60.</fn> den Nutzen hervor, den die Porismen namentlich bei
+        der Bestimmung von Örtern gewähren können, da die durch
+        dieselben gegebenen verschiedenen Darstellungen der bekannten
+        Örter es möglich machen, jeden neuen Ort, der bestimmt
+        werden soll, auf mannigfaltige Weise an jene anzuschließen.
+        In dieser Beziehung vergleicht er äußerst treffend die Porismen,
+        in denen angegeben wird, daß man durch Bestimmung von
+        irgend etwas Unbekanntem zu einer gewissen Darstellung gelangen
+        kann, mit den bekannten <em>Formen</em> der Gleichungen
+        in der analytischen Geometrie, welche man durch Bestimmung
+        der noch unbekannten Koefficienten dahin bringen kann neue
+        geometrische Örter von einer gewissen Art darzustellen.  Diesem
+        Vergleiche können wir um so mehr zustimmen, als wir überall
+        in der höheren Geometrie der Alten fast eben soviel Übereinstimmung
+        mit der Behandlungsmethode der analytischen Geometrie
+        wie mit der der modernen reinen Geometrie finden, was
+        wir Gelegenheit finden werden des weiteren auseinanderzusetzen,
+        wenn wir im <xref ref="ch10" text="custom">zehnten Abschnitt</xref> die Bestimmungen der Örter
+        bei den Alten untersuchen.  Im besonderen werden dann die
+        beiden ersten Bücher über Porismen den Untersuchungen der
+        modernen analytischen Geometrie entsprechen, bei denen namentlich
+        die lineare Form für die Gleichung der geraden Linie
+        benutzt ist.  Wie wir angeführt haben, behandeln dieselben nämlich
+        teils die Bedingungen dafür, daß Punkte auf einer Geraden
+        liegen oder gerade Linien durch einen Punkt gehen, teils die
+        Relationen zwischen geradlinigen Punktreihen, welche in einer
+        ebenen Figur durch Projektion und durch Schneidung von
+        geraden Linien verbunden sind.
+    </p>
+    <p>
+        Es ist übrigens unwesentlich, ob man die Porismen mit
+        den modernen rein geometrischen oder mit den analytisch-geometrischen
+        Hülfsmitteln vergleicht, welche beide nur unter
+        verschiedener Form ganz dieselben Ziele verfolgen.  Sie ihrerseits
+        gewähren dasselbe unter einer dritten Form.
+    </p>
+    <p>
+        <em>Chasles</em> hat ferner darin Recht, daß diese reichen
+        Hülfsquellen in den beiden ersten Büchern der Porismen
+        <!-- page 165 (PDF 182) -->
+        unmittelbar nur auf geradlinige Figuren angewandt werden,
+        also auch unmittelbar nur gerade Linien als geometrische Örter
+        ergeben, und daß dieselben im 3ten Buche nur zugleich auf
+        den Kreis Anwendung finden.  Er fügt hinzu<!-- Original: footnote 1, page 165 --><fn xml:id="ch8-fn-8">a. a. O. S. 73.</fn>, daß der
+        größte Teil der Porismen mit derselben Leichtigkeit sich auf
+        die Lehre von den Kegelschnitten ausdehnen lasse, und weist
+        in einer Anmerkung auf seine eigene Darstellung der Erzeugung
+        durch projektivische Büschel in seinem <pubtitle>Aperçu historique</pubtitle>
+        besonders hin.
+    </p>
+    <p>
+        In seiner Wiederherstellung der Porismen ist es auch an
+        manchen Stellen leicht die allgemeinen Sätze über Kegelschnitte
+        zu erkennen, welche er selbst vor Augen hat, und welche er
+        nur entweder so specialisiert, daß eine Gerade oder ein Kreis
+        an Stelle eines allgemeinen Kegelschnittes tritt, oder so umformt,
+        daß der Kegelschnitt, mit dem das Porisma zusammenhängt,
+        nicht genannt wird, sondern nur die dadurch erreichte Verbindung
+        zwischen geraden Linien oder zwischen diesen und
+        Kreisen zurückbleibt.
+    </p>
+    <p>
+        Das, was wir nun hinzuzufügen haben, ist die Annahme,
+        erstens, <em>daß eben diese Verbindung mit der Lehre
+        von den Kegelschnitten auch Euklid während der
+        Ausarbeitung der Porismen vor Augen geschwebt
+        hat</em>, und daß gerade diese Übereinstimmung im Gedankengange
+        Chasles dazu verholfen hat den Porismen ihren richtigen Charakter
+        und Inhalt zu geben; zweitens, daß <em>Apollonius</em> während
+        seiner weiteren Behandlung des Orts zu vier Geraden und
+        körperlicher Örter überhaupt <em>vielfach Veranlassung gehabt
+        hat diese Verbindung zu benutzen</em>.  Ich hege um so
+        weniger Bedenken bei dieser Abweichung von dem kenntnisreichen
+        Wiederhersteller der Porismen, als derselbe nirgendwo
+        in den von ihm veröffentlichten Voruntersuchungen irgendwelche
+        Rücksicht auf die Bedeutung des Umstandes genommen hat,
+        daß die Alten eine so allgemeine Aufgabe, wie die Bestimmung
+        des Orts zu vier Geraden <mdash/> für welche er ja sogar
+        dem Pappus einen großen Teil der Ehre überläßt <mdash/> gelöst
+        <!-- page 166 (PDF 183) -->
+        haben, und als er überhaupt den Inhalt von Apollonius' Kegelschnitten
+        unbenutzt läßt.
+    </p>
+    <p>
+        So wie er von uns aufgefaßt wird, giebt der Zusammenhang
+        zwischen der Lehre von den Kegelschnitten und Euklids
+        Porismen eine befriedigende Erklärung dafür, wie die Porismen
+        entstanden sein können.  In theoretischer Beziehung kann dieses
+        Werk allerdings seine selbständige Bedeutung innerhalb seines
+        eigenen Gebietes behaupten.  Die darin enthaltenen Resultate
+        sind interessant genug, um ihrer selbst wegen hervorgehoben
+        zu werden, und wenn sie nach Pappus ein Werkzeug sind,
+        bestimmt zu weiterer Anwendung in der Analysis, so gestatten
+        sie in der That unbegrenzte Anwendungen schon auf solche Figuren,
+        die aus Geraden und Kreisen gebildet sind.  Aber sollte
+        man im Altertum so weit in den hierhergehörigen Aufgaben gegangen
+        sein, daß man nicht nur zu den Sätzen selbst gelangte,
+        welche in den Porismen enthalten waren, sondern in denselben
+        auch Werkzeuge zur Behandlung noch komplicierterer Aufgaben
+        auf diesem <em>selben</em> Gebiete erblickte?
+    </p>
+    <p>
+        Nicht mit der <em>Absicht</em> geradlinige Figuren oder Kreise
+        zu behandeln hat man in unseren Tagen die Lehre von der
+        Projektivität oder Homographie oder, algebraisch ausgedrückt,
+        von den linearen Transformationen entwickelt, sondern <em>nachdem</em>
+        man gesehen hatte, wie nützlich diese Hülfsmittel für die
+        Lehre von den Kegelschnitten und darüber hinaus waren und
+        sein würden, hat man dieselben durch Anwendung auf jenes
+        einfachere Material geprüft und entwickelt, wo man von vornherein
+        geglaubt haben würde, sie leicht entbehren zu können,
+        wo dieselben sich aber doch als nützlich zur Gewinnung neuer
+        Resultate erwiesen.  Teils wegen dieser Resultate, teils als eine
+        Vorbereitung für weitere Anwendungen auf die Kegelschnitte
+        hat man es für nützlich gehalten die neuen Methoden in ihrer
+        Anwendung auf geradlinige Figuren und Kreise besonders darzustellen,
+        wie <em>Chasles</em> in seiner <pubtitle>Géométrie supérieure</pubtitle>, aber
+        daß sie sich hinterher eben für die Kegelschnitte so gut eignen,
+        daß die Anwendungen hier nicht schwieriger sind als
+        auf dem elementaren Gebiete, rührt daher, daß das Werkzeug
+        <!-- page 167 (PDF 184) -->
+        für die Lehre von den Kegelschnitten geschaffen ist, und
+        daß seine Entwickelung der Anwendung auf diese Lehre Schritt
+        für Schritt gefolgt ist.
+    </p>
+    <p>
+        So muß es auch im Altertum zugegangen sein.  <em>Während
+        des Studiums körperlicher Örter, während der Behandlung
+        und Umformung des Orts zu vier Geraden
+        hat man die Bedeutung der Verbindungen zwischen
+        Punktreihen erkannt, welche wir unter dem Namen
+        Projektivität zusammenfassen, und hat man sich veranlaßt
+        gesehen auf eine Gerade oder einen Kreis
+        solche Bestimmungen von Punkten anzuwenden,
+        welche im allgemeinen den Kegelschnitten angehören.</em>
+        Man ist nämlich sonst niemals in der glücklichen Lage, daß
+        ein mathematisches Werkzeug, welches mit Rücksicht auf
+        andere Zwecke oder höchstens mit der bloßen <em>Möglichkeit</em>
+        vor Augen, daß es weitergehende Anwendungen erfahren könnte,
+        entwickelt wird, <em>zufälligerweise</em> in allem und jedem sich so
+        vortrefflich wie die Porismen für das Studium der <em>allgemeinen
+        Eigenschaften eines Kegelschnittes</em> eignet, das
+        heißt, der Eigenschaften, welche sich an dessen Punkte, unabhängig
+        von besonderen Linien oder Punkten (Axen, Mittelpunkt
+        u. s. w.) knüpfen.
+    </p>
+    <p>
+        Da nun diese Art von Untersuchungen doch kaum von
+        anderen, welche sich an die Kegelschnitte anschließen, haben
+        ferngehalten werden können, so darf man erwarten, daß verschiedenes
+        vom Inhalt der Porismen auch an die Anwendung
+        auf andere Abschnitte aus der Lehre von den Kegelschnitten angeschlossen
+        und dadurch entwickelt worden ist.  In Übereinstimmung
+        hiermit haben wir denn auch (S. 82<!-- XREF: ch3, page 82 (PDF 99), the determination of the tangent at a point D of an ellipse or hyperbola with Fig. 16, and the projection of four points of a line -->) bei der Bestimmung
+        der Lage einer beliebigen Tangente mit Beziehung auf einen
+        Durchmesser und die zugehörigen Sehnen eine Anwendung derselben
+        Abhängigkeit zwischen Punktreihen, die Projektionen von
+        einander sind, gefunden wie die, welche eine Hauptrolle in den
+        Porismen spielt.  Einer von Pappus' Hülfssätzen<!-- Original: footnote 1, page 167 --><fn xml:id="ch8-fn-9">Der 31ste, Ausg. v. Hultsch, S. 906.  Der Hülfssatz wird im <xref ref="ch16" text="custom">16ten Abschnitt</xref> angeführt werden.</fn> zu Euklids
+        <!-- page 168 (PDF 185) -->
+        Porismen stimmt, obgleich er sich ausschließlich auf einen
+        Halbkreis und Punkte und gerade Linien bezieht, augenscheinlich
+        überein mit einer der einfachsten Brennpunktseigenschaften
+        eines Kegelschnittes, der den Durchmesser des Halbkreises zur
+        Hauptaxe hat.  Dann ist anzunehmen, daß <mdash/> ebenso wie die
+        Porismen 174 und 194<ndash/>196 in Chasles' Wiederherstellung <mdash/>
+        auch eins oder mehrere von Euklids echten Porismen auf
+        ähnliche Weise Brennpunktseigenschaften unabhängig von dem
+        Kegelschnitt ausgedrückt haben, zu dem sie gehören.  In Übereinstimmung
+        mit der von uns vertretenen Auffassung wird
+        dann anzunehmen sein, daß das Studium der Kegelschnitte
+        und ihrer Brennpunkte die Veranlassung gewesen ist, die in
+        den Porismen aufgestellten Eigenschaften beim Halbkreise zu
+        bemerken.  Der Satz wird nämlich <mdash/> hier wie an manchen
+        anderen Stellen <mdash/> leichter zu erfassen und natürlicher zu entdecken,
+        wenn die Anschauung durch Hinzunahme eines Kegelschnittes
+        unterstützt wird.  Wir werden deshalb beim Studium
+        der Kenntnisse, welche die Alten von den Brennpunkten besassen,
+        den erwähnten Hülfssatz und die wahrscheinlicherweise
+        daran geknüpften Porismen nicht unbeachtet lassen.
+    </p>
+    <p>
+        Wenn meine Auffassung von Euklids Porismen und ihrer
+        Entstehung richtig ist, daß dieselben nämlich teils eine Art
+        von Nebenprodukten bei Untersuchungen über Kegelschnitte
+        sind, teils auch ein Hülfsmittel für weitere Untersuchungen
+        über dieselben Kurven, so wird man dadurch aufgefordert zu
+        versuchen aus den vorliegenden Angaben über Euklids Porismen
+        eine möglichst vollständige Ausbeute für die Kenntnis der griechischen
+        Lehre von den Kegelschnitten zu ziehen.  An vollständigen
+        Angaben über Einzelheiten in dieser Schrift haben wir
+        außer dem aufbewahrten Porisma, das uns bereits so großen
+        Nutzen geleistet hat, Pappus' Vereinigung von 10 anderen
+        Porismen in folgendes<!-- Original: footnote 1, page 168 --><fn xml:id="ch8-fn-10">
+        Ausg. v. Hultsch, S. 652.  Wir haben hier einige unbedeutende Änderungen
+        vorgenommen um den dunklen Text, der in der neueren Zeit
+        zuerst von Robert Simson verstanden wurde, klarer zu machen ohne
+        etwas in der Auffassung der Figur selbst zu verändern.</fn>: <q>Wenn von dem Systeme von Durchschnittspunkten
+        <!-- page 169 (PDF 186) -->
+        zwischen vier geraden Linien die drei, welche
+        auf einer von den Geraden liegen, gegeben sind, und zwei
+        andere sich auf gegebenen geraden Linien bewegen, so wird
+        dasselbe mit dem dritten der Fall sein.</q>  Wir dürfen also nicht
+        versäumen zu untersuchen, in welcher Beziehung dieser Satz
+        zur Lehre von den Kegelschnitten steht.
+    </p>
+    <p xml:id="ch8-p-169">
+        Wenigstens wenn man diesen Satz als eine Bestimmung
+        des dritten Eckpunkts eines Dreiecks auffaßt, dessen beide
+        andere Eckpunkte auf gegebenen Linien gleiten, während alle
+        Seiten sich um feste Punkte einer geraden Linie drehen, hat
+        es sehr nahe gelegen weiter zu fragen, was denn aus dem
+        geometrischen Ort wird, wenn man die letzte Einschränkung,
+        daß die festen Punkte auf einer Geraden liegen sollen, außer
+        Acht läßt.  Der Beweis dafür, daß der Ort, zu dem man dann
+        gelangt, im allgemeinen ein Kegelschnitt wird, ist, wenn die
+        Konsequenzen, die wir bereits aus dem früher citierten Porisma
+        gezogen haben, richtig sind, nicht schwieriger mit Hülfe jenes
+        Porismas und seiner Konsequenzen zu führen als der Beweis
+        dafür, daß der Ort in dem erstgenannten speciellen Falle eine
+        Gerade wird.  Es seien nämlich (<xref ref="ch8-figure-34" text="custom">Fig. 34</xref>) <m>A</m>, <m>B</m> und <m>C</m> die Eckpunkte
+        des Dreiecks, <m>a</m>, <m>b</m> und <m>c</m> die gegenüberliegenden Seiten,
+        <m>a</m>, <m>b</m> und <m>c</m> mögen sich um die gegebenen Punkte <m>A_1</m>, <m>B_1</m> und
+        <m>C_1</m> drehen und <m>A</m> und <m>B</m> auf den gegebenen Geraden <m>a_1</m> und
+        <m>b_1</m> gleiten.  Man kann dann nach
+        dem bekannten Porisma zwei gerade
+        Linien <m>b_2</m> und <m>c_2</m> bestimmen, auf
+        denen die Seiten <m>b</m> und <m>c</m> proportionale
+        Stücke abschneiden; man
+        kann ferner <mdash/> <em>und hierzu wird
+        das bekannte Porisma gerade
+        in der Form benutzt, in der
+        es vorliegt</em> <mdash/> eine Linie <m>a_2</m> bestimmen,
+        auf der <m>a</m> Stücke abschneidet,
+        welche denen, die <m>c</m> auf <m>c_2</m> abschneidet, also auch
+        denen, die <m>b</m> auf <m>b_2</m> abschneidet, proportional sind.  Der geometrische
+        Ort für die Schnittpunkte zwischen den einander
+        entsprechenden Strahlen der Büschel <m>a</m> und <m>b</m> mit den Scheiteln
+        <!-- page 170 (PDF 187) -->
+        <m>A_1</m> und <m>B_1</m>, welche zwei gegebene Linien in proportionale Teile
+        teilen, ist indessen, wie wir im Anfang dieses Abschnitts gesehen
+        haben, nur eine andere Form für einen Ort zu vier Geraden,
+        also für einen Kegelschnitt, wenn derselbe nicht eine Gerade
+        oder ein Kreis wird.
+    </p>
+    <!-- Original: Fig. 34 (set at the right of the lines "b_1 gleiten. Man kann dann nach ... auf der a Stücke ab-" in the paragraph above, p. 169) -->
+    <figure xml:id="ch8-figure-34">
+        <caption/>
+        <image source="ch8-figure-34" width="30%">
+            <description>
+                <p>
+                    A horizontal line runs from <m>C_1</m> at the left through <m>A</m> to <m>B</m> and a
+                    little beyond.  From <m>B_1</m> at the upper left a line comes down through <m>A</m> to
+                    <m>C</m> below it; from <m>C</m> a line rises to the right through <m>B</m> to
+                    <m>A_1</m> at the upper right.  The line <m>a_1</m> runs from the lower left up through
+                    <m>A</m> to the top; the line <m>b_1</m> runs from the top down through <m>B</m> to the
+                    lower right.  The two lines <m>a_1</m> and <m>b_1</m> cross above the triangle
+                    <m>ABC</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        In etwas komplicierterer Form haben die Griechen einen
+        Beweis mit ganz denselben Gedanken durchführen können.
+        Aber sie konnten hinterher nicht aussprechen, daß der Ort
+        <q>im allgemeinen</q> ein Kegelschnitt werde; vielmehr mußten sie
+        die Bedingungen dafür, daß er eine Gerade werde, besonders
+        hervorheben.  Die 10 Porismen <mdash/> und möglicherweise andere,
+        welche in Beziehung zu einem anderen Ausnahmefall stehen,
+        wo die Linie <m>A_1B_1</m> durch den Durchschnittspunkt von <m>a_1</m> und
+        <m>b_1</m> geht <mdash/> können dann eben in Verbindung mit der hier beschriebenen
+        weitergehenden Untersuchung entstanden sein.
+    </p>
+    <p>
+        Hierbei wird vorausgesetzt, daß die zusammengezogenen
+        10 Porismen auf dieselbe Weise bewiesen sind, wie wir hier
+        die Erweiterung bewiesen haben, also mit Hülfe des vollständig
+        bekannten Porismas.  Indessen nimmt <em>Chasles</em> das nicht an,
+        indem er in seiner Wiederherstellung im Gegensatz zu Robert
+        Simson und den meisten anderen, welche sich mit den Porismen
+        beschäftigt haben, die 10 Porismen voranstellt.  Mit Rücksicht
+        darauf sucht er zu zeigen<!-- Original: footnote 1, page 170 --><fn xml:id="ch8-fn-11"><pubtitle>Les trois livres de porismes</pubtitle>, S. 66.</fn>, teils, daß seine Auffassung
+        den Angaben in Pappus' etwas unsicherem Text über den Platz
+        der betreffenden Porismen nicht widerstreitet, teils, daß der
+        Hülfssatz, welchen Pappus ausdrücklich auf Euklids <q>erstes
+        Porisma</q> bezieht, in einem von den 10 zusammengezogenen
+        Porismen benutzt sein muß.  Die erste Annahme wird von
+        philologischer Seite durch <em>Heiberg</em><!-- Original: footnote 2, page 170 --><fn xml:id="ch8-fn-12"><pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>, S. 78.</fn> bekämpft, welcher zugleich
+        meint, daß Chasles an dieser Stelle auch die Hülfssätze nicht
+        ganz richtig benutzt.  Da ich indessen die Reihenfolge der
+        Sätze bei Euklid in bestimmter Weise benutzt habe, so will
+        ich mich nicht mit diesen Einwänden begnügen, sondern ausdrücklich
+        nachweisen, daß Pappus' <q>Hülfssatz zum ersten Porisma</q>
+        <!-- page 171 (PDF 188) -->
+        durchaus zu dem Porisma paßt, das man gewöhnlich
+        voranstellt, nämlich zu dem, dessen Form uns auch aufbewahrt
+        ist, und das zu Anfang dieses Abschnittes benutzt wurde.
+    </p>
+    <p xml:id="ch8-p-171">
+        Dieses Porisma sagt wie bereits erwähnt aus, daß zwei
+        Strahlenbüschel in perspektivischer Lage zwei feste gerade
+        Linien <m>a</m> und <m>b</m>, von denen die eine, <m>a</m>, beliebig gewählt werden
+        kann, in proportionale Teile teilen.  Die im Porisma verlangte
+        Bestimmung der anderen, <m>b</m>, läßt sich dadurch ausführen,
+        daß die beiden Linien <m>a</m> und <m>b</m> einem Paar einander entsprechender
+        Strahlen der Büschel parallel sein müssen.  Ist nun
+        im besonderen die Linie <m>a</m> der Linie <m>c</m>, welche die Scheitel
+        der perspektivischen Büschel verbindet, parallel, so muß die
+        Linie <m>b</m> es auch sein, und umgekehrt, wenn die festen Linien <m>a</m>
+        und <m>b</m> parallel sind oder zusammenfallen, so müssen sie entweder
+        der Verbindungslinie <m>c</m> parallel sein oder der Linie <m>d</m>,
+        auf der die einander entsprechenden Strahlen des Büschels sich
+        schneiden.  Wenn also eine und dieselbe Gerade, welche die
+        Linie <m>d</m> schneidet, von beiden Büscheln in proportionale Teile
+        geteilt wird, so muß sie der <m>c</m> parallel sein.  Diese letzte Behauptung
+        ist es, die von Pappus aufgestellt und als Hülfssatz
+        zu Euklids erstem Porisma bewiesen wird.  Eine naheliegende
+        Veranlassung hierzu war vorhanden, wenn Euklid, der nach
+        griechischer Weise die besonderen Lagen, welche die bekannte
+        Linie <m>a</m> einnehmen kann, besonders erwähnt haben muß, es
+        für überflüssig gehalten hat seine Behauptung für die Lage zu
+        beweisen, welche <m>b</m> erhält, wenn <m>a</m> parallel der <m>c</m> ist.
+    </p>
+    <p>
+        Die Ausbeute hinsichtlich der Lehre von den Kegelschnitten,
+        welche wir aus den ihrem Inhalt nach bekannten
+        Porismen erhalten haben, erweckt die Lust mehr kennen zu
+        lernen; denn hier, wo dieselben weiter zu Schlüssen über etwas
+        anderes als ihren eigentlichen Inhalt benutzt werden sollen,
+        würde es viel zu gewagt sein im einzelnen auf Chasles' Wiederherstellungen
+        aufzubauen, die selber auf ähnlichem Wege wieder
+        auf Pappus' Hülfssätzen aufgebaut sind.  Um zu entscheiden,
+        wie weit die Wiederherstellung sich benutzen läßt, müssen wir
+        uns fragen, ob man sich nicht nur <mdash/> wie wir bereits unbedingt
+        gethan haben <mdash/> an Chasles' Wiedergabe der <em>Beschaffenheit</em>
+        <!-- page 172 (PDF 189) -->
+        des Inhalts der Bücher über Porismen halten kann, sondern
+        auch im ganzen darauf vertrauen darf, daß dieser Inhalt in
+        einem <em>richtigen Umfang</em> angegeben ist, und daß also Euklid
+        im großen und ganzen so weit auf diesem Gebiete gelangt ist
+        wie Chasles' Wiederherstellung.  <em>Gegen</em> eine solche Annahme
+        spricht der Umstand, daß Chasles, wie bereits bemerkt, zu
+        viele Porismen gebildet hat.  Es läßt sich überdies annehmen,
+        daß verschiedene von Chasles' einzelnen Porismen bei
+        Euklid in mehrere zerlegt gewesen sind, selbst wenn Pappus
+        nur bei den 10, welche wir erwähnt haben und auf deren
+        Zerlegung Chasles selbstverständlich Rücksicht nimmt, vermocht
+        hat eine Gruppe von Euklids Porismen in ein einziges zusammenzuziehen.
+        Gleichzeitig übt indessen ein anderer Umstand eine
+        entgegengesetzte Wirkung aus, daß nämlich Chasles' Porismen
+        sich vielleicht allzu nahe an Pappus' Hülfssätze anschließen.
+        In Übereinstimmung mit dem, was mit Pappus' Hülfssätzen zu
+        solchen Schriften, die uns erhalten sind, der Fall ist, haben
+        diese sich wahrscheinlich nur an solche vereinzelte Behauptungen
+        angeschlossen, welche Euklid benutzt, deren Beweis
+        er aber für überflüssig gehalten hat.  Hat der Beweis nun
+        auch oft nur auf Grund des Zusammenhangs entbehrt werden
+        können, und darf man auch annehmen, daß für die im Verhältnis
+        zu ihrem Inhalt kurzgefaßte Schrift über Porismen ein
+        wirkliches und größeres Bedürfnis für Hülfssätze als anderswo
+        gewesen ist, so darf man doch überzeugt sein, daß die Porismen
+        selbst erheblich weiter gegangen sind als Pappus' Hülfssätze.
+        Da Chasles zugleich von diesen aus den richtigen, durch
+        Pappus' Klassifikationen bezeichneten Richtungen nachgegangen
+        ist, und da der Umstand, daß er sich in jedem Porisma zu
+        wenig von dem Hülfssatz entfernt hat, den anderen reichlich aufgewogen
+        haben muß, daß er zu viele Porismen gebildet hat, so
+        darf man annehmen, daß Chasles' Wiederherstellung keineswegs
+        einen zu hohen Begriff davon giebt, wie weit Euklid in der
+        beschriebenen Art von Untersuchungen gelangt ist.
+    </p>
+    <p>
+        So lange wir keine zuverlässigen Mitteilungen über die
+        <em>einzelnen</em> Porismen besitzen, dürfen wir die Porismen kaum
+        in einem wesentlich weiteren Umfange auf die Lehre von den
+        <!-- page 173 (PDF 190) -->
+        Kegelschnitten anwenden, als wir bereits gethan haben.  Man
+        könnte freilich wohl aus den verschiedenen Formen für die
+        Bestimmung der Projektivität, welche in Pappus' Einteilung
+        der Porismen angeführt sind, verschiedene bestimmte, den
+        Alten bekannte Formen für die Bestimmung der Kegelschnitte
+        als geometrischer Örter für die Durchschnittspunkte zwischen
+        Strahlen von Büscheln ableiten; aber diesen nachzuspüren hat
+        weniger Interesse, eben weil man jetzt alle diese Formen für
+        die Bestimmung der Verbindungen von Büscheln dadurch zusammenfassen
+        kann, daß man sagt, die Büschel seien projektivisch,
+        und weil wir wissen, wie leicht der Übergang zwischen
+        diesen Formen ist, wenn man erst die einzelnen unter ihnen
+        hat, die wir bereits betrachtet haben.  Vielleicht würde eine
+        vollständige Kenntnis eines großen Teils der einzelnen Porismen
+        uns nicht weiter führen.
+    </p>
+    <!-- The page leaves a blank line here, before "Für den Augenblick", with no heading. -->
+    <p>
+        Für den Augenblick können wir also nichts mehr von
+        den Porismen lernen, aber ich kann an dieser Stelle eine Vermutung
+        über den viel umstrittenen Begriff Porismen nicht
+        unterdrücken.  Dieselbe ist durch das Resultat hervorgerufen,
+        zu dem ich mit Rücksicht auf die Entstehung und Bedeutung
+        von Euklids Schrift dieses Namens gelangt bin, aber sie kann
+        fallen, ohne daß dadurch die Zuverlässigkeit dieses Resultats
+        verringert würde.  Die genannte Schrift würde nach der von uns
+        begründeten Meinung teils Folgesätze enthalten haben, teils Hülfssätze
+        zur Lehre von den Kegelschnitten oder vielleicht im besonderen
+        zur Lehre von den körperlichen Örtern.  Die Hülfssätze
+        machen indessen keinen Apparat aus, der vor der Entwicklung
+        dieser Lehre gebildet ist, sondern sie sind gleichzeitig
+        mit dieser entstanden, und sie sind an und für sich nur Glieder
+        in den vollständigen Beweisen für die in ihr enthaltenen Sätze.
+        Hat man nun einen solchen Beweis ganz durchgeführt und
+        erst hinterher den Hülfssatz herausgezogen und aufgestellt, so
+        wird dieser selbst ein Folgesatz, ein Nebenresultat, nämlich
+        nicht zu dem bewiesenen Satz über Kegelschnitte, sondern zu
+        dem Beweise desselben.  Mit Beziehung auf die Lehre von den
+        <!-- page 174 (PDF 191) -->
+        Kegelschnitten treten diese Porismen also alle als <em>Folgesätze</em>
+        oder <em>Zusätze</em> auf.
+    </p>
+    <p>
+        Diese Bedeutung hat das Wort <foreign xml:lang="el">πόρισμα</foreign>, welches dann
+        also lateinisch durch <em>corollarium</em> wiederzugeben ist, überall, wo
+        es in den erhaltenen Schriften von <em>Euklid</em>, <em>Archimedes</em>
+        und <em>Apollonius</em> vorkommt.  Da es mir nun nicht wahrscheinlich
+        vorkommt, daß Euklid ein Wort wie das, welches
+        wir hier vor uns haben, und das häufig als Überschrift gebraucht
+        wird, in zwei ganz verschiedenen Bedeutungen gebraucht haben
+        sollte, so gelange ich zu der Annahme, daß <em>Euklid durch
+        den Titel, den er seiner Schrift über Porismen gegeben
+        hat, eben hat bezeichnen wollen, daß die in
+        dieser Schrift enthaltenen Sätze als Porismen in der
+        Bedeutung entstanden sind, in der er sonst dieses
+        Wort gebraucht, nämlich als Porismen zur Lehre
+        von den Kegelschnitten</em> oder vielleicht im besonderen zur
+        Lehre von den körperlichen Örtern.
+    </p>
+    <p>
+        Dieser Erklärung begegnen wir indessen nicht bei den
+        späteren Schriftstellern des Altertums, welche im Gegenteil
+        Euklid das Wort Porismen in dem Titel der genannten Schrift
+        von einer bestimmten, von den Korollaren verschiedenen Art
+        von Sätzen gebrauchen lassen.
+    </p>
+    <p>
+        <em>Pappus</em> sagt von ihnen<!-- Original: footnote 1, page 174 --><fn xml:id="ch8-fn-13">Ausg. v. Hultsch, S. 650<ndash/>652.</fn>, daß sie <q>weder zu den Theoremen
+        noch zu den Problemen, sondern zu einer Zwischenform
+        gehören, so daß die Sätze entweder als Theoreme oder als
+        Probleme gestaltet werden können, weshalb es so gekommen
+        ist, daß von den gewöhnlichen Geometern die einen sie als
+        zur Gattung Theorem gehörend auffaßten, die anderen zu den
+        Problemen, indem sie nur die Gestalt der Sätze berücksichtigten</q>.
+        Im Gegensatz zu diesen etwas dehnbaren Bestimmungen
+        führt er dagegen die ausdrücklichen Definitionen <q>der
+        Alten</q> an: <q>Ein Theorem ist das, was so vorgelegt wird, daß
+        es bewiesen werden soll</q>, <q>ein Problem das, was so gestellt
+        wird, daß das vorgelegte konstruiert werden soll</q>, und endlich
+        <q>ein Porisma das, was so vorgelegt wird, daß das vorgelegte
+        <!-- page 175 (PDF 192) -->
+        herbeigeschafft werden soll</q> (<foreign xml:lang="el">εἰς πορισμὸν αὐτοῦ τοῦ προτεινομένου</foreign>).
+        Dagegen wirft er den Neueren, <q>welche nicht alles
+        herbeischaffen konnten</q> (<foreign xml:lang="el">πορίζειν</foreign>), vor, daß sie sich damit
+        begnügen die Möglichkeit hiervon zu beweisen, sowie daß sie
+        <q>auf Grund eines zufälligen Nebenumstandes</q> sich folgendermaßen
+        ausdrücken: <q>ein Porisma ist ein Ortstheorem mit unvollständiger
+        Hypothesis</q>.
+    </p>
+    <p xml:id="ch8-p-175">
+        Auch <em>Proklus</em> hat in seinem Kommentar zum ersten
+        Buche von Euklids Elementen außer der Erklärung des Wortes
+        Porisma als Korollar, in welcher Bedeutung es in eben diesem
+        Buche vorkommt, eine Erklärung desselben Worts in der Bedeutung
+        mitgeteilt, in der es im Titel von Euklids Buche über
+        die Porismen<!-- Original: footnote 1, page 175 --><fn xml:id="ch8-fn-14">Ausgabe von Friedlein, S. 301<ndash/>302.</fn> genommen sein soll.  Diese sagt aus, daß <q>ein
+        Porisma ein Satz ist, worin gefordert wird, daß man durch
+        eine Operation etwas bereits Existierendes und notwendig Daseiendes
+        zur Erkenntnis bringen solle</q>, sowie <q>daß dasselbe in
+        der Mitte zwischen einem Theorem und einem Problem stehe</q>.
+    </p>
+    <p>
+        Aus den Citaten aus Pappus sehen wir nun allerdings,
+        daß nicht nur er selbst, sondern bereits <q>die Alten</q> dem Worte
+        Porisma, so wie es in Euklids Porismen gebraucht wird,
+        eine bestimmte, von der gewöhnlichen verschiedene Bedeutung
+        beilegen, und Proklus hat vermutlich eben so alte Quellen
+        für seine Erklärungen.  Der Zeitraum zwischen Euklid und
+        Pappus oder Proklus ist indessen so groß, daß die <q>alten</q>
+        Quellen dieser beiden einige Jahrhunderte jünger sein können
+        als Euklid.  Daß sie dies wirklich sind, wird sogar höchst
+        wahrscheinlich dadurch, daß keine von ihnen Autorität genug
+        besessen hat um die Mathematiker des späteren Altertums in
+        einer gemeinsamen Auffassung und einer gemeinsamen Ausdrucksweise
+        der Porismen zu vereinigen.  In den verschiedenen Auffassungen,
+        welche Pappus zur Darstellung bringt, und in den
+        Abweichungen zwischen ihm und Proklus, sowie in den Bestrebungen
+        des ersteren, die Übereinstimmung der Erklärung
+        mit der Etymologie des Worts festzuhalten, erkennt man weitmehr
+        die Versuche einer jüngeren Zeit eine Erklärung des
+        <!-- page 176 (PDF 193) -->
+        Wortes Porisma zu geben, welche auf die einmal vorliegende
+        Form von Euklids Sätzen paßt, als eine überlieferte Auseinandersetzung
+        über eine Art von Sätzen, die zu Euklids Zeiten bekannt
+        waren, und von denen Euklid sich ausdrücklich vorgenommen
+        hatte eine Sammlung zu veranstalten.
+    </p>
+    <p>
+        Ist dies aber richtig, so wird die Bedeutung, welche alle
+        diese Erklärungen des Begriffs Porisma haben, darin bestehen,
+        daß sie verschiedene Auffassungen und Beleuchtungen von
+        etwas charakteristischem an sämtlichen Sätzen in Euklids drei
+        Büchern von den Porismen ausdrücken, Auffassungen, die von
+        Personen angesprochen sind, welche selbst diese jetzt verlorenen
+        Bücher kannten.  Für uns wird es also von Wichtigkeit
+        sein nachzuweisen, daß die von uns beschriebenen Folgesätze
+        zur Lehre von den Kegelschnitten auf natürliche Weise
+        in Formen, auf welche diese Erklärungen passen, hervorgetreten
+        sein können.
+    </p>
+    <p>
+        Wenn man diesen Formen nachspüren will, so ist unter
+        den jetzigen Voraussetzungen kein Grund verhanden<!-- As printed: "verhanden" (checked at 325 dpi), for "vorhanden". --> den Erklärungen,
+        welche Pappus unter ganz anderen Voraussetzungen
+        vorzieht, irgendwelchen Vorzug zu geben, und namentlich
+        werden alle die Erklärungen, welche sich an das Wort Porisma
+        knüpfen, bedeutungslos, wenn Euklid selbst dies Wort nur in
+        der alten anerkannten Bedeutung als Korollar hat brauchen
+        wollen.  Man kann vielmehr die verständlichste Erklärung,
+        nämlich die, welche den <q>Neueren</q> beigelegt wird, <q>daß ein
+        Porisma ein Ortstheorem mit unvollständiger Hypothesis ist</q>,
+        zum Ausgangspunkt nehmen; denn wenn Pappus meint, daß
+        es einem zufälligen Nebenumstande zu verdanken sei, daß
+        Euklids Porismen diese Beschaffenheit haben, so erhalten wir
+        eben dadurch eine Bestätigung dafür, daß dies letzte wirklich
+        der Fall ist.  Daraus, daß er das entgegengesetzte nicht sagt,
+        könnte man vielleicht sogar schließen, daß <em>alle</em> Porismen
+        Euklids diese Beschaffenheit haben; doch wollen wir nicht mit
+        Bestimmtheit darauf bestehen.
+    </p>
+    <p>
+        Was mit der hier gegebenen Erklärung gemeint ist wird
+        deutlich durch das erhaltene erste Porisma, welches aussagt,
+        daß man eine gerade Linie, welche wir <xref ref="ch8-p-171" text="custom">S. 171</xref> <m>b</m> nannten, so
+        <!-- page 177 (PDF 194) -->
+        bestimmen kann, daß sie und eine gegebene Linie <m>a</m> in proportionale
+        Teile von den Strahlen zweier Büschel geteilt werden,
+        welche sich auf einer dritten Linie <m>d</m> schneiden.  Wenn dann
+        die Linie <m>b</m> und die Punkte derselben, welche zwei gegebenen
+        Punkten von <m>a</m> entsprechen, bestimmt sind, so hat man dadurch
+        die Hypothesis des Ortstheorems vervollständigt, welches aussagt,
+        daß der geometrische Ort für die Durchschnittspunkte
+        zwischen den Strahlen der Büschel, welche auf die so bestimmte
+        Weise die Linien <m>a</m> und <m>b</m> in proportionale Teile teilen, die
+        gerade Linie <m>d</m> ist.
+    </p>
+    <p>
+        Das hier erwähnte Porisma sollte nun, nach unserer Auffassung,
+        ein Korollar sein zu der allgemeineren Bestimmung
+        des Ortes für die Durchschnittspunkte zwischen den sich entsprechenden
+        Strahlen zweier Büschel, welche auf beliebige
+        Weise zwei beliebige gerade Linien in proportionale Teile teilen.
+        Dasselbe ist entstanden, weil man besonders untersuchen
+        mußte, wann der Ort, der im allgemeinen körperlich ist, eine
+        gerade Linie wird, und weil die Untersuchung dann ganz
+        natürlich mitbrachte, daß derselbe bei passender Wahl der
+        festen Linie <m>b</m> irgend eine beliebige gegebene Gerade <m>d</m> werden
+        kann.
+    </p>
+    <p>
+        Nun haben wir bereits aus dem, was über den Inhalt von
+        Euklids Schrift mitgeteilt wird, geschlossen, daß eine große
+        Menge von seinen übrigen Porismen in einer ganz entsprechenden
+        Verbindung mit anderen Erzeugungen körperlicher
+        Örter durch projektivische Büschel steht.  Auch bei diesen hat
+        man die Fälle besonders untersuchen müssen, wo der Ort eine
+        gerade Linie oder ein Kreis wird, und diese Untersuchung kann
+        ganz natürlich Veranlassung zu Korollaren gegeben haben,
+        welche genau dieselbe Form wie das erste haben, welche also,
+        wenn die Hypothesis durch Lösung einer gewissen Aufgabe
+        vervollständigt wird, Ortstheoreme werden.
+    </p>
+    <p>
+        Als eine Unterabteilung der hier besprochenen Porismen,
+        welche so reichhaltig ist, daß man sie in eigenen Werken
+        suchen muß, welche aber doch auch nach einer später folgenden
+        Äußerung von Pappus in Euklids Porismen vertreten gewesen
+        sein muß, erwähnt Pappus eine Art von Sätzen, welche kurz
+        <!-- page 178 (PDF 195) -->
+        <q><em>Örter</em></q> (<foreign xml:lang="el">τόποι</foreign>) genannt werden und Sätze zu sein scheinen,
+        die nur aussagen, daß gewisse geometrische Örter gerade Linien,
+        Kreise u. s. w. sind, aber ohne Angaben über die nähere Bestimmung
+        dieser Linien zu machen.  Diese Erklärung<!-- Original: footnote 1, page 178 --><fn xml:id="ch8-fn-15">Gegeben von Chasles in: <pubtitle>Les trois livres de porismes d'Euclide</pubtitle>, S. 33.</fn> stimmt
+        zu Pappus' Behauptung, daß die 10 zusammengezogenen Porismen
+        <foreign xml:lang="el">τόποι</foreign> sein sollen; doch ist dies weniger beweisend, da
+        Pappus dieselben während des Zusammenziehens umgearbeitet
+        haben kann.  Bedeutungsvoller ist es, daß ein von <em>Eutokius</em>
+        wörtlich citierter Satz<!-- Original: footnote 2, page 178 --><fn xml:id="ch8-fn-16">
+        <pubtitle>Apollonii Conica</pubtitle>, ed. Halley, S. 11.  <em>Heiberg</em>, <pubtitle>Litterargeschichtliche
+        Studien über Euklid</pubtitle> S. 70, benutzt dasselbe Citat, aber auf eine nach
+        meiner Meinung wenig natürliche Weise.</fn> aus <em>Apollonius' Ebenen Örtern</em>,
+        die wohl gerade eins von den Werken sind, welche Pappus als
+        eine Sammlung der hier besprochenen besonderen Art von Porismen
+        betrachtet, folgende Form hat: <q>Wenn zwei Punkte in der
+        Ebene gegeben sind und ein Verhältnis zwischen ungleich großen
+        Strecken, <em>so läßt sich in der Ebene ein Kreis so beschreiben</em>,
+        daß gerade Linien von den Punkten an den Kreis
+        gezogen dieses gegebene Verhältnis haben</q>.  Bei solchen Sätzen
+        mag es vielleicht wunderlich erscheinen, daß es die <em>Hypothesis</em>
+        sein soll, die durch die Lösung einer Aufgabe (hier die
+        Bestimmung des Kreises) vervollständigt wird, aber das wird
+        verständlich, wenn man beachtet, daß das Ortstheorem heißen
+        müßte: Das Verhältnis zwischen den Abständen von dem
+        <em>Kreise, der durch u. s. w. bestimmt wird</em>, hat den und
+        den bestimmten Wert, oder: Der Kreis, welcher durch u. s. w.
+        bestimmt wird, ist geometrischer Ort<ellipsis/>.<!-- The page prints four dots: "Ort . . . ." -->
+    </p>
+    <p>
+        Wenn nun Euklids Porismen auf die von uns angenommene
+        Weise entstanden sind, so wird es durchaus natürlich,
+        daß sie diese <foreign xml:lang="el">τόποι</foreign> enthalten haben.  Diese weisen nämlich
+        ausdrücklich und ausschließlich auf den Umstand hin, der für
+        die Lehre von den Kegelschnitten von Bedeutung gewesen ist,
+        <!-- The page sets this "dafs" in bold type, the only bold word in the chapter. -->
+        <alert>daß</alert> nämlich gewisse geometrische Örter gerade Linien und
+        Kreise sind, also <em>nicht</em> <mdash/> wie es sonst in einem gewissen
+        allgemeineren Fall geschieht <mdash/> Kegelschnitte.  Die nähere
+        <!-- page 179 (PDF 196) -->
+        Bestimmung der geraden Linie oder des Kreises hat dagegen
+        nicht in die Lehre von den Kegelschnitten gehört.
+    </p>
+    <p>
+        Die Begriffe Ortstheoreme und Örter können mit Rücksicht
+        auf eine Angabe bei Pappus<!-- Original: footnote 1, page 179 --><fn xml:id="ch8-fn-17">Ausg. v. Hultsch, S. 660<ndash/>662.</fn> vielleicht auch in der Auseinandersetzung
+        über die Porismen in einer etwas allgemeineren
+        Bedeutung genommen sein als wir sie zu nehmen pflegen, wenn
+        wir von geometrischen Örtern sprechen.  Für uns können diese
+        außer Linien, die geometrische Örter für eine einfach unendliche
+        Punktreihe sind, auch Flächen sein als Örter für eine
+        zweifach unendliche Punktreihe oder eine einfach unendliche
+        Linienreihe.  Außer diesen führt Pappus nicht nur nach der
+        einen Seite Körper an als Örter für eine zweifach unendliche
+        Linienreihe oder eine einfach unendliche Flächenreihe,
+        sondern er fügt auch <em>abwärts</em> zu den Örtern für eine einfache
+        oder zweifache Unendlichkeit von Elementen (<foreign xml:lang="el">τόποι διεξοδικοί</foreign>
+        und <foreign xml:lang="el">ἀναστροφικοί</foreign>) Punkt, Linie, Fläche und Körper als
+        Ort für Punkt, Linie, Fläche und Körper hinzu, also Örter mit
+        Null Dimensionen (<foreign xml:lang="el">τόποι ἐφεκτικοί</foreign>).  Möglicherweise handelt es
+        sich hierbei nur um eine logische Vervollständigung des Ortsbegriffs,
+        aber es wäre auch denkbar, daß die beiden ersten
+        Arten dieser letzten Örter, wo Punkte oder Linien eine gegebene
+        Lage erhalten, mit unter diejenigen gerechnet sind,
+        welche in den Porismen behandelt sein sollen.  Ein <foreign xml:lang="el">τόπος</foreign>
+        dieser Art müßte dann den Zweck haben anzugeben, daß eine
+        Linie oder ein Punkt einer beweglichen Figur fest sei.  Pappus
+        hat in solchem Falle gewiß die Klassen von Porismen<!-- Original: footnote 2, page 179 --><fn xml:id="ch8-fn-18">Die 5te und 6te bei Hultsch.</fn>, welche
+        aussagen, daß eine gerade Linie eine gewisse Lage erhält, oder
+        daß Geraden durch einen gegebenen Punkt gehen, als <foreign xml:lang="el">τόποι
+        ἐφεκτικοί</foreign> für Linien oder Punkte betrachtet.  Welche Rolle diese
+        letzte Klasse von Porismen, in welchen auch die ganze Ebene um
+        den Punkt herum als <foreign xml:lang="el">τόπος διεξοδικός</foreign> für die Geraden betrachtet
+        sein kann, gegenüber der Lehre von den Kegelschnitten hat
+        spielen können, werden wir in dem <xref ref="ch15" text="custom">Abschnitte über die Erzeugung
+        von Kegelschnitten durch eine bewegte Gerade</xref> sehen.
+    </p>
+
+    <!-- page 180 (PDF 197) -->
+    <p>
+        Auf die soeben beschriebene allgemeine Klasse von Sätzen:
+        Ortstheoreme mit unvollständiger Hypothesis, von denen die
+        <foreign xml:lang="el">τόποι</foreign> eine Unterabteilung bilden, und unter welche sich also
+        auch Punkt und Gerade als Ort für Punkt und Gerade rechnen
+        lassen, passen auch die übrigen Schilderungen von der Natur
+        der Porismen, namentlich das, was über ihre Mittelstellung
+        zwischen Theoremen und Problemen gesagt wird.  Da nun der
+        Umstand, auf den die <q>Neueren</q> Rücksicht nehmen, den aber
+        Pappus als einen Nebenumstand betrachtet, das Verhältnis zu
+        den geometrischen Örtern sein muß, so gelangen wir zu der
+        allgemeineren Art von Sätzen, welche <q>die Alten</q> bei Pappus,
+        dieser selbst und Proklus haben schildern wollen, wenn wir
+        nur <em>Theorem</em> an Stelle von <em>Ortstheorem</em> setzen.  Die Porismen
+        müssen dann<!-- Original: footnote 1, page 180; it runs on to the foot of page 181 and is printed in three paragraphs, which are joined here because a footnote holds no paragraphs. --><fn xml:id="ch8-fn-19">
+        Es ist mir nicht ganz klar, ob Dr. <em>Heiberg</em> (<pubtitle>Litterargeschichtliche
+        Studien über Euklid</pubtitle>, S. 58 ff.) eine gewisse Abweichung von dieser
+        Auffassung auf Proklus' Besprechung der Porismen stützen will.  An
+        und für sich existiert kein <em>principieller</em> Unterschied zwischen
+        einem Problem und Proklus' Bestimmung eines Porisma (<xref ref="ch8-p-175" text="custom">S. 175</xref>).  Daß
+        im Porisma die Herbeischaffung von etwas Existierendem, wie dem
+        Mittelpunkte eines Kreises, verlangt wird, soll nämlich nur heißen, daß
+        die Aufgabe, welche gelöst werden soll, möglich ist und ausdrücklich
+        als möglich angegeben wird; daß dies aber der Fall ist, wird direkt
+        oder indirekt bei jedem gestellten Problem angegeben, da die Griechen
+        sogar, wo die Möglichkeit begrenzt ist, es für nötig halten, gleichzeitig
+        mit der Stellung des Problems Erläuterungen über die Bedingungen
+        für die Möglichkeit der Lösung [<foreign xml:lang="el">διορισμός</foreign>)<!-- As printed: an opening square bracket and a closing round one. --> zu geben.  Ob ein derartig
+        gestelltes Problem das werden wird, was Proklus unter einem Porisma
+        verstehen würde, scheint nur von einem <em>Gradunterschiede</em> abzuhängen,
+        nämlich davon, ob die Behauptung, daß es wirklich möglich
+        ist die Aufgabe zu lösen, eine so große selbständige Bedeutung hat,
+        daß sie, wenn man das Resultat der Lösung als Hypothesis einführt,
+        bedeutend genug ist um als Theorem aufgestellt zu werden.  In solchem
+        Falle hat man indessen gerade einen Satz von der von Simson
+        und Chasles aufgestellten Art.
+        <!-- New paragraph in the original. -->
+        Das stimmt damit überein, daß Proklus z. B. die Bestimmung des
+        Mittelpunktes eines Kreises als ein Porisma betrachtet.  Wenn man das
+        Problem diesen Punkt zu bestimmen löst, so findet man mit Hülfe
+        dieser Bestimmung das <em>Theorem</em>, daß die Mitte des Stücks, welches
+        ein Kreis von der Senkrechten auf der Mitte einer Sehne abschneidet
+        <!-- The footnote continues at the foot of page 181 (PDF 198). -->
+        (Elemente III, 1), gleich weit von allen Punkten des Kreises entfernt ist.
+        Es läßt sich übrigens kaum behaupten, daß Proklus mit diesem oder
+        seinem anderen Versuche, in Euklids Elementen Porismen zu finden,
+        Glück gehabt habe.  Denn daß ein Kreis einen Mittelpunkt habe, ist
+        ja in den <em>Definitionen</em> (Elemente I, Def. 15 u. 16) eines Kreises und
+        seines Mittelpunktes gesagt, und daß kommensurable Strecken ein
+        gemeinschaftliches Maß haben, ist eben die Definition für solche
+        Strecken.  Die Behauptungen über die Möglichkeit der Lösung, welche
+        durch seine Porismen ausgedrückt werden sollten, sind also Identitäten
+        und nicht Theoreme.  Die genannten Beispiele sind wahrscheinlich
+        Proklus selbst zuzuschreiben, während die Erklärung der Bedeutung
+        des Porismas, welches er erläutern will, vermutlich älter ist.
+        <!-- New paragraph in the original. -->
+        So weit ich sehe, ist es wohl kaum Heibergs Absicht, den von
+        Chasles festgestellten Porismenbegriff in einem irgendwie wesentlichen
+        Grade aufzugeben, aber wenigstens in einer der von ihm behaupteten
+        Einzelheiten dürfte er, trotzdem er in diesem Punkte mit R.
+        Simson übereinstimmt, in der Benutzung von Proklus' Definition zu
+        weit gehen.  Mit Rücksicht auf diese will er nämlich solche Aufgaben,
+        welche den Zweck haben den geometrischen Ort für Punkte
+        von einer gewissen gegebenen Beschaffenheit zu finden, zu Porismen
+        machen, weil der Ort, ohne Rücksicht darauf, ob er bestimmt wird
+        oder nicht, existiert.  Will man sich mit einer so geringfügigen, im
+        Porisma enthaltenen Behauptung begnügen, ohne daß, wie in einem
+        <foreign xml:lang="el">τόπος</foreign>, <em>etwas über die Beschaffenheit des Orts</em> gesagt wird, so
+        wird sich jede Aufgabe mit ebensoviel Grund als ein Porisma betrachten
+        lassen.
+        <!-- New paragraph in the original. -->
+        Selbst wenn das Wort <em>Ortsproblem</em>, welches Chasles hier gebraucht,
+        auch keinen Anspruch auf antiken Ursprung hat, so weiß
+        ich doch nicht, wie man diese Art von Untersuchungen, denen die
+        Alten <mdash/> wie wir in einem späteren Abschnitt sehen werden <mdash/> sogar
+        eine besondere Aufmerksamkeit gewidmet haben müssen, anders bezeichnen
+        soll.  Dieselben Porismen zu nennen halte ich jedenfalls für
+        einen mangelhaften Ausweg, namentlich aber, wenn ich darin Recht
+        habe, daß dieser Begriff in der Bedeutung, von der hier die Rede
+        ist, zu Euklids und Apollonius' Zeiten noch nicht existierte.</fn>, wie auch <em>R. Simson</em> und <em>Chasles</em>
+        annehmen, ausgesagt haben, daß man durch Lösung eines
+        <!-- page 181 (PDF 198) -->
+        Problems zur Bestimmung der Hypothesis eines Theorems gelangen
+        kann; das Theorem geht also aus dem Porisma durch
+        Lösung des Problems hervor.  Nur ist nach <em>unserer</em> Auffassung
+        dieser Begriff nicht von Euklid bei Ausarbeitung seiner
+        Porismen zu Grunde gelegt, sondern derselbe hat sich umgekehrt
+        aus diesem Werk entwickelt.
+    </p>
+    <p>
+        Das hätte recht wohl der Fall sein können, selbst wenn
+        <em>alle</em> die Thoreme<!-- As printed: "Thoreme" (checked at 600 dpi), for "Theoreme". -->, an welche Euklids Porismen auf die angegebene
+        <!-- page 182 (PDF 199) -->
+        Weise geknüpft waren, Ortstheoreme gewesen wären.
+        Da wir indessen bei Pappus keine genaue Aufklärung hierüber
+        erhalten, so wollen wir gleichwohl annehmen, daß unter Euklids
+        Porismen auch andere Sätze von der beschriebenen allgemeineren
+        Form gewesen sind, und zeigen, daß gewisse andere
+        Korollare zu der Lehre von den Kegelschnitten, als die Sätze
+        über Örter (im weiteren Sinne), sehr leicht gerade diese Form
+        haben annehmen können.  Das wird namentlich für die Sätze
+        über einen Kegelschnitt gelten, welche so umgeformt sind, daß
+        diese Kurve nicht mehr genannt wird, sondern die durch ihre
+        Hülfe hervorgebrachten Verbindungen zwischen anderen Teilen
+        der Figur direkt benutzt werden.  Als Beispiel hierfür will ich
+        ein Korollar bilden, welches auf diese Weise aus dem Satze
+        über Erzeugung von Kegelschnitten durch projektivische Büschel,
+        der sich am Schlusse von Apollonius' drittem Buche [54<ndash/>56,
+        vergl. oben S. 123<!-- XREF: ch6, page 123 (PDF 140), Apollonius' third book, propositions 53-56 (the generation of conics by projective pencils) -->] findet, entstehen könnte:
+    </p>
+    <p>
+        Wenn drei gerade Linien <m>a_1</m>, <m>a_2</m> und <m>a_3</m>, die durch einen
+        Punkt <m>A</m>, und drei gerade Linien <m>c_1</m>, <m>c_2</m> und <m>c_3</m>, die durch
+        einen Punkt <m>C</m> gehen, gegeben sind, so lassen sich durch <m>A</m>
+        und <m>C</m> Linien so ziehen, daß das Rechteck aus den Stücken,
+        welche <m>c_1</m> auf der ersten, von <m>A</m> an gerechnet und <m>a_1</m> auf
+        der zweiten,<!-- The page shows "zweiteu": the final n is broken at the top, so that it looks like a u. --> von <m>C</m> an gerechnet, abschneiden, dem Rechteck
+        aus den Stücken gleich wird, welche auf dieselbe Weise durch
+        <m>c_2</m> und <m>a_2</m> und durch <m>c_3</m> und <m>a_3</m> abgeschnitten werden.
+    </p>
+    <p>
+        Die Richtigkeit der Behauptung folgt nämlich aus dem in
+        den drei citierten Sätzen enthaltenen vollständigen Satz über
+        Kegelschnitte, wenn man nur die unbekannte Linie, die durch <m>A</m>
+        gehen soll, parallel der Tangente zieht, welche in <m>C</m> an den
+        Kegelschnitt gezogen ist, der durch <m>A</m>, <m>C</m> und die Durchschnittspunkte
+        <m>a_1c_1</m>, <m>a_2c_2</m> und <m>a_3c_3</m> bestimmt ist, und wenn man die
+        unbekannte Linie, die durch <m>C</m> gehen zoll<!-- As printed: "zoll", for "soll". -->, parallel der Tangente
+        zieht, welche in <m>A</m> an denselben Kegelschnitt gezogen ist.  Diese
+        Linien lassen sich<!-- Original: footnote 1, page 182 --><fn xml:id="ch8-fn-20">Man vergl. unseren <xref ref="ch9" text="custom">folgenden Abschnitt</xref>.</fn> ohne Benutzung des Kegelschnittes konstruieren;
+        eine Aufgabe, die sich lösen lassen muß, und zu der
+        der Satz über den Kegelschnitt eine naheliegende Veranlassung
+        <!-- page 183 (PDF 200) -->
+        giebt, würde also die sein, die Konstruktion auch unabhängig
+        vom Kegelschnitt <em>zu finden</em>.  Diese Aufgabe wird eben in
+        dem von uns gebildeten Porisma gestellt, das wenigstens in
+        einer etwas specielleren Gestalt recht wohl in Euklids Schrift
+        hätte Platz finden können.
+    </p>
+    <p>
+        Wenn das aufgestellte Porisma in voller Allgemeinheit
+        unter Euklids Korollaren zur Lehre von den Kegelschnitten
+        enthalten gewesen wäre, so würde wunderbarerweise das Korollar
+        eine größere Ausdehnung erhalten haben als der entsprechende,
+        dem Euklid bekannte, Satz über Kegelschnitte
+        selbst.  Zu seiner Zeit verstand man nämlich nicht denselben
+        auf die Fälle auszudehnen, wo zwei Hyperbeläste zur Verwendung
+        kommen.  Indessen gehört es nicht zu den Unmöglichkeiten,
+        daß Euklid in manchen Fällen gerade mit Absicht den
+        Kegelschnitt aus solchen Sätzen ausgeschlossen hat, welche von
+        ihm ursprünglich als Sätze über Kegelschnitte gefunden waren,
+        denen er aber <em>in dieser Gestalt</em> aus Mangel an Mitteln nicht
+        die volle Ausdehnung geben konnte, deren sie fähig waren.
+    </p>
+    <p>
+        Es läßt sich auch denken, daß der Mangel an Mitteln zur
+        vollständigen Bestimmung solcher körperlichen Örter, deren
+        gegebene Punkte sich auf die beiden Hyperbeläste verteilen
+        sollen, eine andere Bedeutung für die Schrift über die Porismen
+        gehabt habe.  Die eigentümliche Form der Sätze in dieser
+        könnte nämlich ein Erbteil von den Sätzen über Kegelschnitte
+        sein, zu denen sie ursprünglich Korollare sind, indem man
+        bereits in Betreff der Sätze über Kegelschnitte unvollständige
+        Hypothesen (Voraussetzungen) hat benutzen können um die
+        Schwierigkeiten zu umgehen, welche dadurch entstanden, daß
+        die Sätze in ihrer vollständigen Gestalt sich hinsichtlich der
+        Hyperbel an beide Äste derselben knüpfen mußten.
+    </p>
+    <p>
+        Es ließen sich also Gründe genug dafür finden, daß die
+        Sätze in der Schrift über die Porismen, wenn sie eben als
+        eine Sammlung von Korollaren zur Lehre von den Kegelschnitten
+        entstanden sind, die Formen gehabt haben, welche man beschrieben
+        findet.  Möglicherweise würde man doch diesen verschiedenen
+        und <mdash/> wenn man nicht annimmt, daß die Porismen
+        ausschließlich an Ortstheoreme geknüpft gewesen sind <mdash/>
+        <!-- page 184 (PDF 201) -->
+        ungleichartigen Gründen eine einheitliche Erklärung der wesentlich
+        gleichartigen Form, welche alle Porismen gehabt haben
+        sollen, vorziehen.  Eine solche läßt sich indessen noch zu den
+        genannten Gründen hinzufügen.  Nachdem diese bewirkt hatten,
+        daß einige der Sätze die erwähnte Form annahmen, kann Euklid
+        selbst auf die Zweckmässigkeit und den Nutzen derselben (für
+        die wir (<xref ref="ch8-p-169" text="custom">S. 169</xref>) in dem Beweise für die Ausdehnung der 10 zusammengezogenen
+        Porismen auf Kegelschnitte Gelegenheit gehabt
+        haben ein Beispiel anzuführen) Rücksicht genommen und versucht
+        haben, auch die übrigen Sätze auf dieselbe Form zu
+        bringen.  Insofern also hierbei angenommen wird, daß bereits
+        Euklid selbst auf diese Form Gewicht gelegt habe, nähern wir
+        uns in etwas der Anschauung, welche seit der Zeit der Mathematiker,
+        welche Pappus die alten nennt, geherrscht hat;
+        aber wir glauben nicht mit diesen, daß Euklid und seine Zeitgenossen
+        als allgemeine Bezeichnung für Sätze dieser Form
+        denselben Namen wie für Korollare gebrauchten, und daß
+        seine Schrift auf diese Weise den Namen <q>Porismen</q> bekommen
+        habe.  Vielmehr ist umgekehrt dieser Titel die Veranlassung
+        geworden, daß man später Sätze von der angeführten Form
+        Porismen genannt hat.
     </p>
 </chapter>

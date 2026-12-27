@@ -1,0 +1,45 @@
+entry: ch14
+decisions:
+  - pdf_page: 328
+    where: "p. 311, paragraph 'Hierauf muß man zunächst antworten': 'im folgenden Abschnitt sehen werden'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "reference to the next chapter had no XREF comment; added <!-- XREF: ch15, Fünfzehnter Abschnitt --> after the printed words"
+  - pdf_page: 332
+    where: "p. 315, footnote 1: 'die wir im folgenden Abschnitt besprechen werden'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added <!-- XREF: ch15, Fünfzehnter Abschnitt --> after the printed words"
+  - pdf_page: 337
+    where: "p. 320, paragraph 'Da ich außerdem': 'am Schlusse des vorhergehenden Abschnittes'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added <!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) --> after the printed words"
+  - pdf_page: 337
+    where: "p. 320, paragraph 'Da ich außerdem': 'am Schlusse des folgenden'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added <!-- XREF: ch15, Fünfzehnter Abschnitt (its closing part) --> after the printed words"
+  - pdf_page: 340
+    where: "p. 322, footnote 2, continuation at the foot of p. 323: 'Raumes'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the letter-spacing ends with 'des' at the foot of p. 322; 'Raumes' on p. 323 is in normal spacing, like 'gewesen' next to it, so the <em> was removed. Checked on the full page image only: ./scan zoom could not be run because Bash is not permitted in this session"
+  - pdf_page: 350
+    where: "p. 333, first paragraph: 'am Schlusse des vorhergehenden Abschnittes berührten'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "added <!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) --> after the printed words"
+summary: "Six findings, all fixed: five references to chapters 13 and 15 now have XREF comments, and one word that was wrongly marked as emphasis on page 340 is now plain text. Bash was not permitted, so I checked page 340 on the full 150 dpi page image without the zoom tool, and I could not validate the PreTeXt with a build."

@@ -1,0 +1,31 @@
+entry: ch22
+decisions:
+  - pdf_page: 492
+    where: "paragraph with 'um diese zu sichern, band sie sich'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'band' (past tense of binden: 'band sie sich immer mehr an'), which is correct German; not OCR damage."
+  - pdf_page: 494
+    where: "paragraph 'Ein deutlicheres Beispiel', 'und derjenigeu von den'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the last letter is open at the top and closed at the bottom, the reverse of the n earlier in the same word, so it is a turned n. The misprint 'derjenigeu' is kept as printed with its comment."
+  - pdf_page: 496
+    where: "paragraph 'Am nächsten', 'der Inhalt untrennbar werden von der durch die Autorität der'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the line is set in upright roman, the same face as the next line. No italics, and this book marks emphasis by letter-spacing."
+  - pdf_page: 498
+    where: "footnote 1, 'sin (α ± β)'"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Zoomed: the letter is a slanted loop running out into an open, upward-flicking tail with no upright stem or foot, which is the α shape conventions.md describes. It pairs with β in the addition formula sin(α ± β)."
+summary: "Four findings checked on the scan, and all were rejected: 'band' and the turned-n misprint 'derjenigeu' are as printed, the line on PDF 496 is not italic, and the footnote on PDF 498 prints sin(α ± β) with a Greek α. The transcription is unchanged."

@@ -1,8 +1,1055 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 19. Kegelflächen und Umdrehungsflächen zweiter Ordnung; Archimedes' Buch über Konoide und Sphäroide; Euklids beide Bücher über Oberflächenörter -->
+<!-- Printed heading: "Neunzehnter Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; book titles without quotes are <pubtitle>.  Raised ordinal endings ("4te", "2me") are written on the line. -->
+<!-- Product dots between segments ("MP . PM_1") are \cdot, as in ch17. -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Kegelflächen und Umdrehungsflächen zweiter Ordnung; Archimedes' Buch über Konoide und Sphäroide; Euklids beide Bücher über Oberflächenörter</title>
+
+    <!-- page 408 (PDF 425) -->
     <p>
-        Not yet transcribed (printed pages 408-432).
+        Die Lehre von den Flächen zweiter Ordnung steht in so
+        naher Verbindung mit der Lehre von den Kegelschnitten, daß
+        in gegenwärtiger Schrift auch über das berichtet werden muß,
+        was die Griechen über die erwähnten Flächen wußten.  Wir
+        wollen mit den unter diese gehörenden <em>Kegelflächen</em> beginnen,
+        über die wir allerdings im Vorhergehenden nicht ganz
+        wenig erwähnt haben; aber dies soll hier in seinem Zusammenhang
+        mit anderen Untersuchungen über diese und andere Flächen
+        zweiter Ordnung betrachtet werden.
+    </p>
+    <p>
+        <em>Euklid</em> erwähnt in seinen Elementen nur Umdrehungskegel.
+        Wenn es sich dann, wie im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> bemerkt,
+        in seinen <q>Phänomenen</q> zeigt, daß er wenigstens alle elliptischen
+        Schnitte an gewissen Kegeln kennt, so ist es möglich,
+        daß er auch hier nur an Umdrehungskegel denkt.  Indessen
+        ist es auch möglich, daß er sich in den Elementen absichtlich
+        mit der Behandlung der mehr elementaren Formen begnügt,
+        daß er aber anderswo sich auch mit schiefen Kegeln beschäftigt
+        hat, so möglicherweise, wie wir bald sehen werden, in der
+        Schrift über Oberflächenörter.  Indirekt enthält Euklids Optik
+        einzelne Sätze über gewisse schiefe Kegel, z. B. in Satz 36 den,
+        daß alle Axenschnitte eines Kreiskegels, bei dem der Abstand
+        der Spitze vom Mittelpunkte der Grundfläche gleich dem Radius
+        dieser ist, rechtwinklige Dreiecke sind<!-- Original: footnote 1 --><fn>
+        Dieser Satz ist wiederholt bei Pappus, Ausg. v. Hultsch, S. 581.</fn>.
+    </p>
+    <p>
+        Wenn <em>Archimedes</em> von Kegeln spricht, so meint er
+        damit irgendwelche Kreiskegel, und daß er selber dadurch
+        nichts neues bringt, ergiebt sich daraus, daß er keine besondere
+        Definition solcher Kegel aufstellt.  Einen Umdrehungskegel charakterisiert
+        er durch das Beiwort <sq>gleichschenklig</sq>.  Wir haben
+        <!-- page 409 (PDF 426) -->
+        im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> erwähnt, daß Archimedes die Beschaffenheit
+        von Schnitten, die senkrecht zur Symmetrieebene schiefer
+        Kegel geführt waren, kannte, und haben gesehen, wie er die
+        Grundeigenschaften derselben bestimmte.  Hierzu wollen wir
+        nun die Mitteilung seiner eigenen Untersuchungen fügen, die
+        er in der Schrift über Konoide und Sphäroide an solche
+        Kegel anschließt, und die den Zweck haben Kreisschnitte an
+        einer Kegelfläche zu bestimmen, deren Leitkurve eine beliebige
+        Ellipse ist und deren Spitze in einer Ebene liegt, die senkrecht
+        auf der Ebene der Kurve in einer der Axen errichtet ist.  Dadurch
+        erlangte er das Recht diese Fläche, welche an mehreren
+        Stellen der erwähnten Schrift benutzt wird, als eine Kegelfläche,
+        unter der er nur die Oberfläche eines Kreiskegels versteht,
+        zu betrachten und den von der Kegelfläche und der
+        Ellipse begrenzten Körper ein Kegelsegment zu nennen.
+    </p>
+    <p>
+        Wir kehren zu der im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> benutzten (und
+        auf der folgenden Seite abgedruckten) <xref ref="ch19-figure-10" text="custom">Fig. 10</xref> zurück, welche
+        die Symmetrieebene eines Kreiskegels darstellt.  <m>NN_1</m> ist die
+        Spur eines auf dieser Ebene senkrechten Schnittes, <m>MM_1</m> diejenige
+        eines beliebigen Kreisschnittes.  Die in <m>P</m> errichtete Ordinate
+        <m>y</m> des Schnittes <m>NN_1</m> wird dann bestimmt durch
+        <md>
+            y^2 = MP \cdot PM_1 = \varkappa \cdot NP \cdot PN_1,
+        </md>
+        wo <m>\varkappa</m> eine Konstante bedeutet, die nur von den Richtungen
+        von <m>MM_1</m> und <m>NN_1</m>, nicht aber von der Lage des Punktes <m>P</m>
+        abhängig ist.
+    </p>
+    <p>
+        Ist nun umgekehrt die Kegelfläche durch die Ellipse <m>(NN_1)</m>
+        bestimmt, so läßt sich die Richtung der Kreisschnitte, welche
+        senkrecht auf der Ebene der Figur stehen, <em>falls</em> es solche
+        giebt, dadurch bestimmen, daß man durch einen Punkt <m>P</m> von
+        <m>NN_1</m> eine gerade Linie <m>MM_1</m> so zieht, daß <m>MP \cdot PM_1 = y^2</m>,
+        wo <m>y</m> nunmehr bekannt ist.
+    </p>
+    <p>
+        Diese Aufgabe läßt sich leicht dadurch lösen, daß, wenn
+        man <m>P</m> fest sein und <m>M</m> die Linie <m>TN</m> durchlaufen läßt, der
+        durch diese Relation bestimmte Punkt <m>M_1</m> einen Kreis durchläuft,
+        dessen Schnittpunkt mit <m>TN_1</m> dann den Punkt <m>M_1</m> liefert.
+        Doch läßt sich diese Konstruktion nur dann ausführen, wenn
+        der Kreis wirklich die gerade Linie schneidet.
+    </p>
+    <p>
+        <!-- page 410 (PDF 427) -->
+        Archimedes hat deshalb [in Satz 8 der erwähnten Schrift]
+        die<!-- a faint speck stands after "die" --> Aufgabe auf eine andere zurückgeführt, die sich immer
+        lösen läßt.  Ein Schnitt <m>(LL_1)</m> senkrecht auf der Halbierungslinie
+        <m>TH</m> des Winkels <m>NTN_1</m> ist eine Ellipse; denn die Relation
+        <md>
+            y^2 = \varkappa \cdot NP \cdot PN_1,
+        </md>
+        welche der Angabe nach für jeden Punkt des Schnittes <m>(NN_1)</m>
+        stattfindet, muß auch für jeden Schnitt <m>RR_1</m> gelten, der diesem
+        parallel ist.  Wählt man nun von diesen solche, welche <m>LL_1</m>
+        in dem beweglichen Punkte <m>Q</m> schneiden, so wird
+        <md>
+            y^2 = \varkappa \cdot RQ \cdot QR_1 = \varkappa \cdot \lambda \cdot LQ \cdot QL_1,
+        </md>
+        wo <m>\lambda</m> nach dem auch im vorigen Beweise benutzten Hülfssatze
+        eine neue Konstante bedeutet.
+    </p>
+
+    <!-- Original: Fig. 10 (a repeat of the Fig. 10 of the second Abschnitt, PDF 69; printed in the middle of page 410, inside the paragraph above, between "der diesem" and "parallel ist") -->
+    <figure xml:id="ch19-figure-10">
+        <caption/>
+        <image source="ch19-figure-10" width="40%">
+            <description>
+                <p>
+                    A tall triangle with its apex <m>T</m> at the top.  The vertical line from <m>T</m>
+                    runs down through <m>P</m>, <m>H</m> and <m>I</m> and a little below.  On the left side
+                    of the triangle lie, from top to bottom, <m>M</m>, <m>N</m> and <m>L</m>; on the right side
+                    <m>N_1</m>, <m>M_1</m>, <m>L_1</m> and, at the foot, <m>K</m>.  The line <m>MM_1</m> and the line
+                    <m>NN_1</m> cross at <m>P</m> on the vertical line; <m>LL_1</m> is horizontal and crosses the
+                    vertical at <m>H</m>; the line <m>LK</m> slopes down to the right and crosses the vertical
+                    at <m>I</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Die Spitze <m>T</m> der Kegelfläche liegt nun senkrecht über dem
+        Mittelpunkt <m>H</m> der Ellipse <m>(LL_1)</m>, also in den beiden Ebenen,
+        welche in den Axen senkrecht errichtet sind.  Man kann
+        also daran denken, auf die oben erwähnte Weise nicht nur
+        solche Kreisschnitte zu suchen, die senkrecht auf der Ebene
+        der Figur stehen, sondern auch solche, die auf der senkrecht
+        zu dieser durch <m>TH</m> gelegten Ebene senkrecht stehen.  Ist
+        <m>(LL_1)</m> nicht selbst ein Kreis, so sieht man leicht, daß die
+        <!-- page 411 (PDF 428) -->
+        Kreisschnitte senkrecht auf derjenigen von den beiden Ebenen
+        stehen, welche die kleine Axe von <m>(LL_1)</m> enthält.  Das hatte
+        Archimedes vorher gezeigt [in 7].
+    </p>
+    <p>
+        Es ist deutlich, daß Archimedes, wenn er außer für <m>(LL_1)</m>
+        für andere ebene Schnitte senkrecht auf der Symmetrieebene der
+        durch <m>T</m> und den Kegelschnitt <m>(NN_1)</m> bestimmten Kegelfläche
+        Verwendung gehabt hätte, ebenso leicht gesehen haben würde,
+        daß dies gewöhnliche Kegelschnitte waren.  Ferner sieht man,
+        daß Archimedes gewußt haben oder jedenfalls durch die Analysis,
+        die seiner synthetischen Behandlung entspricht, erfahren
+        haben muß, daß nicht nur Schnitte senkrecht zur Symmetrieebene
+        eines schiefen Kreiskegels, sondern auch solche, die
+        senkrecht stehen auf derjenigen senkrecht zur Symmetrieebene
+        gelegten Ebene, die den Winkel zwischen den in der Symmetrieebene
+        enthaltenen Erzeugenden halbiert, gewöhnliche Kegelschnitte
+        sind.  Dies ist der Fall mit <m>(NN_1)</m>, wenn <m>LL_1</m> die
+        große Axe des Kegelschnittes <m>(LL_1)</m> ist.
+    </p>
+    <p>
+        Auch eine Betrachtung von Archimedes' eigener Bestimmung
+        [in 7] der Kreisschnitte, die senkrecht auf der durch <m>T</m>
+        und die kleine Axe von <m>(LL_1)</m> gelegten Ebene stehen, ist
+        lehrreich in historischer Beziehung.  Wir wollen, um dieselbe
+        Figur benutzen zu können, annehmen, daß <m>LL_1</m> die kleine
+        Axe ist, daß die Kreisschnitte also senkrecht auf der Ebene
+        der Figur stehen.  Archimedes sagt dann, daß die Spur des
+        gesuchten Kreisschnittes bestimmt wird, indem man <m>LIK</m> so
+        zieht, daß <m>\frac{LI \cdot IK}{TI^2}</m> einen gegebenen Wert erhält<!-- a speck stands over the h of "erhält" -->, nämlich
+        den des Verhältnisses zwischen dem Quadrat der großen Halbaxe
+        von <m>(LL_1)</m> und <m>TH^2</m>, sowie daß die Lösung dieser Aufgabe
+        möglich ist, weil dieser Wert größer ist als <m>\frac{LH \cdot HL_1}{TH^2}</m>.
+        Daß diese Konstruktion zum Ziele führt, wird darauf in vollkommener
+        Übereinstimmung mit dem, was wir bereits angegeben
+        haben, bewiesen.  Dagegen<!-- a speck stands over the g of "Dagegen" --> ist es auffallend, daß er
+        über die Ausführung der Konstruktion nichts sagt, und die
+        Richtigkeit der für die Lösbarkeit aufgestellten Bedingung nicht
+        beweist.
+    </p>
+    <p>
+        <!-- page 412 (PDF 429) -->
+        Dies muß daher rühren, daß er meint, beide Teile seien
+        leicht zu finden, oder daß er beide für bekannt hält.  Im
+        ersteren Falle würde er indessen kaum die Aufgabe in einer
+        besonders schwierigen Form gestellt haben.  Allerdings erreicht
+        er, indem er die Linie durch <m>L</m> legt, daß der Kreisschnitt
+        unterhalb <m>LL_1</m> zu liegen kommt, daß also der Kegel mit
+        der Grundfläche <m>(LK)</m> wirklich <m>(LL_1)</m> enthält; aber die unmittelbare
+        Einführung dieser Forderung verbirgt es geradezu,
+        daß die Aufgabe am leichtesten dadurch gelöst wird, daß man
+        mit Hülfe einer durch <m>H</m> oder einen anderen Punkt von <m>TH</m>
+        gelegten Linie zuerst die Richtung bestimmt.  Die Bedingung
+        für die Lösbarkeit wird auch als etwas bekanntes erwähnt.
+    </p>
+    <p>
+        Hat nun Archimedes wirklich die Lösung und die Bedingung
+        für die Lösbarkeit als dem Leser bekannt betrachten
+        dürfen, so muß seine Berechtigung hierzu in einer bekannten
+        Anwendung jener Lösung gesucht werden, und man darf mit
+        der größten Wahrscheinlichkeit erwarten diese auf demselben
+        Gebiete zu finden wie die vorliegende, nämlich bei der Untersuchung
+        ebener Schnitte an Kegeln.  Dies deutet zunächst,
+        ebenso wie der von Archimedes stets angewandte, sehr allgemeine
+        Hülfssatz (S. 51<!-- XREF: ch2, page 51 (PDF 68), Archimedes' Hülfssatz on the ratio of the products of segments drawn from a point P parallel to given directions -->), im allgemeinen auf eine häufigere Beschäftigung
+        mit diesem Gebiet, als man sonst bei Archimedes'
+        Vorgängern anzunehmen pflegt; aber es läßt sich sogar eine
+        bestimmte Aufgabe namhaft machen, auf welche dieselbe Konstruktion
+        Anwendung findet, und die so wichtig ist, daß Archimedes
+        annehmen konnte, die Lösung derselben werde denjenigen
+        Lesern vollkommen bekannt sein, die ihm überhaupt
+        auf diesem Gebiete folgen könnten.
+    </p>
+    <p>
+        Zu dieser Aufgabe gelangen wir, wenn wir nur unserer
+        <xref ref="ch19-figure-10" text="custom">Fig. 10</xref> eine <em>neue stereometrische Bedeutung</em> beilegen.
+        Nehmen wir an, daß <m>LL_1</m> die Projektion eines Schnittes darstellt,
+        der einer kreisförmigen Grundfläche parallel ist, so wird
+        der Kegel ein Umdrehungskegel, und der in <m>LIK</m> projicierte
+        elliptische Schnitt desselben wird, wenn die Höhe des Kegels <m>h</m>,
+        der Radius seiner Grundfläche <m>r</m> genannt wird, bestimmt durch
+        <md>
+            \frac{y^2}{xx_1}\left(= \frac{p}{a}\right) = \frac{r^2}{h^2} \cdot \frac{TI^2}{LI \cdot IK}.
+        </md>
+    </p>
+    <p>
+        <!-- page 413 (PDF 430) -->
+        Soll nun diese Ellipse eine im voraus gegebene Form und
+        Größe haben, so wird <m>\frac{TI^2}{LI \cdot IK}</m> bekannt, und <em>die Richtung
+        des Schnittes wird dann durch die Lösung genau
+        derselben Aufgabe bestimmt, welche Archimedes als
+        bekannt voraussetzt</em>.  Ist die Richtung erst gefunden, so
+        ist es leicht zwischen <m>TL</m> und <m>TK</m> eine der <m>LK</m> parallele
+        Linie einzuschieben, deren Länge gleich <m>a</m> ist.  Diese wird
+        dann <em>die Lage einer Ellipse von gegebenen Dimensionen
+        auf einem gegebenen Kegel angeben</em>.  Die angeführte
+        Bedingung für die Lösbarkeit fällt mit der zusammen,
+        daß <m>\frac{p}{a} \lt 1</m>, und drückt aus, daß <m>LIK</m> in diesem Falle die
+        große Axe des elliptischen Schnittes sein muß.  Bei der entsprechenden
+        Bestimmung von hyperbolischen Schnitten würde
+        man die Grenzbedingung dadurch erhalten, daß in diesem Falle,
+        wo <m>I</m> sich auf der Verlängerung von <m>LK</m> befindet, <m>\frac{TI^2}{LI \cdot KI} \lt 1</m>
+        sein muß.
+    </p>
+    <p>
+        Genau dieselbe Aufgabe läßt sich noch einfacher durch
+        <em>eine andere Benutzung derselben Figur und derselben
+        ebenen Konstruktion</em> lösen; dabei entspricht die angeführte,
+        von Archimedes gegebene Bedingung für die Lösbarkeit <em>der
+        Grenzbedingung für die hyperbolischen Schnitte</em>.  Bei
+        dieser Auflösung muß Winkel <m>LTK</m> der Nebenwinkel sein zum
+        Scheitelwinkel des gegebenen Umdrehungskegels, und <m>TI</m> die
+        Spur einer der Grundfläche parallelen Ebene.  Wenn dann
+        <m>LIK</m> die Spur eines zur Ebene der Figur senkrechten hyperbolischen
+        Schnittes ist, so folgt unmittelbar aus Archimedes'
+        Hülfssatz, daß für diese Hyperbel
+        <md>
+            \frac{p}{a} = \frac{TI^2}{LI \cdot IK}
+        </md>
+        ist.  Die Bedingung <m>\frac{TI^2}{LI \cdot IK} \leqq \frac{TH^2}{LH \cdot HL_1}</m> drückt dann aus,
+        daß <m>\frac{p}{a}</m> seinen Maximalwert erreicht, wenn die Ebene der Hyperbel
+        senkrecht auf der Grundfläche des Kegels steht.
+    </p>
+    <p>
+        <!-- page 414 (PDF 431) -->
+        Wenn man also zu Archimedes' Zeit verstand einen durch
+        seine Konstanten gegebenen Kegelschnitt auf die eine oder
+        andere Art wie angegeben auf einen Umdrehungskegel zu legen,
+        dann war diese Aufgabe in der Lehre von den Kegelschnitten
+        zugleich so fundamental, daß Archimedes mit gutem Grunde
+        die hierzu gehörende Konstruktion sowie den Diorismus als
+        wohl bekannt betrachten konnte.  Unsere Annahme erklärt
+        also völlig die Kürze, mit der Archimedes sich ausdrückt, und
+        zugleich stimmt sie zu den Äußerungen in Apollonius' Vorrede
+        zum sechsten Buche<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn>, nach denen man früher die hier besprochene
+        Aufgabe behandelt hatte, wenn auch weniger <q>vollständig
+        und klar</q> als er selbst sie behandelt.  Ob dieses Urteil
+        richtig ist, können wir <mdash/> die Richtigkeit unserer Annahme
+        vorausgesetzt <mdash/> nicht wissen, weil Archimedes über die Ausführung
+        der Konstruktion, die er als bekannt betrachtet, nichts
+        sagt.
+    </p>
+    <p>
+        Die größere Vollständigkeit bei <em>Apollonius</em> besteht vielleicht
+        darin, daß er im sechsten Buche derselben Aufgabe eine
+        doppelte Form giebt und jede von diesen für sich behandelt,
+        nämlich einmal: durch einen gegebenen Kegelschnitt einen Umdrehungskegel
+        mit <!-- As printed: "gegebenen" (for "gegebenem") -->gegebenen Winkel an der Spitze zu legen,
+        und zweitens: auf einem gegebenen Umdrehungskegel einen
+        Kegelschnitt mit gegebener Axe und zugehörigem Parameter
+        anzubringen.  Außerdem haben wir bei Apollonius die allgemeingültige
+        Bestimmung von ebenen Schnitten an Kreiskegeln
+        gefunden.
+    </p>
+    <p>
+        Ohne wesentliche Bedeutung für die Theorie der Kegelflächen
+        ist eine Arbeit von einem wahrscheinlich viel jüngeren
+        Schriftsteller <em>Serenus</em><!-- Original: footnote 2 --><fn>
+        <em>Tannery</em> verlegt die Zeit seines Lebens ins 4te Jahrhundert n. Chr.
+        (<pubtitle>Bulletin des Sciences math.</pubtitle> 2me série, VII, S. 238).</fn> über Schnitte an Kegeln.  Diese behandelt
+        nämlich nur Schnittebenen, welche durch die Spitze
+        gelegt sind, und enthält namentlich eine Reihe von Aufgaben
+        über Maxima und Minima der Flächen derjenigen Dreiecke,
+        in denen die durch die Grundfläche begrenzte Kegelfläche von
+        <!-- page 415 (PDF 432) -->
+        solchen Ebenen geschnitten wird; übrigens entbehren diese Aufgaben
+        keineswegs des Interesses.
+    </p>
+    <p>
+        Größere Bedeutung möchte ich aber einer Konstruktion
+        beilegen, welche von dem römischen Feldmesser <em>Hyginus</em><!-- Original: footnote 1 --><fn>
+        <pubtitle>Die Schriften der Römischen Feldmesser</pubtitle>. herausg. v. <em>Blume</em>,
+        <em>Lachmann</em> und <em>Rudorff</em>.  Berlin 1848<ndash/>1852, I, S. 189<ndash/>191.</fn>
+        angegeben ist, und die bedeutend größere stereometrische
+        Kenntnisse verrät, als die römischen Feldmesser sonst besaßen.
+        Ich trage deshalb kein Bedenken, dieselbe mit <em>Cantor</em> als
+        eine Überlieferung aus der griechischen Astronomie anzusehen
+        und sie als ein Beispiel für Operationen mit Kegelflächen zu
+        betrachten, das durch seinen deskriptiv-geometrischen Charakter
+        etwas von dem abweicht, was wir sonst bei den griechischen
+        Geometern angetroffen haben.
+    </p>
+    <p>
+        Die behandelte Aufgabe besteht darin, sich zu orientieren,
+        wenn gegeben sind: die Länge eines senkrechten Stabes <m>AB</m>
+        und die Länge und Lage dreier seiner Schatten, <m>BC</m>, <m>BD</m> und
+        <m>BE</m>, welche er an drei Augenblicken desselben Tages auf eine
+        wagerechte Ebene geworfen hat.  Dann sind <m>AC</m>, <m>AD</m> und <m>AE</m>
+        Erzeugende einer Umdrehungskegelfläche, und eine Ebene senkrecht
+        zur Axe dieses Kegels wird die wagerechte Ebene in der
+        gesuchten Ost-Westlinie schneiden.  Eine solche Ebene erhält
+        man in <m>FGE</m>, wenn man auf den Erzeugenden <m>AC</m> und <m>AD</m>
+        die der <m>AE</m> gleichen Stücke <m>AF</m> und <m>AG</m> abträgt.  Ein Punkt
+        von der Spur dieser Ebene ist <m>E</m>; einen zweiten erhält man
+        durch den Schnittpunkt der <m>CD</m> mit der Projektion <m>F'G'</m> von
+        <m>FG</m> auf die wagerechte Ebene.  Die Punkte <m>F'</m> und <m>G'</m> liegen
+        beziehungsweise auf <m>BC</m> und <m>BD</m>, und ihre Abstände von <m>B</m>
+        findet man leicht, wenn man die rechtwinkligen Dreiecke <m>ABC</m>
+        und <m>ABD</m> in ihrer wahren Größe konstruiert.  Die verdorbenen
+        Figuren machen es <!-- As printed: no space between "übrigens" and "unmöglich" -->übrigensunmöglich zu erkennen, in welche
+        konstruktive Verbindung man diese Hülfsfiguren mit der Hauptfigur
+        gebracht hat.
+    </p>
+    <p>
+        Was <em>die Cylinderflächen</em> betrifft, so könnte man sich
+        aus dem Umstande, daß Apollonius dieselben nicht nennt,
+        leicht zu dem Glauben verleiten lassen, daß sie und ihre
+        <!-- page 416 (PDF 433) -->
+        ebenen Schnitte zu seiner Zeit nicht beachtet wurden.  Wahrscheinlich
+        ist <em>Serenus</em> durch eine solche Vorstellung dahin
+        gebracht worden, in seiner Schrift über Cylinderschnitte eine
+        Behandlung dieser durchzuführen, die Schritt für Schritt <mdash/> wenn
+        auch nicht immer mit Glück <mdash/> Apollonius' Behandlung der
+        Kegelschnitte folgt.  Wenn man indessen sieht, daß <em>Archimedes</em>
+        in der oben von uns benutzten Schrift über Konoide und Sphäroide
+        Untersuchungen über Cylinderschnitte seinen entsprechenden
+        Untersuchungen über Kegelschnitte folgen läßt; wenn
+        man sich ferner erinnert, daß <em>Euklid</em> in den <q>Phänomenen</q>
+        elliptische Kegelschnitte anführt und daneben bemerkt, daß
+        ebene Schnitte an Cylindern Ellipsen sind, so kann Apollonius'
+        Schweigen über Cylinderschnitte nicht daher rühren, daß er
+        diese Art Ellipsen zu erzeugen nicht kennt.  Vielmehr darf man
+        annehmen, daß er die Cylinderschnitte unerwähnt gelassen
+        hat, einmal weil sie an sich nur geringe Schwierigkeiten darbieten,
+        und zweitens weil seine Behandlung der Kegelschnitte
+        eine einfache Anleitung zur entsprechenden Behandlung der
+        Cylinderschnitte giebt.  Serenus ist dieser Anleitung nur gefolgt.
+    </p>
+    <p>
+        Im ganzen dürfen wir gewiß annehmen, daß das Studium
+        des Cylinders so weit fortgeschritten war, daß man die Sätze
+        über Cylinder kannte und die Aufgaben über Cylinder lösen
+        konnte, welche nach moderner Auffassung als Grenzformen
+        derjenigen Sätze und Aufgaben über Kegel dargestellt werden
+        würden, welche die griechischen Schriftsteller, wie wir gesehen
+        haben, kannten und behandelten.
+    </p>
+    <p>
+        Die Alten sind indessen nicht bei Kegel- und Cylinderflächen
+        stehen geblieben, sondern bei <em>Archimedes</em> treffen
+        wir in der Schrift über Konoide und Sphäroide auch Untersuchungen
+        über <em>Umdrehungsparaboloide</em>, die er rechtwinklige
+        Konoide nennt, über <em>Umdrehungshyperboloide</em>,
+        gebildet durch Umdrehung <em>um die erste Axe</em>, die er stumpfwinklige
+        Konoide nennt, und <em>Umdrehungsellipsoide</em>, die
+        er Sphäroide nennt und näher als länglich oder breit bezeichnet,
+        je nachdem die Umdrehungsaxe die große oder kleine Axe
+        der Meridiankurve ist.  Wenn wir im Folgenden von Paraboloiden,
+        Hyperboloiden und Ellipsoiden sprechen, so meinen wir
+        <!-- page 417 (PDF 434) -->
+        diese Umdrehungsflächen.  Das Ziel, welches Archimedes' Untersuchungen
+        verfolgen, ist die Berechnung der Volumina von den
+        Segmenten, welche zwischen den Flächen und Ebenen abgeschnitten
+        werden, und hierin <em>kann</em> wenigstens der Grund dafür
+        liegen, daß er die Flächen, welche durch Umdrehung um die
+        zweite Axe der Hyperbel hervorgebracht werden, nicht auch
+        behandelt hat.  Über die Volumenbestimmungen werden wir
+        im <xref ref="ch20" text="custom">folgenden Abschnitt</xref> sprechen; hier wollen wir nur die allgemeinen
+        Eigenschaften hervorheben, die Archimedes bei den
+        Volumenbestimmungen benutzt und deshalb mit angeführt hat.
+    </p>
+    <p>
+        Archimedes untersucht alle <em>elliptischen Schnitte</em> der
+        genannten Flächen vollständig und beweist, daß dieselben
+        ähnlich werden, wenn ihre Ebenen parallel sind.  Elliptisch
+        werden alle Schnitte an Paraboloiden, welche der Axe nicht
+        parallel sind, und alle Schnitte an Hyperboloiden, deren Ebenen
+        alle Erzeugenden des Asymptotenkegels schneiden.  Daß diese
+        sowohl wie alle Schnitte am Ellipsoid wirklich Ellipsen werden,
+        wird [in 12, 13 und 14] auf gleichartige und mit Archimedes'
+        Bestimmung von Schnitten an Kegeln vollkommen übereinstimmende
+        Weise mit Hülfe des <em>Potenzsatzes</em> bewiesen.
+    </p>
+
+    <!-- Original: Fig. 72 -->
+    <figure xml:id="ch19-figure-72">
+        <caption/>
+        <image source="ch19-figure-72" width="45%">
+            <description>
+                <p>
+                    An arc of a conic, opening downward, with its highest point <m>A</m>.  The vertical
+                    axis <m>AC</m> runs down from <m>A</m> to <m>C</m>.  A second vertical line runs down from
+                    <m>L</m>, a point of the curve to the left of <m>A</m>, through <m>P</m>.  The horizontal
+                    chord <m>MM_1</m> passes through <m>P</m> and crosses the axis; the chord <m>NN_1</m>, from
+                    <m>N</m> on the left part of the curve to <m>N_1</m> far down on the right part, also passes
+                    through <m>P</m> and crosses the axis below the horizontal chord.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Stellt nämlich <xref ref="ch19-figure-72" text="custom">Fig. 72</xref> den Meridian dar, der auf dem zu
+        untersuchenden Schnitte senkrecht steht, und <m>NN_1</m> die Projektion
+        des Schnittes auf dessen Ebene, so wird die in <m>P</m> errichtete
+        Ordinate <m>y</m> des Schnittes, wenn man durch dieselbe einen auf
+        der Umdrehungsaxe senkrechten Schnitt legt, der in <m>MM_1</m>
+        projiciert ist, bestimmt durch
+        <!-- page 418 (PDF 435) -->
+        <md>
+            y^2 = MP \cdot PM_1 = \varkappa \cdot NP \cdot PN_1,
+        </md>
+        wo <m>\varkappa</m> der konstante Wert ist, den das Verhältnis <m>\frac{MP \cdot PM_1}{NP \cdot PN_1}</m>
+        nach dem Potenzsatz erhält.  Hieraus folgt, daß der Schnitt
+        eine Ellipse ist.
+    </p>
+    <p>
+        Da <m>\varkappa</m> nun nicht nur, wegen der Parallelität der Linien
+        <m>MM_1</m>, unverändert bleibt, wenn <m>P</m> die feste Linie <m>NN_1</m> durchläuft,
+        sondern auch wenn <m>NN_1</m> sich parallel mit sich selbst
+        bewegt, so ist hiermit zugleich bewiesen, daß die parallelen
+        elliptischen Schnitte unter einander ähnlich sind, weil das Verhältnis
+        <m>\varkappa</m> zwischen den Quadraten ihrer Axen unverändert bleibt.
+    </p>
+    <p>
+        Mit Rücksicht auf die hier gemachte Anwendung des
+        Potenzsatzes wollen wir bemerken, daß dieselbe zu der Ausdehnung
+        stimmt, in der dieser Satz aufgestellt werden konnte,
+        bevor Apollonius die regelmäßige Benutzung zusammengehöriger
+        Hyperbeläste eingeführt hatte.  Es müssen nämlich bei den
+        Hyperboloiden sowohl die Spuren der elliptischen Schnitte in
+        der auf ihnen senkrechten Meridianebene wie die Spuren der
+        Kreisschnitte den als Meridiankurve benutzten Hyperbelast selbst
+        schneiden.
+    </p>
+    <p>
+        An die Bestimmung der elliptischen Schnitte schließt sich
+        Archimedes' Bestimmung einer <em>Berührungsebene</em> dieser
+        Flächen.  Er bestimmt dieselbe als eine Ebene, welche eine
+        Tangente einer Meridiankurve enthält und senkrecht auf der
+        Meridianebene steht, und benutzt für den Beweis den Umstand,
+        daß diese Ebene, wenn sie mehr Punkte mit der Fläche
+        gemeinsam hätte, die Fläche in einer Ellipse schneiden müßte.
+        Seine Beweisführung weicht also nicht viel ab von der, welche
+        sich darauf gründen läßt, daß die genannten Ebenen die Fläche
+        in einer Ellipse schneiden, die in einen Punkt zusammenschrumpft.
+        Zugleich stützt er sich aber auf einige Sätze (bei
+        denen zu verweilen hier kein Grund vorliegt), die davon handeln,
+        welche Stücke schneidender Geraden innerhalb oder
+        außerhalb der Flächen fallen.  Aus der Bestimmung der Berührungsebenen
+        leitet er ab, daß die Linie eines Ellipsoids,
+        welche die Berührungspunkte paralleler Berührungsebenen mit
+        einander verbindet, ein Durchmesser ist [15<ndash/>17].
+    </p>
+    <p>
+        <!-- page 419 (PDF 436) -->
+        Außer der allgemeinen Bestimmung elliptischer Schnitte
+        giebt Archimedes noch die Bestimmung gewisser besonderer
+        Schnitte.  Obgleich die hierher gehörenden Sätze [in 11] den
+        anderen vorangehen und in 15<ndash/>17 benutzt sind, so erwähnen
+        wir sie doch zuletzt, weil Archimedes sie für einfach genug
+        hält, um ihren Beweis fortlassen zu können, während wir nur
+        durch die Beweise für seine nachfolgenden Sätze uns eine zuverlässige
+        Meinung darüber bilden können, wie er sie bewiesen
+        haben will.
+    </p>
+    <p>
+        Diese unbewiesenen Sätze sagen aus: 1) ebene Schnitte
+        parallel der Axe eines Paraboloids sind Parabeln, die der Meridiankurve
+        kongruent sind; 2) ebene Schnitte parallel der Axe
+        eines Hyperboloids sind Hyperbeln, welche der Meridiankurve
+        ähnlich sind; 3) ebene Schnitte durch den Mittelpunkt eines Hyperboloids
+        sind Hyperbeln; 4) ebene Schnitte parallel der Axe
+        eines Ellipsoids sind Ellipsen, die der Meridiankurve ähnlich sind.
+    </p>
+    <p>
+        Wenn Archimedes keinen Beweis für diese Sätze angeführt
+        hat, so darf man zunächst schließen, daß er sie nicht durch
+        einen Kunstgriff bewiesen haben wollte.  Seine Beweisführung
+        ist deshalb sicherlich in allem wesentlichen auf dieselben Principien
+        gegründet gewesen, wie seine früheren Bestimmungen
+        von Schnitten an Kegelflächen und die später folgende, von
+        uns schon besprochene Bestimmung der elliptischen Schnitte
+        an Umdrehungsflächen.  Bei diesen letzteren wird der Potenzsatz
+        benutzt; aber dieser ist ein Mittel, das nur dem zu Gebote
+        stand, der etwas tiefer in die Lehre von den Kegelschnitten
+        eingedrungen war; Archimedes hält es deshalb für
+        notwendig an denselben zu erinnern, bevor er ihn anwendet
+        [in 3].  Wenn nun Archimedes, bevor er die hierauf gegründeten
+        allgemeinen Untersuchungen der elliptischen Schnitte vorgenommen
+        hat, den hierin speciell einbegriffenen Satz über
+        Schnitte parallel der Umdrehungsaxe des Ellipsoids als besonders
+        leicht zu beweisen betrachtet, so muß der Grund dafür
+        der sein, daß der specielle Fall des Potenzsatzes, der hier benutzt
+        werden soll, eben nur die Axengleichung der Ellipse oder
+        eine einfache Umformung derselben ist.  Um die beiden vorhergehenden
+        Sätze mittels des Potenzsatzes beweisen zu können,
+        <!-- page 420 (PDF 437) -->
+        müßte er die allgemeine Form gekannt haben, die derselbe erst
+        durch Apollonius erhalten hat; aber auch hier kommt der Potenzsatz
+        selbst nicht zur Verwendung, sondern besondere Formen
+        und Grenzfälle desselben, die wohl bekannt waren.  Die Beweise,
+        welche Archimedes wirklich durchgeführt hat, geben also ausreichende
+        Erläuterungen darüber, wie seine Leser seinen Absichten
+        gemäß die Behauptungen zu beweisen hatten, die er
+        ohne Beweis anführt.  Dem entsprechend gelangen wir zu
+        folgenden Beweisen.
+    </p>
+    <p>
+        1) <xref ref="ch19-figure-72" text="custom">Fig. 72</xref> möge eine Meridiankurve eines Paraboloids mit
+        der Axe <m>AC</m> darstellen, und <m>LP</m> sei die Projektion eines senkrecht
+        zur Meridianebene und parallel der Axe geführten
+        Schnittes.  Ist <m>P</m> ein beliebiger Punkt von der Spur dieses
+        Schnittes, und steht <m>MPM_1</m> senkrecht auf der Axe, so wird
+        die Ordinate <m>y</m> der in <m>P</m> projicierten Punkte des Schnittes wie
+        früher bestimmt durch <m>y^2 = MP \cdot PM_1</m>.  Um diesen Ausdruck
+        weiter umformen zu können, wollen wir die Koordinaten der
+        Parabelpunkte <m>M</m> und <m>L</m>, bezogen auf Axe und Scheitelpunkt
+        der Parabel, mit <m>z</m>, <m>x</m> und <m>z'</m>, <m>x'</m> bezeichnen.  Dann erhält man
+        <m>y^2 = x^2 - x'^2</m>.  Bedeutet <m>p</m> den Parameter der Parabel, so ist
+        ferner:
+        <md>
+            1 = \frac{x^2}{pz} = \frac{x'^2}{pz'} = \frac{y^2}{p(z - z')} = \frac{y^2}{p \cdot LP},
+        </md>
+        woraus die Richtigkeit der aufgestellten Behauptung hervorgeht.
+    </p>
+    <p>
+        2) Ist die Fläche ein Hyperboloid, so haben wir in diesem
+        Beweise nur die Gleichung der Parabel mit der der Meridianhyperbel
+        zu vertauschen.  Bezeichnet <m>a</m> die Länge der ersten Axe
+        und <m>\varkappa</m> eine Konstante <m>\left(\frac{p}{a}\right)</m>, so erhalten wir:
+        <md>
+            <mrow>\varkappa \amp = \frac{x^2}{z(z + a)} = \frac{x'^2}{z'(z' + a)} = \frac{y^2}{(z - z')(z + z' + a)}</mrow>
+            <mrow>\amp = \frac{y^2}{(z - z')(z - z' + a + 2z')};</mrow>
+        </md>
+        hieraus ergiebt sich, da <m>z'</m> konstant ist, daß der Schnitt eine
+        Hyperbel wird; diese ist der Meridianhyperbel ähnlich, da die
+        <!-- page 421 (PDF 438) -->
+        Konstante <m>\varkappa</m> dieselbe bleibt.  Der vierte Satz wird auf ganz
+        dieselbe Weise bewiesen.
+    </p>
+    <p>
+        3) In dem Beweise dafür, daß Schnitte durch den Mittelpunkt
+        eines Hyperboloids Hyperbeln sind, wird es natürlich
+        sein, in unserer Umformung der Gleichung, welche die Alten
+        der Hyperbel gaben, den Mittelpunkt zum Anfangspunkt genommen
+        zu denken.  Bedienen wir uns im übrigen derselben Bezeichnungen,
+        so haben wir für den Punkt <m>M</m>
+        <md>
+            x^2 = \varkappa\left(z^2 - \frac{a^2}{4}\right).
+        </md>
+        Lassen wir nun <m>x'</m> die auf dasselbe Koordinatensystem bezogene
+        Ordinate des Punktes <m>P</m> von der Spur der Schnittebene
+        bezeichnen, so ergiebt sich <m>x' = \alpha z</m>, wo <m>\alpha</m> eine Konstante bedeutet.
+        Folglich wird
+        <md>
+            y^2 = x^2 - x'^2 = (\varkappa - \alpha^2)z^2 - \varkappa\frac{a^2}{4}.
+        </md>
+        Da <m>z</m> der Abscisse des Punktes <m>P</m> von der Spur des Schnittes
+        proportional ist, und da <m>\alpha^2 \lt \varkappa</m>, so wird hierdurch ausgedrückt,
+        daß der Schnitt eine Hyperbel ist.
+    </p>
+    <p>
+        Die hier geführten Beweise sind so dargestellt, daß die
+        Übertragung in die Darstellungsform der Alten an keiner Stelle
+        schwierig sein kann.  Weitere Vermutungen über Einzelheiten
+        dieser Form anzustellen ist kein Grund vorhanden, da Archimedes,
+        weil er selbst keine Beweise aufstellt, es unterlassen
+        hat, einer einzelnen Form den Vorzug zu geben.  Wir wollen
+        nur bemerken, daß diese Beweise, wenn sie im Stile der Alten
+        durchgeführt werden sollen, zum Teil weitläufiger werden dürften
+        als diejenigen sind, welche Archimedes für die allgemeineren
+        Sätze über die elliptischen Schnitte führt; denn bei diesen konnte
+        er den Potenzsatz benutzen.  Dies kann vielleicht dazu beigetragen
+        haben, daß Archimedes diese Beweise fortgelassen hat;
+        dabei setzen wir voraus, daß er die Weitläufigkeit, welche der
+        Beweis seiner Behauptungen erforderte, nicht als von sachlichen
+        Schwierigkeiten herrührend betrachtete.  Derartige
+        Schwierigkeiten können die einfachen Formen für die Gleichungen
+        der Kegelschnitte und die Umformungen, welche hier nötig
+        waren, solchen Lesern nicht dargeboten haben, welche zu jener
+        <!-- page 422 (PDF 439) -->
+        Zeit seinen Arbeiten im ganzen gewachsen waren; merkwürdig
+        ist dagegen der Umstand, daß er auch die räumlichen Operationen,
+        welche in Wirklichkeit eine analytische Geometrie mit
+        drei Dimensionen darstellen, für so selbstverständlich hält, daß
+        er die hierauf gegründeten Beweise den Lesern überläßt.
+    </p>
+    <p>
+        Diese <em>analytische Geometrie mit drei Dimensionen</em>,
+        welche Archimedes auf Untersuchungen sowohl der Schnitte
+        an Kegeln als der Schnitte an den drei Umdrehungsflächen
+        anwendet, stimmt vollkommen überein mit der analytischen Geometrie
+        mit zwei Dimensionen, welche die Alten auf Untersuchungen
+        der Kegelschnitte anwenden.  Bei dieser letzteren
+        wird die Ordinate eines Punktes in der Regel als Funktion
+        der Lage ihres Fußpunktes auf der Abscissenaxe bestimmt,
+        weniger als Funktion der von einem bestimmten Anfangspunkt
+        an gerechneten Abscisse.  Auf dieselbe Weise wird die Ordinate
+        eines Punktes im Raume, die <!-- As printed: "wie" (for "wir") -->wie hier <m>y</m> genannt haben,
+        als Funktion der Lage ihres Fußpunktes in der Grundebene
+        bestimmt.  Die Gleichung einer Umdrehungsfläche oder einer
+        Kreiskegelfläche wird demnach bestimmt durch
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch19-eq-1" number="yes">y^2 = MP \cdot PM_1,</mrow>
+        </md>
+        wo <m>P</m> den Fußpunkt der Ordinate bezeichnet und <m>M</m> und <m>M_1</m>
+        die Punkte sind, in denen eine Linie, welche in der Grundebene
+        durch <m>P</m> in einer gewissen gegebenen Richtung gezogen
+        ist, eine Meridiankurve oder zwei feste Geraden schneidet.  Von
+        der durch eine gegebene Ellipse als Leitkurve in Satz 7 und 8
+        des hier erwähnten Werkes bestimmten Kegelfläche läßt sich
+        auf ähnliche Weise sagen, daß sie durch die Gleichung
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch19-eq-2" number="yes">\frac{y^2}{NP \cdot PN_1} = \text{constans}</mrow>
+        </md>
+        dargestellt werde, wo auch <m>N</m> und <m>N_1</m> auf zwei Geraden gleiten.
+        Archimedes' Beweise für die Beschaffenheit der ebenen Schnitte
+        bestehen in Umwandelungen einer dieser beiden Formen für
+        die Gleichung einer Fläche in die andere, oder in der Umwandelung
+        der Gleichung <xref ref="ch19-eq-2" text="custom">(2)</xref> in eine neue Gleichung von derselben
+        Form.
+    </p>
+    <p>
+        Die Voraussetzungen sowohl, welche wir Archimedes in
+        <!-- page 423 (PDF 440) -->
+        Betreff der Fähigkeit seiner Leser, dieses Verfahren selbst anzuwenden,
+        haben machen sehen, als auch die Voraussetzungen,
+        welche er, wie wir gesehen haben, hinsichtlich der Bekanntschaft
+        seiner Leser mit dem Apparate machte, der bei der Anwendung
+        dieses Verfahrens auf Kegelflächen benutzt wird, zeigen
+        uns, daß dasselbe vor seiner Zeit nicht unbekannt gewesen
+        sein kann, sondern daß es wenigstens auf verschiedene Schnitte
+        an Umdrehungskegeln angewandt worden sein muß.  Wenn
+        man nun in den überlieferten Mitteilungen über verlorene
+        Schriften nach einer Schrift sucht, die diese Voraussetzungen
+        erfüllt haben kann, so wird man<!-- a blot stands between "man" and "schon" --> schon durch den Namen
+        dahin gebracht an <em>Euklids Oberflächenörter</em> zu denken.
+        Eine genauere Untersuchung der wenigen erhaltenen Angaben
+        über diese Schrift wird<!-- a speck stands after "wird" --> es wahrscheinlich machen, daß das
+        soeben erwähnte Verfahren wirklich darin benutzt worden ist
+        und nicht ausschließlich auf Umdrehungskegel Anwendung gefunden
+        hat.
+    </p>
+    <p>
+        An Quellen für die Kenntnis des Inhaltes von Euklids beiden
+        Büchern über Oberflächenörter haben wir zunächst ihren Namen
+        und ihren Platz in Pappus' Verzeichnis derjenigen Schriften,
+        welche zur antiken analytischen Geometrie gehören.  <foreign xml:lang="el">τόπος πρὸς
+        ἐπιφανείᾳ</foreign> bedeutet nach den Angaben, welche im ganzen über
+        die <foreign xml:lang="el">τόποι</foreign><!-- Original: footnote 1 --><fn>
+        Ich kann mich in dieser Sache im ganzen auf die betreffenden Bemerkungen
+        von <em>Heiberg</em> (<pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>,
+        S. 79<ndash/>83) beziehen, ohne doch allen von ihm ausgeführten Einzelheiten
+        beizupflichten.  So meine ich, daß, gerade wenn der Name eine solche
+        Allgemeingültigkeit besitzt, daß man von ihm auf den Inhalt der
+        Schrift schließen kann, kein Grund vorliegt zu glauben, es sei jedesmal
+        Euklids Schrift gemeint, wenn dieselbe Bezeichnung gebraucht
+        wird.  Einen besonderen Grund dies zu bezweifeln hat man da, wo von
+        <em>transscendenten</em> Flächen die Rede ist; denn diese dürften kaum
+        in einer Schrift behandelt worden sein, die Pappus zum <foreign xml:lang="el">τόπος ἀναλυόμενος</foreign>
+        rechnet.  Es scheint indessen, als ob Heiberg sich habe verleiten
+        lassen zu übersehen, daß dies der Fall ist an der Stelle, die er
+        besonders hervorhebt (Pappus, Ausg. v. Hultsch. S. 258, 24), und zwar
+        aus dem Umstande, daß <em>Hultsch</em> in seiner Ausgabe (S. 260, 13<ndash/>14)
+        eine Fläche, deren Benennung sich aus den Handschriften nicht erkennen
+        läßt, <em>cylindrisch</em> genannt hat, obgleich dieselbe offenbar
+        <!-- page 424 (PDF 441): the footnote continues -->
+        eine windschiefe Schraubenfläche ist, nämlich ganz dieselbe, die hinterher
+        auf eine etwas weniger einfache Weise bestimmt und dann
+        Plektoide genannt wird.</fn> der Alten vorliegen, einen geometrischen Ort für
+        <!-- page 424 (PDF 441) -->
+        einen Punkt im Raume, der einer Bedingung unterworfen ist,
+        <mdash/> vielleicht zugleich für eine bewegliche Gerade<!-- Original: footnote 1 --><fn>
+        Pappus, Ausg. v. Hultsch, S. 362, 3.</fn> <mdash/> also einen
+        Ort, der eine Oberfläche wird.  Da zugleich die Schriften in Pappus'
+        Verzeichnis, welche die Planimetrie betreffen, nur gerade Linien,
+        Kreise und Kegelschnitte behandeln, so muß man annehmen,
+        daß Euklid in den Oberflächenörtern nur solche geometrische
+        Örter behandelt hat, welche Ebenen (?), Kugeln, Kegel und
+        Cylinder werden, sowie andere Flächen zweiter Ordnung, <em>falls</em>
+        ihm solche bekannt waren.
+    </p>
+    <p>
+        Wenn man nun mit diesen Voraussetzungen genauere Aufschlüsse
+        in <em>Pappus'</em> Hülfssätzen<!-- Original: footnote 2 --><fn>
+        Ausg. v. <!-- As printed: "Hultch" -->Hultch, S. 1004 ff.</fn> zu der verlorenen Schrift
+        sucht, so muß man zunächst darauf achten, wie nahe die im
+        <em>ersten Hülfssatze</em> gebrauchten Ausdrücke denjenigen kommen,
+        welche man in einer Darstellung von Archimedes' analytisch-stereometrischer
+        Methode benutzen würde.
+    </p>
+    <p>
+        Dieser Hülfssatz, den man bis dahin für unverständlich
+        gehalten hat, ist vor kurzem von <em>Tannery</em><!-- Original: footnote 3 --><fn>
+        <pubtitle>Bulletin des Sciences math.</pubtitle> 2me série, T. VI. S. 149.</fn> etwa auf folgende
+        Weise interpretiert worden, die fast nur eine Änderung der
+        Figur verlangt:
+    </p>
+    <p>
+        <q>Ist (<xref ref="ch19-figure-73" text="custom">Fig. 73</xref>) <m>AB</m> eine gerade Linie und <m>CD</m> einer gegebenen
+        Geraden parallel, und ist das Verhältnis <m>\frac{AD \cdot DB}{DC^2}</m> gegeben, so liegt <m>C</m>
+        auf einem Kegelschnitt.  Bewegt sich
+        nun die gerade Linie <m>AB</m>, und sind
+        <m>A</m> und <m>B</m> nicht mehr gegeben, sondern
+        bewegen sie sich auf geraden Linien
+        <m>AE</m> und <m>EB</m> von gegebener Lage,
+        so befindet sich der oberhalb der
+        Ebene liegende Punkt <m>C</m> auf einer der Lage nach gegebenen
+        Fläche.</q>
+    </p>
+
+    <!-- Original: Fig. 73 (printed at the left of the quotation above, which runs round it) -->
+    <figure xml:id="ch19-figure-73">
+        <caption/>
+        <image source="ch19-figure-73" width="30%">
+            <description>
+                <p>
+                    Two lines meet at the point <m>E</m> at the top: one runs down to the left through
+                    <m>A</m>, the other down to the right through <m>B</m>, both a little beyond these points.
+                    The horizontal segment <m>AB</m> joins them, with <m>D</m> on it left of the middle.  From
+                    <m>D</m> a short segment <m>DC</m> rises up and to the left, ending at <m>C</m> inside the
+                    triangle <m>AEB</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <!-- page 425 (PDF 442) -->
+        Nach dieser Lesart wird hier ausgesagt, daß ein gewisser
+        geometrischer Ort, dargestellt auf dieselbe Weise wie bei
+        Archimedes (mit Ausnahme des Umstandes, daß die Linie <m>AB</m>,
+        statt sich parallel mit sich zu bewegen, dieselbe Länge behält),
+        eine <mdash/> nicht näher bestimmte <mdash/> Fläche ist.  Ein solcher Satz
+        stimmt zu denen, welche Pappus an anderen Orten <!-- As printed: "aufstelt" -->aufstelt
+        und beweist<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 260, 1; 262, 16.</fn>, und die aussagen, daß gewisse geometrische
+        Örter für Punkte im Raume Kurven sind.  Die Fläche, zu
+        der man hier gelangt, ist indessen sehr kompliciert und die
+        Untersuchung derselben war deshalb von zu geringem Nutzen,
+        als daß wir annehmen dürften, Euklid habe sich in seiner
+        Schrift sonderlich lange bei derselben aufgehalten.  Es ist möglich,
+        daß er er <!-- As printed: "er er" --> den erwähnten geometrischen Ort gelegentlich
+        genannt hat, und daß Pappus sich darum verpflichtet gefühlt hat
+        anzugeben, daß dieser Ort eine Fläche wird.  Auch ist es möglich,
+        daß Pappus (oder der Verfasser des Hülfssatzes) aus irgend
+        einem Umstande in Euklids Schrift Veranlassung genommen hat
+        diesen Ort zu erwähnen.
+    </p>
+    <p>
+        In beiden Fällen würde die nächstliegende Veranlassung
+        darin bestehen können, daß Euklid in seiner Schrift den speciellen
+        Fall untersucht hat, wo die Linien parallel sind, wo
+        also die Fläche eine Cylinderfläche wird, hervorgebracht durch
+        den mit <m>AB</m> sich bewegenden Kegelschnitt.  Wie aus der Sorgfalt
+        hervorgeht, mit der Archimedes bemüht ist kreisförmige Grundflächen
+        für die Kegel- und Cylinderflächen zu finden, auf die
+        er stößt, hat diese Fläche das, was die Alten unter der krummen
+        Oberfläche eines Cylinders verstanden, doch nur dann
+        sein können,<!-- the mark after "können" looks like a full stop, probably a comma without its tail --> wenn der Cylinder sich zwischen zwei kreisförmigen
+        Schnitten abschneiden ließ, wenn also der bewegliche
+        Kegelschnitt eine Ellipse war.  In diesem letzten Falle konnte
+        es auch nicht schwierig sein die Kreisschnitte zu bestimmen,
+        wenn man nur anfänglich<!-- Original: footnote 2 --><fn>
+        Archimedes löst, wie bereits erwähnt, dieselbe Aufgabe in Satz 9 des
+        Buches über Konoide und Sphäroide, wenn auch nur in einem speciellen
+        <!-- page 426 (PDF 443): the footnote continues -->
+        Falle, der indessen allein mit Rücksicht auf das Zeichnen der
+        Figur eine wirkliche Erleichterung mit sich bringt.</fn> einen Schnitt senkrecht zur Erzeugenden
+        des Cylinders legte.  Daß dieser Schnitt eine Ellipse
+        <!-- page 426 (PDF 443) -->
+        ist, und daß ferner ein auf zweckmäßige Weise durch die
+        große Axe oder parallel der großen Axe dieser Ellipse gelegter
+        Schnitt ein Kreis ist, ließ sich demnächst durch dasselbe Verfahren
+        darthun, welches Archimedes sowohl auf Kegel- wie auf
+        Cylinder- und Umdrehungsflächen anwendet.  Der Umstand,
+        daß parabolische und hyperbolische Cylinder von den Alten
+        nicht als Cylinderflächen aufgefaßt wurden, spricht übrigens
+        nicht absolut gegen die Möglichkeit, daß solche Flächen in
+        Euklids Schrift untersucht worden sind.
+    </p>
+    <p>
+        Wie bekannt kann das hier erwähnte Fehlen von Kreisschnitten
+        nur eintreten bei Cylinderflächen, und nicht bei Kegelflächen.
+        Hierin könnte eine Aufforderung liegen, die Veranlassung
+        zum Hülfssatze etwas ferner zu suchen und anzunehmen,
+        daß auch in Euklids eigenen Untersuchungen die Linien,
+        auf denen <m>A</m> und <m>B</m> liegen sollen, beliebig gewesen sind, daß
+        aber die Linie <m>AB</m>, statt eine konstante Länge zu besitzen,
+        <!-- As printed: "ein gegebene" -->ein gegebene Richtung gehabt habe.  Die von ihm untersuchten
+        Flächen sind dann im allgemeinen Kegelflächen gewesen.
+    </p>
+    <p>
+        Vielleicht dürfte es selbst erlaubt sein eben diesen Hülfssatz
+        dahin zu ändern und anzunehmen, daß er von demselben
+        Herausgeber, der die Figur mißhandelt hat, noch weiter mißhandelt
+        worden sei; in solchem Falle braucht Tannerys Restitution,
+        welche die nächstliegende ist, nicht die richtige zu
+        sein.  In der That würde es etwas überraschend sein, eine so
+        komplicierte Fläche wie die ist, die man bei konstanter Länge
+        von <m>AB</m> erhält, unter den Hülfssätzen in Pappus' siebentem Buche
+        zu finden, die sich sonst niemals, ebenso wenig wie die kommentierten
+        Schriften, über Formen des zweiten Grades erheben.
+        Eine Änderung des Inhaltes, dahin gehend, daß <m>AB</m> sich selbst
+        parallel bliebe und sich von einer der beiden festen Linien
+        bis zur anderen erstreckte, würde kaum große Änderungen des
+        Textes beanspruchen.  Die Veranlassung zum Hülfssatze würde
+        dann darin bestehen können, daß Euklid dieselben Oberflächenörter
+        <mdash/> vielleicht allerdings in beschränkter Weise <mdash/> untersuchte
+        <!-- page 427 (PDF 444): "unter-" ends page 426, "suchte" begins page 427 -->
+        und fand, daß sie Kegelflächen seien, daß aber Pappus
+        der Meinung war, es müsse vor einer Untersuchung, <em>was für</em>
+        Flächen diese Örter seien, hervorgehoben werden, daß sie
+        überhaupt Flächen seien.  Wenn am Schlusse des Hülfssatzes
+        gesagt wird, daß dies <q>bewiesen sei</q>, so kann man dabei an
+        die Anfangsworte denken, die in der That einen Beweis enthalten,
+        oder daran, daß Euklid durch den Beweis, daß der
+        Ort eine Kegelfläche ist, auch bewiesen hat, daß er eine
+        Fläche ist.
+    </p>
+    <p>
+        Indessen möchte ich doch nicht die Annahme wagen, daß
+        Euklid die Kegelflächen in <em>so großer</em> Allgemeinheit behandelt
+        hat, wie sich auf diesem Wege ergeben würde, wenn
+        die Ordinate <m>CD</m> eine ganz beliebige Richtung haben soll.
+        Was mich hiervon abhält, ist nicht gerade der Umstand, daß
+        dann bereits Euklid alle möglichen Schnitte auch an schiefen
+        Kegeln gekannt haben müßte.  Meine Bedenken rühren vielmehr
+        daher, daß dann bereits Euklid die Kreisschnitte an
+        jedem Kegel mit einem Kegelschnitt als Leitkurve hätte müssen
+        bestimmen können.  Denn um das zu können, wäre zunächst
+        die Bestimmung der Hauptschnitte des Kegels, die von einer
+        kubischen Gleichung abhängen, erforderlich gewesen.  Allerdings
+        war man nach meiner Meinung bereits zu Euklids Zeit in der
+        Behandlung körperlicher Aufgaben durch körperliche Örter wohl
+        bewandert; aber die hier berührte Aufgabe ist von zu großer
+        Bedeutung, als daß sie in der gesamten Litteratur des Altertums
+        gar keine Spuren hätte hinterlassen können, wenn schon
+        <em>Euklid</em> sie gelöst hatte.  Hatte Euklid sie gelöst, so würde
+        Archimedes sich gewiß damit begnügt haben auf ihn zu verweisen
+        statt selbst Kreisschnitte in dem speciellen Falle zu
+        bestimmen, wo bereits ein Hauptschnitt bekannt war.
+    </p>
+    <p>
+        Wir gelangen also nicht zu voller Klarheit über den Hülfssatz
+        und über den Satz bei Euklid, zu dem derselbe gehört.
+        Was wir über seine Beschaffenheit gesagt haben, trägt indessen
+        jedenfalls dazu bei die Vermutung zu stützen, daß Euklids
+        beide Bücher über Oberflächenörter neben anderen Untersuchungen
+        auch solche über Örter enthielten, die Cylinder-
+        oder Kegelflächen waren, daß diese dargestellt und durch Benutzung
+        <!-- page 428 (PDF 445) -->
+        der Darstellung auf ebensolche analytisch-stereometrische
+        Weise untersucht waren wie bei Archimedes.  Der Hülfssatz
+        bestätigt also durchaus die Vermutung, daß die Voraussetzungen,
+        welche Archimedes in der Schrift über Konoide und Sphäroide
+        mit Bezug auf methodische Auffassung und besondere Vorkenntnisse
+        seiner Leser macht, aus Euklids Oberflächenörtern
+        zu entnehmen waren.  Eben diese Voraussetzungen, auf die
+        wir schon hingedeutet haben, dürften deshalb vielleicht am
+        besten auf Einzelheiten schließen lassen, die in der letztgenannten
+        Schrift enthalten waren.
+    </p>
+    <p>
+        Wenn man nun auf diesem Wege zu dem Ergebnis gelangt
+        ist, daß Euklid aller Wahrscheinlichkeit nach sich in seiner
+        Schrift mit Kegelflächen, diese als geometrische Örter aufgefaßt,
+        beschäftigt hat, so wird man dadurch auch auf eine Vermutung
+        über das gebracht, was Pappus mit seinem zweiten
+        Hülfssatz beabsichtigt hat.  Dieser, der uns bereits manche
+        Dienste bei unseren Untersuchungen über die Bekanntschaft
+        der Alten mit Brennpunktseigenschaften geleistet hat, enthält
+        die vollständige Bestimmung der Kegelschnitte als Örter für
+        Punkte, deren Abstände von einem gegebenen Punkte (Brennpunkt)
+        und einer gegebenen Geraden (der entsprechenden Leitlinie)
+        in einem gegebenen Verhältnis stehen.  Waren nun diese
+        Örter zu Euklids Zeit vollständig bekannt (was gerade aus dem
+        Grunde, weil Pappus es für notwendig gehalten hat, Beweise
+        für dieselben hinzuzufügen, wahrscheinlich wird), so hat sich
+        gleichsam von selbst die Aufgabe dargeboten <em>den Ort für
+        Punkte</em> zu bestimmen, <em>deren Abstände von einer gegebenen
+        Geraden und einer gegebenen Ebene in gegebenen
+        Verhältnissen stehen</em>.
+    </p>
+    <p>
+        Wir sind imstande vollständig anzugeben, wie Euklid diese
+        Aufgabe gelöst haben kann, wenn er wirklich auf den Gedanken
+        kam, sich dieselbe zu stellen.  Durch den Hülfssatz wird der
+        Ort nämlich als eine Kegelfläche (nach unserem Sprachgebrauch)
+        bestimmt, die den Schnittpunkt zwischen der gegebenen Geraden
+        und der gegebenen Ebene zum Scheitelpunkt hat und
+        einen Kegelschnitt enthält, der in einer senkrecht auf der gegebenen
+        Geraden stehenden Ebene liegt und seinen Brennpunkt
+        <!-- page 429 (PDF 446) -->
+        in der Spur der gegebenen Geraden in dieser Ebene hat.  Daß
+        diese Kegelfläche wirklich auch dem entspricht, was die Alten
+        unter einer solchen verstanden, hat durch Bestimmung der
+        Kreisschnitte bewiesen werden müssen.  Da die Spitze des
+        Kegels senkrecht über dem Brennpunkt liegt, so hat diese Bestimmung
+        sich etwa ebenso wie bei Archimedes ausführen
+        lassen, während freilich dieser, der einen allgemeineren Fall
+        behandelte, sich nicht mit einem Hinweis auf Euklid begnügen
+        konnte.
+    </p>
+    <p>
+        Indessen ist die nächstliegende Ausdehnung der in Pappus'
+        zweitem Hülfssatze bestimmten geometrischen Örter auf den
+        Raum die Bestimmung des geometrischen Ortes für Punkte,
+        deren Abstände von einem gegebenen Punkte und einer gegebenen
+        Ebene in einem gegebenen Verhältnis stehen.  Diese
+        führt zu den Umdrehungsflächen zweiter Ordnung, welche
+        einen Brennpunkt haben, oder zu denselben, welche Archimedes
+        unter dem Namen <sq>Konoide und Sphäroide</sq> untersucht.  Es ist
+        bekannt, daß diese Untersuchungsmethode zugleich ein fruchtbares
+        Mittel zur Darstellung der Eigenschaften dieser Flächen
+        abgiebt.
+    </p>
+    <p>
+        <em>Chasles</em> hat deshalb mit gutem Grunde die Vermutung
+        aufgestellt, daß Euklids Schrift über Oberflächenörter über
+        diese drei Flächen gehandelt hat, und auch ich würde dieser
+        Vermutung vor der im Vorhergehenden festgehaltenen gewiß
+        den Vorzug gegeben haben, wenn man sich allein auf Pappus'
+        zweiten Hülfssatz hätte stützen müssen.  Sollte es unrichtig sein,
+        wenn ich mit Tannery den <em>ersten</em> Hülfssatz dahin gedeutet
+        habe, daß die Punkte <m>A</m> und <m>B</m> (<xref ref="ch19-figure-73" text="custom">Fig. 73</xref>) sich auf geraden
+        Linien bewegen müssen, so würde auch der erste Hülfssatz in
+        nicht höherem Grade auf Kegelflächen als auf irgendwelche
+        beliebige Flächen zweiter Ordnung hinweisen.  Wie jedoch
+        von den meisten Schriftstellern, die diese Frage später behandelt
+        haben, bemerkt worden ist, spricht ein Umstand, der
+        von Chasles selbst zu Gunsten seiner Ansicht angeführt wird,
+        erheblich gegen dieselbe, nämlich Archimedes' Behandlung
+        derselben drei Flächen.  Die ganze Art und Weise nämlich,
+        wie Archimedes diese Flächen, ihre Benennung und die zugehörigen
+        <!-- page 430 (PDF 447) -->
+        Definitionen einführt, deutet darauf hin, daß er
+        etwas neues darstellt.  Wenn er seine Untersuchungen auf
+        etwas specielles<!-- a speck stands after "specielles" --> richtet, nämlich auf die Volumina, die von
+        diesen Flächen <em>und von Ebenen</em><!-- "und von Ebenen" is set in italic, not letter-spaced --> begrenzt werden, so könnte
+        das allerdings darauf deuten, daß dieselben im voraus nach
+        anderen Richtungen untersucht worden seien; war das aber
+        der Fall, so mußte Archimedes sich, hier wie anderswo, damit
+        begnügen können einen Teil von dem, was doch nicht dem
+        eigentlichen Ziel, das er erreichen wollte, angehörte, als von
+        anderen Schriftstellern her bekannt anzuführen.  Besonders
+        hervorzuheben ist es, daß er von den Sätzen, für die er selbst
+        keinen Beweis giebt, <em>nicht</em> sagt, daß sie bekannt, sondern
+        daß sie leicht zu beweisen seien.
+    </p>
+    <p>
+        Vielleicht reichen diese Umstände nicht hin, um vollständig
+        zu entscheiden, ob Euklid gar nichts über Umdrehungsflächen
+        zweiter Ordnung angeführt hat; denn es wäre ja denkbar, daß
+        Archimedes das Material nicht genau in der Form, in der er
+        es gebrauchen mußte, vorgefunden habe.  Immerhin machen
+        sie Chasles' Annahme zu einer wenig wahrscheinlichen.  Ist
+        dieselbe nicht richtig, so deuten beide Hülfssätze auf eine Behandlung
+        von Kegel- und Cylinderflächen hin, die nicht bei
+        der primitivsten Bestimmung dieser Flächen als geometrischer
+        Örter stehen geblieben ist.  Jedoch steht der Annahme nichts
+        im Wege, daß auch Kugelflächen in derselben Schrift als
+        geometrische Örter bestimmt worden sind.
+    </p>
+    <!-- A wider space than between paragraphs stands before the next paragraph (PDF 447). -->
+    <p>
+        Welchen Gebrauch auch Euklid von der erwähnten analytisch-stereometrischen
+        Darstellung gemacht hat: jedenfalls hat
+        sich ergeben, daß <em>Archimedes</em> diese Darstellung mit so
+        großer Fertigkeit benutzte und ein solches Vertrautsein mit
+        derselben bei seinen Lesern voraussetzte, daß man erwarten
+        könnte, dieselbe werde auch seinen Nachfolgern einen hervorragenden
+        Nutzen gewährt haben.  Archimedes' eigene Beweisführung
+        für die Bestimmung elliptischer Schnitte läßt sich unmittelbar
+        anwenden auf alle möglichen ebenen Schnitte an allen
+        Umdrehungsflächen zweiter Ordnung, wenn man nur den durch
+        <!-- page 431 (PDF 448) -->
+        Apollonius vervollständigten Potenzsatz an Stelle der engeren
+        Form desselben Satzes setzt, die Archimedes benutzte.  Dasselbe
+        Verfahren läßt sich durch eine Wiederholung benutzen
+        für die Bestimmung aller möglichen ebenen Schnitte an jeder
+        Fläche zweiter Ordnung, wenn man dieselbe nur durch die
+        Gleichung
+        <md>
+            \frac{y^2}{MP \cdot PM_1} = \text{constans}
+        </md>
+        darstellt, wo <m>MM_1</m> eine Sehne eines Kegelschnittes bedeutet,
+        die sich parallel mit einer gegebenen Geraden bewegt, <m>P</m> einen
+        Punkt dieser Sehne und <m>y</m> die Länge einer von <m>P</m> aus in
+        gegebener Richtung gezogenen Ordinate.  Bei einer hierauf
+        gegründeten Untersuchung der Flächen zweiter Ordnung wird
+        man keinen ernstlichen Schwierigkeiten begegnen, bevor man
+        in dem Falle, wo die Ordinaten nicht senkrecht auf der Grundfläche
+        stehen, die Hauptschnitte bestimmen will.  Diese Schwierigkeiten
+        sind indessen dieselben, welche sich bei den Kegelflächen
+        darbieten, und zu deren Überwindung man, wenn
+        dieselbe auch Euklid nicht vollständig gelang, später bessere
+        Hülfsmittel erwarb.
+    </p>
+    <p>
+        Wenn wir dies nun angeführt haben, um den Wirkungsbereich
+        der beschriebenen Untersuchungsmethode zu zeigen,
+        die Archimedes mit vollständiger Beherrschung und so vielem
+        Glück anwandte, so müssen wir uns beeilen hinzuzufügen, daß,
+        abgesehen von Apollonius' Untersuchungen aller möglichen
+        Schnitte an Kegeln, in der überlieferten Litteratur sich keine
+        Andeutung findet, daß irgend ein späterer Schriftsteller des
+        Altertums die von Archimedes betretene Bahn weiter verfolgt
+        habe.  Wir besitzen durchaus keine Mittel, um zu entscheiden,
+        ob die Zeit des Verfalls eintrat, bevor ein anderer Forscher
+        wahrgenommen hatte, daß hier ein Boden bereitet sei, auf
+        dem man mit Leichtigkeit neue und reiche Früchte ernten
+        könne, oder ob solche Arbeiten vielleicht entstanden, aber verloren
+        gingen, weil sie zu hoch lagen für diejenigen Männer
+        des späteren Altertums, denen wir die überlieferten Schriften
+        und Angaben über verlorene Schriften aus der alten Zeit zu
+        <!-- page 432 (PDF 449) -->
+        verdanken haben.  Im zweiten Fall wäre es vielleicht wesentlich
+        der angesehene Name des Archimedes, der die Schrift über
+        Konoide und Sphäroide vor dem Untergange bewahrt hat.
     </p>
 </chapter>

@@ -1,0 +1,24 @@
+entry: ch2
+decisions:
+  - pdf_page: 56
+    where: "opening paragraph, 'man es ja durchaus natürlich'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at 300 dpi: 'durchaus' is set in ordinary upright roman, neither italic nor letter-spaced; the spaced emphases nearby ('in den Sätzen', 'definiert werden', 'bewiesen wird') are marked and this word is not."
+  - pdf_page: 65
+    where: "'Einen solchen Uuterschied habe ich nicht finden können'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: the page really prints 'Uuterschied' (a turned n), a printer's misprint. The transcription keeps it as printed, as the conventions require; it is not OCR damage."
+  - pdf_page: 78
+    where: "p. 61, paragraph 'Die fernere Umformung', inline y_1 (= α(a − x))"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the first letter in the bracket has the open, up-flicking tail and no stem that conventions.md gives for α; the second has the Latin a's upright stem and foot, matching 'AC = a' on the line above. The sense agrees: α is a proportionality factor, and α·a would be pointless if it meant a·a. The convention's shape description decides it; its 'Latin a by default' clause covers glyphs that have the a shape. The transcription's \\alpha(a - x) and its explanatory comment stay."
+summary: "All three findings were checked on the scan and rejected: 'durchaus' (PDF 56) is not emphasised, 'Uuterschied' (PDF 65) is a real misprint already kept as printed, and the α on PDF 78 really has the Greek shape. The transcription is unchanged."

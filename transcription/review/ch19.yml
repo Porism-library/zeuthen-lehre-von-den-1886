@@ -1,0 +1,17 @@
+entry: ch19
+decisions:
+  - pdf_page: 438
+    where: "Printed p. 421, proof 3), x' = αz, the display y^2 = ... and α^2 < ϰ"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi all four occurrences of the slope constant are Greek α: an open slanted loop with an upward-flicking tail and no stem. The Latin a in a^2/4 in both displays on this page has the stemmed form described in conventions.md. The convention goes by letter shape, and here the shape is clearly α."
+  - pdf_page: 442
+    where: "Printed p. 425, first paragraph, 'Es ist möglich, daß er er ...'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The transcription had 'er' three times around the as-printed comment. The page prints 'daß er er'. Now 'daß er er' with the comment saying the repetition is printed."
+summary: "Fixed one added word on PDF 442: 'er' had been written three times, and the page prints the doubled 'er er'. Rejected the α/a finding on PDF 438, because the scan clearly shows Greek α for the slope constant. Claude reported no findings."

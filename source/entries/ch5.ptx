@@ -1,8 +1,491 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 5. Apollonius' zweites Buch -->
+<!-- Printed heading: "Fünfter Abschnitt." with the subtitle "Apollonius' zweites Buch." below it in sans-serif type, partway down p. 104 after the end of the fourth Abschnitt. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "grofsen"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Raised ordinal endings ("2ten", "1sten", "7ten") are written on the line.  Square brackets with numbers ("[in 2]", "[10]") are the propositions of Apollonius' second book, as printed. -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Apollonius' zweites Buch</title>
+
+    <!-- page 104 (PDF 121) -->
     <p>
-        Not yet transcribed (printed pages 104-114).
+        Durch unser ausführliches Verweilen bei dem ersten Buch
+        von Apollonius' Kegelschnitten haben wir viel für das Verständnis
+        dieses Hauptwerkes und damit für das Verständnis der
+        ganzen antiken Lehre von den Kegelschnitten gewonnen.  Nicht
+        nur enthält das erste Buch, wie zu erwarten war, eine Grundlage,
+        auf der im Folgenden weiter gebaut wird, sondern die
+        Untersuchungen des ersten Buchs haben um ihr Ziel zu erreichen
+        sich so weit ausdehnen müssen, daß die Hauptschwierigkeiten
+        bei der Einführung besonderer Theorien, wie der der
+        konjugierten Durchmesser, bereits hier überwunden sind, und
+        daß sich reichlich Gelegenheit geboten hat die Hülfsmittel
+        kennen zu lernen, welche es teils den Vorgängern des Apollonius,
+        teils ihm selbst möglich gemacht haben die großen Resultate
+        zu erreichen, welche wir nach und nach kennen lernen
+        werden.
     </p>
+    <p>
+        Das werden wir nun zunächst bestätigt sehen durch Betrachtung
+        des zweiten und dritten Buchs, welche, wie teilweise
+        auch das vierte, nichts als eine <mdash/> wie Apollonius sagt <mdash/>
+        <q>vollständigere und allgemeinere</q> Darstellung früher bekannter
+        Dinge enthalten.  Das zweite Buch enthält nämlich zum großen
+        Teil solche Sätze und Aufgaben über konjugierte Durchmesser,
+        <!-- page 105 (PDF 122) -->
+        welche keine eigentlichen Schwierigkeiten verursachen konnten,
+        sobald die Hauptsätze des ersten Buchs einmal gefunden waren,
+        und das dritte Buch enthält, außer einem elementar-geometrischen
+        Anhang über Brennpunkte, einige Sätze (unter diesen das
+        schon bei Archimedes erwähnte sogenannte <q>Newtonsche Theorem</q>)
+        von so allgemeiner Natur, daß man schwer würde
+        begreifen können, wie dieselben ohne die Hülfsmittel der Gegenwart
+        erreicht werden konnten, wenn uns nicht das Studium
+        der Koordinatenmethode der Alten und im besonderen das des
+        Apollonischen Flächensatzes schon gezeigt hätte, daß auch die
+        Alten Mittel zur Ableitung solcher allgemeinen Sätze besaßen,
+        welche nicht an einzelne bestimmte Linien in der Ebene des
+        Kegelschnittes gebunden sind.
+    </p>
+    <p>
+        Im <em>zweiten Buch</em> ist die Lehre von den <em>konjugierten
+        Durchmessern</em> mit der Lehre von den <em>Asymptoten</em> und
+        <em>konjugierten Hyperbeln</em> verbunden.  Wir müssen also
+        vor allem die Hauptsätze betrachten, auf welche sich die Einführung
+        und Wichtigkeit dieser Begriffe, von denen der letzte
+        bereits am Schlusse des ersten Buchs definiert ist, gründet.
+    </p>
+    <p>
+        Die <em>Asymptoten</em> einer Hyperbel werden zuerst im Verhältnis
+        zu einem beliebigen Durchmesser <m>AC</m> (<xref ref="ch5-figure-22" text="custom">Fig. 22</xref>) als vom
+        Mittelpunkt ausgehende Linien bestimmt, welche auf der Tangente
+        im Endpunkte <m>C</m> des Durchmessers zu beiden Seiten dieses Punktes
+        die Stücke <m>BC = CD = \frac{b}{2}</m> abschneiden, wo wir mit <m>b</m> die
+        im ersten Buch definierte Länge (<m>\sqrt{p\cdot a}</m>) des der <m>BD</m> parallelen
+        Durchmessers bezeichnen.  Es wird gezeigt [2tes Buch 1], daß
+        die so bestimmten Linien <m>AB</m> und <m>AD</m> die Kurve nicht schneiden
+        können, und demnächst [in 2], daß sich durch den Mittelpunkt <m>A</m>
+        keine geraden Linien legen lassen, welche näher an die Hyperbel
+        fallen ohne sie zu schneiden.  Da die Asymptoten hierdurch
+        auf eine vom Durchmesser <m>AC</m> unabhängige Weise vollkommen
+        bestimmt worden sind, nämlich als die durch den Mittelpunkt
+        gezogenen Linien, welche der Hyperbel am nächsten liegen ohne
+        sie zu schneiden, so erhält man dieselben Asymptoten, einerlei
+        von welchem Durchmesser <m>AC</m> man auch ausgehen mag; die
+        Asymptoten müssen also [Satz 3] dieselben Eigenschaften mit
+        <!-- page 106 (PDF 123) -->
+        Beziehung auf ein beliebiges Paar konjugierter Durchmesser
+        haben, welche sie mit Beziehung auf diejenigen hatten, mit deren
+        Hülfe sie zuerst bestimmt wurden [in 1].
+    </p>
+    <p>
+        Die Beweise für die beiden
+        Sätze [1 und 2] stimmen trotz
+        ihrer geometrischen Form genau
+        mit den analytisch-geometrischen
+        Beweisen überein, die sich dadurch
+        führen lassen, daß man die Hyperbel
+        auf <m>AC</m> als Abscissenaxe
+        durch Ordinaten bezieht, welche
+        der Tangente in <m>C</m> parallel sind.
+        Für die Wiedergabe des ersten
+        Beweises läßt sich die Mittelpunktsgleichung
+        benutzen, der
+        man die Form
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch5-eq-1" number="yes">y^2 = \frac{b^2}{a^2}x^2 - \left(\frac{b}{2}\right)^2</mrow>
+        </md>
+        geben kann; diese widerspricht
+        der Gleichung, welche man durch die Annahme erhalten würde,
+        daß ein Punkt einer der Asymptoten
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch5-eq-2" number="yes">y^2 = \frac{b^2}{a^2}x^2</mrow>
+        </md>
+        dieselben Koordinaten haben solle wie ein Punkt der Kurve<!-- Original: footnote 1, page 106 --><fn xml:id="ch5-fn-1">
+        Der Beweis ist allerdings <em>etwas</em> künstlicher als in dieser algebraischen
+        Form, da die angewandte Gleichung eigentlich
+        <!-- The next formula is printed as a display; PreTeXt allows no display in a footnote, so it is set inline. -->
+        <m>y^2 = \frac{p}{a}x'x''\left(= \frac{b^2}{a^2}x'x''\right)</m>
+        ist, worin <m>x'</m> und <m>x''</m> die Abscissen, von den beiden Endpunkten des
+        Durchmessers an gerechnet, bedeuten.  <m>x</m> ist dann <m>\frac{x' + x''}{2}</m>, und man
+        kann nicht <m>x^2 = x'x''</m> haben, da <m>x'' \gtrless x'</m>.</fn>.
+        In dem Beweise [in 2] dafür, daß keine Linie durch <m>A</m> näher
+        an die Kurve ohne sie zu schneiden herankommen kann als die
+        Asymptoten, wird angenommen, daß es eine solche Linie <m>AN</m>
+        gebe, welche in denselben Winkel zwischen den Asymptoten
+        <!-- page 107 (PDF 124) -->
+        fällt wie die Kurve.  Diese Linie muß (<xref ref="ch5-figure-22" text="custom">Fig. 22</xref>) auf einer durch
+        den Endpunkt <m>C</m> des Durchmessers zu der einen Asymptote gezogenen
+        Parallelen ein Stück <m>CN</m> abschneiden, welches auf dieselbe
+        Seite der Tangente in <m>C</m> fällt wie die Kurve.  Nun kann <m>CN</m>
+        die Kurve in keinen anderen Punkten als in <m>C</m> schneiden, was
+        daraus folgt, daß die Gleichungen <m>y^2 = px + \frac{p}{a}x^2</m> für die Kurve
+        und <m>y^2 = \frac{p}{a}x^2</m> für Parallelen zu den Asymptoten nicht gleichzeitig
+        bestehen können für <m>x \gt 0</m>.  Dann aber muß die Linie
+        <m>AN</m> die Kurve schneiden.
+    </p>
+
+    <!-- Original: Fig. 22 (set at the left of the paragraph "Die Beweise für die beiden Sätze ...", p. 106) -->
+    <figure xml:id="ch5-figure-22">
+        <caption/>
+        <image source="ch5-figure-22" width="40%">
+            <description>
+                <p>
+                    Two straight lines, the asymptotes, cross at <m>A</m> near the top middle.  Below
+                    <m>A</m> the vertex region of a hyperbola branch opens downward between them, with
+                    its highest point at <m>C</m>.  The tangent at <m>C</m> runs from <m>B</m> on the
+                    left asymptote through <m>C</m> to <m>D</m> on the right asymptote.  A diameter runs
+                    from <m>M</m> above <m>A</m> through <m>A</m> and <m>C</m> down to <m>G</m>.  Lower
+                    down, a line parallel to <m>BD</m> runs from <m>E</m> on the left asymptote through
+                    <m>F</m> on the curve, <m>G</m>, and <m>H</m> on the curve, to <m>I</m> on the right
+                    asymptote.  From <m>F</m> a line rises steeply through <m>K</m> on the left
+                    asymptote to <m>L</m> on the right asymptote, extended above <m>A</m>.  Two dashed
+                    lines run from <m>A</m> and from <m>C</m> down to a point <m>N</m> at the bottom.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Nun hat man unmittelbar die Bestimmung einer Hyperbel
+        durch ihre Asymptoten und einen Punkt [4], und den Satz,
+        daß die Stücke <m>EF</m> und <m>HI</m>, welche zwischen den Asymptoten
+        und der Kurve abgeschnitten werden, gleich groß sind [8].
+        Durch Subtraktion der Gleichung <xref ref="ch5-eq-1" text="custom">(1)</xref> für die Kurve von der
+        Gleichung <xref ref="ch5-eq-2" text="custom">(2)</xref> für die Asymptoten erhält man ferner, daß
+        <m>(y' - y)(y' + y) = \left(\frac{b}{2}\right)^2</m>, worin <m>y</m> und <m>y'</m> die zu derselben
+        Abscisse gehörigen Ordinaten sind, oder daß (<xref ref="ch5-figure-22" text="custom">Fig. 22</xref>) das
+        Rechteck <m>EF\cdot FI</m> aus den Stücken, welche zwischen den Asymptoten
+        und einem Kurvenpunkt auf geraden Linien abgeschnitten
+        werden, welche derselben Tangente parallel sind, konstant
+        ist [10].  Hieraus wird wiederum [in 11] mittels ähnlicher
+        Dreiecke abgeleitet, daß dasselbe mit dem Rechteck <m>FK\cdot FL</m>
+        aus solchen Stücken der Fall ist, welche auf dieselbe Weise
+        auf einer Reihe von Parallelen abgeschnitten werden, die nicht
+        einer Tangente parallel sind.  Aus <xref ref="ch5-figure-22" text="custom">Fig. 22</xref> ergiebt sich nämlich:
+        <md>
+            <mrow>\frac{FK\cdot FL}{EF\cdot FI} = \frac{CA^2}{BC^2} = \frac{a^2}{b^2}.</mrow>
+        </md>
+    </p>
+    <p>
+        Ebenso entsteht [in 12] der mit unserer gewöhnlichen Form
+        der Asymptotengleichung genauer übereinstimmende Satz, daß
+        ein Parallelogramm, welches von den Asymptoten und zwei
+        durch einen beweglichen Kurvenpunkt zu denselben gezogenen
+        Parallelen begrenzt wird, konstanten Inhalt hat, als eine einfache
+        Umformung von Satz 10<!-- Original: footnote 1, page 107 --><fn xml:id="ch5-fn-2">
+        Der Beweis hätte sich auch auf Satz 8 stützen lassen.  Die Asymptotengleichung
+        <!-- The footnote continues at the foot of page 108 (PDF 125). -->
+        ist übrigens in Wirklichkeit nur ein specieller Fall des
+        im <xref ref="ch4" text="custom">vorigen Abschnitt</xref> erwähnten Flächensatzes.</fn>, und aus den auf solche Weise
+        <!-- page 108 (PDF 125) -->
+        gewonnenen Mitteln ergiebt sich leicht, sowohl daß Parallelen
+        zu einer Asymptote nur einen Schnittpunkt mit der Kurve
+        haben [13], als auch die unbegrenzte Annäherung der Asymptoten
+        an die Kurve [14].  Ebenso geringe Schwierigkeit verursacht
+        es zu beweisen, daß die beiden Äste einer Hyperbel dieselben
+        Asymptoten haben [15], und zu finden, welche geraden
+        Linien beide Äste schneiden.
+    </p>
+    <p>
+        <em>Konjugierte Hyperbeln</em> sind, wie schon bemerkt,
+        bereits im letzten Satze [54] des ersten Buchs definiert, und
+        zwar als zwei solche vollständige Hyperbeln, welche ein Paar
+        sowohl der Lage als der Größe nach bestimmter konjugierter
+        Durchmesser gemeinsam haben, so daß der erste (d. h. schneidende)
+        Durchmesser der einen der zweite Durchmesser der
+        anderen ist und umgekehrt.  Diese Definition, welche sich an
+        ein einzelnes Paar konjugierter Durchmesser anschließt, erhält
+        indessen erst wirklichen Wert dadurch, daß die beiden Hyperbeln
+        dieselben Eigenschaften mit Beziehung auf ein beliebiges
+        Paar konjugierter Durchmesser haben.  Das wird im 2ten Buch
+        Satz 20 durch Anwendung der im ersten Buch gegebenen Bestimmung
+        von Tangenten gezeigt, über welche wir am Schlusse
+        des <xref ref="ch3" text="custom">dritten Abschnittes</xref> berichtet haben.
+    </p>
+    <p>
+        In diesem Satz wird nämlich zuerst gezeigt, daß, wenn
+        (<xref ref="ch5-figure-23" text="custom">Fig. 23</xref>) zwei konjugierte Hyperbeln durch die konjugierten
+        Halbmesser <m>OA</m> (<m>= \frac{1}{2}a</m>) und <m>OB</m> (<m>= \frac{1}{2}b</m>) bestimmt sind, der
+        Durchmesser <m>OQ</m>, welcher einer an die eine Hyperbel gezogenen
+        Tangente <m>PM</m> parallel ist, die andere in einem Punkte <m>Q</m> treffen
+        muß, dessen Tangente <m>QN</m> dem Durchmesser <m>OP</m> parallel ist.
+        Man hat nämlich, wenn <m>RP</m> und <m>SQ</m> die Ordinaten von <m>P</m>
+        und <m>Q</m> sind, welche je zu einem der gegebenen Durchmesser
+        gehören (nach Gleichung III<!-- XREF: ch3, Gleichung III --> im <xref ref="ch3" text="custom">dritten Abschnitt</xref>):
+        <md>
+            <mrow>\frac{PR^2}{OR\cdot MR} = \frac{b^2}{a^2} = \frac{OS\cdot NS}{SQ^2}.</mrow>
+        </md>
+        Da nun <m>PM</m> parallel <m>QO</m>, so ist
+        <!-- page 109 (PDF 126) -->
+        <!-- Fig. 23 stands at the top of page 109, between "so ist" and the display that follows; it is placed after this paragraph. -->
+        <md>
+            <mrow>\amp \frac{PR}{MR} = \frac{OS}{QS},</mrow>
+            <mrow>\text{woraus}\qquad \amp \frac{PR}{OR} = \frac{NS}{QS},</mrow>
+        </md>
+        und hieraus ergiebt sich, daß <m>OP</m> parallel <m>QN</m>.
+    </p>
+
+    <!-- Original: Fig. 23 (top of page 109) -->
+    <figure xml:id="ch5-figure-23">
+        <caption/>
+        <image source="ch5-figure-23" width="45%">
+            <description>
+                <p>
+                    A horizontal line carries, from left to right, the points <m>S</m>, <m>B</m>,
+                    <m>N</m>, <m>O</m> and <m>T</m>.  A branch of one hyperbola comes down steeply
+                    through <m>B</m>, passes <m>Q</m> at the lower left and runs off to the bottom
+                    left.  A branch of the other hyperbola has its vertex at <m>A</m> below <m>O</m> and
+                    falls away to the lower left through <m>P</m> and to the lower right.  From <m>O</m>
+                    lines run to <m>Q</m> (passing <m>D</m>), to <m>P</m>, and down through <m>A</m>
+                    to <m>R</m>; <m>PR</m> is a short horizontal segment.  The tangent at <m>P</m>
+                    runs up to the right through <m>M</m> on <m>OA</m> to <m>T</m>.  From <m>Q</m>
+                    short lines rise to <m>S</m> and, through <m>E</m> and <m>D</m>, to <m>N</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Daraus folgt, daß jedes Paar konjugierter Durchmesser
+        der einen Hyperbel der Lage nach mit einem Paar konjugierter
+        Durchmesser der anderen Hyperbel zusammenfällt.
+    </p>
+    <p>
+        Was demnächst die Länge der Durchmesser betrifft, so
+        ist zu beweisen, daß der Halbmesser <m>\frac{c}{2}</m> der Kurve <m>BQ</m>,
+        welcher dem Halbmesser <m>OQ \left(= \frac{d}{2}\right)</m> konjugiert ist, gleich
+        <m>OP</m> ist.  Nennt man den zum Durchmesser <m>d</m> gehörenden Parameter
+        <m>p</m>, so ist <m>c^2 = p\cdot d</m>; aber nach Satz 50 des ersten
+        Buchs (vergl. unseren <xref ref="ch3" text="custom">dritten Abschnitt</xref>, Fig. 14<!-- XREF: ch3, Fig. 14 -->) wird <m>p</m> bestimmt
+        durch <m>2\cdot\frac{QD}{QE}\cdot QN</m>.  Man erhält also:
+        <md>
+            <mrow>c^2 = p\cdot d = \frac{4\cdot QD\cdot QN\cdot QO}{QE}.</mrow>
+        </md>
+    </p>
+    <p>
+        Daß diese Größe gleich <m>4OP^2</m> ist, erhält man auf folgende
+        Weise.  Aus dem 1sten Buch (vergl. unseren <xref ref="ch3" text="custom">dritten Abschnitt</xref>,
+        I b<!-- XREF: ch3, I b -->) folgt:
+        <md>
+            <mrow>OB^2 = \left(\frac{b}{2}\right)^2 = OT\cdot PR,</mrow>
+        </md>
+        <!-- page 110 (PDF 127) -->
+        <!-- "folglich" is printed at the left margin on the line of the display that follows. -->
+        folglich
+        <md>
+            <mrow>\frac{OB^2}{OT^2} = \frac{PR}{OT},</mrow>
+        </md>
+        woraus folgt, daß
+        <!-- A speck stands before the second triangle sign of the next display (in the denominator); not part of the formula. -->
+        <md>
+            <mrow>\frac{\triangle OBE}{\triangle TOM} = \frac{\triangle OPM}{\triangle TOM},</mrow>
+        </md>
+        oder daß <m>\triangle OBE = \triangle OPM</m>.  Da nun zugleich im ersten
+        Buch (specieller Fall des Flächensatzes) gezeigt ist, daß <m>\triangle ONQ
+        = \triangle OBE</m>, so ist <m>\triangle ONQ = \triangle OPM</m>, und da in diesen
+        <m>\angle NQO = \angle OPM</m>, so erhält man
+        <md>
+            <mrow>QN\cdot QO = PO\cdot PM.</mrow>
+        </md>
+        Durch Einsetzen in den Ausdruck für <m>c^2</m> und durch Betrachtung
+        der Figur ergiebt sich
+        <md>
+            <mrow>c^2 = \frac{4QD\cdot PO\cdot PM}{QE} = 4PO^2.</mrow>
+        </md>
+        Mithin ist der Satz bewiesen.
+    </p>
+    <p>
+        <!-- "Grundlage": the d at the line end ("Grund-") is broken in the print and looks like c. -->
+        Hierdurch und durch die im ersten Buch gegebene Grundlage
+        ist Apollonius so weit gelangt, daß das Übrige aus der Lehre
+        von den Durchmessern und Asymptoten eines Kegelschnittes
+        oder zweier konjugierter Hyperbeln keine Schwierigkeit mehr
+        darbieten kann.  Es liegt deshalb kein Grund vor in den
+        genaueren Zusammenhang zwischen den übrigen Beweisen oder
+        Lösungen von Aufgaben weiter einzugehen, welche den Rest
+        des zweiten Buchs ausmachen, und welche zum großen Teil
+        nur eine weitläufigere Darstellung desjenigen geben, was sich
+        hierüber in modernen Lehrbüchern findet.  Nur einzelne Züge,
+        welche etwas größeres Interesse darbieten, wollen wir anführen.
+    </p>
+    <p>
+        In Satz 23 wird gezeigt, daß das Produkt der Stücke,
+        welche auf einer Reihe von Parallelen zwischen ihren beiden
+        Schnittpunkten mit einer Hyperbel und ihrem einen Schnittpunkt
+        mit der konjugierten Hyperbel abgeschnitten werden,
+        konstant und doppelt so groß wie dasjenige ist, das man durch
+        Vertauschung der ersten Hyperbel mit den Asymptoten [vergl.
+        10 und 11], welche beiden Hyperbeln gemeinsam sind, erhalten
+        würde [17].  In 29 wird gezeigt, daß die Tangenten in den
+        Endpunkten einer Sehne sich auf deren Durchmesser schneiden.
+    </p>
+    <p xml:id="ch5-p-gezeichnete">
+        Von Satz 44 an löst Apollonius Aufgaben, welche vollständig
+        gezeichnete Kegelschnitte betreffen, und diese werden,
+        <!-- page 111 (PDF 128) -->
+        wenigstens teilweise, bei den Konstruktionen selbst benutzt.
+        Im Gegensatz zu dem, was er bei den schwierigeren Aufgaben
+        that, die er am Schlusse des ersten Buchs zu lösen hatte, hält
+        er es hier nicht für überflüssig vor der synthetischen Darstellung
+        der Lösung die Analysis mitzuteilen, welche zu derselben
+        führt, indem er damit beginnt sich die Aufgabe gelöst zu
+        denken.  Da dann der Beweis für die Lösung kurz wird und
+        sich im wesentlichen an die im voraus gegebene Analysis
+        anschließt, so dient er nur dazu dasselbe darzuthun, was
+        schon die Analysis gegeben hatte, nämlich, daß die Aufgabe
+        auf diese oder jene Weise gelöst werden muß, <em>wenn</em>
+        sie sich überhaupt lösen läßt.  An dieser Stelle ist es auch
+        vollkommen berechtigt, sich hiermit zu begnügen, da schon
+        im voraus gezeigt ist, daß die gestellten Aufgaben Auflösungen
+        haben.  Wenn z. B. Apollonius, nachdem er [in 44 und 45]
+        Durchmesser und Mittelpunkt bestimmt hat, [in 47] die Axen
+        einer Ellipse oder Hyperbel durch einen koncentrischen Kreis
+        bestimmt, der durch einen Punkt der Kurve geht, so beruht
+        seine Begründung der Thatsache, daß dieser Kreis mehrere
+        Schnittpunkte mit der Kurve hat, darauf, daß, wie er in
+        seiner Analysis als bekannt vorausgesetzt hat, Axen existieren.
+        Der Beweis für die Existenz der Axen kommt eben,
+        wie wir früher gesehen haben, als Glied in den Beweisen für
+        die Auflösungen [53 und 54 des ersten Buchs] der Aufgabe
+        vor, einen Kegelschnitt mit gegebenem Durchmesser und gegebenem
+        zugehörigen Sehnensystem und Parameter auf einen
+        Umdrehungskegel zu legen; denn hier fing er damit an, die
+        eine Axe und den zugehörigen Parameter solcher Kurven zu
+        bestimmen.  Es würde also in Apollonius' Entwicklung eine
+        Lücke sein<!-- Original: footnote 1, page 111 --><fn xml:id="ch5-fn-3">
+        Darauf hat auch <em>Housel</em> aufmerksam gemacht; aber nach seiner
+        Auffassung (<pubtitle>Liouville</pubtitle>, 2. Reihe, III, S. 163) wird diese Lücke erst im
+        7ten Buche ausgefüllt; dadurch würden aber alle vorhergehenden Bücher
+        auf einer loseren Grundlage ruhen, als wir sonst bei Apollonius gewohnt
+        sind.</fn>, wenn man die Auffassung des Gedankenganges
+        im ersten Buche, die wir vertreten haben, verwerfen und
+        <!-- page 112 (PDF 129) -->
+        behaupten wollte, daß er erst hier im zweiten Buche zu den
+        Axen der Kegelschnitte käme.
+    </p>
+    <p>
+        Dagegen jedoch läßt sich nichts einwenden, daß Apollonius
+        erst hier im zweiten Buche [in 48] beweist, daß eine
+        Ellipse oder Hyperbel <em>nicht mehr</em> als éin Paar Axen <em>haben
+        könne</em>, selbst wenn sich ein solcher Beweis auch recht wohl
+        an die Bestimmung der Axen im ersten Buch hätte anschließen
+        lassen.  Sein Beweis stützt sich darauf, daß der Hülfskreis die
+        Kurve nicht in mehr Punkten schneiden kann als in dem gegebenen
+        und in den zu diesem mit Beziehung auf das schon bestimmte
+        Axenpaar symmetrisch liegenden, und das leitet er ab
+        aus den <mdash/> geometrisch dargestellten <mdash/> Gleichungen der Kurve
+        und des Kreises, die auf dieses Axenpaar bezogen sind.  Für
+        die Parabel schließt Apollonius einen Beweis dafür, daß sie
+        nur éine Axe habe, unmittelbar an die Bestimmung dieser
+        [in 46] an.  In diesen Beweisen hat man ein Beispiel für die
+        Unrichtigkeit der im <xref ref="ch1" text="custom">ersten Abschnitt</xref> erwähnten, gegen die
+        griechischen Mathematiker erhobenen Beschuldigung, daß sie
+        garnicht darauf bedacht waren die Lösungen einer Aufgabe
+        alle zu erhalten.
+    </p>
+    <p>
+        Daß Apollonius indessen nicht überall Veranlassung nimmt
+        die Anzahl der Lösungen zu untersuchen, zeigt sich gleich durch
+        die dann folgende Bestimmung [in 49<ndash/>53] einer solchen Tangente
+        an einen vollständig gegebenen Kegelschnitt, die durch
+        einen gegebenen Punkt geht, oder mit der Axe oder dem an
+        den Berührungspunkt gezogenen Durchmesser einen gegebenen
+        Winkel bildet.  Der Grund für diese Unterlassung kann sehr
+        wohl der sein, daß die Bestimmung dieser Anzahl durch die
+        Analysis, welche zur Lösung der Aufgabe führt, so unmittelbar
+        in die Augen fällt, daß es nicht nötig ist dieselbe zu nennen.
+        Hierauf dürfte wohl eine einzelne Ausnahme deuten: Apollonius
+        nennt und zeichnet beide Tangenten an eine Hyperbel, d. h.
+        einen Hyperbelast, von einem Punkte, der in demselben Winkel
+        zwischen den Asymptoten liegt wie die Kurve.  Daß es zwei
+        solche giebt, ist nämlich weniger in die Augen fallend, als daß
+        sich z. B. zwei Tangenten an eine Ellipse oder Parabel von einem
+        außerhalb liegenden Punkte ziehen lassen, was er nicht anführt.
+    </p>
+    <!-- page 113 (PDF 130) -->
+    <p>
+        Die Bedingung für die Möglichkeit der Lösung wird an der
+        einzigen Stelle angegeben, wo eine solche nicht unmittelbar
+        in die Augen springt, nämlich für die Bestimmung einer Tangente
+        an eine Ellipse, welche mit dem Durchmesser durch den
+        Berührungspunkt einen gegebenen Winkel bildet.  Apollonius
+        schließt diese Bedingung nicht, wie wohl in der Regel moderne
+        Schriftsteller thun würden, an eine Diskussion der Lösung der
+        Aufgabe an, sondern er giebt dieselbe <mdash/> ebenso wie z. B.
+        Euklid die früher erwähnte Bedingung für die Möglichkeit der
+        Auflösung quadratischer Gleichungen <mdash/> in Satz 52 vor der in
+        53 gegebenen Lösung der Aufgabe.  Sein Beweis für die Bedingung
+        der Möglichkeit hängt indessen so eng mit der Lösung
+        zusammen, daß diese Abweichung von moderner Darstellungsweise
+        ohne jede sachliche Bedeutung ist.
+    </p>
+    <p>
+        Da wir schon im Vorhergehenden die Sätze über Durchmesser
+        und deren Sehnen, die bei der Lösung der hier angeführten
+        Aufgaben benutzt werden, erwähnt haben, so liegt kein Grund
+        vor bei anderen von diesen Lösungen zu verweilen als bei
+        der letzten, etwas schwierigeren Aufgabe, eine Tangente zu
+        konstruieren, welche einen gegebenen Winkel mit dem Durchmesser
+        durch den Berührungspunkt bildet; dieselbe wird im
+        wesentlichen ohne Benutzung der gezeichneten Kurve gelöst.
+        Hierbei wird die Methode benutzt eine Figur zu konstruieren,
+        welche der gesuchten ähnlich ist.  Aus dem gegebenen Winkel
+        <m>OPN</m> (<xref ref="ch5-figure-24a" text="custom">Fig. 24 a</xref>, wo die Linie <m>ON</m> eine Axe ist) und dem durch
+        die Gleichung der Kurve gegebenen Verhältnis <m>\frac{MP^2}{OM\cdot MN} = \frac{p}{a}</m>
+        <!-- page 114 (PDF 131) -->
+        <!-- "erhält .man": a speck stands before "man"; not a stop. -->
+        erhält man nämlich auf folgende Weise (<xref ref="ch5-figure-24b" text="custom">Fig. 24 b</xref>) eine Figur
+        <m>O'P'M'N'</m>, welche <m>OPMN</m> ähnlich ist.  In einen beliebigen
+        Kreis wird die Sehne <m>O'N'</m> so eingetragen, daß die Peripheriewinkel
+        über dieser (in dem einen Segment) die gegebene Größe
+        besitzen, welche <m>\angle OPN</m> haben soll.  Es kommt dann nur
+        darauf an, senkrecht zur Sehne <m>O'N'</m> die Sehne <m>P'Q'</m> so zu
+        ziehen, daß
+        <md>
+            <mrow>\frac{p}{a} = \frac{P'M'^2}{O'M'\cdot M'N'} = \frac{P'M'}{M'Q'}.</mrow>
+        </md>
+        Das letzte Verhältnis erhält also einen gegebenen Wert, und da
+        der Abstand des Punktes <m>M'</m> von der Mitte der Sehne <m>P'Q'</m>
+        bekannt ist, so wird <m>P'M'</m> auch bekannt, und <m>P'</m> läßt sich
+        durch eine Parallele zur <m>O'N'</m> bestimmen.
+    </p>
+
+    <!-- Original: Fig. 24 a and Fig. 24 b, side by side at the foot of page 113, each with its own caption -->
+    <figure xml:id="ch5-figure-24">
+        <caption/>
+        <sidebyside widths="62% 30%" valign="bottom">
+            <!-- Original: Fig. 24 a -->
+            <figure xml:id="ch5-figure-24a">
+                <caption/>
+                <image source="ch5-figure-24a">
+                    <description>
+                        <p>
+                            An ellipse with its horizontal major axis drawn and extended to the right
+                            beyond the ellipse to a point <m>N</m>.  <m>O</m> is the centre and <m>P</m>
+                            a point on the upper arc, right of the centre; <m>PM</m> drops vertically
+                            to <m>M</m> on the axis, <m>OP</m> is drawn, and the tangent at <m>P</m>
+                            runs down to <m>N</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 24 b -->
+            <figure xml:id="ch5-figure-24b">
+                <caption/>
+                <image source="ch5-figure-24b">
+                    <description>
+                        <p>
+                            A circle with a horizontal chord <m>O'N'</m> in its upper part.  A vertical
+                            chord <m>P'Q'</m> crosses it at <m>M'</m>, near <m>O'</m>; <m>P'</m> is at the
+                            top and <m>Q'</m> at the bottom.  <m>P'O'</m> and <m>P'N'</m> are drawn.  A
+                            short horizontal stroke with a small end tick leaves <m>P'Q'</m> to the right,
+                            below <m>M'</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
 </chapter>

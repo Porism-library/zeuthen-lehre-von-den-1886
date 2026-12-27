@@ -1,0 +1,10 @@
+entry: ch3
+decisions:
+  - pdf_page: 95
+    where: "p. 78, paragraph 'Ferner zeigte sich ...', 'Endlich haben wir erwähnt, daß die für eine'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the mark after 'erwähnt' has a short tail below the baseline: a weakly printed comma, not a full stop. The sentence also needs a comma before 'daß'. The transcription's comma is right."
+summary: "One finding, rejected: the mark the reviewer took for a full stop after 'erwähnt' on p. 78 is a weakly printed comma. Nothing in the transcription was changed."

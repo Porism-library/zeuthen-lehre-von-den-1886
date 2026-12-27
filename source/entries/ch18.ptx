@@ -1,8 +1,645 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 18. Apollonius' siebentes und achtes Buch; die Längen konjugierter Durchmesser -->
+<!-- Printed heading: "Achtzehnter Abschnitt." with the subtitle below it in sans-serif type, ending in a full stop. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Raised ordinal endings ("7ten", "8te") are written on the line. -->
+<!-- Bracketed numbers such as [4], [31], [21-23] cite the propositions of Apollonius' seventh book; they are kept as printed text. -->
+<!-- In the formulas, Greek α is the constant 1 + α of PDF 413-414 (no stem), Latin a the axis (with a stem). -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Apollonius' siebentes und achtes Buch; die Längen konjugierter Durchmesser</title>
+
+    <!-- page 393 (PDF 410) -->
     <p>
-        Not yet transcribed (printed pages 393-407).
+        Von größerem Interesse als das sechste ist Apollonius'
+        siebentes Buch, in welchem er weiter gehende Untersuchungen
+        über die Längen konjugierter Durchmesser und der zugehörigen
+        Parameter führt, wozu ihm vermutlich die Beschäftigung mit
+        konjugierten Durchmessern im ersten und zweiten Buch Veranlassung
+        gegeben hat.  Die wichtigsten Resultate, zu denen
+        er gelangt, sind die Sätze, daß für die Ellipse die Summe und
+        für die Hyperbel die Differenz der Quadrate von einem Paare
+        konjugierter Durchmesser konstant ist, und daß für beide
+        Kurven das aus einem Paare konjugierter Durchmesser und
+        dem zwischenliegenden Winkel gebildete Parallelogram einen
+        konstanten Inhalt hat.
+    </p>
+    <p>
+        Der letzte Satz läßt sich für die Ellipse leicht durch Projektion
+        ableiten oder dadurch, daß man sie als Schnitt an
+        einem Cylinder betrachtet, oder, wenn man in éiner Ebene
+        bleiben will, durch Vergleichung mit einem Kreise, der über
+        einer der Axen als Durchmesser beschrieben ist.  Da <em>Archimedes</em>
+        im Buche über Konoide und Sphäroide [Satz 4] dieses
+        letztere Verfahren in anderer Weise benutzt, so ist es nicht
+        unmöglich, daß Apollonius den Satz auf diesem Wege gefunden
+        hat; dann hat er aber jedenfalls in seinem Buche den Beweis
+        <!-- page 394 (PDF 411) -->
+        mit einem anderen vertauscht, der auch auf die Hyperbel
+        anwendbar ist.
+    </p>
+    <p>
+        Daß dies, ebenso wohl wie das Finden und Beweisen der
+        Sätze über Summe und Differenz der Quadrate, nicht so leicht
+        gewesen sein kann, wie man nach der Einfachheit der Resultate
+        vermuten möchte, ist bekannt genug.  Daher hat die Frage, wie
+        Apollonius zu diesen Sätzen gelangt ist, für uns so viel Interesse,
+        daß wir es für richtig halten, vorläufig von der Einordnung
+        derselben in den ganzen Zusammenhang, in dem ihnen keine
+        Hauptrolle zuerteilt ist, abzusehen und nur dasjenige anzuführen,
+        was mit zu ihrer Begründung gehört.  Der Einfachheit
+        wegen will ich mich zunächst an die Ellipse halten, indem ich
+        hinsichtlich der Hyperbel bemerke, daß Apollonius die Längen
+        <em>beider</em> konjugierten Durchmesser deutlich durch die gleichzeitige
+        Behandlung von zwei konjugierten Hyperbeln hervortreten
+        läßt, wodurch die für die Ellipse geltenden Beweise
+        auch auf die Hyperbel anwendbar werden.
+    </p>
+    <p>
+        Wir wollen mit dem Satze über die aus zwei konjugierten
+        Durchmessern und dem zwischenliegenden Winkel gebildete
+        Fläche beginnen, für dessen Beweis nur éin Hülfssatz gefordert
+        und von Apollonius angewandt wird.
+    </p>
+    <!-- Original: Fig. 70 (printed in the middle of the next paragraph, between "im ersten" and "Buche") -->
+    <figure xml:id="ch18-figure-70">
+        <caption/>
+        <image source="ch18-figure-70" width="60%">
+            <description>
+                <p>
+                    An ellipse with its long axis horizontal, the axis drawn out as a line from
+                    <m>Y</m> on the left to <m>X</m> on the right, carrying the points <m>D</m>,
+                    <m>A</m>, <m>E</m>, <m>M</m>, <m>O</m>, <m>C</m>, <m>Q</m> in that order; <m>A</m>
+                    and <m>C</m> are the ends of the axis and <m>O</m> the centre.  Two conjugate
+                    diameters pass through <m>O</m>: <m>BK</m>, from <m>B</m> on the upper left of the
+                    curve to <m>K</m> on the lower right, and <m>ZH</m>, from <m>Z</m> on the lower
+                    left to <m>H</m> on the upper right.  The tangent at <m>B</m> runs down to the axis
+                    at <m>D</m> and up to <m>R</m> above the ellipse; the tangent at <m>H</m> runs from
+                    <m>R</m> down to the axis at <m>Q</m>.  The tangent at <m>A</m> is vertical and
+                    meets the tangent at <m>B</m> in <m>I</m> and the line <m>KB</m> produced in
+                    <m>N</m>; <m>KB</m> produced further reaches <m>P</m>, at the top of the
+                    perpendicular <m>DP</m>.  A vertical segment through <m>E</m> rises past
+                    <m>B</m> to <m>S</m>.  <m>L</m> is the top of the ellipse, joined to <m>A</m> and
+                    to <m>C</m>; <m>LM</m> is vertical.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Es sei <m>AC</m> (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) die Axe der Ellipse, <m>BK</m> und <m>ZH</m>
+        ein Paar konjugierter Durchmesser.  Es wurde nun im ersten
+        Buche (vergl. S. 95<!-- XREF: ch4, page 95 (PDF 112), the determination of the parameter of a diameter in Apollonius' first book -->) bewiesen, daß der zu dem letzgenannten<!-- As printed: "letzgenannten". -->
+        Durchmesser gehörige Parameter <m>p'</m> bestimmt wird durch
+        <md>
+            p' = 2\frac{BI}{BN} . BD,
+        </md>
+        <!-- page 395 (PDF 412) -->
+        wenn <m>I</m> und <m>N</m> die Punkte sind, in denen die Tangente in <m>A</m>
+        die Tangente <m>BD</m> und den Durchmesser <m>BK</m> schneidet, und <m>D</m>
+        der Schnittpunkt der Tangente <m>BD</m> mit der Axe.  Setzen wir
+        die Längen der beiden konjugierten Durchmesser <m>BK = a'</m>
+        und <m>ZH = b'</m>, und stehen <m>BE</m> und <m>DP</m> senkrecht auf der
+        Axe, so erhält man hieraus ferner:
+        <md>
+            <mrow>\frac{b'^2}{a'} = p' = 2\frac{BD^2}{BP}</mrow>
+            <intertext>oder</intertext>
+            <mrow>\frac{OH^2}{BD^2} = \frac{a'}{2 . BP} = \frac{OE}{ED}.</mrow>
+        </md>
+        [4 bei Apollonius].
+    </p>
+    <p>
+        Zieht man nun auch die Tangente <m>QR</m> in <m>H</m>, so zeigt
+        dieser Hülfssatz, daß
+        <md>
+            \frac{\triangle QHO}{\triangle OBD} = \frac{OH^2}{BD^2} = \frac{OE}{ED} = \frac{OE^2}{OE . ED} = \frac{OE^2}{ES^2},
+        </md>
+        wo <m>ES</m> die mittlere Proportionale zwischen <m>OE</m> und <m>ED</m> bedeutet,
+        die nach einem oft angewandten Resultate des ersten
+        Buches gleich <m>\frac{a}{b} . EB</m> ist, wenn <m>a</m> und <m>b</m> die Längen der
+        Axen sind.
+    </p>
+    <p>
+        Nun zeigt die Figur, daß das Parallelogramm <m>RBOH</m> die
+        mittlere Proportionale zwischen den doppelten Werten der
+        Dreiecke <m>QHO</m> und <m>OBD</m> ist.  Man findet also, da <m>\triangle OBD
+        = \frac{1}{2} EB . OD</m> ist, daß
+        <md>
+            <mrow>RBOH \amp = \frac{OE}{ES} \cdot EB . OD = \frac{EB}{ES} \cdot OE . OD</mrow>
+            <mrow>\amp = \frac{b}{a} \cdot \left(\frac{a}{2}\right)^2 = \frac{ab}{4},</mrow>
+        </md>
+        weil <m>OE . OD = \left(\frac{a}{2}\right)^2</m>.  Das aus zwei beliebigen konjugierten
+        Halbmessern und dem zwischenliegenden Winkel gebildete
+        Parallelogramm ist also gleich dem Rechteck aus den Halbaxen.
+        Durch Multiplikation mit 4 erhält man dann den verlangten
+        Satz [31].
+    </p>
+    <p>
+        Der einzige unter Apollonius' verschiedenen Hülfssätzen
+        oder weniger wichtigen Sätzen, der wirklich für den Beweis
+        <!-- page 396 (PDF 413) -->
+        des zweiten von den Sätzen, mit denen wir uns hier beschäftigen,
+        nötig ist, giebt eine Bestimmung von dem Abstande eines
+        Kurvenpunktes <m>L</m> (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) von einem Scheitelpunkt <m>C</m>, welche
+        ganz mit der algebraischen Umformung
+        <md>
+            CL^2 = y^2 + x^2 = px + (\alpha + 1)x^2 = (\alpha + 1)x\left(\frac{p}{\alpha + 1} + x\right)
+        </md>
+        zusammenfällt, wenn <m>CA</m> zur Abscissenaxe und <m>C</m> zum Anfangspunkt
+        genommen wird.  <m>x</m> ist also das Stück <m>CM</m>; <m>x + \frac{p}{\alpha + 1}</m>
+        ist, da <m>\alpha = \mp\frac{p}{a}</m> (beziehungsweise für Ellipse und Hyperbel),
+        der Abstand <m>XM</m> des Punktes <m>M</m> von einem Punkt <m>X</m> der
+        Axe, der bestimmt ist durch
+        <md>
+            XC = \frac{p}{1 \mp \frac{p}{a}} = \frac{p . a}{a \mp p}
+        </md>
+        <!-- PDF 413: a small speck before the second fraction is not a sign. -->
+        oder, da
+        <md>
+            XA = \frac{p . a}{a \mp p} \pm a = \pm\frac{a^2}{a \mp p},
+        </md>
+        durch
+        <md>
+            \frac{XA}{XC} = \pm\frac{a}{p}.
+        </md>
+        Man erhält also
+        <md>
+            \frac{CL^2}{CM . XM} = 1 + \alpha,
+        </md>
+        worin die Punkte <m>C</m> und <m>X</m> fest sind, während die Konstante
+        <m>1 + \alpha</m> genauer bestimmt ist durch <m>\frac{CA}{XA}</m>.
+    </p>
+    <p>
+        Während wir hier zwischen Ellipse und Hyperbel durch
+        Vorzeichen unterschieden haben, und eine consequente Benutzung
+        dieses Vorzeichens auch gestattet eine Ellipse, deren
+        kleine Axe <m>AC</m> ist, in die gegebene Darstellung mit einzubegreifen,
+        stellt Apollonius diese drei Fälle an besonderen Figuren
+        dar [Satz 2 für die Hyperbel, 3 für die Ellipse].
+    </p>
+    <p>
+        Trägt man <m>AY = XC</m> ab, so wird auf dieselbe Weise
+        <md>
+            \frac{AL^2}{AM . YM} = 1 + \alpha = \frac{AC}{YC} = \frac{CA}{XA}.
+        </md>
+    </p>
+    <p>
+        Soll nun das gefundene Resultat angewendet werden, um
+        den Satz von der Summe oder Differenz <m>a'^2 \pm b'^2</m> der Quadrate
+        <!-- page 397 (PDF 414) -->
+        zweier konjugierter Durchmesser abzuleiten, so ziehe man
+        <m>CL</m> (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) parallel dem einen Durchmesser <m>KB</m>; die zugehörige
+        Supplementarsehne <m>AL</m> wird dann parallel dem anderen
+        Durchmesser <m>ZH</m>.  Hieraus folgt, daß <m>\triangle ALC \sim \triangle DBO</m>
+        und daß
+        <md>
+            \frac{OB^2}{CL^2} = \frac{OE . OD}{CM . CA},
+        </md>
+        worin <m>OE . OD = \left(\frac{a}{2}\right)^2 = \frac{CA^2}{4}</m> und, wie soeben bewiesen,
+        <m>CL^2 = (1 + \alpha) CM . XM</m>.  Hieraus folgt wiederum, daß
+        <m>OB^2 = \frac{1 + \alpha}{4} XM . CA</m>, oder, da <m>2 OB = a'</m> und <m>1 + \alpha =
+        \frac{CA}{XA}</m>, daß
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch18-eq-1" number="yes">\frac{a^2}{a'^2} = \frac{XA}{XM} = \frac{YC}{MX},</mrow>
+        </md>
+        wo nur der Punkt <m>M</m> sich bewegt, wenn <m>a'</m> sich ändert.
+    </p>
+    <p>
+        Auf dieselbe Weise ließe sich nicht nur für die Ellipse,
+        bei der kein wesentlicher Unterschied zwischen den konjugierten
+        Durchmessern <m>a'</m> und <m>b'</m> existiert, sondern auch für die Hyperbel,
+        bei der der Durchmesser <m>b'</m> die konjugierte Hyperbel schneidet,
+        ableiten, daß
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch18-eq-2" number="yes">\frac{a^2}{b'^2} = \frac{YC}{YM},</mrow>
+        </md>
+        (wenn wir die Strecken nicht mehr mit Vorzeichen nehmen).
+        Darauf erhält man, daß
+        <md>
+            \frac{a^2}{a'^2 \pm b'^2} = \frac{YC}{YX},
+        </md>
+        also konstant ist.  Drückt man diese Konstante durch <m>a</m> und <m>b</m>
+        aus, so erhält <m>a'^2 \pm b'^2 = a^2 \pm b^2</m> [Satz 12 für die Ellipse,
+        13 f. d. Hyperbel].
+    </p>
+    <p>
+        Apollonius beweist Geichung<!-- As printed: "Geichung". --> <xref ref="ch18-eq-1" text="custom">(1)</xref> im Verlaufe des Beweises
+        für den augenblicklich gleichgültigen Satz 8 auf dieselbe Weise,
+        wie hier geschehen ist, und weist später auf diesen Beweis
+        zurück; aber Gleichung <xref ref="ch18-eq-2" text="custom">(2)</xref> <mdash/> die wir nur aufgestellt haben,
+        um rascher ans Ziel zu gelangen <mdash/> hat er nicht nötig, da er
+        vorher auf anderem Wege bewiesen hat, daß
+        <!-- page 398 (PDF 415) -->
+        <md>
+            \frac{a'^2}{b'^2} = \frac{MX}{YM}.
+        </md>
+        [Satz 6 f. d. Hyperbel, 7 f. d. Ellipse].  Sein Beweis ist folgender.
+        Er hatte, wie wir gesehen haben, vorher bewiesen [4],
+        daß (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>)
+        <md>
+            \frac{OH^2}{BD^2} = \frac{OE}{ED}.
+        </md>
+        Hieraus folgt durch Benutzung ähnlicher Dreiecke, daß
+        <md>
+            \frac{b'^2}{a'^2} = \frac{OH^2}{OB^2} = \frac{OE}{ED} \cdot \frac{BD^2}{OB^2} = \frac{CM}{MA} \cdot \frac{AL^2}{CL^2} = \frac{YM}{MX},
+        </md>
+        wo die letzte Umformung ausgeführt ist durch Anwendung der
+        oben benutzten Bestimmung der Abstände der Kurvenpunkte
+        von den Scheitelpunkten [2 und 3].
+    </p>
+    <p>
+        Zwischen diesen Satz, der den Wert <m>\frac{b'}{a'}</m> angiebt, und die
+        Sätze über <m>a'^2 \pm b'^2</m> sind folgende Bestimmungen von <m>a' + b'</m>,
+        <m>a' - b'</m> und <m>a'b'</m> eingeschoben, die aus unserer Gleichung <xref ref="ch18-eq-1" text="custom">1</xref> und
+        dem soeben für <m>\frac{b'}{a'}</m> gefundenen Ausdruck abgeleitet werden
+        und sowohl für die Ellipse wie für die Hyperbel gelten:
+        <md>
+            <!-- Original: the three lines are labelled [8], [9], [10] at the right: the numbers of Apollonius' propositions -->
+            <mrow xml:id="ch18-eq-8">\frac{a^2}{(a' + b')^2} \amp = \frac{YC . MX}{\left(MX + \sqrt{YM . MX}\right)^2}; \tag*{[8]}</mrow>
+            <mrow xml:id="ch18-eq-9">\frac{a^2}{(a' - b')^2} \amp = \frac{YC . MX}{\left(MX - \sqrt{YM . MX}\right)^2}; \tag*{[9]}</mrow>
+            <mrow xml:id="ch18-eq-10">\frac{a^2}{a'b'} \amp = \frac{YC}{\sqrt{YM . MX}}. \tag*{[10]}</mrow>
+        </md>
+    </p>
+    <p>
+        Diese Gleichungen sind einfache Umformungen von Apollonius'
+        eigener Darstellung der Sätze, in denen <m>\sqrt{YM . MX}</m> als
+        die Linie bezeichnet wird, welche das Rechteck <m>YM . MX</m>
+        <q>mißt</q> (<em>potest</em> bei Halley, welches das griechische <q><foreign xml:lang="el">δύναται</foreign></q>
+        wiedergiebt) d. h. Seite eines Quadrates von gleicher Größe ist.
+        Neben <m>a'^2 + b'^2</m> für die Ellipse und <m>a'^2 - b'^2</m> für die Hyperbel
+        bestimmt er auch <m>a'^2 + b'^2</m> für die Hyperbel [11] und <m>a'^2 - b'^2</m>
+        für die Ellipse [14].
+    </p>
+    <p>
+        Es hat also den Anschein, als ob die Ausdrücke für
+        <m>a'^2 \pm b'^2</m> beziehungsweise für die Ellipse und die Hyperbel nur
+        <!-- page 399 (PDF 416) -->
+        bei einer zusammenfassenden Aufstellung einer Reihe einfacher
+        Funktionen von <m>a'</m> und <m>b'</m> gefunden seien, deren Zweck wir
+        bald kennen lernen werden.  Indessen ist es ebenso wahrscheinlich,
+        daß die einfachen Ausdrücke für <m>a'^2 \pm b'^2</m> die Frage
+        hervorgerufen haben, ob nicht auch einige von den Werten
+        anderer Funktionen von <m>a'</m> und <m>b'</m> ebenso einfach werden.  Die
+        gefundenen Werte sind dann nach der Beschaffenheit der Funktionen
+        geordnet worden.  Dagegen ist, wie schon erwähnt, die
+        zu Grunde liegende einfache Bestimmung von <m>a'</m>, welche in
+        unserer Gleichung <xref ref="ch18-eq-1" text="custom">(1)</xref> enthalten ist, in keinem Satze aufgestellt,
+        sondern kommt nur im Beweise für Satz 8 vor und wird
+        darauf in den folgenden Beweisen benutzt.
+    </p>
+    <p>
+        In den folgenden Sätzen werden Bestimmungen derselben
+        einfachen Funktionen eines Durchmessers <m>a'</m> und des gehörigen
+        Parameters <m>p'</m> gesucht.  Bereits in 6 und 7, in denen <m>\frac{b'^2}{a'^2}</m>
+        gefunden wurde, wird bemerkt, daß derselbe Ausdruck für
+        <m>\frac{p'}{a'}</m> gilt.  Dieser Umstand ermöglicht es, mit Leichtigkeit Ausdrücke
+        zu finden für <m>p'</m> selbst [15], für <m>a' - p'</m> [16], für
+        <m>a' + p'</m> [17], für <m>a'p'</m> [18] <mdash/> ein Resultat, das, da <m>b'^2 = a'p'</m>
+        ist, mit der von uns aufgestellten Formel <xref ref="ch18-eq-2" text="custom">(2)</xref> zusammenfällt <mdash/>
+        für <m>a'^2 + p'^2</m> [19] und für <m>a'^2 - p'^2</m> [20].  Alle diese Größen
+        werden wie die vorhergehenden bestimmt durch die Lage der
+        Projektion <m>M</m> des Punktes <m>L</m>, in dem die Kurve zum zweiten
+        Male eine durch einen der Endpunkte der Axe gezogene Linie
+        <m>CL</m> schneidet.
+    </p>
+    <p>
+        Darauf geht Apollonius dazu über, Maximal- und Minimalwerte
+        der verschiedenen Größen, für die er nunmehr Ausdrücke
+        gefunden hat, zu bestimmen, oder richtiger, da die
+        Darstellung synthetisch ist, zu beweisen, daß Maxima und
+        Minima in den Fällen eintreten, welche in den Sätzen angegeben
+        werden.  Hieran wird beständig der Nachweis angeschlossen,
+        daß <mdash/> innerhalb der für die verschiedenen Maxima und Minima
+        gegebenen Grenzen <mdash/> größere Abweichungen in der Lage von
+        einem Maximum oder Minimum auch mit stärkeren Abweichungen
+        in der Größe verbunden sind.
+    </p>
+    <!-- page 400 (PDF 417) -->
+    <p>
+        Doch kommen auch Sätze von anderer Natur vor, z. B.
+        daß <m>a'^2 + p'a'</m> für die Ellipse [30] und <m>a'^2 - p'a'</m> für die
+        Hyperbel [29] konstant sind; da <m>p'a' = b'^2</m>, so sind dies nur
+        Umformungen der früher angeführten Hauptsätze.  Indessen
+        erwähnen wir dieselben, um anführen zu können, daß hier
+        ausdrücklich gesagt wird, die Größen seien <em>konstant</em>, und
+        daß kein besonderer Ausdruck für sie aufgestellt wird.  Der
+        Satz über das aus zwei konjugierten Durchmessern und dem
+        zwischenliegenden Winkel gebildete Parallelogramm, dessen
+        Beweis [31] wir früher mitgeteilt haben, wird auch hier angeführt,
+        zunächst wohl als Illustration des unabhängig hiervon
+        bewiesenen Satzes [28], daß <m>a'b'</m> ein Minimum wird, wenn <m>a'</m>
+        und <m>b'</m> die Axen sind.
+    </p>
+    <p>
+        Von den gefundenen Maximis und Minimis würde nur das
+        folgende Resultat hervorzuheben sein, daß wenn für die Hyperbel
+        <m>b</m> und <m>b'</m> die Axe und den Durchmesser hedeuten<!-- As printed: "hedeuten". -->, welche die
+        Kurve <em>nicht</em> schneiden, die Bedingung <m>a \gtreqqless b</m> die andere mit
+        sich bringt, daß <m>a' \gtreqqless b'</m> [21<ndash/>23].  Hierin ist der Satz über
+        die gleichseitige Hyperbel mit einbegriffen, daß je zwei konjugierte
+        Durchmesser einer solchen gleich groß sind [23].
+    </p>
+    <p>
+        Was die Art und Weise, wie die Resultate gefunden sein
+        können, betrifft, so hat deren Auffindung, wenn das Maximum
+        oder Minimum den Axen selbst angehört, ebenso wenig Schwierigkeiten
+        bereiten können wie die Aufstellung der zugehörigen
+        Beweise.  Ich will deshalb nur einige Fälle anführen, deren
+        synthetischer Behandlung die Operation, das betreffende Maximum
+        oder Minimum zu bestimmen, vorangegangen sein muß.
+        Diese Operation konnte überall in einer einfachen Anwendung
+        der Bedingung für die Anwendbarkeit von Flächenanlegungen
+        bestehen, welche sich bereits in Euklids 6tem Buche findet.
+    </p>
+    <p>
+        Die Gleichung, durch welche Apollonius [in 15] den Parameter
+        <m>p'</m> bestimmt, der zu einem beliebigen Durchmesser <m>BK</m>
+        (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) gehört, ist
+        <md>
+            \frac{a^2}{p'^2} = \frac{YC . MX}{YM^2},
+        </md>
+        <!-- page 401 (PDF 418) -->
+        wo die Punkte <m>Y</m>, <m>C</m> und <m>X</m> fest liegen.  Setzen wir <m>YM = x</m>
+        und das Verhältnis <m>\frac{p'^2}{a^2} = \mu</m>, so erhalten wir die Gleichung
+        <md>
+            x^2 - \mu . CY . x + \mu . CY . YX = 0,
+        </md>
+        die allerdings allgemeingültig ist, wenn wir die Strecken mit
+        Vorzeichen nehmen, der wir aber eine solche Form gegeben
+        haben, daß die Strecken positiv werden in den Fällen, in denen
+        wirklich von Grenzbedingungen die Rede ist, nämlich bei einer
+        Hyperbel (<xref ref="ch18-figure-71" text="custom">Fig. 71</xref>), von der wir vorläufig nur bemerken, daß
+        der Hauptparameter <m>p \gt a</m>, mithin <m>\frac{CY}{YA}</m> und <m>\frac{XA}{CX}</m>, welche <m>\frac{a}{p}</m>
+        darstellen, <m>\lt 1</m>.
+    </p>
+    <!-- Original: Fig. 71 -->
+    <figure xml:id="ch18-figure-71">
+        <caption/>
+        <image source="ch18-figure-71" width="25%">
+            <description>
+                <p>
+                    The right-hand branch of a hyperbola, opening to the right, with its vertex
+                    <m>A</m> on a horizontal axis.  On the axis, from left to right, lie the points
+                    <m>C</m>, <m>Y</m>, <m>X</m>, <m>A</m>, and, inside the branch, <m>M</m>, from
+                    which a perpendicular rises to the curve.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die Bedingung für die Lösbarkeit der Gleichung ist
+        <md>
+            \mu . CY (\mu . CY - 4 YX) \geqq 0,
+        </md>
+        oder, da in der Figur <m>CY \gt 0</m>,
+        <md>
+            \mu \geqq \frac{4 YX}{CY}
+        </md>
+        oder
+        <md>
+            \mu \geqq \frac{4 (p - a)}{a}.
+        </md>
+        Der unteren Grenze entspricht
+        <md>
+            x = \frac{\mu . CY}{2} = 2 YX,
+        </md>
+        <!-- page 402 (PDF 419) -->
+        mithin, da <m>x = YM</m>, <m>XM = YX</m>.  Die Bedingung dafür, daß
+        dies Minimum für <m>\frac{p'}{a}</m> überhaupt soll eintreten können, ist die,
+        daß das gefundene <m>x \geqq YA</m>, oder daß <m>p \geqq 2a</m>.  Der Minimalwert
+        für <m>\mu</m> ergiebt nach Gleichung <xref ref="ch18-eq-1" text="custom">(1)</xref>, daß das Minimum von
+        <m>p'</m> bestimmt wird durch
+        <md>
+            \frac{p'^2}{a^2} = 4\frac{YX}{CY} = 4\frac{XM}{CY} = 4\frac{a'^2}{a^2}.
+        </md>
+        Der gefundene Wert von <m>p'</m> ist also doppelt so groß wie der
+        entsprechende von <m>a'</m>.
+    </p>
+    <p>
+        In Übereinstimmung hiermit zeigt Apollonius in seiner
+        synthetischen Darstellung zuerst, daß, wenn für eine Hyperbel
+        <m>a \geqq \frac{p}{2}</m>, <m>p</m> der kleinste Parameter ist, welcher zu verschiedenen
+        Durchmessern gehört [33 für <m>a \geqq p</m>, 34 für <m>p \gt a</m> und <m>a \geqq \frac{p}{2}</m>].
+        Demnächst spricht er aus [35], daß sich, wenn <m>a \lt \frac{p}{2}</m>, auf
+        jeder Seite der Axe ein Durchmesser bestimmen läßt, der halb
+        so groß ist wie der zugehörige Parameter <m>p'</m>, und daß dieser
+        Parameter kleiner ist als diejenigen, welche zu anderen Durchmessern
+        gehören, sowie daß diese Durchmesser um so größer
+        werden, je mehr sie sich nach der einen oder anderen Seite
+        von den erwähnten beiden Durchmessern entfernen.  In dem
+        synthetischen Beweise trägt er zunächst <m>XM = YX</m> ab (<xref ref="ch18-figure-71" text="custom">Fig. 71</xref>)
+        und zieht Durchmesser parallel den Sehnen, welche von <m>C</m> an
+        die Punkte gezogen sind, deren Projektion auf die Axe <m>M</m> ist.
+        Daß diese Durchmessr<!-- As printed: "Durchmessr". --> die angeführten Eigenschaften haben,
+        beweist er durch die Operationen, welche Euklid auf die Behandlung
+        von Gleichungen zweiten Grades anwendet.
+    </p>
+    <p>
+        Auf dieselbe Weise bestimmt Apollonius [40] für eine
+        Hyperbel, bei der <m>a \lt \frac{1}{3}p</m>, das Minimum von <m>a' + p'</m>, indem
+        er (<xref ref="ch18-figure-71" text="custom">Fig. 71</xref>) <m>XM = \frac{1}{2}YX</m> macht, wodurch sich zugleich <m>a' = \frac{1}{3}p'</m>
+        ergiebt; ferner [48] für eine Ellipse, bei der <m>a^2 \gt \frac{1}{2}(p + a)^2</m>
+        (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) und [46] für eine Hyperbel, bei der <m>a^2 \lt \frac{1}{2}(p - a)^2</m>
+        (<xref ref="ch18-figure-71" text="custom">Fig. 71</xref>), das Minimum von <m>a'^2 + p'^2</m>, indem er <m>2 XM^2 = YX^2</m>
+        macht, wodurch sich zugleich <m>a'^2 = \frac{1}{2}(p' \pm a')^2</m> ergiebt.
+    </p>
+    <!-- page 403 (PDF 420) -->
+    <p>
+        Die Reihe von Grenzbestimmungen schließt sich an die
+        einzelnen Ausdrücke für die Größen <m>\frac{a'}{b'}</m>, <m>a' + b'</m>, <m>\ldots p'</m>, <m>p' + a'</m>
+        u. s. w. im ersten Teil des Buches an.  Dadurch erfahren wir,
+        welche Absicht Apollonius eigentlich mit diesen Ausdrücken
+        verfolgt; denn diese kann nicht darin bestanden haben, die
+        genannten Größen <m>\frac{a'}{b'}</m> u. s. w. selbst zu berechnen.  Teils würde
+        dies nämlich leicht ohne diese Ausdrücke geschehen können,
+        wenn man nur erst <m>a'</m>, <m>b'</m>, <m>p'</m> einzeln berechnet hat, und dann
+        würde keine Veranlassung mehr sein, besondere Ausdrücke
+        für ihre Kombinationen zu suchen; teils würde es unnatürlich
+        sein, sich die konjugierten Durchmesser, für die man die
+        erwähnten Werte berechnen will, durch den Schnittpunkt zwischen
+        den ihnen parallelen Supplementarsehnen gegeben zu
+        denken.  Die Bildung aller dieser Gleichungen wird dagegen
+        vollkommen verständlich, wenn man die Gleichungen als <em>Mittel</em>
+        auffaßt, <em>um in einem gegebenen Kegelschnitt solche
+        konjugierte Durchmesser zu finden, für welche die
+        erwähnten Größen gegebene Werte erhalten</em>.  Gerade
+        diese Aufgabe wird auf eine Gleichung gebracht, indem
+        die Abscisse des erwähnten Schnittpunktes als die unbekannte
+        Größe betrachtet wird, oder richtiger, indem die Projektion <m>M</m>
+        dieses Punktes auf die Axe der unbekannte Punkt ist, durch
+        dessen Bestimmung die Aufgaben gelöst werden.
+    </p>
+    <p>
+        Eine solche Gleichung verlangt aber nicht bloß eine Lösung,
+        sondern zu ihrer vollständigen Behandlung gehört auch noch
+        eine Diskussion, welche Bedingungen für die Auflösbarkeit angiebt.
+        So war es auch im Altertum, nur pflegte man das Resultat
+        der Diskussion oder den Diorismus vor die Lösung zu
+        stellen.  Die in dem letzten Teile des 7ten Buches enthaltenen
+        Bestimmungen von Maximis und Minimis geben den Diorismus
+        zu eben den Aufgaben, welche im ersten Teile auf eine Gleichung
+        gebracht worden sind.
+    </p>
+    <p>
+        An der vollständigen Behandlung fehlt also nur noch die
+        Lösung der Gleichungen.  Die von <em>Halley</em> aufgestellte Annahme,
+        daß <em>das verlorene 8te Buch die Lösungen
+        <!-- page 404 (PDF 421) -->
+        einer Reihe von Aufgaben enthalten habe, die im
+        7ten Buche erst auf eine Gleichung gebracht und
+        dann einzeln zum Gegenstand eines Diorismus
+        gemacht waren</em>, stimmt deshalb im vollsten Maße zu dem
+        Inhalt des siebenten Buches.
+    </p>
+    <p>
+        Im übrigen stützt Halley seine Annahme auf die Vorrede
+        zum siebenten Buche, in der Apollonius sagt, daß <q>dessen
+        Sätze alle ihren Nutzen gewähren bei vielen Arten von Aufgaben
+        und namentlich bei deren Diorismen</q>, und daß <!-- The quotation "mehrere ... sind" uses lq/rq, not q: PreTeXt allows no fn inside a q. --><lq/>mehrere<!-- Original: footnote 1 (PDF 421) --><fn xml:id="ch18-fn-1">Wir übersetzen hier <em>plura</em> durch <q>mehrere</q>, nicht durch <q>mehr</q>, was
+        dunkel sein würde.  Denn im 7ten Buche finden sich keine Aufgaben
+        sondern nur Sätze.</fn>
+        Beispiele hierfür in den (durch Diorismen) abgegrenzten
+        Aufgaben über Kegelschnitte sich finden, die im achten Buche
+        gelöst und bewiesen sind<rq/>.  Vielleicht könnte man einwenden,
+        daß das siebente Buch nach der aufgestellten Annahme nicht
+        nur Sätze enthalten müsse, die nützlich wären für die Diorismen
+        der im achten Buche behandelten Aufgaben, sondern eben
+        diese Diorismen selber.  Indessen versteht man unter dem Diorismus
+        einer synthetisch behandelten Aufgabe diejenige Angabe
+        ihrer Grenzen, welche gleichzeitig mit der Stellung der Aufgabe
+        ausgesprochen wird.  Diese Angabe der Grenzen kann recht
+        wohl in einem vorhergehenden Satz bewiesen worden sein und
+        ist wohl in der Regel so bewiesen worden <mdash/> z. B. in Euklids
+        sechstem Buche, wo in Satz 27 die Grenzbestimmung bewiesen
+        wird, die in den Wortlaut der Aufgabe über die elliptische
+        Flächenanlegung in 28 mit aufgenommen ist.  Der Diorismus,
+        der nicht nur die Bedingungen für die Lösbarkeit der
+        Aufgabe ausdrücken, sondern auch angeben soll, wie viele
+        Auflösungen (vergl. S. 21<!-- XREF: ch1, page 21 (PDF 38), the paragraph on Apollonius' account of the diorismus in the preface to his fourth book -->) dieselbe in verschiedenen Fällen
+        erhalten könne, hat auch Dinge enthalten müssen, die über das
+        im 7ten Buch ausgesprochene hinausgehen, zu deren Auffindung
+        aber das 7te Buch eben die Mittel darbietet.  Aus der Bestimmung
+        des Minimalwertes für den Parameter <m>p'</m> einer gegebenen
+        Hyperbel, bei der <m>p \gt 2a</m>, ersieht man beispielsweise, daß ein
+        gegebener Wert von <m>p'</m>, der zwischen dem Minimalwerte und <m>p</m>
+        <!-- page 405 (PDF 422) -->
+        liegt, zu zwei verschiedenen Durchmessern auf jeder Seite der
+        Axe gehört, ein größerer Wert von <m>p'</m> aber nur zu einem
+        Durchmesser auf jeder Seite.  Auf ähnliche Weise können auch
+        die übrigen Aufgaben des achten Buches durch Benutzung der
+        im siebenten gefundenen Bestimmungen in so bestimmt abgegrenzten
+        Formen gestellt worden sein, daß nicht nur die Auflösbarkeit
+        überall gesichert, sondern auch die Anzahl der Auflösungen
+        für jeden Fall vollkommen bestimmt war.
+    </p>
+    <p>
+        Als einen weiteren Grund für die Richtigkeit seiner Anschauung
+        bezeichnet <em>Halley</em> noch den Umstand, daß <em>Pappus</em>
+        seine Hülfssätze zum siebenten und achten Buche zusammen
+        anführt.  Diese Hülfssätze sind allerdings, wie Pappus' Hülfssätze
+        zu allen Büchern von Apollonius' Kegelschnitten, zu unbedeutend,
+        als daß man aus ihnen selbst etwas über den
+        Inhalt dieser Bücher schließen könnte; aber aus der angeführten
+        <em>Gemeinschaft</em> der Hülfssätze kann man ähnliche
+        Schlüsse ziehen, wie von <em>Halley</em> aus der Gemeinschaft der
+        Hülfssätze zu den Schriften über den Verhältnisschnitt und den
+        Flächenschnitt gezogen worden sind.  Die Gleichungen, durch
+        welche die Aufgaben, deren Diorismen im siebenten Buche
+        bewiesen sind, die selbst aber im achten gelöst werden sollen,
+        ausgedrückt werden, sind quadratisch, wenn auch ihre Form
+        nicht unmittelbar die Forderung einer Flächenanlegung ausdrückt.
+        Die Lösung hat in einer Reduktion auf Flächenanlegung
+        bestanden; aber durch dieselbe Reduktion hat man die im
+        siebenten Buch gegebenen Grenzbedingungen gefunden.  Hierin
+        liegt also eine gute Erklärung des Umstandes, daß dieselben
+        Hülfssätze an beiden Stellen haben benutzt werden können.
+    </p>
+    <p>
+        Ich glaube, daß es anderen gehen wird wie mir, und daß
+        das Studium des siebenten Buches sie mehr und mehr von der
+        Richtigkeit von Halleys Annahme über den Inhalt des achten
+        Buches überzeugen wird.  Nach dieser Annahme kann man
+        wenigstens einen Teil von den Aufgaben, die in diesem Buche
+        gelöst sind, einzeln angeben.
+    </p>
+    <p>
+        Was die Lösungen betrifft, so haben dieselben nirgendwo
+        andere Schwierigkeiten darbieten können, als solche, zu deren
+        Überwindung die Alten wohl bekannte Mittel besaßen.  Man
+        <!-- page 406 (PDF 423) -->
+        kann sogar auf Einzelheiten in der Behandlungsweise schließen
+        aus der eben berührten Übereinstimmung, die zwischen den
+        Beweisen der Diorismen im siebenten und den Lösungen im
+        achten bestanden haben muß.  Auf der einen Seite ist deshalb
+        das Fehlen dieses Buches weniger hoch anzuschlagen,
+        als das anderer verlorenen Schriften; auf der anderen Seite
+        mußten sich die Aussichten außerordentlich günstig für eine
+        Wiederherstellung gestalten.  Da eine solche überdies von
+        einem Manne wie <em>Edmund Halley</em> versucht ist, der gewiß
+        mit dem Gedankengange der alten Mathematiker, namentlich
+        mit dem des Apollonius vertrauter war, als irgend jemand in
+        der neueren Zeit, so darf man annehmen, daß dieselbe in
+        allem wesentlichen dem Original nahe genug gekommen ist,
+        um den Platz zu verdienen, den ihr Verfasser ihr durch unmittelbares
+        Anschließen an seine Ausgabe der 7 überlieferten
+        Bücher gegeben hat<!-- Original: footnote 1 (PDF 423) --><fn xml:id="ch18-fn-2">Wenn Halley, in Übereinstimmung mit der Vorrede zum siebenten
+        Buche, auch einzelne andere Aufgaben außer denen, die im siebenten
+        Buche ausdrücklich auf eine Gleichung gebracht und diskutiert sind,
+        mit aufgenommen hat, so hat er sich dadurch selbstverständlich der
+        Gefahr ausgesetzt, Abweichungen von Apollonius' eigenem Werke zu
+        begehen.  Daß er es nicht darauf abgesehen hat, auch die Form
+        dieses Werkes nachzuahmen, sieht man beispielsweise daraus, daß er
+        den Diorismus nicht gleichzeitig mit der Aufgabe selbst ausspricht,
+        sondern nach moderner Weise erst nachdem er die Aufgabe gelöst hat.</fn>.
+    </p>
+    <p>
+        Die Bedeutung, welche hier den Sätzen des siebenten
+        Buches zugeschrieben wird, gestattet eine Erklärung eines schon
+        berührten auffallenden Umstandes: daß nämlich die in unserer
+        Gleichung <xref ref="ch18-eq-1" text="custom">(1)</xref> gegebene Bestimmung der Länge <m>a'</m> eines
+        Durchmessers, welche dieselbe Form hat wie die folgenden
+        Bestimmungen von <m>a' + b'</m>, <m>a' - b'</m>, <m>.\,.\,.\,.\; p'</m><!-- PDF 423 prints four dots here (three on PDF 420). --> u. s. w. und in
+        den Beweisen für diese Sätze benutzt wird, nicht selbst als
+        besonderer Satz aufgestellt ist.  Der Grund muß der sein,
+        daß Apollonius für diesen nicht dieselbe Verwendung hatte
+        wie für die übrigen; er muß also den Diorismus und die
+        Lösung der Aufgabe, einen Durchmesser von gegebener Länge
+        zu konstruieren, als im voraus bekannt betrachtet haben.  Das
+        <!-- page 407 (PDF 424) -->
+        konnte er offenbar auch mit Bezug auf den Diorismus thun;
+        denn dieser würde nur auszusagen haben, daß die Durchmesser
+        einer Ellipse um so größer werden, je mehr sie sich
+        der großen Axe nähern, was bereits in Satz 11 des 5ten Buches
+        bewiesen wurde, und die einer Hyperbel um so größer, je
+        mehr sie sich von der Hauptaxe entfernen<!-- PDF 424: a speck between f and e of "entfernen" is not a letter. -->, was ohne weiteres
+        einleuchtet.  Um die Konstruktion eines Durchmessers von der
+        Länge <m>a'</m> zu finden, hatte er auch nicht nötig diese Aufgabe
+        auf eine Gleichung zu bringen, <em>wenn</em> er bereits dieselbe Auffassung
+        von einem <em>gegebenen</em> Kegelschnitt besaß, die uns
+        zur Erklärung von Pappus' Kritik der Konstruktion von Normalen,
+        die von einem Punkt an eine Parabel gezogen werden,
+        gedient hat.  Lag der gegebene Kegelschnitt nämlich vollständig
+        gezeichnet vor, so konnte man den gesuchten Durchmesser
+        unmittelbar durch einen Kreis um den Mittelpunkt des
+        Kegelschnittes mit dem Radius <m>\frac{a'}{2}</m> bestimmen.  Der Umstand
+        also, daß unsere Gleichung <xref ref="ch18-eq-1" text="custom">(1)</xref> sich nicht in einem besonderen
+        Satze aufgestellt findet, deutet darauf hin, daß auch Apollonius
+        einen gegebenen Kegelschnitt als vollständig gezeichnet betrachtet
+        hat, so daß derselbe bei den Konstruktionen benutzt werden
+        konnte<!-- Original: footnote 1 (PDF 424) --><fn xml:id="ch18-fn-3">Wenn ich hierin Recht habe, so müßten Halleys Anfangsworte in den
+        Aufgaben des 8ten Buches <q>Datis Hyperbolae (Ellipseos) axe majore
+        et latere recto</q> überall verändert werden in <q>Data Hyperbola (Ellipsi)</q>.
+        Die Aufgaben am Schlusse des zweiten Buches beginnen mit <foreign xml:lang="el">κώνου
+        τομῆς δοθείσης</foreign>.</fn>.
+    </p>
+    <p>
+        Doch würde man auf diese Weise nicht erklären können,
+        weshalb sich gleichfalls kein Ausdruck für den konjugierten
+        Durchmesser <m>b'</m> findet; denn wenn die Kurve eine Hyperbel
+        war, so mußte, damit dieselbe Konstruktion benutzt werden
+        konnte, die konjugierte Hyperbel unmittelbar vorgelegt sein,
+        was selbstverständlich nicht der Fall war.  Indessen findet sich
+        indirekt ein Ausdruck für <m>b'</m>, da <m>b'^2 = a'p'</m>, und diese letzte
+        Größe wurde in Satz 18 bestimmt.
     </p>
 </chapter>

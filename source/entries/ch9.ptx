@@ -1,8 +1,779 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 9. Bestimmung von Kegelschnitten durch fünf Punkte; Apollonius' viertes Buch über die Kegelschnitte; seine „sectio determinata“ -->
+<!-- Printed heading: "Neunter Abschnitt." with the subtitle below it in sans-serif type, partway down p. 184. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "läfst"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("8tem", "4tes") are written on the line. -->
+<!-- Products printed with a dot (AB . CD) are written \cdot. -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Bestimmung von Kegelschnitten durch fünf Punkte; Apollonius' viertes Buch über die Kegelschnitte; seine <q>sectio determinata</q></title>
+
+    <!-- page 184 (PDF 201) -->
     <p>
-        Not yet transcribed (printed pages 184-202).
+        Die Bestimmung des Orts zu vier Geraden ist eng mit dem
+        Umstande verknüpft gewesen, daß dieser Ort um das aus den
+        vier Geraden gebildete Viereck beschrieben ist.  Man kann sich
+        nämlich teils nur schwierig vorstellen, wie ein hiervon unabhängiger
+        Nachweis, daß der Ort ein Kegelschnitt wird, möglich
+        gewesen ist, teils stimmt diese Annahme wie wir gesehen
+        haben, wenigstens so lange das Viereck ein Trapez ist, voll<!-- page 185 (PDF 202) -->ständig
+        mit allen vorhandenen Angaben; und daß der Ort zu
+        vier Geraden auch durch die neue Ecke geht, welche durch
+        die Erweiterung auf ein allgemeines Viereck eingeführt wird,
+        ist <mdash/> wie wir in unserer Wiederherstellung vorausgesetzt
+        haben <mdash/> unzweifelhaft auch bemerkt worden.  Die Bestimmung
+        des Orts zu vier Geraden ist also an sich eine Bestimmung
+        <em>eines Kegelschnittes durch vier Punkte</em>, und eine
+        Bestimmung, die sich auf alle solche Kegelschnitte anwenden
+        läßt.
+    </p>
+    <p>
+        Die genauere Bestimmung eines solchen, welche durch den
+        gegebenen Wert des Verhältnisses zwischen den Rechtecken
+        aus den Abständen von den Seiten gegeben ist, hätte für die
+        Griechen, welche diesem Verhältnis kein Vorzeichen beilegen
+        konnten, zu zwei Kegelschnitten führen müssen.  Es finden sich
+        nirgends Anzeichen dafür, daß dies wirklich geschehen ist,
+        und es kann, wie bereits bemerkt, deswegen unterblieben sein,
+        weil man sich, nachdem man einen Punkt des Ortes bestimmt
+        hatte, damit begnügte den Kegelschnitt zu betrachten, der durch
+        diesen Punkt ging.  Vielleicht kann man auch <mdash/> wie in Archimedes'
+        Form für die Gleichung eines Kegelschnitts, die auf
+        einen Durchmesser bezogen ist <mdash/> geradezu einen beliebig gegebenen
+        Kurvenpunkt an Stelle der Konstanten gesetzt haben.
+        Jedenfalls müssen die Griechen die genaue Verbindung bemerkt
+        haben, in der die Bestimmung durch den Wert des Verhältnisses
+        mit der Bestimmung durch einen fünften Punkt steht.
+        <em>Faktisch</em> hat also Apollonius durch seine Vervollständigung
+        des Orts zu vier Geraden die Aufgabe gelöst, <em>einen Kegelschnitt
+        durch fünf gegebene Punkte zu konstruiren</em>.
+        Hierbei muß das Wort Kegelschnitt in der modernen Bedeutung
+        genommen werden, so daß die beiden Äste einer Hyperbel
+        als ein einziger Kegelschnitt aufgefaßt werden.
+    </p>
+    <p>
+        Der Umstand, daß wir genötigt gewesen sind diese Auffassung
+        festzuhalten, damit die Aufgabe sich im allgemeinen lösen
+        lasse, trägt dazu bei zu erklären, daß dieselbe sich in Apollonius'
+        Werk nicht behandelt findet.  Dies läßt sich nämlich nicht,
+        wie damals, wo die Rede von der Bestimmung geometrischer
+        Örter war, dadurch erklären, daß man die Vermutung aufstellt,
+        <!-- page 186 (PDF 203) -->
+        eine direkte Behandlung dieser Aufgabe würde nicht mit dem
+        Zwecke dieser Schrift vereinbar gewesen sein.  Ebenso wie die
+        Aufgabe, einen Kreis um ein Dreieck zu beschreiben, ihren Platz
+        in Euklids Elementen gefunden hat, ebenso natürlich würde es
+        gewesen sein in den Elementen der Lehre von den Kegelschnitten
+        die Aufgabe anzuführen, einen Kegelschnitt um ein Fünfeck zu
+        beschreiben oder einen Kegelschnitt durch fünf Punkte zu legen,
+        wenn man überhaupt so weit gelangt war der Behandlung
+        dieser Aufgabe eine solche Gestalt zu geben und sie den strengen
+        hergebrachten Formen so anzupassen, daß sie an dieser Stelle
+        behandelt werden konnte.  Die Herstellung einer solchen Form
+        hat indessen ihre Schwierigkeiten gehabt, und diese sind keineswegs
+        dadurch überwunden gewesen, daß man wie gesagt die
+        Aufgabe faktisch gelöst hat, aber in einer <em>anderen Form</em> als
+        diejenige ist, welche sie zu den Definitionen, auf welchen, und
+        zu dem Plane, nach welchem Apollonius' Lehrgebäude aufgeführt
+        ist, passen lassen würde.
+    </p>
+    <p>
+        Würde man nämlich ohne weiteres die Aufgabe stellen
+        einen Kegelschnitt durch fünf Punkte zu legen, so nehme ich
+        an, daß ein griechischer Mathematiker, selbst wenn ihm die Bestimmung
+        des Orts zu vier Geraden vollständig bekannt wäre,
+        diese Forderung zunächst so auffassen würde, als ob drei Aufgaben
+        über die Ellipse, Parabel und Hyperbel<!-- Original: footnote 1 --><fn><em>Halley</em> scheint derselben Meinung zu sein, insofern er in seiner Restitution
+        von Apollonius' 8tem Buche die Fragen nach der Bestimmung
+        jeder einzelnen der drei Kurven besonders stellt.  Wie ersichtlich bin
+        ich ferner mit Halley darin einig, <em>nicht</em> anzunehmen, daß die Bestimmung
+        eines Kegelschnittes durch fünf Punkte zu denen gehört habe,
+        welche das 8te Buch enthielt.  Durch diese würde der Inhalt des 7ten
+        Buches nämlich nicht eine solche Rolle spielen, wie die Vorrede angiebt.</fn> nur dem Wortlaut
+        nach vereinigt wären.  Er würde dann bald finden, daß
+        diejenige von diesen, welche die Parabel beträfe, überbestimmt
+        wäre, da von einer Parabel höchstens vier Punkte gegeben
+        sein dürfen.  Die Bestimmung durch diese würde überdies eine
+        ganz andere Aufgabe werden, welche nicht mit der Bestimmung
+        des Orts zu vier Geraden gelöst ist.  Was die Bestimmung
+        einer Ellipse oder Hyperbel durch fünf Punkte betrifft, so
+        <!-- page 187 (PDF 204) -->
+        würde ein Diorismus nötig sein, welcher die Bedingungen ausdrückte,
+        denen die gegebenen Punkte genügen müßten, damit
+        man wirklich durch dieselben eben diejenige von den Kurven,
+        welche verlangt wäre, legen könne.  In Betreff der Ellipse
+        würde es vielleicht sogar für nötig gehalten werden sich dagegen
+        zu sichern, daß dieselbe in einen Kreis überginge; Apollonius
+        nennt diesen in seinen Sätzen beständig neben den Kegelschnitten,
+        rechnet ihn also nicht mit unter diese, wenn er auch
+        dadurch die Kenntnis der Thatsache verrät, daß die allgemeinen
+        Sätze über Kegelschnitte auf den Kreis anwendbar sind, ebenso
+        wie er auch im ersten Buche zwei Reihen von Kreisschnitten
+        an schiefen Kegeln nachgewiesen hat.  Selbst wenn endlich
+        die Forderung der Konstruktion eines Kegelschnittes richtig in
+        der Weise verstanden wurde, daß die Kurve je nach Umständen
+        Hyperbel, Parabel, Ellipse oder Kreis werden konnte,
+        war ein Diorismus immer noch notwendig um sich dagegen
+        zu sichern, daß die fünf Punkte auf die beiden Äste der Hyperbel
+        verteilt wurden, denn in diesem Falle würde man das
+        nicht erhalten haben, was die Griechen unter einem Kegelschitt
+        durch fünf Punkte verstanden.
+    </p>
+    <p>
+        Daraus, daß Apollonius die Bestimmung eines Kegelschnitts
+        durch fünf Punkte nicht aufgeführt hat, geht hervor, daß er
+        eine hinreichend kurze Lösung der hier angedeuteten formalen
+        Schwierigkeiten nicht gefunden hat.  Die dazu erforderlichen
+        Diorismen sind allerdings nicht schwierig, aber wie wir heutigen
+        Tags kein sonderlich großes Gewicht legen auf eine ausdrückliche
+        Aufstellung der Bedingungen, unter welchen der Kegelschnitt
+        durch fünf Punkte eine Ellipse, Parabel oder Hyperbel wird, und
+        im letzteren Falle auf eine Untersuchung, wie sich die Punkte auf
+        die Äste derselben verteilen, so hat die hier berührte formale
+        Bearbeitung auch kein Interesse für Apollonius gehabt, eben
+        weil er die faktischen Resultate an einer anderen Stellen hatte,
+        nämlich in der Bestimmung des Orts zu vier Geraden.
+    </p>
+    <p>
+        Wenn ich sage, daß durch diese Bestimmung die Aufgabe
+        einen Kegelschnitt durch fünf Punkte zu legen <em>faktisch</em> gelöst
+        war, so meine ich damit, daß man wirklich dasselbe erreicht
+        hatte, was wir durch die Lösung dieser allgemeinen Aufgabe
+        <!-- page 188 (PDF 205) -->
+        erreichen, und daß man wirklich imstande war diese Bestimmung
+        in denselben Fällen anzuwenden, in denen wir die allgemeine
+        Konstruktion eines Kegelschnittes durch fünf Punkte anwenden.
+        Vor allem ist hierin einbegriffen, daß man die Konstruktion
+        in allen einzelnen Fällen ausführen konnte, daß man also
+        wirklich eine Ellipse oder einen Hyperbelast durch solche fünf
+        Punkte, durch welche ein solcher gehen kann, legen konnte.
+        Ferner war man imstande derartige Anwendungen davon zu machen
+        wie die, daß man schloß, zwei Kegelschnitte könnten sich
+        höchstens in vier Punkten schneiden.  Endlich waren Mittel für
+        weiter gehende Untersuchungen vorhanden, welche sich an
+        die Bestimmung eines Kegelschnittes durch fünf Punkte knüpfen,
+        z. B. die Bedingung dafür zu finden, daß dieser Kegelschnitt
+        in einem dieser Punkte eine gegebene Tangente habe.  Es
+        läßt sich in der That nachweisen, daß die Griechen in diesen
+        Richtungen so weit gelangt waren wie hier angegeben, wenn
+        auch die Verbindung mit der Bestimmung des Orts zu vier
+        Geraden nicht unmittelbar hervortritt.
+    </p>
+    <p>
+        Wir wollen mit dem beginnen, was sich in Apollonius'
+        Kegelschnitten selbst findet.  Im vierten Buche dieses Werks
+        wird bewiesen, daß zwei Kegelschnitte sich höchstens in vier
+        Punkten schneiden, und dies Resultat wird auf die Fälle ausgedehnt,
+        wo der eine der beiden Kegelschnitte oder beide mit
+        zwei zusammengehörenden Hyperbelästen vertauscht werden.
+        Dadurch erhält der ursprüngliche Satz dieselbe Ausdehnung,
+        die er nach modernem Sprachgebrauch haben würde.  Aus der
+        Vorrede zum vierten Buch<!-- Original: footnote 1 --><fn>Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>, darin auch die Besprechung des vierten Buchs in
+        der allgemeinen Vorrede.</fn> sieht man nun, daß dieser Satz,
+        beschränkt auf zwei Kegelschnitte in der griechischen Bedeutung,
+        von <em>Konon</em> von Samos, vermutlich dem hoch geschätzten
+        Freunde Archimedes' in Alexandria, aufgestellt worden ist, und
+        daß seine Beweisführung mit Recht von <em>Nikoteles</em> von Kyrene
+        angegriffen wurde, welcher ihm zugleich vorwarf, daß er die
+        Erweiterung auf die Fälle, wo der eine Kegelschnitt mit zwei
+        zusammengehörenden Hyperbelästen vertauscht wird, nicht berücksichtigt
+        habe.  <em>Apollonius</em> fügt hinzu, daß weder Nikoteles
+        <!-- page 189 (PDF 206) -->
+        noch sonst jemand diese Erweiterung bewiesen habe, und
+        daß die Erweiterung auf den Fall, wo beide Kegelschnitte mit
+        zwei zusammengehörenden Hyperbelästen vertauscht werden,
+        überhaupt niemandem eingefallen sei.
+    </p>
+    <p>
+        Diese Angaben stimmen sehr gut mit den Anschauungen
+        überein, welche wir im ganzen vertreten haben.
+    </p>
+    <p>
+        <em>Konons</em> Beweis <em>kann</em> sich an den Ort zu vier Geraden
+        angeschlossen haben, vielleicht an die dadurch erhaltene Bestimmung
+        eines Kegelschnittes durch 5 Punkte.  In solchem
+        Falle ist derselbe in seinem Grundgedanken vollkommen korrekt
+        gewesen, da es, um auf diesem Wege zu schließen, daß zwei
+        Kegelschnitte sich höchstens in vier Punkten schneiden können,
+        unwesentlich ist, ob es Fälle giebt, in denen man überhaupt
+        keinen einfachen Kegelschnitt (nach der Auffassung der Alten)
+        durch fünf Punkte legen kann.  Die Existenz solcher Fälle
+        kann indessen leicht eine wirkliche oder scheinbare Unrichtigkeit
+        des Beweises veranlaßt haben.  Eine solche hat dann
+        Gegenbemerkungen von <em>Nikoteles</em>' Seite hervorgerufen, indem
+        er darauf aufmerksam machte, daß es Fälle giebt, in denen
+        sich ein einfacher Kegelschnitt nicht durch fünf Punkte legen
+        läßt.  Es ergiebt sich dann, daß er zugleich darüber unterrichtet
+        gewesen ist, daß in solchem Falle zwei zusammengehörige
+        Hyperbeläste existieren, welche zusammengenommen
+        durch alle fünf Punkte gehen.  Mit Rücksicht hierauf kann er
+        es dann für überflüssig gehalten haben seine Erweiterung von
+        Konons Satz auf den Fall, wo einer von den Kegelschnitten
+        mit zwei zusammengehörenden Hyperbelästen<!-- Original: footnote 1 --><fn>Eine mögliche Erklärung des Umstandes, daß er dann nicht auch den
+        ebenso einfachen Fall berücksichtigte, wo <em>beide</em> Kegelschnitte mit zusammengehörenden
+        Hyperbelästen vertauscht werden, werde ich Gelegenheit
+        finden am Schlusse des <xref ref="ch14" text="custom">vierzehnten Abschnittes</xref> aufzustellen.</fn> vertauscht wird,
+        wirklich zu beweisen.  Jedenfalls geht es ausdrücklich aus Apollonius'
+        Bemerkungen hervor, daß zu dem, was Nikoteles bei
+        Konon vermißt hat, die gehörige Rücksichtnahme auf zusammengehörende
+        Hyperbeläste gehört haben muß.
+    </p>
+    <p>
+        Da erst <em>Apollonius die Beweise</em> für die Erweiterung
+        <!-- page 190 (PDF 207) -->
+        der Sätze über Kegelschnitte auf die Verbindung der beiden
+        Hyperbeläste durchgeführt hat, so ruhte Nikoteles' richtige
+        Behauptung allerdings auf unsicherem Grunde, und konnte
+        zugleich mit der letzteren Erweiterung erst von Apollonius bewiesen
+        werden.  Da wir den genauen Zusammenhang dieser
+        Erweiterungen mit der Absicht, die Bestimmung des Orts zu
+        vier Geraden und die darin enthaltene Konstruktion eines
+        Kegelschnitts durch fünf Punkte zu vervollständigen, gesehen
+        haben, so sind wir der Meinung, daß wenigstens eine indirekte
+        Verbindung zwischen dieser Konstruktion und Apollonius' Sätzen
+        über die Anzahl von Durchschnittspunkten vorhanden ist.  Selbst
+        wenn diese, wie wir vermuten, direkter gewesen ist, so kann
+        dies doch nicht in seinem Werke zum Vorschein kommen, wo
+        er sich nur auf die Resultate stützen kann, welche in den
+        früheren Büchern desselben Werks entwickelt sind, also nicht
+        auf Sätze über den Ort zu vier Geraden.
+    </p>
+    <p>
+        Apollonius' Beweisen für die Sätze über die Anzahl von
+        Durchschnittspunkten liegt der <em>Satz über Polaren</em> zu Grunde.
+        Hält man sich vorläufig an den Fall, wo nur die Rede von
+        Kegelschnitten im antiken Sinne ist, so kann man auf folgende
+        Weise (4tes Buch 25) die Unmöglichkeit nachweisen, daß zwei
+        Kegelschnitte sich in fünf Punkte <m>A</m>, <m>B</m>,
+        <m>C</m>, <m>D</m>, <m>E</m> (<xref ref="ch9-figure-35" text="custom">Fig. 35</xref>) schneiden können, von
+        denen man annehmen darf, daß sie so
+        aufeinander (auf einem der Kegelschnitte)
+        folgen, daß sich zwischen zwei auf einander
+        folgenden kein anderer Durchschnittspunkt
+        findet.
+    </p>
+    <!-- Original: Fig. 35 (set beside the text, left of the column, p. 190, PDF 207) -->
+    <figure xml:id="ch9-figure-35">
+        <caption/>
+        <image source="ch9-figure-1" width="30%">
+            <description>
+                <p>
+                    An upright oval through five points: <m>A</m> on the left, <m>B</m> and <m>F</m> at the
+                    top, <m>C</m> on the right, <m>D</m> and <m>E</m> at the bottom.  Above and to the right of
+                    the oval lies the point <m>O</m>, from which three lines run: one through <m>B</m> to
+                    <m>A</m>, one through <m>F</m> to <m>E</m>, and one through <m>C</m> to <m>D</m>.  A
+                    short line inside the oval, from the chord <m>AB</m> towards the chord <m>CD</m>, crosses
+                    <m>OE</m> at <m>G</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die Polare des Durchschnittspunktes
+        <m>O</m> von <m>AB</m> und <m>CD</m> muß für beide Kegelschnitte
+        dieselbe sein, denn sie wird
+        durch die Punkte bestimmt, welche harmonisch
+        mit <m>O</m> mit Bezug auf <m>A</m> und <m>B</m>
+        und mit Bezug auf <m>C</m> und <m>D</m> verbunden
+        sind.  Würde nun <m>OE</m> diese gemeinsame
+        Polare in <m>G</m> schneiden, so müßten beide
+        Kegelschnitte durch den Punkt <m>F</m> gehen,
+        <!-- page 191 (PDF 208) -->
+        der harmonisch mit <m>E</m> mit Bezug auf <m>O</m> und <m>G</m> verbunden ist;
+        aber dieser Punkt <m>F</m> würde, entgegen der aufgestellten Annahme,
+        zwischen <m>B</m> und <m>C</m> liegen.
+    </p>
+    <p>
+        In 36 beweist Apollonius ferner, daß ein Kegelschnitt (im
+        antiken Sinne) zwei zusammengehörende Hyperbeläste höchstens
+        in vier Punkten schneidet, und in 53, daß gleichfalls zwei
+        zusammengehörende Hyperbeläste zwei andere höchstens in
+        vier Punkten schneiden.  Zu diesen Resultaten gelangt er dadurch,
+        daß er in den vorhergehenden Sätzen die verschiedenen
+        möglichen Verteilungen der Durchschnittspunkte auf die beiden
+        zusammengehörigen Hyperbeläste einzeln untersucht.  Hierfür
+        benutzt er teils dieselbe Anwendung der Polare wie in 25,
+        teils Betrachtungen über die Richtung der Konkavität der Äste.
+    </p>
+    <p>
+        Von speciellen Fällen wird nur der behandelt, wo zwei
+        Kurven einen Berührungspunkt haben, in welchem Falle gezeigt
+        wird, daß das Maximum der Anzahl der Durchschnittspunkte
+        um zwei vermindert wird.  Dagegen findet sich keine
+        Untersuchung über den Einfluß des Parallelismus zwischen den
+        Asymptoten zweier Hyperbeln, oder des Parallelismus zwischen
+        einer Asymptote einer Hyperbel und der Axe einer Parabel.
+        Da indessen, wie oben berührt, Betrachtungen der Figur eine
+        wesentliche Rolle bei der Untersuchung spielen, und man sogar
+        unter Apollonius' eigenen Figuren, nämlich im Beweise für
+        Satz 53, eine findet, bei der gerade der erwähnte Parallelismus
+        eintritt, so darf man nicht annehmen, daß dieser Fall von den
+        Alten ganz unbeachtet geblieben ist.  Apollonius zeigt auch im
+        5ten Buche, wie wir im Folgenden genauer ausführen werden,
+        daß er in solchen Fällen über die Anzahl der Durchschnittspunkte
+        richtig unterrichtet ist.
+    </p>
+    <p>
+        Das vierte Buch enthält im übrigen nur Anpassungen des
+        Satzes über Polaren an die hier erwähnten Anwendungen,
+        sowie einen Beweis dafür, daß zwei Kegelschnitte keinen endlichen
+        Bogen gemeinsam haben können.
+    </p>
+    <p>
+        Der Hauptbeweis war, wie wir sahen, an eine Anwendung
+        des Satzes über Polaren geknüpft, um aus fünf Punkten eines
+        Kegelschnittes einen sechsten zu bestimmen.  Auf demselben
+        Wege könnte man nach und nach so viele Punkte erhalten,
+        <!-- page 192 (PDF 209) -->
+        wie man wollte.  Dasselbe ließe sich auch durch Anwendung
+        des <em>Potenzsatzes</em> erreichen, der überdies gestattet mit größerer
+        Selbständigkeit zu entscheiden, welche neuen Punkte
+        man bestimmen will.  Auf diesem Wege kann man dann dahin
+        gelangen konjugierte Durchmesser und dadurch die Axen zu
+        bestimmen.  Eben dieses Verfahren wendet <em>Pappus</em> im 8ten
+        Buche<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 1076<ndash/>1085.</fn> auf die Bestimmung <em>einer Ellipse durch fünf
+        gegebene Punkte</em> an <mdash/> von denen man im voraus weiß,
+        daß sich eine Ellipse durch sie legen läßt.
+    </p>
+    <p>
+        Zunächst kann man leicht, wenn die Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m>
+        so gegeben sind, daß nicht zwei von den Verbindungslinien
+        parallel laufen, durch den Potenzsatz den Punkt <m>F</m> bestimmen,
+        in dem eine durch <m>E</m> parallel der <m>AB</m> gezogene Linie die
+        Kurve schneidet; es kommt also
+        nur darauf an <mdash/> und Pappus
+        beginnt damit <mdash/> den Kegelschnitt
+        durch solche 5 Punkte
+        <m>A</m>, <m>B</m>, <m>D</m>, <m>E</m>, <m>F</m> (<xref ref="ch9-figure-36" text="custom">Fig. 36</xref>) zu bestimmen,
+        bei denen <m>AB \parallel EF</m>.
+        Von diesem Kegelschnitt kennt
+        man den Durchmesser der parallelen
+        Sehnen <m>AB</m> und <m>EF</m>,
+        und parallel zu diesem wird
+        durch <m>D</m> eine Sehne gezogen,
+        deren anderer Endpunkt sich
+        dadurch bestimmen läßt, daß
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch9-eq-1" number="yes">\frac{IG \cdot GD}{BG \cdot GA} = \frac{IH \cdot HD}{FH \cdot HE}.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 36 (set beside the text, left of the column, p. 192, PDF 209) -->
+    <figure xml:id="ch9-figure-36">
+        <caption/>
+        <image source="ch9-figure-2" width="40%">
+            <description>
+                <p>
+                    An ellipse, tilted, with the points <m>E</m> at the top, <m>A</m> upper left, <m>I</m>
+                    and <m>T</m> on the right, <m>D</m> and <m>S</m> on the left, <m>B</m> and <m>F</m> at the
+                    bottom.  The chord <m>DI</m>, through <m>G</m> and <m>H</m>, and parallel to it the line
+                    <m>MT</m>, which starts at <m>M</m> outside the ellipse on the left and passes through
+                    <m>S</m>, <m>P</m>, <m>Q</m>, <m>N</m> to <m>T</m>, run from lower left to upper right; the
+                    chord <m>AI</m> crosses <m>EF</m> at <m>L</m>.  The lines <m>AB</m> (through <m>G</m> and <m>P</m>) and
+                    <m>EF</m> (through <m>L</m>, <m>H</m>, <m>Q</m>) are nearly vertical; <m>EF</m> and
+                    <m>DB</m> are produced below the ellipse to meet at <m>K</m>.  Lines also join <m>E</m>
+                    to <m>D</m> and on to <m>M</m>, and <m>I</m> to <m>F</m>, crossing <m>MT</m> at
+                    <m>N</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Um mit Hülfe hiervon <m>I</m> zu konstruiren zieht man <m>DB</m> und
+        denkt sich <m>IA</m> gezogen.  Sind die Durchschnittspunkte dieser
+        beiden mit <m>EF</m> die Punkte <m>K</m> und <m>L</m>, so wird das erste der
+        in <xref ref="ch9-eq-1" text="custom">(1)</xref> aufgestellten Verhältnisse gleich
+        <md>
+            <mrow>\frac{IH}{HL} \cdot \frac{HD}{KH},</mrow>
+        </md>
+        <!-- page 193 (PDF 210) -->
+        und man erhält <m>FH \cdot HE = KH \cdot HL</m>, wodurch sich Punkt <m>L</m>,
+        der wiederum <m>I</m> bestimmt, konstruieren läßt.  Um nun die
+        Durchschnittspunkte <m>S</m> und <m>T</m> des Durchmessers und der Ellipse
+        zu bestimmen wird aufs neue der Potenzsatz angewendet, der
+        in Verbindung mit den ähnlichen Dreiecken, die man durch
+        Ziehen von <m>ED</m> und <m>IF</m> erhält, ergiebt:
+        <md>
+            <!-- The last denominator is printed "TQ QS", without the dot of the other products (checked at 600 dpi). -->
+            <mrow>\frac{FH \cdot HE}{IH \cdot HD} = \frac{FQ \cdot QE}{NQ \cdot QM} = \frac{FQ \cdot QE}{TQ\, QS},</mrow>
+        </md>
+        also <m>TQ \cdot QS = NQ \cdot QM</m>, wo der letzte Ausdruck bekannt ist.
+        Auf ähnliche Weise findet man den Wert von <m>TP \cdot PS</m>.
+    </p>
+    <p>
+        Die Art, wie Pappus demnächst <m>S</m> und <m>T</m> bestimmt, ist gleichbedeutend
+        mit einer Elimination des einen der beiden Punkte,
+        der eine Bestimmung des anderen durch eine Gleichung zweiten
+        Grades folgt.  Die erste dieser Operationen wird durch die
+        Form vereinfacht, unter der die gegebenen Werte von <m>TQ \cdot QS</m>
+        und <m>TP \cdot PS</m> vorgelegt werden.  Man bestimmt nämlich die
+        Punkte <m>U</m> und <m>V</m> auf der Linie <m>PQ</m> derartig, daß
+        <md>
+            <mrow>TQ \cdot QS = PQ \cdot QU \quad\text{und}\quad TP \cdot PS = PQ \cdot VP,</mrow>
+        </md>
+        wo die Punkte <m>P</m>, <m>Q</m>, <m>U</m>, <m>V</m> bekannt sind, während <m>S</m> und <m>T</m>
+        gesucht werden.  Hieraus ergiebt sich leicht
+        <md>
+            <mrow>\frac{US}{UQ} = \frac{TP}{TQ} = \frac{VP}{VS},</mrow>
+        </md>
+        woraus
+        <md>
+            <mrow>US \cdot VS = UQ \cdot VP.</mrow>
+        </md>
+    </p>
+    <p>
+        Um die historischen Ergebnisse, die für uns aus den hier
+        angeführten Konstruktionen bei Pappus hervorgehen, richtig zu
+        würdigen, hat man zu beachten, daß diese Konstruktionen nicht
+        ihrer selbst wegen vorgeführt werden, sondern als Glieder in der
+        Behandlung der anderen Aufgabe: den Radius der Grundfläche
+        eines gegebenen geraden Cylinders zu bestimmen, der nicht von
+        ebenen Schnitten begrenzt ist.  Es wird also nicht beabsichtigt,
+        neue Beiträge zur Lehre von den Kegelschnitten zu geben:
+        Pappus erhebt keinen anderen Anspruch als den, eine ihm
+        gerade passende Anwendung von dem zu machen, was sich
+        bei Apollonius findet.  Da Pappus auf diese Anwendung eine
+        andere Aufgabe zurückführt, so darf man annehmen, daß
+        diese Anwendung selbst ihm ziemlich nahe gelegen hat.  Das
+        <!-- page 194 (PDF 211) -->
+        Gleiche muß dann auch in ebenso hohem Grade zur Zeit des
+        Apollonius der Fall gewesen sein, wo die Hülfsmittel, welche
+        Pappus ausschließlich benutzt, und welche in der langen Zwischenzeit
+        keine weitere Entwicklung erfahren haben, entstanden
+        und sicherlich eben deshalb so weit gebracht waren, weil man
+        Verwendung für sie hatte.
+    </p>
+    <p>
+        Was wir bei Pappus finden, stimmt also vollkommen mit
+        unserer Annahme überein, daß nämlich zu den Zielen, welche
+        die Alten in der That durch die Sätze in Apollonius' drittem
+        Buche erreichten, auch die Konstruktion einer Ellipse durch
+        fünf solche Punkte gehörte, von denen man wußte, daß sich
+        eine Ellipse durch dieselben legen lasse.  Das letztere ist bei
+        Pappus eine Folge davon, daß von den Punkten angegeben ist,
+        sie sollten in einem ebenen Schnitte eines Umdrehungscylinders
+        liegen.
+    </p>
+    <p>
+        Dagegen ist Pappus' Konstruktion nicht in der Weise auf
+        die Bestimmung des Orts zu vier Geraden gestützt, wie es
+        nach unserer Meinung die Konstruktion, welche zu Apollonius'
+        Zeit die nächstliegende gewesen wäre, hätte sein müssen.
+    </p>
+    <p>
+        Indessen findet das seine natürliche Erklärung dadurch,
+        daß Pappus, der so sorgfältig in der Zurückführung elementarer
+        Sätze auf Euklid ist, in derselben Weise Apollonius' acht Bücher
+        über die Kegelschnitte als ein Hauptwerk betrachtet, auf welches
+        alles, was diese Kurven betrifft, zurückgeführt werden
+        müsse.  Er stützt sich nicht auf den Satz über den Ort zu
+        vier Geraden, sondern er giebt eine auf Apollonius' drittes Buch
+        gestützte Bestimmung der Ellipse, auf welche in Wirklichkeit
+        eine Bestimmung derselben als Ort zu den vier Seiten des
+        Trapezes <m>ABFE</m> zurückgeführt werden konnte.  Diese Bestimmung
+        würde doch zu wenig unmittelbar sein, als daß man
+        annehmen könnte, daß es diejenige gewesen sei, welche Pappus
+        bei Aristäus oder Euklid vorgefunden hat.  Ich sehe auch keinen
+        Grund, weshalb nicht Pappus oder der Mathematiker, dessen
+        Untersuchungen er mitteilt, selbst eine so leichte Anwendung
+        von Apollonius' Lehre von den Kegelschnitten wie die vorliegende
+        hätte machen sollen.  Hätte Pappus von Apollonius etwas
+        genaueres über dessen Bestimmung des Orts zu vier Geraden
+        <!-- page 195 (PDF 212) -->
+        gehabt, so würde er sich vielleicht verpflichtet gefühlt haben
+        dieser Bestimmung auch in der sich daran schließenden Konstruktion
+        zu folgen; aber aus der Einleitung zum 7ten Buche
+        geht hervor<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 636.</fn>, daß er derartiges nicht besaß.  Überdies ist
+        das von Pappus beschriebene Verfahren nur anwendbar, wenn
+        der Durchmesser <m>PQ</m> die Kurve schneidet.  Wir haben uns deshalb,
+        als wir im <xref ref="ch7" text="custom">siebenten</xref> und <xref ref="ch8" text="custom">achten Abschnitt</xref> versuchten,
+        die vollständige Bestimmung des Orts zu vier Geraden wiederherzustellen,
+        welche sich auf die Erweiterung der Lehre von
+        den Kegelschnitten durch Apollonius gründet, in nichts anderem
+        auf Pappus stützen können als in einigen Hauptzügen, wie in
+        der Anwendung des Potenzsatzes und einer vorläufige Behandlung
+        des Falles, wo die vier Geraden ein Trapez bilden.
+    </p>
+    <p>
+        Es ist beachtenswert, daß Pappus' Bestimmung der Endpunkte
+        des Durchmessers <m>PQ</m>, die in seiner Konstruktion die
+        Hauptsache ist, sich anwenden läßt zur <em>direkten Konstruktion
+        der Durchschnittspunkte zwischen einem durch
+        fünf Punkte bestimmten Kegelschnitt und einer beliebigen
+        geraden Linie</em>.  Die Annahme, daß Apollonius
+        dasselbe habe ausführen können, liegt dann auch nicht fern.
+        Indes läßt sich in solchem Falle ein einfacheres Hülfsmittel
+        nachweisen, mit dem er sich an anderer Stelle vertraut zeigt,
+        das sich, wenn es erst bekannt ist, daß der Ort zu vier Geraden
+        ein Kegelschnitt ist, für dieselbe Konstruktion benutzen
+        läßt.  Dasselbe läßt sich mit so reichem Erfolge auf hierher
+        gehörige Untersuchungen anwenden, daß sich uns die Annahme
+        aufdrängt, es sei eben wegen dieser entwickelt worden.
+    </p>
+    <p>
+        Hierbei denken wir daran, daß Apollonius ein ganzes
+        Werk, nämlich <em>die beiden Bücher über den bestimmten
+        Schnitt</em>, über folgende Aufgabe geschrieben hat: wenn <m>A</m>, <m>B</m>,
+        <m>C</m>, <m>D</m> gegebene Punkte einer geraden Linie <m>l</m> sind, einen neuen
+        Punkt <m>P</m> auf derselben Linie so zu bestimmen, daß das Verhältnis
+        <m>\frac{AP \cdot CP}{BP \cdot DP}</m> einen gegebenen Wert erhält.  Die Bestimmung
+        der Durchschnittspunkte zwischen <m>l</m> und einem Ort zu
+        <!-- page 196 (PDF 213) -->
+        vier Geraden läßt sich nämlich unmittelbar in diese Aufgabe
+        verwandeln, und zwar sind dann <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> die Durchschnittspunkte
+        zwischen <m>l</m> und den vier Geraden.  Es wird deshalb
+        von Wichtigkeit sein hier alle vorhandenen Angaben über diese
+        Schrift, die leider verloren gegangen ist, ans Licht zu ziehen.
+        Diese Angaben müssen sämtlich bei <em>Pappus</em> gesucht werden.
+        Zunächst giebt er am Anfange des 7ten Buchs<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 642.</fn> einen kurzen
+        Bericht über den Inhalt.  Aus diesem ersieht man einmal, daß
+        die Behandlung der erwähnten Aufgabe den Inhalt dieser Bücher
+        ausgemacht hat, zweitens, daß diese in einem solchen Umfang
+        ausgeführt war, daß man annehmen darf, dieselbe sei wegen
+        anderer wichtiger Aufgaben vorgenommen.  Ihrer eigenen
+        Schwierigkeit wegen hat die bloße Auflösung der angeführten
+        Aufgabe bei Apollonius durchaus kein Interesse erregen können.
+        Den Punkt <m>P</m> aus der Gleichung <m>AP \cdot CP = \lambda \cdot BP \cdot DP</m> zu bestimmen,
+        wo das Verhältnis <m>\lambda</m> und die Punkte <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> gegeben
+        sind, ist heutigen Tages für jeden leicht, der in der elementaren
+        Mathematik bewandert ist; denn die gegebene Relation wird,
+        wenn man die Abstände der verschiedenen Punkte von einem
+        festen Punkte an rechnet, zu einer Gleichung zweiten Grades,
+        und auf entsprechendem Wege konnten die griechischen Mathematiker
+        ebenfalls mit geringer Mühe die Aufgabe in eine
+        Flächenanlegung verwandeln.  Wird dagegen eine so sorgfältige
+        Diskussion verlangt, wie erforderlich ist, wenn die Aufgabe
+        weitergehender Untersuchungen wegen behandelt wird, und soll
+        bei dieser Diskussion, welche zunächst den Zweck haben muß
+        anzugeben, wann man zu einer, zwei oder keiner Auflösung
+        gelangt, Rücksicht auf die verschiedenen Lagen genommen
+        werden, welche die gegebenen Punktpaare <m>A</m>, <m>C</m> und <m>B</m>, <m>D</m> haben
+        können (ob dieselben sich gegenseitig trennen oder nicht, ob
+        die Punkte desselben Paares zusammenfallen, oder ob der eine
+        sich bis ins Unendliche entfernt), so wird die Aufgabe sofort
+        ziemlich weitläufig; ihre Behandlung führt, wenn man auch
+        nicht ausdrücklich <em>die Reihe</em> von Punktpaaren hervorzieht,
+        <!-- page 197 (PDF 214) -->
+        welche die Gleichung bestimmt, indem man <m>\lambda</m> verschiedene
+        Werte beilegt, und deren Verbindung <em>jetzt</em> Involution genannt
+        wird, doch faktisch zu einer vollständigen <em>Theorie der Involution</em>.
+        Die Punkte, welche man erhält, wenn <m>\lambda</m> die Grenzwerte
+        für die Auflösbarkeit annimmt, werden demnach die
+        Doppelpunkte der Involution.
+    </p>
+    <p>
+        Nun sehen wir bei Pappus, daß Apollonius wirklich eine
+        solche Untersuchung durchgeführt hat, die zu jener Zeit, wo
+        man die Abschnitte nicht mit Vorzeichen nahm, wo also ein
+        gegebenes <m>\lambda</m>, das dem <m>\pm\lambda</m> der Gegenwart entsprechen würde,
+        bis zu 4 Punkten würde geben können, bedeutend weitläufiger
+        war.  Apollonius hat Rücksicht genommen auf den Fall, wo
+        eins von den beiden Rechtecken mit einem Quadrat vertauscht
+        ist, also wo z. B. <m>A</m> und <m>C</m> zusammenfallen, ferner auf den,
+        wo ein unbekannter Abschnitt der Geraden, z. B. <m>CP</m>, mit
+        einem gegebenen vertauscht wird, was dem entsprechen würde,
+        daß <m>C</m> sich bis ins Unendliche entfernt, und besonders hat er
+        sich mit der Bestimmung der Maxima und Minima beschäftigt,
+        also mit der Bestimmung der Doppelpunkte der Involution.
+    </p>
+    <p>
+        Noch ein Interesse knüpft sich an die gestellte Aufgabe
+        selbst, nämlich das, nicht nur eine solche algebraische Lösung zu
+        finden, welche unmittelbar aus bekannten Operationen hervorgeht,
+        sondern auch zu einer eleganteren geometrischen Lösung
+        zu gelangen.  Eine solche ergiebt sich aus der Betrachtung der
+        Durchschnittspunkte zwischen einem Kreisbüschel und einer
+        Geraden, im besonderen der Centrale des Büschels.  Wenn
+        man einen kleinen Abschnitt von Pappus' Bericht, der von
+        Hultsch in Klammern mitgeteilt ist, für echt halten darf, so
+        hat auch Apollonius außer der algebraischen Lösung, welche
+        in ihrer geometrischen Form auch zu seiner Zeit am leichtesten
+        ausfindig zu machen war, eine besonders sinnreiche Lösung
+        durch Halbkreise gegeben, welche sich wahrscheinlich eben an
+        die Eigenschaften eines Kreisbüschels angeschlossen hat.
+    </p>
+    <p>
+        Diese zuverlässigen und vollständigen Angaben über den
+        <em>Gesamtinhalt</em> von Apollonius' verlorener Schrift werden im
+        allgemeinen durch die Hülfssätze bestätigt, welche Pappus
+        <!-- page 198 (PDF 215) -->
+        weiterhin im 7ten Buche<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 704 ff.</fn> mitteilt.  Dagegen ist es hier wie
+        überall nur zufällig, wenn sich aus den Hülfssätzen das eine
+        oder andere über Apollonius' Behandlung der Einzelheiten ableiten
+        läßt.
+    </p>
+    <p>
+        Aus dem ersten Hülfssatz<!-- Original: footnote 2 --><fn>a. a. O. S. 704.</fn> kann man schließen, daß
+        Apollonius in dem Falle, wo <m>\lambda = 1</m>, wo man also <m>P</m> (der dann
+        das Centrum der Involution wird) aus <m>AP \cdot PC = BP \cdot PD</m> bestimmen
+        soll, die Relation
+        <md>
+            <mrow>\frac{BP}{DP} = \frac{AB \cdot BC}{AD \cdot DC}</mrow>
+        </md>
+        benutzt habe.
+    </p>
+    <p>
+        Für diese Relation führt Pappus nämlich mehrere Beweise.
+        Es ist also wahrscheinlich, daß Apollonius dieselbe entweder
+        ohne besonderen Beweis benutzt hat, da sie sich, nachdem
+        sie ausgesprochen ist, leicht durch geometrische Algebra oder
+        durch die Proportionslehre verificieren läßt, oder daß er nicht
+        die systematische Rücksicht auf Euklids Elemente genommen
+        hat, die zu Pappus' Zeit verlangt wurde.  Im übrigen darf es
+        als sicher betrachtet werden, daß Apollonius auch die naheliegende
+        geometrische Lösung dieser Aufgabe mittels der Potenzlinie
+        der Kreise, welche durch <m>A</m> und <m>C</m> und durch <m>B</m> und <m>D</m>
+        gehen, gekannt habe.
+    </p>
+    <p>
+        Man kann ferner aus mehreren von den Hülfssätzen, z. B.
+        aus Satz 40<!-- Original: footnote 3 --><fn>a. a. O. S. 732.</fn>, schließen, daß Apollonius wahrscheinlich in
+        seiner Grenzbestimmung für die Lösbarkeit der Aufgabe einen
+        Doppelpunkt <m>E</m> der durch die Punktpaare <m>A</m>, <m>C</m> og <m>B</m>, <m>D</m> gegebenen
+        Involution durch die Relation
+        <md>
+            <mrow>AB \cdot BC : AD \cdot DC = BE^2 : DE^2</mrow>
+        </md>
+        bestimmt habe.
+    </p>
+    <p>
+        Möglicherweise lassen sich mehrere ähnliche Einzelheiten
+        betreffs der Form der Resultate in Apollonius' verlorener
+        Schrift und deren Begründung ans Licht ziehen.  Da wir aber
+        bereits aus der Inhaltsangabe wissen, wie weit er gelangt
+        <!-- page 199 (PDF 216) -->
+        war, und da wir den Reichtum an Mitteln kennen, der bei
+        dieser elementaren Untersuchung hat benutzt werden <em>können</em>
+        um so weit zu gelangen, so bietet ein weiteres Nachspüren
+        nach diesen Einzelheiten kein sonderliches Interesse, wenigstens
+        nicht, so lange dasselbe nicht direkte Aufklärungen über eine
+        Verbindung zwischen dem Studium der Involution und der Bestimmung
+        projektivischer Büschel in den Porismen herbeiführen
+        kann.
+    </p>
+    <p>
+        Dagegen würden positive Angaben darüber, wozu die
+        entwickelte Lehre von der Involution benutzt worden ist, von
+        großer Bedeutung sein.  Da wir indessen auch ohne solche
+        annehmen dürfen, daß ein so bedeutendes und, wie wir aus
+        der modernen Geometrie wissen, so vortreffliches Werkzeug
+        nur in der Hand desjenigen entstanden sein kann, der es zu
+        gebrauchen verstand, und da die Griechen zu Apollonius' Zeit
+        durch ihre Bekanntschaft mit dem Satze, daß der Ort zu
+        vier Geraden ein Kegelschnitt ist, vollständig im Besitze der
+        Bedingungen waren, um dasselbe auf dem Gebiete anzuwenden,
+        wo es jetzt mit dem größten Erfolge benutzt wird, so liegt alle
+        denkbare Veranlassung zu dem Glauben vor, daß man es
+        wirklich auf diesem Gebiete angewandt habe.  In dieser Auffassung
+        von der Bedeutung der erwähnten Schrift wird man
+        bestärkt werden, wenn man im Folgenden sehen wird, daß
+        auch die übrigen kleinen Schriften des Apollonius Aufgaben
+        lösen, zu welchen Sätze aus der Lehre von den Kegelschnitten
+        die natürlichste Veranlassung gegeben haben, und welche ihrerseits
+        diese Sätze fruchtbar machen.
+    </p>
+    <p>
+        Am unmittelbarsten dürfte demnach <q>der bestimmte Schnitt</q>
+        angewandt sein um die Durchschnittspunkte einer Geraden mit
+        einem Kegelschnitt, der als Ort zu vier Geraden oder durch
+        fünf Punkte gegeben ist, zu bestimmen.  Ist das aber der Fall
+        gewesen, so haben die Diorismen in der angeführten Schrift
+        unmittelbar zu eben so vielen Sätzen über die Kegelschnitte
+        geführt.  Die Bestimmung der Grenzfälle für die Möglichkeit
+        der Konstruktion oder die Bestimmung der Doppelpunkte der
+        Involution enthielt die Bestimmung eines solchen Orts zu vier
+        gegebenen Geraden <mdash/> oder eines Kegelschnittes durch vier
+        <!-- page 200 (PDF 217) -->
+        Punkte <mdash/>, der eine gegebene gerade Linie berührt; die soeben
+        angeführte Bedingung dafür, daß ein Punkt <m>E</m> Doppelpunkt
+        einer Involution ist, ließ sich benutzen um an einen Ort zu
+        vier Geraden oder an einen Kegelschnitt durch 5 Punkte in
+        einem ihren Punkte eine Tangente zu ziehen u. s. w.
+    </p>
+    <p>
+        Die Anwendungen, die man heute von dem Satz von
+        <em>Desargues</em> macht, können uns als Führer dienen um zu
+        erkennen, wie weit man auf diesem Wege gelangt sein <em>kann</em>;
+        denn in der Anwendung der Eigenschaft eines Kegelschnittes,
+        einen Ort zu vier Geraden darzustellen, auf dessen Durchschnittspunkte
+        mit einer geraden Linie ist an sich der angeführte
+        Satz erhalten.  Doch muß bemerkt werden, daß die
+        Griechen nicht auf diesem Wege die Hauptsätze über Pol und
+        Polare gefunden zu haben scheinen, welche jetzt zu den wichtigsten
+        Anwendungen von Desargues' Satz zu gehören pflegen.
+    </p>
+    <p>
+        <!-- After "Porismen," the page shows a small raised dot before "welche"; taken for a speck, not printed. -->
+        Mehr kann man dadurch erreicht haben, daß man die
+        Lehre von der Involution mit den projektivischen Punktreihen
+        der Porismen, welche beide vielleicht sogar von Anfang an in
+        Verbindung mit einander aufgetreten sind, kombinierte; aber
+        um den griechischen Geometern nicht solche Einzelheiten zuzuschreiben,
+        welche sich doch durchaus nicht kontrolieren
+        lassen, wollen wir diese Versuche einstellen.  Wenn wir
+        hierin weiter gingen, so würden wir wahrscheinlich nur unsere
+        Leser zu der Frage veranlassen, einmal, <em>wo</em> nach unserer
+        Meinung die Griechen alle die Anwendungen der Lehre von
+        den projektivischen Punktreihen und von der Involution haben
+        niederlegen können, die wir ihnen beigelegt haben und die
+        über das hinausgehen, was sich in der überlieferten Literatur
+        findet, und zweitens, wo wir die <em>Grenzen</em> für das annehmen
+        wollen, was sie überhaupt haben erreichen können.
+    </p>
+    <p>
+        Die erste Frage wird im <xref ref="ch14" text="custom">vierzehnten Abschnitt</xref> in weiterem
+        Zusammenhange beantwortet werden.  Da wir überhaupt in
+        diesem Abschnitt darzuthun glauben, daß viele weitergehende
+        Specialuntersuchungen, welche die Griechen ausgeführt haben,
+        vollständig verloren gegangen sein können, so wird es namentlich
+        betreffs der Einzelheiten unmöglich sein Grenzen zu
+        ziehen, bis zu denen Apollonius und seine nächsten Schüler in
+        <!-- page 201 (PDF 218) -->
+        der Anwendung der soeben erwähnten Hülfsmittel, welche
+        Euklid und Apollonius entwickelt haben, gegangen sein können;
+        denn hier macht es sich geltend, daß man, je weiter man
+        kommt, um so mehr neuen Fragen begegnet, und um so mehr
+        Mittel hat dieselben zu beantworten.  Doch läßt sich eine
+        Grenze von <em>allgemeinerer Natur</em> ziehen.  Mit Beziehung
+        auf projektivische Büschel und Punktreihen haben wir dieselbe
+        bereits angeführt, wenn wir gesagt haben, daß die Alten die
+        <em>verschiedenen Formen</em> für diese Verbindungen kannten
+        und sicherlich auch anwendeten, aber ohne dieselben unter den
+        gemeinsamen Begriff <em>Projektivität</em> zusammenzufassen.  Auch
+        <em>die Involution</em> sehen wir nicht aufgestellt als eine gemeinsame
+        Verbindung für eine unendliche Reihe von Punktpaaren,
+        die sich wiederum in zwei projektivische Punktreihen teilen.
+    </p>
+    <p>
+        Hiermit ist nicht gesagt, daß den Führern, denen die
+        großen Fortschritte zu verdanken waren, solche allgemeine
+        Formen der Betrachtung gefehlt haben wie die sind, welche wir
+        jetzt in den allgemeinen Begriffen Projektivität und Involution
+        ausdrücken; vielmehr kann thatsächlich nur eine solche Betrachtung
+        sie in den Stand gesetzt haben die zweckmäßigsten einzelnen
+        Formen für diese Verbindungen zu wählen, und der
+        gegenseitige Zusammenhang zwischen diesen kann ihnen so klar
+        vor Augen gestanden haben, daß sie sich nicht einmal versucht
+        fühlten demselben einen allgemeinen Ausdruck zu geben.
+        Ein solcher war auch keineswegs erforderlich um die weniger
+        bedeutenden Schüler und Nachfolger dahin zu bringen, die
+        einzelnen ihnen mitgeteilten Methoden auf die bestimmten Aufgaben,
+        die ihnen gestellt wurden, anzuwenden, ja selbständig
+        in den Einzelheiten weiter zu arbeiten.  Dagegen ist das
+        ausdrückliche Aufstellen der allgemeinen Principien notwendig,
+        wenn auch die späteren Nachfolger die Hülfsmittel, welche einem
+        innerhalb eines gewissen Gebietes zu Gebote stehen, sollen übersehen,
+        und dadurch die über das Gebiet gewonnene Herrschaft
+        sollen bewahren können.
+    </p>
+    <p>
+        Selbst sehr eingehende Einzeluntersuchungen können vergessen
+        werden; faßt man aber dieselben zusammen und macht
+        sie durch einfache allgemeine Betrachtungsarten zugänglich, so
+        <!-- page 202 (PDF 219) -->
+        wird man darin eine Bedingung für die Bewahrung sowohl
+        dieser Principien wie ihrer Anwendungen haben.  Daß diese
+        nicht aufbewahrt sind, bezeugt uns also, daß auf dem Gebiete,
+        mit dem wir uns beschäftigen, die Aufstellung allgemeiner
+        Principien unterblieben ist.
     </p>
 </chapter>

@@ -1,8 +1,828 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 4. Umformung der Gleichungen der Kegelschnitte; Transformation der Koordinaten -->
+<!-- Printed heading: "Vierter Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Products of segments printed with a dot ("ET . TD") are written \cdot. -->
+<!-- The printed equation numbers (1), (2), (3), ... are numbered by PreTeXt (number="yes"); labels such as (1b) are hand tags. -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Umformung der Gleichungen der Kegelschnitte; Transformation der Koordinaten</title>
+
+    <!-- page 86 (PDF 103) -->
     <p>
-        Not yet transcribed (printed pages 86-104).
+        Wir haben gesehen (<xref ref="ch1-eq-5" text="custom">S. 32</xref>), daß Apollonius die Kegelschnitte
+        durch die Gleichung
+        <!-- The coefficient of x^2 is Greek alpha (open tail, no stem), unlike the Latin a of "AB = a" on PDF 105. -->
+        <md>
+            <mrow>y^2 = px + \alpha x^2</mrow>
+        </md>
+        darstellte, wo <m>x</m> und <m>y</m> Parallelkoordinaten sind; nur war diese
+        Gleichung für Apollonius eine Gleichung ersten Grades zwischen
+        den Flächen des Quadrates <m>y^2</m>, des Rechtecks <m>px</m> und des
+        Rechtecks <m>\alpha x\cdot x</m>, oder noch einfacher zwischen dem Quadrat
+        <m>y^2</m> und dem Rechteck <m>x(p + \alpha x)</m>.  Die Konstanten waren durch
+        die Figur selbst gegeben, namentlich durch eine Hülfslinie, deren
+        rechtwinklige Ordinate die Höhe <m>p + \alpha x</m> des Rechtecks wurde.
+        Wir haben ferner erwähnt, daß <em>Apollonius</em> zu dieser Form
+        der Gleichung nicht nur durch Beziehung auf ein einzelnes,
+        durch die stereometrische Bestimmung gegebenes Koordinatensystem
+        gelangte, sondern auch durch Übergang zu neuen, in
+        denen die eine Axe ein Durchmesser, die andere die Tangente
+        in dessen Endpunkt war.  Teils bei diesem Übergange, teils
+        bei anderen Gelegenheiten treffen wir auf Darstellungen der
+        Kegelschnitte durch <em>andere Gleichungen ersten Grades
+        zwischen Flächen, die sich leicht aus solchen zusammensetzen
+        lassen, welche</em> <m>x^2</m>, <m>xy</m>, <m>y^2</m>, <m>x</m>, <m>y</m> <em>proportional
+        sind, wenn</em> <m>x</m> <em>und</em> <m>y</m> <em>Koordinaten eines Parallelkoordinatensystems
+        sind</em>.  Die Betrachtung der durch eine
+        solche Zusammensetzung gegebenen Verbindung mit der analytisch-geometrischen
+        Gleichung in einem Parallelkoordinatensystem
+        kann <em>für uns</em> nützlich sein, um dadurch auf uns
+        bekannten Wegen den richtigen Blick für die Anwendbarkeit
+        mancher Darstellungen der Alten und für die Verbindung derselben
+        unter einander zu erhalten; aber die antiken Darstellungen
+        weichen von unseren entsprechenden insofern wesentlich
+        ab, als die Griechen nicht so sehr darauf ausgingen,
+        die feste Figur so einfach wie möglich zu machen, sondern
+        <!-- page 87 (PDF 104) -->
+        vielmehr darauf, die Gleichungen <mdash/> welche sie in Worten ausdrücken
+        mußten <mdash/> einfach zu gestalten.  Deshalb suchten sie
+        durch Einführung fester Hülfslinien und durch Vertauschung
+        der Linien, welche durch den beweglichen Punkt parallel den
+        Koordinatenaxen gezogen wurden, mit neuen Koordinatenrichtungen
+        teils alle Koefficienten der Glieder in die durch die
+        Glieder bestimmten Flächen selbst hineinzuziehen, teils den
+        Flächen solche Formen zu geben, daß sie sich zusammenziehen
+        ließen, so daß die Anzahl der Glieder in den Gleichungen verringert
+        wurde.  Beides war, wie wir gesehen haben, in der
+        soeben erwähnten ursprünglichen Darstellung des Apollonius
+        durch eine Hülfslinie erreicht worden, und dasselbe Hülfsmittel
+        der Vereinfachung fanden wir in Archimedes' Darstellungen der
+        Parabel (S. 60<!-- XREF: ch2, page 60 (PDF 77), Archimedes' determination of the parabola by a proportion -->) benutzt, wo die Gleichung die Form einer Proportion
+        hatte.  Bei Apollonius war die Hülfslinie dadurch, daß sie in
+        einem besonderen rechtwinkligen Koordinatensystem dargestellt
+        wurde, als ein Mittel bezeichnet, welches dem vorliegenden
+        schiefwinkligen Koordinatensystem fremd war, und zur Darstellung
+        der einzelnen bestimmten Kurven in demselben dienen
+        sollte.  Indessen ist das nicht überall der Fall.  An anderen
+        Orten könnte vielmehr Veranlassung gegeben sein, den ganzen
+        Apparat von festen Linien als ein komplicierteres Koordinatensystem
+        zu betrachten.  Will man aber auch in diesem Falle
+        der Übersichtlichkeit wegen versuchen die Kurve als auf ein
+        einfaches Koordinatensystem bezogen zu betrachten, während
+        man die übrigen festen Linien an Stelle der Konstanten in
+        den modernen Gleichungen treten läßt, so kann man etwas
+        zweifelhaft sein, welche der benutzten festen Linien man als
+        Koordinatenaxen betrachten soll, oder ob man sich möglicherweise
+        da, wo die Alten Koordinatenrichtungen, welche nichtgezeichneten
+        geraden Linien parallel sind, eingeführt haben,
+        ganz neue Axen mit diesen Richtungen eingeführt denken soll.
+        Wenn sich auf diese Weise die Bestimmungsmethode der Alten
+        ungefähr gleich leicht durch Beziehung auf zwei verschiedene
+        Parallelkoordinatensysteme ausdrücken läßt, so wird dadurch
+        unser Übergang zwischen diesen beiden Systeme überflüssig
+        gemacht, oder richtiger, derselbe wird ersetzt durch die Änderungen
+        <!-- page 88 (PDF 105) -->
+        in der geometrischen Darstellung der Konstanten, welche
+        zu einer solchen Bestimmungsweise geführt haben.
+    </p>
+    <p>
+        Wir haben vorläufig ein äußerst einfaches Beispiel für
+        diese Unbestimmtheit des gebrauchten Parallelkoordinatensystems
+        in Archimedes' Bestimmungen einer Ellipse oder Hyperbel, bei
+        deren Wiedergabe (im <xref ref="ch2" text="custom">zweiten Abschnitt</xref>) wir anstatt <em>einer</em>
+        Abscisse die Bezeichnungen <m>x</m> und <m>x'</m> für Abscissen gebraucht
+        haben, die von beiden Scheitelpunkten aus gerechnet waren.
+        Der eine von diesen ist nämlich nicht mit mehr Recht Anfangspunkt
+        als der andere, und die Darstellung läßt sich ungefähr
+        ebenso leicht auf einen beliebigen Punkt der Axe, z. B. den
+        Mittelpunkt, als Anfangspunkt beziehen.
+    </p>
+    <p>
+        In Apollonius' Darstellung ist dagegen dem einen Endpunkt
+        des Durchmessers eine so bestimmte Rolle zuerteilt, daß dieser
+        im besonderen als Anfangspunkt betrachtet werden kann.  Wir
+        finden deshalb auch bei ihm eine <em>Verlegung des Anfangspunktes</em>,
+        nämlich in Satz 15, wo der gegebene Durchmesser
+        und die dazu gehörigen Ordinaten einer Ellipse mit dem konjugierten
+        Durchmesser und den dazu gehörigen Ordinaten vertauscht
+        werden.  Ohne wesentlich von Apollonius' Betrachtungsweise
+        abzuweichen können wir nämlich diese Vertauschung als
+        eine Verlegung des Anfangspunktes, ohne Drehung, bezeichnen,
+        erst vom Endpunkt des gegebenen Durchmessers nach dem
+        Mittelpunkt, und dann nach dem Endpunkte des konjugierten
+        Durchmessers.  Apollonius' Ausführung dieser Operationen ist
+        für uns von Interesse, teils weil sie im allgemeinen ein gutes
+        Beispiel für die mit unseren algebraischen Operationen nahe
+        verwandten antiken Flächenoperationen abgiebt, teils weil sie
+        die Anwendung der bei Apollonius unter rechten Winkeln gezeichneten
+        Hülfsfiguren als Mittel zur Darstellung und Veranschaulichung
+        der Operationen zeigt, welche man jetzt durch
+        die Zeichensprache der Algebra darstellt und veranschaulicht.
+    </p>
+    <p>
+        Ist (<xref ref="ch4-figure-17" text="custom">Fig. 17</xref>) <m>AB = a</m> der gegebene Durchmesser, <m>AN = p</m> der
+        zugehörige Parameter, so wird die Ordinate <m>y = XH</m> bestimmt
+        durch <m>y^2 = (AO)</m>.  Ist <m>DE = b</m> der konjugierte Durchmesser
+        und also <m>C</m> der Mittelpunkt, so wird <m>\left(\frac{b}{2}\right)^2 = (AP) = (UR)</m>.
+        <!-- page 89 (PDF 106) -->
+        Da aber zugleich <m>(OU) = (OR)</m> und <m>(XU) = (UY) = (NS)</m>,
+        so wird <m>\left(\frac{b}{2}\right)^2 - y^2 = (OP)</m>.  Nun ist <m>\left(\frac{b}{2}\right)^2 - y^2 = ET\cdot TD</m>,
+        folglich <m>(OP) = ET\cdot TD</m>.  Setzt man ferner <m>TH = OS = y'</m>,
+        so wird <m>y'^2 = \frac{OS}{PS}\cdot (OP) = \frac{a}{p}(OP) = \frac{a}{p}\cdot ET\cdot TD</m>.  Errichtet
+        man nun in <m>D</m> senkrecht auf <m>DE</m> einen Parameter <m>q = DZ</m>,
+        der so bestimmt ist, daß <m>\frac{q}{b} = \frac{a}{p}</m>, und zeichnet man die zugehörige
+        Hülfslinie <m>EZ</m>, so wird das Quadrat über <m>y'</m> dem
+        Rechteck <m>(DL)</m> gleich.  Die geometrisch ausgedrückte Gleichung
+        für die Kurve in dem neuen Koordinatensystem erhält also
+        ganz dieselbe Form wie in dem gegebenen System.
+    </p>
+    <!-- Original: Fig. 17 (set in the middle of page 89, between the two paragraphs above and below) -->
+    <figure xml:id="ch4-figure-17">
+        <caption/>
+        <image source="ch4-figure-17" width="55%">
+            <description>
+                <p>
+                    An ellipse, tilted, with the diameter <m>AB</m> running from <m>A</m> at the left to
+                    <m>B</m> at the right through the centre <m>C</m>, and the conjugate diameter <m>DE</m>
+                    through <m>C</m>, from <m>D</m> at the top to <m>E</m> at the bottom.  A point <m>H</m> of the
+                    ellipse at the upper left has its ordinate <m>HX</m>, parallel to <m>DE</m>, down to
+                    <m>X</m> on <m>AB</m>; the line through <m>H</m> parallel to <m>AB</m> meets <m>DE</m> at
+                    <m>T</m>.  From <m>A</m>, <m>X</m> and <m>C</m> three nearly parallel lines run down, at right
+                    angles to <m>AB</m>, well below the ellipse, ending at <m>N</m>, <m>Y</m> and <m>R</m>; the line
+                    from <m>B</m> through the lower part of the ellipse meets the line from <m>C</m> at <m>P</m> and
+                    the line from <m>A</m> near <m>O</m> and <m>N</m>.  A cross-line <m>UP</m> and the lines
+                    <m>OS</m> and <m>NYR</m> close off rectangles at the foot.  At <m>D</m> a segment <m>DZ</m>
+                    stands at right angles to <m>DE</m>, out to the right; the line <m>EZ</m> runs up from
+                    <m>E</m>, and the line from <m>T</m> parallel to <m>DZ</m> meets it at <m>L</m>, closing a small
+                    rectangle beyond <m>L</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die doppelte Darstellung durch Figur und einen Text, von
+        dem aus man in jedem Augenblick die genannten Punkte,
+        Linien und Rechtecke in der Figur aufsuchen muß, kann allerdings
+        <!-- page 90 (PDF 107) -->
+        niemals so <em>einfach zu lesen</em> sein wie die algebraische
+        Darstellung; aber für den, der entweder selbst in Gedanken die
+        Operationen allein an der Figur durchführt oder der einer
+        mündlichen Darstellung folgt, bei der fortwährend auf die Figur
+        gezeigt wird, und der überdies in diesen Flächenoperationen
+        eben solche Übung hat wie wir in der Buchstabenrechnung,
+        steht das hier benutzte Anschauungsmittel keineswegs vor dem
+        zurück, welches uns zu Gebote steht.
+    </p>
+    <p>
+        Als Durchgangsglied treffen wir hier auf eine Relation
+        <m>\left(\frac{b}{2}\right)^2 - y^2 = (OP)</m>, die sich als Mittelpunktsgleichung für die
+        Ellipse auffassen läßt.  Der Übergang zu einer solchen wird
+        indessen später [in 41] sowohl <em>für die Ellipse wie für
+        die Hyperbel</em> vorgenommen, und die dadurch entstehende
+        Gleichung
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch4-eq-1" number="yes">\pm\left(\left(\frac{a}{2}\right)^2 - x^2\right) = \frac{a}{p}\cdot y^2</mrow>
+        </md>
+        wird dann in einer etwas anderen Form ausgedrückt, indem
+        die durch die drei Glieder ausgedrückten Flächen mit solchen
+        vertauscht werden, die diesen proportional sind.  Es wird dann
+        ausgesprochen <mdash/> und das Ausgesprochene wird durch Figuren
+        erläutert <mdash/> daß die Differenz zwischen zwei ähnlichen Parallelogrammen
+        über den Strecken <m>\frac{a}{2}</m> und <m>x</m> einem Parallelogramm
+        über <m>y</m> gleich sei, das dieselben Winkel hat, in dem aber das
+        Verhältnis zwischen der anderen Seite und <m>y</m> zusammengesetzt ist
+        aus <m>\frac{a}{p}</m> und dem Seitenverhältnis eines der ersten Parallelogramme.
+    </p>
+    <p>
+        Indem Apollonius weiter die Parallelogramme mit Dreiecken
+        vertauscht und diese auf zweckmäßige Weise anbringt, wird er
+        [in 43] zu einer Darstellung der Ellipse und Hyperbel geführt,
+        welche nicht nur <mdash/> ihrer unmittelbaren Bestimmung gemäß <mdash/>
+        einen leichten Übergang von dem gegebenen Durchmesser und
+        den dazu gehörigen Ordinaten zu neuen gestattet, sondern auch
+        große Bedeutung für die Folge gewinnt.  Es sei (<xref ref="ch4-figure-18" text="custom">Fig. 18</xref>) <m>ACB</m>
+        der gegebene Durchmesser und <m>CE</m> ein neuer Durchmesser,
+        <!-- page 91 (PDF 108) -->
+        welcher die Kurve in <m>E</m> schneidet; ferner sei <m>H</m> ein beliebiger
+        Kurvenpunkt, der durch die Ordinate <m>y = KH</m> und die Abscisse
+        <m>x = CK</m> auf den gegebenen Durchmesser bezogen ist.
+    </p>
+    <!-- Original: Fig. 18 (set in the upper half of page 91) -->
+    <figure xml:id="ch4-figure-18">
+        <caption/>
+        <image source="ch4-figure-18" width="55%">
+            <description>
+                <p>
+                    An ellipse with its horizontal diameter <m>BA</m>, centre <m>C</m> near the middle, prolonged
+                    to the left beyond <m>B</m> through <m>T</m> to <m>D</m>.  On this line lie, from left to right,
+                    <m>D</m>, <m>T</m>, <m>B</m>, <m>K'</m>, <m>Z</m>, <m>K</m>, <m>C</m>, <m>A</m>.  The line <m>CE</m>
+                    runs from <m>C</m> up to the left through the point <m>E</m> of the ellipse, through <m>M'</m>, to
+                    <m>L</m>, high above <m>B</m>; the line <m>BL</m> rises from <m>B</m> through <m>G</m> and <m>I</m>.
+                    The tangent at <m>E</m> runs down to <m>D</m> through <m>I</m>; parallel to it, the line
+                    <m>HT</m> runs from the point <m>H</m> of the ellipse through <m>S</m> on <m>CE</m>, through
+                    the point <m>H'</m> of the ellipse and <m>G</m> on <m>BL</m>, down to <m>T</m>.  The ordinate
+                    <m>HK</m> crosses <m>CE</m> at <m>M</m>; dashed lines parallel to it run from <m>E</m> down to
+                    <m>Z</m> and from <m>M'</m> through <m>H'</m> down to <m>K'</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Dann folgt aus <xref ref="ch4-eq-1" text="custom">(1)</xref> (und wir dehnen das durch das doppelte
+        Vorzeichen auch auf die Hyperbel aus):
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch4-eq-2" number="yes">\pm(\triangle CBL - \triangle CKM) = \triangle HKT,</mrow>
+        </md>
+        wenn nur
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch4-eq-3" number="yes">\frac{KT}{KH} = \frac{a}{p}\cdot\frac{BL}{CB} = \frac{2BL}{p}.</mrow>
+        </md>
+    </p>
+    <p>
+        Das letztere erreicht Apollonius dadurch, daß er <m>HT</m> der
+        Tangente in <m>E</m> parallel sein läßt.  Diese ist nämlich [37], wie
+        wir schon am Schlusse des vorigen Abschnittes (vergl. Gleichung
+        (III)<!-- XREF: ch3, Gleichung (III) -->) erwähnt haben, bestimmt durch
+        <md>
+            <mrow>\frac{ZE^2}{CZ\cdot ZD} = \frac{p}{a},</mrow>
+        </md>
+        woraus folgt, daß
+        <md>
+            <mrow>\frac{ZD}{ZE} = \frac{a}{p}\cdot\frac{ZE}{CZ} = \frac{a}{p}\cdot\frac{BL}{CB}.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Bestimmung der Richtung von <m>HT</m> durch die Tangente
+        in <m>E</m> bietet den Vorteil, daß sie eindeutig ist, während die Bestimmung
+        durch Gleichung <xref ref="ch4-eq-3" text="custom">(3)</xref> gestattet <m>KT</m> nach beiden Seiten
+        von <m>K</m> aus abzutragen und also zwei Richtungen für die Linie
+        <m>HT</m> giebt, die sich bei der ferneren Anwendung nicht als gleich
+        <!-- page 92 (PDF 109) -->
+        zweckmäßig erweisen.  Es ist möglich, daß Apollonius, der
+        nicht, wie wir jetzt, Eindeutigkeit durch den Gebrauch von
+        Vorzeichen erreichen konnte, eben um der mit der Zweideutigkeit
+        verbundenen Verwirrung zu entgehen die Benutzung der
+        Tangente vorgezogen hat, obgleich auch das wieder mit verschiedenen
+        Unbequemlichkeiten verbunden war.  Zunächst hat
+        er nämlich deswegen bereits im ersten Buche die schon erwähnten
+        Sätze über die Tangente, die an einen Punkt <m>E</m> außerhalb
+        des gegebenen Durchmessers gezogen ist, ableiten müssen,
+        die sonst später sich von selbst ergeben hätten.  Ferner bringt
+        der von ihm eingeschlagene Weg den großen Übelstand mit sich,
+        daß er erst im dritten Buch dazu gelangen kann dem durch
+        Gleichung <xref ref="ch4-eq-2" text="custom">(2)</xref> ausgedrückten Satze den vollen Umfang zu geben.
+        In dem geführten Beweise wird nämlich vorausgesetzt, daß
+        beide Durchmesser <m>CB</m> und <m>CE</m> die Kurve schneiden.  Darüber
+        kommt er, was den einen betrifft, wohl anfangs hinweg [in 45],
+        indem er <m>CB</m> den konjugierten Durchmesser des gegebenen sein
+        läßt, und dann für die Hyperbel die früher erwähnte <q>Länge</q>
+        eines Durchmessers, der die Kurve nicht schneidet, benutzt.
+        Dagegen fehlt ihm, wenn der andere Durchmesser <m>CE</m> die
+        Kurve nicht schneidet, die Tangente, der die Linien <m>HT</m> parallel
+        sein sollen.  Er kann also erst seinen Satz vervollständigen,
+        nachdem er im zweiten Buche die sogenannten <em>konjugierten
+        Hyperbeln</em> untersucht hat, welche dieselben konjugierten
+        Durchmesser haben, und welche, wenn sie auf ein Paar von
+        diesen bezogen werden, mit Ausnahme eines Vorzeichens dieselbe
+        Gleichung erhalten.  Wenn die Kurve in der untersuchten
+        Figur eine Hyperbel ist, und der Durchmesser <m>CE</m> diese nicht
+        schneidet, so werden die Linien <m>HT</m> bestimmt als Parallelen zu
+        der Tangente, welche an die konjugierte Hyperbel in ihrem
+        Durchschnittspunkt mit dem Durchmesser <m>CE</m> gezogen ist.
+    </p>
+    <p>
+        Da Apollonius sich so wirklich, wenn auch erst nach und
+        nach und auf einem Umwege, zu dem allgemeinsten Satze
+        erhebt oder die allgemeinste Gleichung für die Kurven findet,
+        so will ich diese hier gleich angeben.  Bei ihrer Ableitung
+        könnte man statt der Gleichung <xref ref="ch4-eq-1" text="custom">(1)</xref> die Gleichung
+        <!-- page 93 (PDF 110) -->
+        <!-- Original: (1 b) -->
+        <md>
+            <mrow xml:id="ch4-eq-1b">\pm\left(\left(\frac{a}{2}\right)^2 \pm x^2\right) = \frac{a}{p}\cdot y^2 \tag{1b}</mrow>
+        </md>
+        benutzen.  Diese wird, wenn man an beiden Stellen das obere
+        Vorzeichen nimmt, auf den Fall anwendbar, wo <m>CB</m> mit einem
+        Durchmesser, der die Kurve nicht schneidet, vertauscht wird,
+        auf dem man aber die sogenannte Länge <m>CB = \frac{a}{2}</m> abträgt,
+        während <m>p</m> eine andere Konstante bedeutet.  Bestimmt man
+        dann die Richtung der Linie <m>HT</m> durch die Gleichung <xref ref="ch4-eq-3" text="custom">(3)</xref>, so
+        erhält man:
+        <!-- Original: (2 b) -->
+        <md>
+            <mrow xml:id="ch4-eq-2b">\pm(\triangle CBL \pm \triangle CKM) = \triangle HKT, \tag{2b}</mrow>
+        </md>
+        wo man die Vorzeichen wie in <xref ref="ch4-eq-1b" text="custom">(1 b)</xref>, also auf wohlbekannte
+        Art zu wählen hat.  Wählt man nun jedesmal von den beiden
+        durch <xref ref="ch4-eq-3" text="custom">(3)</xref> für <m>HT</m> bestimmten Richtungen diejenige, welche der
+        Tangente im Schnittpunkt der Linie <m>CE</m> mit der Kurve oder
+        mit der konjugierten Hyperbel parallel ist, so erhält man die
+        von Apollonius gegebene Bestimmung ihrer Richtung.
+    </p>
+    <p>
+        Die Vorteile, welche diese Form der Gleichung für eine
+        Ellipse oder Hyperbel darbietet, sieht man am leichtesten durch
+        eine Umformung, die Apollonius allerdings nicht ausdrücklich
+        aufstellt <mdash/> und das konnte er auch nicht in allen Fällen thun,
+        weil ihm der Begriff <q>Fläche eines uneigentlichen Vierecks</q>
+        fehlte <mdash/> die aber gerade den Umstand hervorhebt, den er
+        überall praktisch anwendet.  Während der Bewegung des
+        Punktes <m>H</m> auf der Kurve ändern sich die Dreiecke <m>CKM</m> und
+        <m>HKT</m>, während <m>CBL</m> konstant bleibt.  Die Summe oder Differenz
+        der beiden ersten Dreiecke wird in jedem einzelnen der
+        in Formel <xref ref="ch4-eq-2b" text="custom">(2 b)</xref> betrachteten Fälle gleich <em>dem Flächeninhalt
+        des eigentlichen oder uneigentlichen</em><!-- Original: footnote 1 --><fn>
+        Dieser Inhalt ist wie bekannt gleich der Differenz der beiden Dreiecke,
+        welche auf ein Paar Scheitelwinkel fallen.</fn> <em>Vierecks</em>
+        <m>HMCT</m> <em>sein.  Diese Fläche bleibt also konstant</em>
+        (<m>= \pm CBL</m>).
+    </p>
+    <p>
+        Zwei von den Seiten dieses Vierecks sind feste Durchmesser,
+        der gegebene <m>CB</m> und der neue <m>CE</m>.  Die dem ersteren
+        <!-- page 94 (PDF 111) -->
+        gegenüberliegende Seite <m>HM</m> fällt auf eine von ihm halbierte
+        Sehne, die dem letzteren gegenüberliegende Seite <m>HT</m> hat eine
+        bestimmte Richtung.  Aus der symmetrischen Art, auf welche
+        die beiden Durchmesser und die beiden Reihen von Parallelen
+        in der gefundenen Gleichung der Kurve vorkommen, wird man
+        dann eine Relation ableiten können, durch welche die Kurve
+        auf den neuen Durchmesser <m>CE</m> auf dieselbe Weise bezogen
+        wird, wie sie ursprünglich auf den gegebenen Durchmesser <m>CB</m>
+        bezogen war.  Diese Ableitung, bei der es nur nötig war Rücksicht
+        auf die Fälle zu nehmen, wo sowohl <m>CB</m> wie <m>CE</m> die
+        Kurve schneiden, hat Apollonius folgendermaßen vorgenommen
+        [1stes Buch, 50]:
+    </p>
+    <p>
+        Dreieck <m>CBL</m> (<xref ref="ch4-figure-18" text="custom">Fig. 18</xref>) ist gleich dem Dreieck <m>CDE</m><!-- Original: footnote 1 --><fn>
+        Das läßt sich darthun, indem man in der Relation <m>HMCT = CBL</m>
+        den Punkt <m>H</m> auf <m>E</m> fallen läßt; Apollonius aber führt es ohne Beweis
+        an.  Ein solcher, der sich darauf stützt, daß <m>\frac{CZ}{CB} = \frac{CB}{CD}</m>, findet sich
+        dagegen später, nämlich im 1sten Satz des dritten Buches, wo der Satz
+        benutzt wird um ferner zu zeigen, daß <m>\triangle BDI = \triangle LEI</m>.  Wenn
+        man dann nicht <mdash/> und wir finden keine ausreichende Veranlassung es
+        zu thun <mdash/> einen von Eutokius angeführten Beweis für einen früheren
+        Satz im 1sten Buch [43], der genau mit demselben Beweise wie im
+        3ten Buch [1] für die Gleichheit der Dreiecke <m>CBL</m> und <m>CDE</m> beginnt,
+        für echt ansehen will, so liegt die Annahme nahe, daß Apollonius im
+        1sten Buch [50] auf diese Gleichheit in Wirklichkeit dadurch schließt,
+        daß er <em>denselben allgemeinen Satz</em>, den er gerade im Begriff
+        ist auf andere Weise zu verwerten, <em>auf den Grenzfall anwendet</em>;
+        denn einzig auf diese Weise läßt sich die Gleichheit der Dreiecke
+        <em>unmittelbar</em> erkennen.  In solchem Falle nimmt er sich hier eine
+        Freiheit, welche sich die griechischen Schriftsteller sonst in den <em>aufgestellten</em>
+        Beweisen aus Gründen der Vorsicht nicht erlaubten, wie
+        man namentlich an vielen Stellen bei Archimedes sehen kann.  Daß
+        man aus dieser Vorsicht nicht schließen darf, daß sie selbst auch
+        nicht die Verbindung zwischen dem Grenzfall und dem allgemeinen
+        Fall sahen, geht daraus hervor, daß sie in der Regel <em>gleichartige</em>
+        Beweise auf beide anwendeten.</fn>, und
+        man hat also zufolge unserer Umformung von <xref ref="ch4-eq-2" text="custom">(2)</xref>
+        <md>
+            <mrow>\triangle CDE = \triangle CBL = HMCT.</mrow>
+        </md>
+    </p>
+    <p>
+        Die Subtraktion des Dreiecks <m>CTS</m> giebt demnächst
+        <md>
+            <mrow>\triangle CDE - \triangle CTS = \pm\triangle SHM,</mrow>
+        </md>
+        <!-- page 95 (PDF 112) -->
+        worin <m>+</m> der Ellipse, <m>-</m> der Hyperbel entspricht.  Da diese
+        Gleichung von derselben Form ist wie die Gleichung <xref ref="ch4-eq-2" text="custom">(2)</xref>, von
+        der wir ausgingen, und nur die Durchmesser vertauscht sind,
+        so kann man einen zu dem neuen Durchmesser gehörenden
+        Parameter <m>p'</m> derartig bestimmen, daß man weiter zurück zu
+        einer Gleichung von der Form <xref ref="ch4-eq-1" text="custom">(1)</xref>, aus welcher Gleichung <xref ref="ch4-eq-2" text="custom">(2)</xref>
+        abgeleitet war, geht, und dann gelangt man durch Verlegung
+        des Anfangspunkts nach dem Endpunkt <m>E</m> des Durchmessers zu
+        Gleichungen von ganz derselben Art wie die sind, durch welche
+        Ellipse und Hyperbel ursprünglich auf den gegebenen Durchmesser
+        und die zugehörigen Ordinaten bezogen wurden ((3)<!-- XREF: ch3, Gleichung (3) --> und
+        (2)<!-- XREF: ch3, Gleichung (2) --> des <xref ref="ch3" text="custom">vorhergehenden Abschnittes</xref>).  Diese Bestimmung von
+        <m>p'</m> findet man dadurch, daß man in der Gleichung <xref ref="ch4-eq-3" text="custom">(3)</xref>, mittels
+        der man die Richtung der zum neuen Durchmesser <m>CE</m>
+        gehörigen Ordinaten <m>HTS</m> (<xref ref="ch4-figure-18" text="custom">Fig. 18</xref>) bestimmte, und welche sich
+        der Figur zufolge auf die Form <m>p = 2\frac{BI}{BD}\cdot BL</m> bringen läßt, alle
+        Bestimmungen vertauscht, welche zu den beiden Durchmessern
+        gehören.  Dann erhält man <m>p' = 2\cdot\frac{EI}{EL}\cdot ED</m>, und das ist eben
+        die im <xref ref="ch3" text="custom">vorigen Abschnitt</xref> erwähnte und angewandte, von Apollonius
+        gegebene Bestimmung von <m>p'</m>.
+    </p>
+    <!-- Fig. 18 printed again in the lower half of page 95 (PDF 112), with its caption "Fig. 18.". -->
+    <!-- It is the woodcut of page 91 (PDF 108), so it is set here as an image without a figure of its own, not numbered again. -->
+    <image source="ch4-figure-18r" width="55%">
+        <shortdescription>Fig. 18 printed again: the ellipse with the diameters CB and CE, the tangent ED, and the lines HT and HK.</shortdescription>
+    </image>
+    <!-- page 96 (PDF 113) -->
+    <p>
+        Da wir so für den neuen Durchmesser und die zugehörigen
+        Ordinaten zu derselben Darstellungsform zurückgekehrt sind wie
+        für den ursprünglich gegebenen, so müssen alle bis jetzt gewonnenen
+        Resultate, welche ursprünglich auf dieser planimetrischen
+        Darstellung der Kurven aufgebaut wurden, auch auf
+        den neuen Durchmesser anwendbar sein.  Wenn also Apollonius
+        nicht in der Entwicklung selbst die neuen Ordinaten als der
+        im voraus bestimmten Tangente in <m>E</m> parallel bestimmt hätte,
+        so würde er, wie bereits angedeutet, diesen Umstand haben
+        benutzen können um hinterher diese Tangente zu bestimmen.
+        Die neue Gleichung zeigt, daß der neue Durchmesser <m>CE</m> die
+        Sehnen in der neuen Ordinatenrichtung halbiert.  Auch dies
+        letztere hat Apollonius indessen, bevor er [in 50] zu der eigentlichen
+        Umformung gelangt, bewiesen [nämlich in 47], indem er
+        dafür unmittelbar den in <xref ref="ch4-eq-2" text="custom">(2)</xref> ausgedrückten Hauptsatz verwendet.
+    </p>
+    <p>
+        Wir werden uns bei der Wiedergabe dieses Beweises an
+        die Ellipse halten um dauernd <xref ref="ch4-figure-18" text="custom">Fig. 18</xref> benutzen zu können, mit
+        der der Leser bereits vertraut ist, und die unmittelbar die Bedeutungen
+        der neuen Bezeichnungen <m>H'</m>, <m>K'</m>, <m>M'</m> zeigt.  Gleichung
+        <xref ref="ch4-eq-2" text="custom">(2)</xref> giebt
+        <md>
+            <mrow xml:id="ch4-eq-trapez">\triangle HKT \amp = \triangle CBL - \triangle CKM = \text{Trapez}\ (BM)</mrow>
+            <mrow>\triangle H'K'T \amp = \phantom{\triangle CBL - \triangle CKM = {}}\text{Trapez}\ (BM').</mrow>
+        </md>
+        Durch Subtraktion erhält man
+        <md>
+            <mrow>\text{Trapez}\ (K'H) = \text{Trapez}\ (K'M),</mrow>
+        </md>
+        und durch Subtraktion des Fünfecks <m>K'H'SMK</m> ergiebt sich, daß
+        <!-- A speck stands over the M of the first SHM; it is not a sign. -->
+        <md>
+            <mrow>\triangle SHM = \triangle SH'M',</mrow>
+        </md>
+        oder daß <m>S</m> die Mitte von <m>HH'</m> ist.
+    </p>
+    <p>
+        Es liegt kein Grund vor, besonders bei den Sätzen [44,
+        48, 51] zu verweilen, in denen Apollonius darthut, daß dasselbe,
+        was für eine Ellipse oder einen einzelnen Hyperbelast bewiesen
+        ist, auch auf die aus zwei Hyperbelästen zusammengesetzte
+        Kurve anwendbar ist, wenn die Punkte, welche wir <m>B</m> und <m>E</m>
+        genannt haben, jeder auf einen von diesen Ästen fallen.  Es
+        ist wie früher bemerkt von sehr großem Interesse, daß Apollonius
+        auf diese Verallgemeinerung verfallen ist, aber bei ihrer
+        <!-- page 97 (PDF 114) -->
+        Ausführung, für welche die Symmetrie der Äste verwandt wird,
+        ist keinerlei Schwierigkeit zu überwinden gewesen.
+    </p>
+    <!-- A wider space stands before the next paragraph in the original. -->
+    <p>
+        Mittels der nun gewonnenen Bestimmung der festen Richtung
+        der Seite <m>HT</m><!-- The T ends in a small hook that might be read as a prime; the sense (side HT of HMCT) and the other places print no prime. -->
+        in dem Viereck <m>HMCT</m> (<xref ref="ch4-figure-18" text="custom">Fig. 18</xref>), welches
+        zufolge unserer Umformung des in Gleichung <xref ref="ch4-eq-2" text="custom">(2)</xref> enthaltenen
+        Satzes konstant bleibt, während <m>H</m> sich auf einer Ellipse oder
+        Hyperbel bewegt, läßt dieser Satz sich folgendermaßen ausdrücken:
+        <!-- The statement of the theorem is letter-spaced inside the running paragraph, with no heading; it is kept as emphasized prose. -->
+        <em>Das Viereck</em> <m>HMCT</m> (<xref ref="ch4-figure-19" text="custom">Fig. 19</xref>), <em>dessen beide</em>
+        <!-- Fig. 19 stands here in the original, in the middle of the statement; it is placed after the paragraph. -->
+        <em>Seiten</em> <m>CM</m> <em>und</em> <m>CT</m> <em>auf feste Durchmesser einer
+        Ellipse oder Hyperbel fallen, während die ihnen
+        gegenüberliegenden Seiten</em> <m>HT</m> <em>und</em> <m>HM</m> <em>auf die von
+        einem beweglichen Kurvenpunkt</em> <m>H</m> <em>ausgehenden Sehnen,
+        welche von diesen beiden Durchmessern halbiert
+        werden, oder auf die Verlängerungen dieser
+        Sehnen fallen, hat einen konstanten Flächeninhalt.</em>
+        Diesen Satz, der nur dann unbedingt ausgesprochen werden
+        kann, wenn die Benutzung uneigentlicher Vierecke vorausgesetzt
+        wird, und der erst im dritten Buche für alle Arten von Durchmessern
+        bewiesen wird, wollen wir den <em>Apollonischen
+        Flächensatz</em> nennen.
+    </p>
+    <!-- Original: Fig. 19 (set in the middle of page 97) -->
+    <figure xml:id="ch4-figure-19">
+        <caption/>
+        <image source="ch4-figure-19" width="50%">
+            <description>
+                <p>
+                    An ellipse with its diameter through <m>B</m> and the centre <m>C</m>, drawn horizontally and
+                    prolonged to the left beyond <m>B</m> to <m>T</m>; <m>Q</m> lies between <m>B</m> and <m>C</m>.
+                    A second diameter runs from <m>C</m> up to the left through <m>P</m> and the point <m>E</m> of the
+                    ellipse to <m>M</m>, above the ellipse.  From the point <m>H</m> of the ellipse, near <m>B</m>,
+                    the line <m>HT</m> runs down to <m>T</m> and the line <m>HM</m> up to <m>M</m>, forming the
+                    quadrilateral <m>HMCT</m>; <m>HP</m> is drawn parallel to <m>BC</m> and <m>HQ</m> parallel to
+                    <m>CE</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die Umkehrung dieses Satzes ist folgende: <em>Wenn ein
+        Viereck</em> <m>HMCT</m>, <em>dessen Seiten</em> <m>CM</m> <em>und</em> <m>CT</m> <em>auf feste</em>
+        <!-- page 98 (PDF 115) -->
+        <em>Linien fallen, während die beiden anderen in gegebenen
+        Richtungen von einem beweglichen Punkt</em>
+        <m>H</m> <em>aus gezogen sind, einen konstanten Inhalt hat, so
+        ist der geometrische Ort für</em> <m>H</m> <em>eine Ellipse oder
+        Hyperbel.</em>
+    </p>
+    <p>
+        Diese Umkehrung spricht Apollonius nirgends aus, wie er
+        denn überhaupt keine Sätze des Inhalts ausspricht, daß der
+        eine oder andere Ort ein Kegelschnitt sei.  Wenn er aber in der
+        ersten Vorrede äußert, daß die Sätze des dritten Buchs sich
+        zur Bestimmung geometrischer Örter <em>benutzen</em> lassen, so darf
+        man mit Sicherheit annehmen, daß der hier erwähnte, wenn
+        auch nicht ganz in der hier angeführten Gestalt, zu diesen gehört
+        habe, und daß er also die genannte Umkehrung gekannt
+        habe.  Indirekt hat dieselbe jedenfalls zu seiner Verfügung gestanden,
+        sobald es ihm gelungen war eine vorgelegte Bestimmung
+        des einen oder anderen geometrischen Orts auf die hier
+        aufgestellte Form zu bringen; denn dasselbe Verfahren, welches
+        oben angewandt wurde um die Kurve, wenn <m>CB</m> der gegebene
+        Durchmesser war, auf <m>CE</m> und Ordinaten, die der <m>HT</m> parallel
+        sind, zu beziehen, wird sich in allen Fällen anwenden lassen
+        und in allen Fällen die Form der Gleichungen geben, durch
+        welche die Kurven von Anfang an charakterisiert sind.
+    </p>
+    <p>
+        Um die wichtige Rolle ganz zu verstehen, welche die erhaltene
+        Gleichung: Viereck <m>HMCT = \text{const.}</m> bei Apollonius zu
+        spielen bestimmt ist, kann man dieselbe mit entsprechenden
+        Formen der Gleichung in gewöhnlichen Koordinaten vergleichen.
+        Denkt man sich die beiden festen Durchmesser zu Koordinatenaxen
+        genommen, so lassen sich <m>HM</m> und <m>HT</m> als schiefe zu
+        diesen gehörige Koordinaten betrachten.  Vertauscht man diese
+        mit gewöhnlichen Parallelkoordinaten, indem man <m>HP = x</m>
+        und <m>HQ = y</m> parallel den Axen zieht, so erhält man (<xref ref="ch4-figure-19" text="custom">Fig. 19</xref>)
+        <md>
+            <mrow>HMCT = HMP + HPCQ + HQT,</mrow>
+        </md>
+        also
+        <!-- Original: (4); the coefficients are Greek alpha, beta, gamma. -->
+        <md>
+            <mrow xml:id="ch4-eq-4" number="yes">\alpha x^2 + \beta xy + \gamma y^2 = K,</mrow>
+        </md>
+        wo <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> und <m>K</m> Konstanten sind, die für andere Figuren
+        negative Vorzeichen bekommen können.
+    </p>
+    <p>
+        Wäre <em>umgekehrt</em> eine Gleichung <xref ref="ch4-eq-4" text="custom">(4)</xref> vom ersten Grade
+        zwischen den Flächen <m>x^2</m>, <m>xy</m> und <m>y^2</m> gegeben, wo <m>x</m> und <m>y</m>
+        <!-- page 99 (PDF 116) -->
+        Parallelkoordinaten, <m>HP</m> und <m>HQ</m>, bezeichnen, so würde es
+        vollständig dem Verfahren entsprechen, welches wir nunmehr
+        bei Apollonius kennen gelernt haben, die Richtungen von <m>HM</m>
+        und <m>HT</m> so zu bestimmen, daß <m>\alpha x^2</m>, <m>\beta xy</m>, <m>\gamma y^2</m> den Flächen
+        <m>HMP</m>, <m>HPCQ</m> und <m>HQT</m> proportional werden, und dadurch
+        wird die Gleichung in die im Flächensatze gegebene Darstellung
+        der Kegelschnitte umgewandelt.
+    </p>
+    <p>
+        Da nun der Übergang vom Apollonischen Flächensatz zu
+        der Gleichung <xref ref="ch4-eq-4" text="custom">(4)</xref>, ebenso wie der umgekehrte, so einfach ist,
+        da ferner, wie wir gesehen haben, Apollonius von der im
+        Flächensatz gegebenen Darstellung eines Kegelschnitts, ebenso
+        wie die analytische Geometrie von der in Gleichung <xref ref="ch4-eq-4" text="custom">(4)</xref> enthaltenen,
+        zur Darstellung desselben in dem durch die Axen
+        gebildeten rechtwinkligen Koordinatensystem übergehen kann,
+        so ist ersichtlich, daß in den Anwendungen die eine Darstellungsart
+        ganz an die Stelle der anderen treten kann, so daß
+        Apollonius, wenn auch unter einer verschiedenen Form, durch
+        die erstere ganz dasselbe erreichen kann, wie die analytische
+        Geometrie durch die letztere.  Hinsichtlich der Leichtigkeit der
+        hierzu dienenden Operationen bietet jede der beiden Darstellungsformen
+        ihre besonderen Vorteile; denn wenn man beim Flächensatz
+        ein etwas komplicierteres Koordinatensystem benutzt, so
+        gelangt man dafür zu einer bedeutend einfacheren Gleichung.
+        Daß Apollonius nun wirklich dauernd den Flächensatz in
+        Übereinstimmung mit diesen Bemerkungen benutzt, welche wir
+        hier an dessen Anwendung im ersten Buch geknüpft haben,
+        das wird im Folgenden, namentlich durch sein drittes Buch,
+        bestätigt werden.
+    </p>
+    <p>
+        In gewissen Beziehungen führt der Flächensatz noch weiter
+        als zu einer Darstellung der Kegelschnitte, welche der in einem
+        Koordinatensystem mit zwei beliebigen Durchmessern als Axen
+        äquivalent ist.  Daß Mittel zum Übergange zu einem Koordinatensystem
+        mit einem neuen Anfangspunkt vorhanden sind,
+        folgt nämlich daraus, daß ein solcher Übergang, wie bereits
+        bemerkt wurde, sich allein mit Hülfe der bei Euklid benutzten
+        Flächenverwandlungen bewerkstelligen läßt; direkter aber wird
+        er dadurch erreicht, daß man sich die konstante Fläche des
+        <!-- page 100 (PDF 117) -->
+        der Form nach veränderlichen Vierecks <m>HMCT</m> (<xref ref="ch4-figure-19" text="custom">Fig. 19</xref>) durch
+        die Koordinaten eines Parallelkoordinatensystems ausgedrückt
+        denkt, dessen Axen den Geraden <m>HM</m> und <m>HT</m>, die ja in Wirklichkeit
+        ganz beliebige Richtungen erhalten können, parallel sind.
+    </p>
+    <p>
+        Auf diese letztere Art erhält Apollonius auch wirklich im
+        3ten Buche Satz 3 und einigen der folgenden eine Darstellung
+        der Kurven, die in gewissen Beziehungen ihren Gleichungen in
+        <em>einem beliebigen Koordinatensystem mit dem Anfangspunkt
+        auf der Kurve selbst</em> entspricht.  Es seien
+        <m>AB</m> und <m>FE</m> (<xref ref="ch4-figure-20" text="custom">Fig. 20</xref>) die beiden festen Durchmesser, und <m>HM</m>,
+        <m>H'M'</m> Sehnenabschnitte, welche zum
+        ersten, <m>HT</m> und <m>H'T'</m> Sehnenabschnitte,
+        welche zum zweiten Durchmesser
+        gehören.  Dann ist nach dem
+        Apollonischen Flächensatz
+        <md>
+            <mrow>HMCT = H'M'CT',</mrow>
+        </md>
+        woraus man durch Subtraktion von
+        <m>PM'CT</m> erhält:
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="ch4-eq-5" number="yes">HMM'P = H'PTT',</mrow>
+        </md>
+        und hieraus durch Addition des
+        Parallelogramms <m>(PQ)</m>:
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="ch4-eq-6" number="yes">QMM'H' = QHTT'.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 20 (set at the left of the paragraph above and below, with the text running round it) -->
+    <figure xml:id="ch4-figure-20">
+        <caption/>
+        <image source="ch4-figure-20" width="32%">
+            <description>
+                <p>
+                    An ellipse, taller than wide, with two diameters crossing at the centre <m>C</m>: <m>BA</m>,
+                    from <m>B</m> at the left down to <m>A</m> at the right, and <m>FE</m>, from <m>F</m> at the left
+                    up to <m>E</m> at the right.  Two points <m>H</m> and <m>H'</m> lie near the top of the ellipse.
+                    From <m>H</m> a line runs down to <m>M</m> on <m>FE</m> and another to <m>T</m> on <m>BA</m>; from
+                    <m>H'</m> a line runs down to <m>M'</m> on <m>FE</m> and another to <m>T'</m> on <m>BA</m>.  The
+                    lines <m>HT</m> and <m>H'M'</m> cross at <m>P</m>; the lines <m>MH</m> and <m>T'H'</m>, prolonged
+                    upward beyond the ellipse, meet at <m>Q</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Durch die eine oder andere
+        von diesen Gleichungen läßt sich
+        der Punkt <m>H'</m>, wenn <m>H</m> festliegt, allerdings
+        beständig so auffassen, als ob
+        er auf die beiden Durchmesser unter
+        etwas veränderter Form bezogen sei, aber diese Gleichungen
+        lassen sich auch so auffassen, als ob er auf die Koordinatenaxen
+        <m>HM</m> und <m>HT</m> bezogen sei, die durch einen beliebigen
+        Punkt <m>H</m> der Kurve gehen und beliebig gegebene Richtungen
+        haben können.  Die beiden gleich großen Flächen lassen sich
+        nämlich leicht durch die Koordinaten <m>HP</m> und <m>HQ</m> ausdrücken.
+    </p>
+    <p>
+        Eine andere Umformung des Flächensatzes findet sich in
+        dem unmittelbar vorhergehenden Satz 2 des dritten Buchs.  Wir
+        können dieselbe am leichtesten an <xref ref="ch4-figure-18" text="custom">Fig. 18</xref> anschließen, welche,
+        <!-- page 101 (PDF 118) -->
+        da <m>\triangle H'K'T = \text{Trapez}\ (BM')</m>, durch Subtraktion von Trapez
+        <m>(BH')</m>
+        <!-- Original: (5), as printed: the label (5) is printed a second time here, after the (5) of page 100. -->
+        <md>
+            <mrow xml:id="ch4-eq-5-second">\triangle GBT = \text{Trapez}\ (LH') \tag{5}</mrow>
+        </md>
+        ergiebt, eine Gleichung, welche unter Beachtung der Regel für
+        uneigentliche Vierecke auch auf den Punkt <m>H</m> anwendbar ist.
+        Der bewegliche Punkt <m>H'</m> (oder <m>H</m>) läßt sich hier so betrachten,
+        als ob er durch Koordinatenlinien von gegebener Richtung auf
+        die Koordinatenaxen <m>BL</m> und <m>CE</m> bezogen sei, von denen die
+        eine eine Tangente ist und die andere ein Durchmesser, der
+        nicht durch den Berührungspunkt geht.
+    </p>
+    <p>
+        Indessen lassen sich nicht wie beim Flächensatze diese
+        letzten Darstellungen ganz mit den entsprechenden Gleichungen
+        der analytischen Geometrie zusammenstellen.  Halten wir die
+        Betrachtung zweier Linien als Koordinatenaxen fest, so müssen
+        die übrigen festen Linien, auf welche die Kurve bezogen wurde,
+        als Stellvertreter ihrer Konstanten aufgefaßt werden.  Diese
+        sind auch hier so gewählt, daß sie die Gleichungen, welche auf
+        die Gleichheit von zwei veränderlichen Flächen reduciert werden,
+        in hohem Grade vereinfachen; aber wir können hier nicht wie
+        für den Flächensatz bei Apollonius die Kenntnis der Mittel
+        nachweisen, welche zur Bestimmung dieser Stellvertreter erforderlich
+        sein würden, wenn die Konstanten der entsprechenden
+        analytisch-geometrischen Gleichungen gegeben wären, und
+        durch welche sich der Übergang von den Gleichungen zu den
+        entsprechenden geometrischen Darstellungen bewerkstelligen
+        ließe.  Wir können deshalb hier nicht sagen, daß es für Apollonius
+        bei der Bestimmung eines geometrischen Ortes genügt
+        haben würde zu finden, daß derselbe sich durch Beziehung auf
+        ein Parallelkoordinatensystem durch eine solche Gleichung zwischen
+        Flächen darstellen ließe, deren analytisch-geometrischer
+        Ausdruck
+        <md>
+            <mrow>\alpha x^2 + \beta xy + \gamma y^2 + dx + ey = 0</mrow>
+        </md>
+        sein würde; denn um zu behaupten, daß Apollonius diese Gleichung
+        in die Darstellungsform habe umwandeln können, welche
+        wir soeben damit zusammengestellt haben, müßten wir etwas
+        darüber wissen, wie er in diesem Falle <em>den Mittelpunkt</em> bestimmen
+        konnte; darüber aber finden wir an dieser Stelle nichts.
+    </p>
+    <!-- page 102 (PDF 119) -->
+    <p>
+        Die Hülfsmittel, welche wir hier kennen gelernt haben,
+        stehen also mit Rücksicht auf die Bestimmung der Kegelschnitte
+        als geometrischer Örter noch hinter der analytischen Geometrie
+        zurück; aber der Inhalt des dritten Buchs und Apollonius' eigene
+        Angaben über das, wozu es sich benutzen läßt, werden, wie
+        wir sehen werden, diesem Mangel abhelfen.
+    </p>
+    <!-- A wider space stands before the next paragraph in the original. -->
+    <p>
+        Der Einfachheit wegen haben wir hier garnicht <em>die Parabel</em>
+        berücksichtigt, auf welche doch offenbar alle Sätze anwendbar
+        sein müssen, in denen nur nicht der Mittelpunkt vorkommt.
+        Diese Sätze sind in der Regel einfacher als die über
+        die Ellipse und Hyperbel, und gehen deshalb bei Apollonius
+        gewöhnlich diesen voraus.  Das gilt z. B. von dem durch Gleichung
+        <xref ref="ch4-eq-2" text="custom">(2)</xref> ausgedrückten Hauptsatz, dem man, um ihn auf die
+        Parabel zu übertragen, die oben (<xref ref="ch4-eq-trapez" text="custom">S. 96</xref>) benutzte Form <q><m>\triangle HKT
+        = \text{Trapez}\ (BM)</m></q> (<xref ref="ch4-figure-18" text="custom">Fig. 18</xref>) geben muß, wobei indessen das Trapez
+        in ein Parallelogramm übergeht.  Der Beweis wird [1stes
+        Buch 42] folgendermaßen geführt (<xref ref="ch4-figure-21" text="custom">Fig. 21</xref>): <m>BK</m> sei der gegebene
+        Durchmesser, <m>EM</m> ein anderer Durchmesser, <m>HK</m> und <m>HT</m>
+        Parallelen zu den Tangenten <m>BL</m> und <m>ED</m>.  Dann ist
+        <md>
+            <mrow>\frac{\triangle HKT}{\triangle EZD} = \frac{KH^2}{ZE^2} = \frac{BK}{BZ} = \frac{(BM)}{(BE)}.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 21 (set between "BK sei der gegebene" and "Durchmesser" in the paragraph above) -->
+    <figure xml:id="ch4-figure-21">
+        <caption/>
+        <image source="ch4-figure-21" width="45%">
+            <description>
+                <p>
+                    An arc of a parabola rising from below <m>B</m> through <m>E</m> to <m>H</m> at the upper right.
+                    A horizontal line carries, from the left, the points <m>D</m>, <m>T</m>, <m>B</m>, <m>Z</m>,
+                    <m>K</m>; a parallel line above it runs from <m>L</m> through <m>E</m> and <m>S</m> to <m>M</m>.
+                    The vertical <m>BL</m> rises from <m>B</m> through <m>I</m> to <m>L</m>; the verticals <m>EZ</m>
+                    and <m>HMK</m> drop to the lower line.  The tangent at <m>E</m> runs down to <m>D</m> through
+                    <m>I</m>, and parallel to it the line <m>HT</m> runs from <m>H</m> through <m>S</m> down to <m>T</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Da nun <m>DZ = 2BZ</m>, so ist <m>\triangle EZD = (BE)</m>.  Also wird
+        auch <m>\triangle HKT = (BM)</m>.
+    </p>
+    <p>
+        <!-- page 103 (PDF 120) -->
+        Aus dieser Gleichung folgt wiederum, da <m>\triangle IBD =
+        \triangle ILE</m>, daß <m>\triangle HMS = (DS)</m> und dadurch, wie für die Ellipse
+        und die Hyperbel, der Übergang zu der Gleichung, durch
+        welche die Parabel auf den Durchmesser <m>EM</m> und dessen Ordinaten
+        bezogen wird [46].  Der Beweis dafür, daß dieser
+        Durchmesser seine Sehnen halbiert, wird ganz ebenso wie für
+        die Ellipse und die Hyperbel geführt [49].
+    </p>
+    <p>
+        Ebenso wie für Ellipsen und Hyperbeln findet sich auch
+        hier der im <xref ref="ch3" text="custom">vorigen Abschnitt</xref> angegebene und benutzte Ausdruck
+        für den zum Durchmesser <m>EM</m> gehörenden Parameter <m>p'</m>.
+        Statt diesen abzuleiten wollen wir die gefundene Gleichung
+        <m>\triangle HMS = (DS)</m> benutzen um eine von <em>Archimedes</em> benutzte
+        Relation zwischen <m>p'</m> und dem zu dem Durchmsser <m>BK</m>,
+        der der Einfachheit wegen die Axe sein möge, gehörenden
+        Parameter <m>p</m> zu entwickeln.  Setzen wir <m>ES = x'</m> und <m>SH = y'</m>,
+        <!-- "lässt" is printed here with two round s, not with the ligature long s + s used elsewhere. -->
+        so lässt sich die angeführte Gleichung folgendermaßen schreiben:
+        <md>
+            <mrow>y'^2 = \frac{2SH^2}{SM\cdot MH}\cdot EZ\cdot x';</mrow>
+        </md>
+        hieraus erhält man durch Benutzung ähnlicher Dreiecke und
+        dadurch, daß <m>DZ = 2BZ</m>,
+        <md>
+            <mrow>p' \amp = 2\frac{SH^2}{SM\cdot MH}\cdot EZ = \frac{SH^2}{MH^2}\cdot 2\cdot\frac{MH}{SM}\cdot EZ</mrow>
+            <mrow>\amp = \frac{SH^2}{MH^2}\cdot\frac{EZ^2}{BZ} = \frac{SH^2}{MH^2}\cdot p,</mrow>
+        </md>
+        oder
+        <md>
+            <mrow>\frac{p'}{p} = \frac{SH^2}{MH^2}.</mrow>
+        </md>
+    </p>
+    <p>
+        <em>Archimedes</em> sagt in dem Buche über Konoide und Sphäroide
+        [3], daß dies Resultat in Schriften über die Kegelschnitte
+        bewiesen sei.  Er wendet es demnächst an um zu beweisen,
+        daß in derselben Parabel solche einbeschriebene Dreiecke
+        <m>EHH'</m>, deren Spitze <m>E</m> auf dem zur Grundlinie <m>HH'</m> (<m>= 2HS</m>
+        in <xref ref="ch4-figure-21" text="custom">Fig. 21</xref>) gehörenden Durchmesser liegt, gleich groß sind,
+        wenn die vom Durchmesser abgeschnittenen Stücke <m>ES</m> (<m>= x'</m>)
+        es sind.  Der Beweis läßt sich folgendermaßen etwas frei
+        wiedergeben:
+        <!-- page 104 (PDF 121) -->
+        <md>
+            <mrow>\triangle EHH' = x'y'\cdot\frac{MH}{SH} = x'y'\sqrt{\frac{p}{p'}} = x'\sqrt{\frac{py'^2}{p'}} = x'\sqrt{px'};</mrow>
+        </md>
+        der letzte Ausdruck enthält nur <m>x'</m> und <m>p</m>.
+    </p>
+    <p>
+        In den beiden eben angeführten Sätzen des <em>dritten Buchs</em>
+        [2 und 3] ist die Parabel, welche übrigens besondere Figuren
+        erhält, unmittelbar in Apollonius' Beweisführung miteinbegriffen,
+        und er spricht die Sätze über Kegelschnitte im allgemeinen aus.
     </p>
 </chapter>

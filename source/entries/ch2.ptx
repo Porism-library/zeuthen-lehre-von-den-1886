@@ -1,8 +1,1054 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 2. Planimetrische Definition der Kegelschnitte; Form dieser Definition bei Archimedes -->
+<!-- Printed heading: "Zweiter Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("19ten") are written on the line. -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Planimetrische Definition der Kegelschnitte; Form dieser Definition bei Archimedes</title>
+
+    <!-- page 39 (PDF 56) -->
     <p>
-        Not yet transcribed (printed pages 39-63).
+        Die erste und nächstliegende Erzeugung der Kegelschnitte
+        war bei den Griechen diejenige, welche unmittelbar in ihrem
+        gemeinschaftlichen Namen liegt, nämlich durch <em>ebene Schnitte
+        an Kreiskegeln</em>, und die drei Hauptarten von Kegelschnitten
+        wurden definiert durch die bestimmten Kegel, an welchen, und
+        durch die Art, auf welche sie hervorgebracht wurden.  In dieser
+        Hinsicht verfuhr man jedoch verschieden zu verschiedenen
+        Zeiten.  Die älteren Geometer definierten die drei verschiedenen
+        Kegelschnitte (Ellipse, Parabel, Hyperbel) nach der verschiedenen
+        Beschaffenheit der Kegel und nannten sie <em>Schnitte an spitzwinkligen,
+        rechtwinkligen oder stumpfwinkligen
+        Kegeln</em>, indem sie sich die Schnitte senkrecht auf einer Erzeugenden
+        eines Umdrehungskegels dachten, und diese <em>definitionsmäßige</em>
+        Unterscheidung zwischen den drei Kegelschnitten
+        wurde beibehalten, nachdem man entdeckt hatte,
+        daß jeder derselben auch durch Schnitte an einem anderen,
+        als dem in seiner Definiton genannten Kreiskegel, hergestellt
+        werden konnte.  Hierin lag nichts Unnatürliches; denn nicht
+        nur trägt man immer Bedenken etwas an überlieferten Definitionen
+        zu verändern, an welche sich bereits durchgeführte Systeme
+        von Sätzen, Bestimmungen von Konstanten u. s. w.
+        knüpfen, sondern es liegt auch nahe und ist logisch vollkommen
+        gerechtfertigt den Apparat, welcher für die Definitionen benutzt
+        wird, so weit zu beschränken, als es geschehen kann
+        ohne die dadurch definierten Begriffe selbst einzuengen, und
+        dann erst <em>in den Sätzen</em> zu zeigen, daß die definierten Begriffe
+        unter allgemeineren Umständen auftreten können.  So findet
+        man es ja durchaus natürlich, wenn in modernen Lehrbüchern
+        der analytischen Geometrie die Kegelschnitte durch einfache
+        Eigenschaften oder durch einfache Gleichungen <em>definiert werden</em>
+        und erst hinterher <em>bewiesen wird</em>, daß die Kurven,
+        <!-- page 40 (PDF 57) -->
+        welche durch die allgemeine Gleichung zweiten Grades bestimmt
+        werden, keine anderen sind als diejenigen, welche man bereits
+        durch die einfacheren Gleichungen erhalten hat.
+    </p>
+    <p>
+        Wie es aber auch Lehrbücher der analytischen Geometrie
+        giebt, welche das hier vergleichsweise erwähnte elementare Verfahren
+        aufgegeben haben und gerade umgekehrt damit <em>beginnen</em>
+        den allgemeinen Begriff aufzustellen: <q>Kurven zweiter
+        Ordnung, definiert durch die allgemeine Gleichung zweiten
+        Grades</q>, und die einzelnen Kurvenarten durch Relationen zwischen
+        den Konstanten dieser allgemeinen Gleichung zu definieren,
+        so mußte auch, als man mit der Betrachtung anders bestimmter
+        Schnitte an Kegeln als den in den alten Definitionen vorausgesetzten
+        vertraut geworden war, die Zeit kommen, wo ein
+        Geometer wie <em>Apollonius</em> den Gedanken faßte die allgemeine
+        Bestimmungsmethode zum <em>Ausgangspunkt</em> zu nehmen und
+        Ellipse, Parabel und Hyperbel durch die allgemeinste Art, wie
+        sie an beliebigen Kreiskegeln hervorgebracht werden, zu definieren.
+        Wenn auch, wie wir sehen werden, dieser Schritt in
+        <em>wissenschaftlicher</em> Beziehung <mdash/> ich meine in Beziehung
+        auf die Kenntnis der dazu nötigen Sätze <mdash/> gut vorbereitet war,
+        so sieht man doch aus dem ersten Buche von Apollonius'
+        Kegelschnitten, daß derselbe in <em>systematischer</em> Beziehung
+        nicht geringe Schwierigkeiten darbot: man erfährt nämlich erst
+        am Schlusse dieses ersten Buches, in welches bereits die Entwicklung
+        von nicht wenigen planimetrischen Eigenschaften aufgenommen
+        werden muß, daß die Schnitte an den verschiedenen
+        Kegeln identisch sind, und daß alle sich auf Umdrehungskegel
+        legen lassen.
+    </p>
+    <p>
+        Die hier gegebene Darstellung des Verhältnisses zwischen
+        Apollonius und seinen Vorgängern mit Beziehung auf die Erzeugung
+        von Kurven durch Schnitte an Kegeln stimmt nicht
+        vollständig mit den durch Eutokius aufbewahrten Äußerungen<!-- Original: footnote 1 --><fn>
+        Man sehe Halley's Ausgabe der Kegelschnitte des Apollonius S. 9.
+        Cantor verlegt die Wirksamkeit des Geminus bis vor das Jahr 77 v. Chr.</fn>
+        des <em>Geminus</em> überein.  Es heißt nämlich am Schlusse des
+        Referats des Eutokius, nachdem er auseinandergesetzt hat wie
+        <!-- page 41 (PDF 58) -->
+        die Alten die Kurven durch senkrecht auf einer Erzeugenden
+        stehende Schnitte hervorbrachten: <q>Aber später sah Apollonius
+        von Pergä im allgemeinen, daß alle Schnitte sich an jedem
+        Kegel finden, gerade oder schief, je nach der verschiedenen
+        Neigung der Ebene gegen den Kegel</q>.  Diese Äußerung, nach
+        welcher <em>Apollonius</em> also der erste <em>Entdecker</em> der Thatsache
+        gewesen sein soll, daß andere Schnitte als die senkrecht zu
+        einer Erzeugenden gelegten dieselben Eigenschaften haben wie
+        diese, und welche noch <em>Cantor</em> dahin bringt dies mit großem
+        Nachdruck geltend zu machen, steht indessen vollständig in
+        Widerspruch damit, daß <em>Archimedes</em> im Anfange der Schrift
+        über Konoide und Sphäroide<!-- Original: footnote 1 --><fn>
+        <pubtitle>Archimedis opera omnia</pubtitle>, ed. Heiberg, Lipsiae 1880, I S. 288.</fn> ausdrücklich als etwas Bekanntes
+        ausspricht, daß alle Schnitte an einem Kegel, welche alle Erzeugenden
+        treffen, Ellipsen (oder Kreise) sind, und damit, daß
+        ein Ausspruch ähnlichen Sinnes bereits in <em>Euklids</em> Phänomenen<!-- Original: footnote 2 --><fn>
+        Auf diese Stelle hat <em>Heiberg</em>, welcher früher in der <pubtitle>Zeitschr. f.
+        Math. u. Phys.</pubtitle>, hist. Abth. XXV, 2 die Stellen zusammengestellt hatte,
+        an denen Archimedes die Kegelschnitte erwähnt, in <q>Litterargeschichtliche
+        Studien über Euklid</q> S. 88 aufmerksam gemacht.</fn> vorkommt.  Es läßt sich nämlich nicht denken, daß
+        dieses auf eine andere Art gefunden ist als durch eine Betrachtung,
+        welche gleichzeitig gezeigt hat, daß die durch die ältere
+        Bestimmung bekannten hyperbolischen und parabolischen Schnitte
+        sich auf eine ebenso allgemeine Art erzeugen lassen wie die
+        elliptischen, welche Archimedes nennt, weil er von denselben
+        besonderen Gebrauch macht.  Hierin wird man bestärkt werden
+        durch die weiteren Untersuchungen, welche Archimedes an die
+        verschiedenen elliptischen Schnitte anschließt, und die wir demnächst
+        erwähnen werden.
+    </p>
+    <p>
+        Dieser Widerspruch findet eben seine beste Erklärung durch
+        unsere Annahme.  Alle Zeugen stimmen darin überein, daß
+        <em>Apollonius</em> den Kegelschnitten <em>die neuen Namen Ellipse,
+        Parabel und Hyperbel</em> gegeben habe.  Zur Einführung
+        solcher neuen Namen gab es Veranlassung genug, wenn Apollonius
+        die vererbte <em>definitionsmäßige Grundlage</em> verließ,
+        an welche sich die alten, noch von Archimedes benutzten
+        <!-- page 42 (PDF 59) -->
+        Namen knüpften.  Die in solcher Weise vorgenommene Änderung
+        an Benennungen und Ausgangspunkt <mdash/> die nicht mit
+        irgendwelcher besonderen Entdeckung von Apollonius' Seite
+        verbunden zu sein brauchte <mdash/> konnte leicht die Veranlassung
+        zu Mißverständnissen für spätere Leser sein, welche die Elemente
+        der Lehre von den Kegelschnitten bei <em>Apollonius</em>
+        lernten und sich später mit <em>Archimedes'</em> weiter gehenden
+        Untersuchungen über einzelne hierher gehörige Fragen beschäftigten.
+        Solchen Mißverständnissen mußten dann die späteren
+        Schriftsteller vorzubeugen suchen.  Hierzu dienen verschiedene
+        Äußerungen bei <em>Pappus</em><!-- Original: footnote 1 --><fn>
+        Pappus' Bericht über die acht Bücher des Apollonius über die Kegelschnitte
+        ist als <xref ref="appendix-2" text="custom">Anhang 2</xref> dieser Arbeit abgedruckt.  Man wird bemerken,
+        daß Pappus nichts davon sagt, daß Apollonius <em>entdeckt</em>
+        haben solle, daß, wie er sagt, <q>an jeder Art dieser Kegel diese drei
+        Linien je nach der Art, wie sie geschnitten werden, vorkommen</q>.
+        Wenn nämlich Hultsch in seiner Übersetzung <mdash/> in der ich auf
+        Dr. <em>Heibergs</em> Rat eine Änderung vorgenommen habe <mdash/> Pappus sagen
+        läßt, daß <em>Aristäus</em> dies nicht bemerkt habe, so mag das auf einem
+        Mißverständnis beruhen.  Jedenfalls können Euklid und Archimedes
+        recht wohl etwas gewußt haben, was Aristäus vielleicht nicht wußte.</fn>, und dasselbe ist offenbar
+        bereits die Hauptabsicht des <em>Geminus</em> mit den citierten Worten
+        gewesen.
+    </p>
+    <p>
+        Wenn nun diese so weit gehen, daß sie dem Apollonius
+        die Entdeckung zuschreiben, <q>daß alle Schnitte an jedem Kegel,
+        gerade oder schief, vorkommen</q>, so ist diese Form des Ausdrucks
+        <mdash/> welche jedenfalls unzutreffend ist, da sie zu dem
+        Glauben verführen könnte, daß jede Hyperbel als Schnitt an
+        jedem Kegel hervorgebracht werden könnte <mdash/> möglicherweise
+        allein dem Referat des Eutokius zu verdanken.  Indessen kann
+        sie auch einer Unachtsamkeit bei Geminus zuzuschreiben sein,
+        der so lange nach Apollonius gelebt hat, daß er selbst diesen
+        als Hauptquelle für die Lehre von den Kegelschnitten benutzt
+        haben musste, und sich deshalb nicht vollständig darüber klar
+        geworden ist, wie weit sich <em>das Wissen</em> der älteren Schriftsteller
+        erstreckte, wenn sein Hauptzweck doch nur der gewesen
+        ist, ihre Ausdrucksweise zu erklären, und <em>nicht</em> der, zu zeigen,
+        <!-- page 43 (PDF 60) -->
+        wie weit Apollonius über sie hinaus gelangt ist.  Wäre dies
+        letztere der Fall gewesen, so würde er nicht bei dem Umstande
+        stehen geblieben sein, daß Apollonius zeigt, daß alle drei Arten
+        von Kegelschnitten an jedem Kegel vorkommen, sondern er
+        würde den Auseinandersetzungen des Apollonius in dieser Sache
+        ihren vollen Umfang gelassen haben, indem er dessen Nachweis
+        anführte, daß <mdash/> mit Ausnahme einzelner Grenzfälle <mdash/> alle
+        Schnitte an Kreiskegeln, auch diejenigen, welche nicht senkrecht
+        auf der Symmetrieebene stehen, Ellipsen, Parabeln und
+        Hyperbeln sind.
+    </p>
+    <p>
+        Auf ganz ähnliche Weise knüpfen sich die Bemerkungen
+        späterer Schriftsteller über einen anderen vermeintlichen Fortschritt
+        in der Lehre von den Kegelschnitten, welcher dem
+        Apollonius zu verdanken sein sollte und der nunmehr Erwähnung
+        finden wird, ausschließlich an Veränderung dieselbe
+        von <em>Benennungen</em> und enthalten nicht die Nachweise von
+        dem geringeren <em>Wissen</em> der älteren Schriftsteller, welche man
+        daraus hat ableiten wollen.
+    </p>
+    <p>
+        Die stereometrische Bestimmung der Kegelschnitte wurde
+        von allen griechischen Schriftstellern, deren Arbeiten uns bekannt
+        sind, zur Ableitung <em>einer einzelnen planimetrischen
+        Haupteigenschaft</em> (σύμπτωμα)<!-- Original: footnote 1 --><fn>
+        <em>Tannery</em> bemerkt mit Recht, daß die Bestimmung der Kurven durch
+        diese Haupteigenschaft ihrer Gleichung in der analytischen Geometrie
+        entspricht (<pubtitle>Bulletin des Sciences mathématiques</pubtitle>, 1883, S. 278).</fn> benutzt, <em>welche darauf
+        ihrer weiteren Untersuchung zu Grunde gelegt
+        wurde</em>, und welche wir also berechtigt sind als die <em>planimetrische
+        Definition</em> der Kegelschnitte zu betrachten; es liegt
+        deshalb keine Veranlassung vor zu glauben, daß die älteren
+        Schriftsteller, deren Arbeiten verloren sind, anders verfahren
+        seien.  Im Gegenteil deutet alles, so bereits die planimetrische
+        Anwendung der Parabel, welche dem <em>Menächmus</em> zugeschrieben
+        wird, darauf hin, daß diese planimetrische Grundeigenschaft
+        von jeher, solange die Kegelschnitte untersucht worden sind,
+        dieselbe gewesen ist, welche wir bei <em>Archimedes</em> und <em>Apollonius</em>
+        finden, nämlich diejenige, welche algebraisch durch die
+        <!-- page 44 (PDF 61) -->
+        Gleichung ausgedrückt werden würde, durch welche die Kegelschnitte
+        in einem rechtwinkligen Koordinatensystem dargestellt
+        werden, wenn eine Axe zur Abscissenaxe genommen wird.
+        Wir werden sehen, daß die formellen Abweichungen, mit welchen
+        diese Grundeigenschaft in der geometrischen Darstellung der
+        Griechen auftritt, nicht größer sind als diejenigen, welche man
+        jetzt erhält, wenn man verschiedene Punkte der Axe zu Anfangspunkten
+        macht.  Wenn <em>Pappus</em> dennoch ausdrücklich die
+        Form hervorgehoben hat, in der die Bestimmung bei <em>Apollonius</em>
+        auftritt, so ist das, wie eben berührt, sicherlich nur auf
+        Grund der damit in Verbindung stehenden neuen <em>Namen</em>
+        geschehen.
+    </p>
+    <p>
+        Eine gerade entgegengesetzte Auffassung wird indessen auch
+        in diesem Punkte von <em>Cantor</em> geltend gemacht.  Diese Auffassung
+        wird ebenso wie desselben Verfassers eben zuvor erwähnte
+        auf Geminus gestützte Behauptung durch unsere nachfolgende
+        Darstellung von Stellen bei <em>Archimedes</em> widerlegt werden;
+        aber schon hier halten wir es für richtig, eine Prüfung von
+        Cantors eigenen Gründen voranzuschicken<!-- Original: footnote 1 --><fn>
+        Doch werde ich nicht bei denjenigen von diesen verweilen, welche sich
+        auf die Stellung beziehen, welche Flächenanlegungen in den Elementen
+        einnehmen; denn ich habe im <xref ref="ch1" text="custom">ersten Abschnitt</xref> gezeigt, daß
+        diese Konstruktionen eine hinlänglich große Bedeutung außerhalb der
+        Lehre von den Kegelschnitten hatten um Euklid zu gestatten, in den
+        Elementen keine besondere Rücksicht auf ihre Anwendungen auf diese
+        Lehre zu nehmen.  Welcher Verfasser einer elementaren Algebra denkt
+        im besonderen an die Gleichung der Ellipse und Hyperbel, wenn er
+        die verschiedenen Formen einer Gleichung zweiten Grades mit <em>einer</em>
+        Unbekannten diskutiert?</fn>.
+    </p>
+    <p>
+        Die Bemerkungen des Pappus, auf welche ich oben hindeutete,
+        sind im Anfange unseres <xref ref="appendix-2" text="custom">Anhang 2</xref> wiedergegeben.
+        Ich kann nicht einsehen, daß in denselben anderes oder mehr
+        liegt, als was ich oben angegeben habe.  Cantor dagegen hat
+        nicht nur wie mehrere andere Schriftsteller<!-- Original: footnote 2 --><fn>
+        Doch nicht alle.  So wird meine Auffassung geteilt von <em>Arneth</em> und
+        von <em>Bretschneider</em> in seinem hübschen Versuche, des <em>Menächmus</em>
+        Ableitung der Eigenschaften der Kegelschnitte wiederzugeben (<pubtitle>Die Geometrie
+        und die Geometer vor Euklid</pubtitle>).</fn> darin einen Beweis
+        <!-- page 45 (PDF 62) -->
+        dafür gesehen, daß die Darstellung der Kegelschnitte,
+        welche wir in Betreff der Ellipse und Hyperbel bereits im
+        <xref ref="ch1" text="custom">vorigen Abschnitt</xref> berührt haben, ein wesentlicher Fortschritt
+        sei, welcher dem Apollonius zu verdanken ist, sondern er
+        geht S. 252 so weit zu behaupten, daß Euklid die Parabel,
+        Ellipse und Hyperbel nicht als Kurven in der Ebene gekannt
+        habe, oder daß sie jedenfalls nicht als solche in den euklidischen
+        Büchern über Kegelschnitte hätten vorkommen können.
+    </p>
+    <p>
+        Indem ich mich nun anschicke diese Aussprüche Cantors
+        zu widerlegen, will ich doch vorerst bemerken, daß die wirkliche
+        geometrische Bedeutung der darin enthaltenen Behauptungen
+        mir lange dunkel gewesen ist.  Eine Auffassung derselben,
+        welche ich jetzt als ein Mißverständnis anerkenne, will ich
+        berühren wegen der Untersuchungen, zu denen sie mir Veranlassung
+        gegeben hat.  Ich faßte Cantors Behauptung, daß
+        Euklid die Kurven nicht als <q>Kurven in der Ebene</q> kannte, so
+        auf, als ob er und seine Vorgänger während des Studiums ihrer
+        Eigenschaften nicht irgendwelche <em>planimetrische</em> Grundeigenschaft
+        derselben gekannt haben sollten, oder doch nicht
+        verstanden hätten eine solche weiteren Untersuchungen zu
+        Grunde zu legen, dagegen aber die Kurven nur als Kurven <em>im
+        Raume</em> aufgefaßt hätten, während deren Untersuchung man
+        beständig zu ihrer Betrachtung auf dem Kegel selbst habe
+        zurückkehren müssen.
+    </p>
+    <p>
+        Auf diesem Wege hätte die Lehre von den Kegelschnitten
+        nicht auf den hohen Standpunkt gebracht werden können, auf
+        dem sie sich vor Apollonius befand, wenn die griechischen
+        Geometer nicht ziemlich weit in der stereometrische Untersuchungsmethode
+        gekommen gewesen wären, welche sonst erst
+        von <em>Desargues</em> und <em>Pascal</em> angewandt und mit voller Konsequenz
+        von <em>Poncelet</em> entwickelt ist.  Ich wurde deshalb zu
+        einer doppelten Untersuchung veranlaßt, teils zu einer geometrischen
+        Prüfung, ob die vor Apollonius bekannten Eigenschaften,
+        z. B. diejenige, welche in der Asymptotengleichung der Hyperbel
+        ausgedrückt wird, auf eine für die Griechen einigermaßen
+        natürliche Weise aus der Betrachtung der Kurven auf dem
+        Kegel selbst hervorgehen, teils zu einer Durchforschung der auf
+        <!-- page 46 (PDF 63) -->
+        uns gekommenen Literatur, ob in dieser eine Spur einer solchen
+        stereometrischen Untersuchungsmethode erhalten sein sollte.
+        Dadurch fand ich auf der einen Seite, daß die fragliche Ableitung
+        geometrische Voraussetzungen fordern würde, welche
+        man im übrigen keinen Grund hat den Griechen zuzuschreiben,
+        auf der anderen, daß die Behandlungsarten, welche man als
+        Spuren einer anderen stereometrischen Untersuchung der Kegelschnitte
+        annehmen könnte als diejenige ist, welche zu derselben
+        planimetrischen Darstellung führt, welche sich bei Apollonius<!-- Original: footnote 1 --><fn>
+        Mann kann nicht sagen, daß es bei Apollonius auf diesem Wege bewiesen
+        ist, daß die Kegelschnitte auf konjugierte Durchmesser durch
+        dieselben Gleichungen bezogen werden wie auf die Axen.  Sein Beweis
+        dafür, daß die auf diese beiden Arten bestimmten Kegelschnitte identisch
+        sind, ist nämlich planimetrisch.</fn>
+        findet, viel zu selten vorkommen, um auf einen irgendwie ausgedehnten
+        Gebrauch eines solchen Verfahrens zn deuten.  Die
+        stereometrische Untersuchung <mdash/> und diese zunächst nur in der
+        einfacheren Gestalt, welche sie annimmt, wenn eine Ellipse als
+        ein Cylinderschnitt, also als Parallelprojektion eines Kreises,
+        auftritt <mdash/> kann höchstens in einzelnen Fällen als heuristisches
+        Mittel angewandt worden sein, so von Archimedes bei der Bestimmung
+        des Flächeninhalts einer Ellipse, oder von dem, der
+        zuerst gefunden hat, daß parallele Sehnen einer Ellipse von
+        éiner Geraden halbiert werden.  Direkt ist aber durchaus gar
+        nichts hierüber aufbewahrt worden.  Dies ist übrigens hinsichtlich
+        des letzten Beispiels natürlich genug, da man sich doch
+        anderer Mittel bedienen mußte um den Satz auf die Parabel
+        und Hyperbel auszudehnen.
+    </p>
+    <p>
+        Mit Berufung auf die hier erwähnte Untersuchung <mdash/> auf
+        die ich wegen ihrer negativen Ausbeute nicht weiter eingehen
+        will <mdash/> glaube ich festhalten zu können, daß die Griechen das
+        Studium der Kegelschnitte auf dem Kegel selbst nicht sonderlich
+        weiter verfolgt haben als bis zur Ableitung einer einzelnen
+        planimetrischen Grundeigenschaft für jeden Kegelschnitt.  Durch
+        <em>diese</em> Behauptung gerate ich noch nicht in Widerspruch mit
+        Cantor, falls er mit seiner Äußerung, daß Euklid die Parabel,
+        <!-- page 47 (PDF 64) -->
+        Ellipse und Hyperbel<!-- Original: footnote 1 --><fn>
+        Cantor scheint an dieser Stelle mit eben den Worten Parabel, Ellipse
+        und Hyperbel unmittelbar die verschiedenen Arten von Flächenanlegung
+        zu bezeichnen.</fn> nicht als Kurven in der Ebene kannte,
+        nur meint, daß er nicht die an die antiken Flächenanlegungen
+        sich knüpfenden geometrischen Örter kannte, deren Bestimmung
+        von Apollonius der planimetrischen Untersuchung der Kegelschnitte
+        zu Grunde gelegt wird, daß deshalb Euklid vermutlich
+        sich selbst nicht nach der Beschaffenheit dieser Örter gefragt
+        und jedenfalls nicht gewußt habe, daß es dieselben Kurven
+        seien wie die, welche er selbst unter dem Namen <q>Schnitte an
+        rechtwinkligen, spitzwinkligen und stumpfwinkligen Kegeln</q>
+        untersuchte.
+    </p>
+    <p>
+        Ist dies, wie ich annehme, Cantors Meinung gewesen, so
+        kann er immer noch mit mir darin übereinstimmen, daß man
+        sich auch vor Apollonius damit begnügt habe, durch Betrachtung
+        von Schnitten am Kegel selbst eine einzelne planimetrische
+        Haupteigenschaft abzuleiten und diese einer ferneren Untersuchung
+        derselben zu Grunde zu legen.  Nur muß er dann
+        meinen, daß diese eine andere als die von <em>Apollonius</em> benutzte
+        gewesen sei.  Doch bleibt der Eifer, mit dem er dies
+        verficht, unverständlich, da er gleichzeitig durchaus keine Andeutung
+        darüber giebt, welches dann die frühere Bestimmung
+        gewesen ist oder gewesen sein kann, und wie wenig oder viel
+        sie von der abweicht, welche sich bei Apollonius findet.  Es
+        handelt sich eben um die Grundlage für Apollonius' Lehre von
+        den Kegelschnitten, um die Gleichung, aus der er alle übrigen
+        ableitete.  Der Leser, der darüber aufgeklärt wird, daß Apollonius
+        diese Grundlage geschaffen hat, und der nicht nähere Aufklärung
+        darüber erhält, wie hoch die Entwicklung der Lehre von den
+        Kegelschnitten vor Apollonius gestanden habe, wird durch Cantors
+        Behauptungen den Eindruck empfangen, daß dieses mächtige
+        Lehrgebäude, welches nicht weit hinter der Lehre von den
+        Kegelschnitten zurückstand, welche wir am Anfange unseres
+        Jahrhunderts besaßen, mit Ausnahme zerstreuter Beobachtungen
+        <!-- page 48 (PDF 65) -->
+        aus früherer Zeit das Werk eines einzelnes Mannes sei<!-- Original: footnote 1 --><fn>
+        Eine Äußerung in Cantors <pubtitle>Vorlesungen</pubtitle> etc. S. 271 unten, deutet darauf
+        hin, daß dieses seine eigene Meinung sei.</fn>.  Der
+        hingegen, der aus den Schriften des Archimedes und den Vorreden
+        des Apollonius weiß, wie ausgedehnt vor Apollonius die
+        Bekanntschaft namentlich mit den in dessen drei ersten Büchern
+        behandelten <em>allgemeinen Eigenschaften</em> der Kegelschnitte
+        war, und daß die eigenen bedeutenden Fortschritte des Apollonius
+        sich zum großen Teil an glückliche Erweiterungen der Entdeckungen
+        von Vorgängern knüpfen, fühlt sich getäuscht diese
+        in der Luft schweben zu sehen und nur zu erfahren, daß Apollonius
+        dieselben, <em>nachdem</em> sie gemacht waren, auf Grundlage
+        der bei den Flächenanlegungen benutzten Bestimmungen zusammenstellte.
+    </p>
+    <p>
+        In den Schriften des <em>Archimedes</em>, wo die Grundlage der
+        Lehre von den Kegelschnitten kaum von der auch von <em>Euklid</em>
+        benutzten abweicht, muß man Antwort auf die hier erhobenen
+        Fragen suchen.  Wenn Cantors Behauptungen irgendwelche
+        wesentliche Bedeutung für die Kenntnis der griechischen Lehre
+        von den Kegelschnitten und deren Entwicklung haben sollten,
+        so mußte man wesentliche Unterschiede<!-- Original: footnote 2 --><fn>
+        Auch <em>Heiberg</em>, welcher die gründliche Bekanntschaft mit den Kegelschnitten,
+        welche man vor Apollonius hatte, ans Licht gezogen hat,
+        aber sich doch in der hier verhandelten Sache an Cantor anschließt
+        (<pubtitle>Litterargesch. Studien ü. Euklid</pubtitle>, S. 88), giebt keinerlei Aufklärung
+        darüber, welche geometrische Bedeutung die geringe Abweichung in
+        der Form der Darstellung der Kegelschnitte bei Archimedes und Apollonius
+        gehabt haben soll.</fn> nach Beschaffenheit
+        und Anwendbarkeit zwischen der von Archimedes und der von
+        Apollonius benutzten Grundlage nachweisen können.  Einen
+        solchen Uuterschied habe ich nicht finden können.  Apollonius
+        versteht allerdings, wie jeder bedeutende Schriftsteller, aus der
+        besonderen Art Vorteil zu ziehen, wie er die in allem Wesentlichen
+        gemeinsame Grundlage ausdrückt; aber es ist durchaus
+        kein Grund vorhanden, die, in jedem Falle äußerst geringe,
+        formelle Änderung als einen <em>geometrischen</em> Fortschritt zu
+        betrachten.  Die <em>historische</em> Bedeutung derselben liegt ausschließlich
+        <!-- page 49 (PDF 66) -->
+        darin <mdash/> und das ist auch das einzige, was Pappus
+        anführt <mdash/> daß sie in Verbindung mit den neuen Namen steht,
+        welche in Gebrauch kamen, als Apollonius die ererbten stereometrischen
+        Definitionen, an welche sich die alten Namen
+        knüpften, aufgab.
+    </p>
+    <!-- A wider space than between paragraphs separates the paragraph above from the next (PDF 66). -->
+    <p>
+        In Übereinstimmung mit den Versprechungen, welche ich
+        im Vorhergehenden gegeben habe, will ich nun dazu übergehen
+        <em>Archimedes'</em> Schriften zu betrachten.  Ich muß nachweisen,
+        <!-- The page prints "Apcllonius", the first o broken. -->
+        wie man vor Apollonius <mdash/> nicht nur die ebenen Schnitte, welche
+        durch gerade Kegel auf die alte definitionsmäßige Weise gelegt
+        waren, sondern überhaupt <mdash/> Schnitte behandelte, deren Ebenen
+        senkrecht auf der Symmetrieebene<!-- Original: footnote 1 --><fn>
+        Archimedes spricht diese Einschränkung nicht aus, indem er im Anfange
+        der Schrift über Konoide und Sphäroide sagt, daß Schnitte,
+        welche alle Erzeugenden eines Kegels treffen, Ellipsen sind; aber im
+        Verlaufe der citierten Arbeit findet er jedenfalls nur Gelegenheit
+        Schnitte zu behandeln, welche entweder auf der Symmetrieebene des
+        Kreiskegels oder auf einem anderen Hauptschnitt der Kegelfläche senkrecht
+        stehen.</fn> eines beliebigen Kreiskegels
+        stehen, und ich muß die sich bei <em>Archimedes</em> findenden Angaben
+        über die planimetrischen Haupteigenschaften, welche zu und
+        vor seiner Zeit bei Untersuchungen der Kegelschnitte zu Grunde
+        gelegt wurden, ans Licht ziehen.  Dadurch erreichen wir gleichzeitig,
+        daß wir unmittelbarer zu diesen Eigenschaften gelangen als im
+        ersten Buch des <em>Apollonius</em>, dessen Inhalt im <xref ref="ch3" text="custom">folgenden Abschnitt</xref>
+        dargestellt werden wird.  Bei Apollonius sind dieselben
+        nämlich aus systematischen Rücksichten in andere Sätze mit aufgenommen,
+        namentlich in die allgemeineren Sätze über konjugierte
+        Durchmesser.  Bei Archimedes dagegen, wo die Form dieser Sätze
+        an Einfachheit und Brauchbarkeit keineswegs hinter der von
+        Apollonius benutzten zurücksteht, werden die Grundeigenschaften,
+        auf denen er seine eigenen Untersuchungen aufbaut, als bekannt
+        vorausgesetzt und treten deshalb unabhängig von allen
+        systematischen Rücksichten auf.
+    </p>
+    <p>
+        Wir können <em>die Ellipse</em> und <em>die Hyperbel</em> zusammen
+        besprechen.  Beide werden auf eine Axe mit zwei festen Punkten
+        <!-- page 50 (PDF 67) -->
+        <m>A</m> und <m>A_1</m> bezogen.  Auf dieser wird in einem Punkte, dessen
+        Abstände von den festen Punkten <m>x</m> und <m>x_1</m> heißen mögen,
+        eine senkrechte Ordinate <m>y</m>
+        errichtet, deren Endpunkt
+        ein Punkt der gesuchten
+        Kurve ist.  Denken wir uns
+        einen neuen Punkt derselben
+        auf gleiche Weise
+        durch <m>x'</m>, <m>x'_1</m> und <m>y'</m> bestimmt,
+        so sind Ellipse und
+        Hyperbel durch die Gleichung
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch2-eq-1" number="yes">\frac{y^2}{x\cdot x_1} = \frac{y'^2}{x'\cdot x'_1}</mrow>
+        </md>
+        bestimmt, so daß man die erste oder zweite von diesen Kurven
+        erhält, je nachdem die Ordinate in einem Punkte der Linie
+        <m>AA_1</m> oder in einem Punkte ihrer Verlängerung errichtet wird.
+        Doch ist bei Archimedes keine Rede davon mehr als einen
+        Hyperbelast zu betrachten.  Wie die Relation, welche wir hier
+        kurz durch die Gleichung <xref ref="ch2-eq-1" text="custom">(1)</xref> wiedergegeben haben, geometrisch
+        bei Archimedes ausgedrückt ist, wird vollständig aus unserem
+        <xref ref="ch1" text="custom">vorhergehenden Abschnitt</xref> hervorgehen.
+    </p>
+    <!-- Original: Fig. 9 a and Fig. 9 b, two drawings one above the other at the left of the paragraph above, each with its own caption -->
+    <figure xml:id="ch2-figure-9">
+        <caption/>
+        <sidebyside widths="48% 48%" valign="bottom">
+            <!-- Original: Fig. 9 a -->
+            <figure xml:id="ch2-figure-9a">
+                <caption/>
+                <image source="ch2-figure-9a">
+                    <description>
+                        <p>
+                            A horizontal segment from <m>A</m> on the left to <m>A_1</m> on the right.  From a
+                            point between them a vertical ordinate <m>y</m> rises; the part of the segment to the
+                            left of its foot is labelled <m>x</m>, the part to the right <m>x_1</m>.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+            <!-- Original: Fig. 9 b -->
+            <figure xml:id="ch2-figure-9b">
+                <caption/>
+                <image source="ch2-figure-9b">
+                    <description>
+                        <p>
+                            A horizontal segment from <m>A</m> to <m>A_1</m>, extended beyond <m>A_1</m> to the
+                            right; the extension is labelled <m>x_1</m>.  At its right end a vertical ordinate
+                            <m>y</m> rises.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </sidebyside>
+    </figure>
+    <p>
+        Ohne irgend etwas an Archimedes' Gedanken zu verändern
+        können wir demselben in unserer Sprache einen noch einfacheren
+        Ausdruck geben, indem wir die Gleichung <xref ref="ch2-eq-1" text="custom">(1)</xref> in der
+        Form
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch2-eq-2" number="yes">\frac{y^2}{x\cdot x_1} = \text{constans}</mrow>
+        </md>
+        schreiben, woraus wir sehen, daß seine Darstellung den Vorteil
+        bietet, daß man der Konstanten einen Ausdruck geben kann,
+        welcher sich nach den Bedürfnissen der gerade vorliegenden
+        Aufgabe richtet<!-- Original: footnote 1 --><fn>
+        Ein Verzeichnis der Stellen, an denen Archimedes die hier angeführte
+        Haupteigenschaft benutzt, findet sich bei <em>Heiberg</em>, <articletitle>die Kenntnisse des
+        Archimedes über die Kegelschnitte</articletitle> (<pubtitle>Zeitschrift f. Math. u. Phys.</pubtitle>, hist.
+        Abt. XXV, 2).</fn>.
+    </p>
+    <!-- page 51 (PDF 68) -->
+    <p>
+        Welchen Beweis Archimedes dafür voraussetzt, daß alle
+        möglichen Schnitte senkrecht auf der Symmetrieebene eines
+        beliebigen Kreiskegels, die nicht von speciellerer Art sind, die
+        Eigenschaft haben, durch welche hier Ellipsen und Hyperbeln
+        charakterisiert sind, geht aus der Lösung der Aufgaben 7 und 8
+        in seiner Schrift über Konoide und Sphäroide hervor.  Diese
+        Aufgaben <mdash/> denen in 9 eine entsprechende besondere Behandlung
+        des Grenzfalls folgt, wo der Kegel mit einem Cylinder
+        vertauscht wird <mdash/> bestehen nämlich darin <q>einen Kegel
+        zu finden, der durch eine gegebene Ellipse geht und einen
+        gegebenen Punkt in der Ebene zur Spitze hat, welche senkrecht
+        auf der Ebene der Ellipse in einer ihrer Axen errichtet
+        wird</q>.  Da die Kegelfläche, welche im allgemeinen schief wird,
+        durch die Ellipse und die Spitze vollkommen bestimmt ist, so
+        kommt es nur darauf an die Grundfläche, d. h. einen Kreisschnitt
+        zu finden, und diesen sucht Archimedes auch in Wirklichkeit.
+        Es zeigt sich also nicht nur, daß Archimedes die
+        Erzeugung der Kegelschnitte durch senkrecht zur Symmetrieebene
+        eines schiefen Kreiskegels geführte Schnitte kennt, wenn
+        er sich auch des vorliegenden Zwecks halber nur an elliptische
+        Schnitte hält, sondern es ist auch der Beweis, welchen er für
+        die Richtigkeit seiner Lösung der gestellten Aufgabe führt, in
+        Wirklichkeit ein Beweis für eben diese Erzeugung.  Den Gedankengang
+        dieses Beweises wollen wir in verkürzter Gestalt
+        wiedergeben, indem wir für den Augenblick von einem für
+        seine besondere Aufgabe notwendigen Durchgangsgliede absehen,
+        nämlich der Betrachtung von Schnitten senkrecht zur Symmetrieaxe
+        der Kegelfläche.
+    </p>
+    <p>
+        Archimedes benutzt folgenden <em>Hülfssatz</em><!-- Original: footnote 1 --><fn>
+        In <em>Heibergs</em> Ausgabe, I, 328, 9<ndash/>10 wird dieser Hülfssatz in seiner
+        allgemeinen Form benutzt, an anderen Stellen in den Beweisen speciellere
+        Formen desselben.</fn>, der sich leicht
+        mittels ähnlicher Dreiecke beweisen läßt und den er als bekannt
+        voraussetzt: wenn man (<xref ref="ch2-figure-10" text="custom">Fig. 10</xref>) von einem beliebigen Punkte <m>P</m>
+        gerade Linien parallel mit gegebenen Richtungen zieht, welche
+        zwei feste Linien <m>MN</m> und <m>M_1N_1</m> schneiden, so ist das Verhältnis
+        <!-- page 52 (PDF 69) -->
+        <m>\frac{PM\cdot PM_1}{PN\cdot PN_1}</m> konstant.  Sind nun die festen Linien die Erzeugenden
+        eines Kreiskegels, welche in der Symmetrieebene liegen, und
+        sind die Linien <m>MM_1</m> die Spuren
+        von Ebenen, die der kreisförmigen
+        Grundfläche parallel gezogen
+        sind, in dieser Ebene, so wird
+        <m>MP\cdot PM_1 = y^2</m>, wo <m>y</m> der Abstand
+        zwischen <m>P</m> und den Punkten
+        der Kegelfläche ist, deren
+        Projektion auf die Symmetrieebene
+        <m>P</m> ist.  Man erhält dann
+        <md>
+            \frac{y^2}{NP\cdot PN_1} = \text{constans.}
+        </md>
+        Betrachtet man nun verschiedene
+        Punkte <m>P</m> auf der Linie <m>NN_1</m>,
+        so ergiebt sich, daß alle Punkte
+        des Schnittes, in welchem der
+        Kegel durch die in <m>NN_1</m> projicierte Ebene geschnitten wird, die
+        durch Gleichung <xref ref="ch2-eq-2" text="custom">(2)</xref> ausgedrückte Grundeigenschaft haben.
+    </p>
+    <!-- Original: Fig. 10 (set at the left of the paragraph above, with the text running round it) -->
+    <figure xml:id="ch2-figure-10">
+        <caption/>
+        <image source="ch2-figure-10" width="43%">
+            <description>
+                <p>
+                    A tall triangle with apex <m>T</m> at the top; its left side runs down through <m>M</m>,
+                    <m>N</m> and <m>L</m>, its right side through <m>N_1</m>, <m>M_1</m>, <m>L_1</m> and on to
+                    <m>K</m> at the bottom right.  A dashed vertical line, the axis, drops from <m>T</m> through
+                    <m>H</m> and <m>I</m>.  The segments <m>MM_1</m> and <m>NN_1</m> cross at <m>P</m>, a point
+                    to the left of the axis; <m>LL_1</m> is horizontal and meets the axis at <m>H</m>, and a
+                    slanting line <m>LK</m> crosses the axis at <m>I</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        In der vorliegenden Figur, ebenso wie in Archimedes'
+        Figuren, wird der Schnitt <m>NN_1</m> allerdings eine Ellipse, aber
+        derselbe Beweis läßt sich auch auf hyperbolische Schnitte anwenden,
+        wenn man nur eine der Seitenlinien verlängert.  Daß
+        nun Archimedes und seine Zeitgenossen dies gewußt haben,
+        hat man keinen Grund zu bezweifeln, da man auch bei der
+        alten definitionsmäßigen Darstellung hyperbolischer Schnitte
+        nicht wohl ohne eine solche Verlängerung darauf verfallen sein
+        konnte, bei der planimetrischen Bestimmung der Hyperbel,
+        <!-- Only "astes" of "Hyperbelastes" is letter-spaced on the page. -->
+        d. h. eines Hyperbel<em>astes</em>, nicht nur dessen eigenen Scheitelpunkt,
+        sondern auch, wie wir an den Gleichungen <xref ref="ch2-eq-1" text="custom">(1)</xref> und <xref ref="ch2-eq-2" text="custom">(2)</xref>
+        gesehen haben, den zweiten Scheitelpunkt der vollständigen
+        Kurve zu benutzen.  Aus dem Schweigen des Archimedes darf
+        man keinen entgegengesetzten Schluß ziehen, da er hier wie
+        überall nur das aus der Lehre von den Kegelschnitten mitnimmt,
+        wofür er gerade Verwendung hat.
+    </p>
+    <!-- page 53 (PDF 70) -->
+    <p>
+        Eine Bestätigung dafür, daß ich hierdurch den Geometern
+        jener Zeit kein zu großes Wissen beigelegt habe, erhält man,
+        wenn man beachtet, welche Vertrautheit mit hierher gehörigen
+        Sätzen und Aufgaben nicht nur Archimedes selbst an den Tag
+        legt, sondern auch bei seinen Lesern voraussetzt.  Ein wichtiges
+        Beispiel hierfür hat man in der allgemeinen Form des Hülfssatzes,
+        den wir ausdrücklich aufgestellt haben, den aber Archimedes
+        ohne ihn aufzustellen oder zu beweisen in einer eben
+        so allgemeinen Form anwendet.  Ein anderes Beispiel für die
+        Voraussetzungen, welche er auf diesem Gebiete ohne besondere
+        Begründung meint machen zu dürfen, kommt im Verlaufe der
+        Lösungen der erwähnten Aufgaben vor, welche Archimedes
+        sich stellt.  Diese selbst in Verbindung mit dem Umstande, daß
+        er um sie vollständig zu lösen auch Schnitte betrachten muß,
+        welche senkrecht auf einem anderen Hauptschnitt der Kegelfläche
+        stehen, zeigen seine eigene Vertrautheit mit dem Stoff
+        und den Methoden, welche er anwendet.
+    </p>
+    <p>
+        Diese legt er auch an den Tag, wenn er gleich nachher
+        eben dasselbe Verfahren zur Untersuchung ebener Schnitte an
+        Umdrehungsflächen zweiter Ordnung anwendet, indem er dann
+        nur statt des von uns angeführten Hülfssatzes den gleichfalls
+        im voraus bekannten allgemeineren Satz anwendet, wo die
+        beiden festen geraden Linien <m>TL</m> und <m>TK</m> mit <em>einem</em> Kegelschnitt
+        vertauscht sind, also den Satz, den wir jetzt den <em>Newtonschen</em>
+        nennen, von dem aber Newton offen eingesteht,
+        daß er ihn von den Alten habe.  Im Folgenden wollen wir
+        ihn den <em>Potenzsatz</em> nennen um den irreführenden Namen zu
+        vermeiden.
+    </p>
+    <p>
+        Indessen wollen wir diese Untersuchungen bis zu einem
+        späteren Abschnitt (dem <xref ref="ch19" text="custom">19ten</xref>) verschieben, wo wir zusammenfassend
+        darüber berichten, was man über die Bekanntschaft
+        der Alten mit Kegelflächen und Umdrehungsflächen zweiter
+        Ordnung weiß.  Für den Augenblick glauben wir genug gesagt
+        zu haben um die Unrichtigkeit der Ansicht nachzuweisen,
+        daß die <em>Kenntnis</em> der Schnitte an Kegelflächen auf die
+        Schnitte senkrecht auf den Erzeugenden eines geraden Kegels
+        beschränkt gewesen sei während der ganzen Zeit, wo man noch
+        <!-- page 54 (PDF 71) -->
+        die mit dieser Erzeugungsart verbundenen Namen und damit
+        wahrscheinlich auch die daran geknüpften Definitionen und
+        Konstantenbestimmungen benutzte.  Welche Vorteile es bewirken
+        konnten, daß diese Definitionen und Konstantenbestimmungen
+        so lange aufbewahrt wurden, wird im <xref ref="ch21" text="custom">21sten Abschnitt</xref> untersucht
+        werden.
+    </p>
+    <!-- A wider space than between paragraphs separates the paragraph above from the next (PDF 71). -->
+    <p>
+        Ich habe berührt, daß die durch Gleichung <xref ref="ch2-eq-1" text="custom">(1)</xref> oder <xref ref="ch2-eq-2" text="custom">(2)</xref>
+        ausgedrückte Archimedische Darstellung von Ellipse und Hyperbel
+        den Vorteil darbietet, daß die Konstantenbestimmung sich nach
+        dem Bedürfnis jeder Aufgabe einrichten läßt.  So kann man,
+        wenn es sich um ein Segment, begrenzt von einer zu einer Axe
+        senkrechten Sehne, handelt, in <xref ref="ch2-eq-1" text="custom">(1)</xref> <m>x'</m>, <m>x'_1</m> und <m>y'</m> die Werte
+        annehmen lassen, welche zu den Endpunkten der Sehne gehören.
+        Das thut Archimedes auch bei seiner Untersuchung von
+        Segmenten begrenzt von Ebenen, die senkrecht auf der Axe in
+        Umdrehungshyperboloiden und Umdrehungsellipsoiden stehen.
+        Für die Ellipse ist es im allgemeinen das nächstliegende, <m>x' = x_1</m>,
+        also gleich der einen Halbaxe <m>\frac{a}{2}</m> zu nehmen, wodurch <m>y'</m> gleich
+        der anderen <m>\frac{b}{2}</m>, und die Konstante <m>\frac{b^2}{a^2}</m> wird.  Hiervon macht
+        Archimedes z. B. Gebrauch in der Auflösung von Aufgabe 9 im
+        Buche über Konoide und Sphäroide.
+    </p>
+    <p>
+        Da die Konstante der Gleichung <xref ref="ch2-eq-2" text="custom">(2)</xref> zufolge <xref ref="ch2-eq-1" text="custom">(1)</xref> als ein Verhältnis
+        zwischen Flächen oder ein zusammengesetztes Streckenverhältnis
+        bestimmt wird, und da die Griechen, wenn sie weiter
+        solche Verhältnisse anwenden sollten, dieselben mit einfachen
+        linearen Verhältnissen vertauschten, so darf man annehmen,
+        daß Archimedes und diejenigen seiner Vorgänger, welche die
+        Kegelschnitte auf dieselbe Weise wie er darstellten, dasselbe
+        überall da gethan haben, wo sich eine Veranlassung dazu bot.
+        Wenn sie dann zugleich als das eine Glied des Verhältnisses
+        die Axe <m>AA_1</m> nahmen, oder sich den konstanten Wert von
+        <!-- As printed: the denominator is "x . x", with no subscript on the second x. -->
+        <m>\frac{y^2}{x\cdot x}</m> als <m>\frac{p}{AA_1}</m> bestimmt dachten, so war das Vorderglied <m>p</m>
+        des Verhältnisses eben der <em>Parameter</em> <m>p</m>.  Ob nun Archimedes
+        gerade so verfahren ist, ob er also den Parameter der
+        <!-- page 55 (PDF 72) -->
+        Ellipse und Hyperbel gekannt hat oder nicht, kann man
+        schlechterdings nicht wissen, denn er benutzt denselben zwar
+        nirgendwo, aber er hat auch nirgends Verwendung dafür.
+    </p>
+    <p>
+        Die Frage selbst, wie weit <em>Archimedes</em> <mdash/> und mit ihm
+        <em>Euklid</em> und seine übrigen Vorgänger <mdash/> den Parameter der
+        Kegelschnitte gekannt haben, hat im übrigen an und für sich
+        durchaus kein wissenschaftliches Interesse; denn da es jedenfalls
+        ersichtlich ist, daß er die Mittel besaß sich andere Hülfsgrößen
+        zu schaffen, welche sich wesentlich auf dieselbe Weise
+        gebrauchen ließen, so ist es gleichgültig, ob er gerade den
+        Parameter benutzte.  Die Frage kann nur Bedeutung erhalten,
+        falls sie ein historisches Mittel abgeben würde andere, bedeutungsvollere
+        Fragen zu lösen.  In diesem Zusammenhange haben
+        wir dieselbe hervorgezogen, teils aus Rücksicht auf einen historischen
+        Versuch über die frühere Entwicklung der Lehre von
+        den Kegelschnitten, den wir im <xref ref="ch21" text="custom">21sten Abschnitt</xref> geben werden,
+        teils weil man möglicherweise den Gebrauch des Parameters
+        als einen der Vorzüge an der Darstellung der Kegelschnitte bei
+        Apollonius bezeichnen könnte, die man zu einer wissenschaftlichen
+        Bedeutung hat erheben wollen.
+    </p>
+    <p>
+        Unabhängig davon, ob Apollonius' Vorgänger den Parameter
+        benutzt haben oder nicht, und obwohl Archimedes in
+        der Regel seine Bestimmung der Kegelschnitte nicht an die
+        bei Flächenanlegung gebrauchten Kunstausdrücke anschließt,
+        ist der praktische geometrische Gebrauch der Flächenanlegung
+        ebenso genau mit dieser letzteren Bestimmung, die
+        vermutlich auch diejenige Euklids ist, verbunden gewesen wie
+        mit der des Apollonius.  Archimedes stellte die Ellipse und
+        Hyperbel dar durch <m>\frac{y^2}{x\cdot x_1} = \varkappa</m>, wo <m>\varkappa</m> eine Konstante bedeutet,
+        und <m>x_1 \pm x = a</m>, und aus der Art, wie Euklid in seinen
+        Data 84 und 85 die Lösung der Gleichungen <m>x_1 \pm x = a</m>,
+        <m>x_1x = B</m> auf Flächenanlegung zurückführt, können wir <mdash/> falls
+        es überhaupt nötig ist <mdash/> schließen, daß man vollkommen
+        genau wußte, daß die angeführte Bestimmung mit der Bestimmung
+        <!-- page 56 (PDF 73) -->
+        <md>
+            \frac{y^2}{ax \mp x^2} = \varkappa
+        </md>
+        zusammenfiel, wo der Nenner nach dem Sprachgebrauch der
+        Alten als eine Fläche darzustellen sein würde, welche so an <m>a</m>
+        angelegt ist, daß ein Quadrat fehlt oder übrig bleibt.  Diese
+        Darstellungsform nebst zugehörigen Figuren kommt sogar ausdrücklich
+        an einer Stelle bei Archimedes vor, wo von der in
+        die Gleichung der Hyperbel eingeführten Größe <m>ax + x^2</m> gesagt
+        wird, daß sie so an <m>a</m> angelegt sei, daß ein Quadrat übrig
+        bleibt <q>ὑπερβάλλον εἴδει τετραγώνῳ</q><!-- Original: footnote 1 --><fn>
+        Ausgabe von Heiberg, I, S. 420, 14<ndash/>15.</fn>.  Der wirkliche Gebrauch
+        der Flächenanlegung besteht indessen nicht in diesen Ausdrücken
+        und den zugehörigen Figuren, sondern <em>in der Lösung von
+        Aufgaben mittels Gleichungen zweiten Grades</em>, unter
+        welchen die einfachste hierhergehörige darin besteht, Ordinaten
+        von gegebener Länge für einen Kegelschnitt zu bestimmen.
+        Dazu führt (zufolge der angeführten Stellen der <em>Data</em>) die
+        Darstellung Archimedes' und Euklids ebenso unmittelbar und
+        bequem wie die des Apollonius, und es würde sehr unzutreffend
+        sein anzunehmen, daß man systematisch sollte vermieden haben
+        ein zu den Zeiten Euklids so wohl bekanntes Hülfsmittel auf
+        die Kegelschnitte anzuwenden.
+    </p>
+    <p>
+        Ferner ist zu beachten, daß sogar die geometrische Darstellung,
+        durch welche Apollonius seine Bestimmung von Punkten
+        eines Kegelschnitts wirklich praktisch durchführte, und die wir
+        im <xref ref="ch1" text="custom">ersten Abschnitt</xref> bei den <xref ref="ch1-figure-6" text="custom">Figuren 6</xref> und <xref ref="ch1-figure-7" text="custom">7</xref> erwähnt haben,
+        eben so nahe liegt, wenn man von der Archimedischen Form
+        der Definition ausgeht, als wenn man die Apollonische zu
+        Grunde legt, die aus den für die Lehre von der Flächenanlegung
+        eigentümlichen Kunstausdrücken zusammengesetzt ist.  Unsere
+        Gleichung <xref ref="ch2-eq-2" text="custom">(2)</xref> giebt nämlich <m>y</m> als mittlere Proportionale zwischen
+        <m>x</m> und der mit einer Konstanten multiplicierten <m>x_1</m>, und diese
+        <!-- The page prints "Gröfze" (long s + z), the older ſz form of ß. -->
+        letztere Größe läßt sich ganz natürlich als die der Abscisse <m>x</m>
+        entsprechende Ordinate <m>Y</m> für eine durch den anderen Scheitelpunkt
+        gehende gerade Linie darstellen.  Ob man nun <mdash/> und
+        es liegt kein besonderer Grund vor das anzunehmen <mdash/> vor
+        <!-- page 57 (PDF 74) -->
+        Apollonius eben dieselbe Hülfslinie angewandt hat wie er, oder
+        ob man die wohlbekannten Konstruktionen etwas anders ausgeführt
+        hat, ist unwesentlich.
+    </p>
+    <!-- A wider space than between paragraphs separates the paragraph above from the next (PDF 74). -->
+    <p>
+        Der Einfachheit wegen haben wir hier gar keine Rücksicht
+        auf die Parabel genommen.  Hinsichtlich dieser finden wir bei
+        Archimedes keine solchen Aufklärungen über ihre Betrachtung
+        auf den Kegelflächen selbst wie es mit der Ellipse der Fall war,
+        aber verschiedene über ihre planimetrischen Eigenschaften.  Eben
+        deshalb vermögen aber die Archimedischen Angaben über die
+        Parabel und die über die Ellipse und Hyperbel sich gegenseitig
+        zu ergänzen.
+    </p>
+    <p>
+        Die planimetrische Definition der Parabel stimmt vollkommen
+        überein mit der für die Ellipse und Hyperbel, indem
+        sie sich ausdrücken läßt durch die Gleichung
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch2-eq-3" number="yes">\frac{y^2}{y'^2} = \frac{x}{x'},</mrow>
+        </md>
+        wo <m>x</m> und <m>y</m>, <m>x'</m> und <m>y'</m> rechtwinklige Koordinaten für zwei
+        Punkte der Kurve sind, oder durch
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch2-eq-4" number="yes">\frac{y^2}{x} = \text{eine konstante Strecke,}</mrow>
+        </md>
+        welche wir <m>p</m> nennen wollen.  Dieser Parameter tritt bei Archimedes
+        [<pubtitle>Über Konoide und Sphäroide</pubtitle> 3 und an anderen Orten]
+        ausdrücklich auf als das doppelte des <q>Stückes bis zur Axe</q>,
+        eine Bezeichnung, welche herrührt von der Erzeugung der Parabel
+        als Schnitt senkrecht auf einer Erzeugenden eines rechtwinkligen
+        Umdrehungskegels.  Der halbe Parameter wird hier
+        nämlich das Stück von der Axe der Parabel <mdash/> welche Archimedes
+        ihren Durchmesser nennt <mdash/> welches zischen dem
+        Scheitelpunkt und der Axe des Kegels abgeschnitten wird.
+    </p>
+    <p>
+        <em>Heiberg</em><!-- Original: footnote 1 --><fn>
+        <pubtitle>Zeitschrift f. Math. u. Phys.</pubtitle>, hist. Abt. XXV, S. 51.</fn> hat aus dieser Bezeichnung schließen wollen,
+        daß Archimedes für die Parabel <em>nur</em> die hier erwähnte
+        stereometrische Erzeugung gekannt habe.  Der Beweis ist indessen
+        unzureichend.  Der <em>Name</em>, welchen Archimedes nach
+        altem Brauch dem Parameter giebt, beweist nämlich nicht mehr
+        <!-- page 58 (PDF 75) -->
+        als die Bezeichnung einer Parabel und Ellipse durch <q>Schnitt
+        an einem rechtwinkligen Kegel</q> und <q>Schnitt an einem spitzwinkligen
+        Kegel</q>, und Archimedes ließ sich an dem Gebrauche
+        des letzteren dieser Namen durch den Umstand nicht hindern,
+        daß er, wie wir gesehen haben <mdash/> und wie gerade Heiberg
+        hervorgehoben hat <mdash/>, mit elliptischen Schnitten vertraut war,
+        die auf andere Art als die, an welche dieser Name sich knüpfte,
+        hervorgebracht waren.  Am natürlichsten wird nach unserer
+        Meinung auch Archimedes' Benennung des Parameters auf die
+        im Anfang dieses Abschnitts gegebene Art erklärt, nämlich dadurch,
+        daß die Kegelschnitte in den damals gebräuchlichen
+        Kompendien (von Aristäus und Euklid) <em>definitionsmäßig</em>
+        als Schnitte senkrecht auf einer Erzeugenden hervorgebracht
+        wurden; denn an diese Erzeugungsart mußten sich auch die
+        Benennungen der zugehörigen Größen, wie des Parameters,
+        naturgemäß knüpfen.  Die Benennung des Parameters giebt
+        also keinerlei Anhalt dafür, daß man nicht auch andere Lagen
+        parabolischer Schnitte kannte.  Da nun die Bestimmung
+        parabolischer Schnitte senkrecht zur Symmetrieebene an beliebigen
+        Kreiskegeln keine Schwierigkeiten bietet, welche nicht
+        bereits überwunden sind entweder durch Betrachtung der entsprechenden
+        elliptischen Schnitte oder solcher parabolischer
+        Schnitte, welche auf definitionsmäßige Weise hervorgebracht
+        werden, so liegt durchaus kein Grund vor zu bezweifeln, daß
+        man zur Zeit des Archimedes parabolische Schnitte mit derselben
+        Freiheit hervorbrachte, mit der man nachweislich die
+        elliptischen herstellte.  In dieser Auffassung werden wir noch
+        mehr bestärkt, wenn wir sehen, daß Archimedes (<pubtitle>Über Konoide
+        und Sphäroide</pubtitle>, 11) einen ähnlichen Satz wie den über parabolische
+        Schnitte an Kegeln, nämlich den, daß ebene Schnitte
+        parallel der Axe eines Umdrehungsparaboloids Parabeln ergeben,
+        welche der Meridiankurve kongruent sind, für so einfach
+        hält, daß er es den Lesern selbst überläßt den Beweis zu
+        finden.
+    </p>
+    <!-- A wider space than between paragraphs separates the paragraph above from the next (PDF 75). -->
+    <p>
+        Ehe wir nun, nachdem wir die Darstellung der von den
+        Griechen benutzten planimetrischen Fundamentalsätze auf das
+        <!-- page 59 (PDF 76) -->
+        gestützt haben, was sich bei <em>Archimedes</em> findet, dazu übergehen
+        die weitere Entwicklung auf <em>Apollonius</em> aufzubauen,
+        wird es am besten sein, hier noch einige Worte über das
+        hinzuzufügen, was ferner zu den Zeiten des <em>Archimedes</em>,
+        so weit es sich aus seinen Schriften nachweisen läßt, vollkommen
+        bekannt gewesen ist.  Daß dies ziemlich bedeutend
+        war, wird sofort daraus hervorgehen, daß es <em>die Lehre von
+        konjugierten Durchmessern</em> miteinbegriff, darunter die
+        Sätze, deren Übertragung in die Algebra <em>die Gleichungen
+        der Kegelschnitte bezogen auf konjugierte Durchmesser</em>
+        liefern würde, nebst dem oben erwähnten <em>Potenzsatze</em>
+        <mdash/> doch hinsichtlich der Hyperbel nur innerhalb der
+        Begrenzung, welche davon herrührte, daß man nur einen Ast
+        betrachtete<!-- Original: footnote 1 --><fn>
+        In der öfter citierten Arbeit im Bd. XXV d. <pubtitle>Zeitschrift f. Math. u.
+        Phys.</pubtitle>, hist. Abt., giebt <em>Heiberg</em> sorgfältige Ermittelungen über das,
+        was Archimedes aus der Lehre von den Kegelschnitten als bekannt
+        voraussetzt, und über seine eigenen Erweiterungen dieser Lehre, sowie
+        über die Stellen in Archimedes' Schriften, an denen alles dies sich findet.
+        Nur scheint Heiberg übersehen zu haben, daß Archimedes die Gleichung
+        für Ellipse und Hyperbel, bezogen auf ein willkürliches Paar konjugierter
+        Durchmesser, kennt.  Diese findet sich auf die Ellipse angewandt
+        in Nr. 28 und auf die Hyperbel in Nr. 26 des Buches über
+        Konoide und Sphäroide.</fn>.
+    </p>
+    <p>
+        Wie man vor Apollonius' Zeit zu Sätzen von so allgemeiner
+        Natur, wie diese sind, gelangen konnte, wird verständlich werden,
+        wenn wir im Folgenden kennen lernen, wie Apollonius dieselben
+        Sätze zum Teil in vollständigerer Gestalt entwickelt.  Da
+        hierbei teilweise von Operationen Gebrauch gemacht werden
+        wird, welche sich am nächsten als Transformationen der
+        Koordinaten auffassen und betrachten lassen, so wollen wir
+        doch auch hier einige Beispiele für solche Transformationen bei
+        Archimedes anführen.
+    </p>
+    <p>
+        Dieselben kommen in der Schrift über <em>die Quadratur
+        der Parabel</em> (4 und 5) vor und haben den Zweck, der Darstellung
+        der Parabel eine für die Quadrierung eines Segments
+        bequeme Form zu geben.  Ist <m>AC</m> (<xref ref="ch2-figure-11" text="custom">Fig. 11</xref>) eine feste Sehne
+        <!-- page 60 (PDF 77) -->
+        der Parabel, <m>BD</m> der zugehörige Durchmesser, <m>E</m> ein beweglicher
+        Punkt und <m>KE</m> eine Parallele zu <m>AC</m>, so giebt die ursprüngliche
+        Darstellung der Parabel, bezogen auf den Durchmesser <m>BD</m>, in
+        Verbindung mit bekannten Sätzen über Proportionen, daß
+        <md>
+            \frac{BC}{BI} = \frac{BD}{BK} = \frac{CD^2}{EK^2} = \frac{BC^2}{BT^2},
+        </md>
+        woraus folgt, daß <m>BT</m> die mitlere Proportionale zwischen <m>BC</m>
+        und <m>BI</m> ist, folglich
+        <!-- The page sets the first and the last ratio, AD/DZ and ZT/TE, in bold type. -->
+        <md>
+            \frac{AD}{DZ} = \frac{DC}{DZ} = \frac{BC}{BT} = \frac{BT}{BI} = \frac{CT}{TI} = \frac{ZT}{TE},
+        </md>
+        oder daß <m>ZE</m>, welche wir als Ordinate von <m>E</m> in einem neuen
+        Koordinatensystem betrachten, von der festen Linie <m>BC</m> nach
+        demselben Verhältnis geteilt wird, wie die Abscisse <m>AZ</m> von
+        dem festen Punkte <m>D</m>.  Nach dieser Auffassung ist die Gleichung
+        der Kurve in dem neuen Koordinatensystem, welches aus dem
+        ursprünglichen durch Verlegung des Anfangspunktes und Vertauschung
+        der beiden Axenrichtungen gebildet ist, durch eine
+        <!-- page 61 (PDF 78) -->
+        Proportion dargestellt, und die Bestimmung der analytischen
+        Geometrie mittels Konstanten ist <mdash/> wie in der früher erwähnten
+        Darstellung der Ellipse und Hyperbel durch Apollonius <mdash/> durch
+        einen festen Punkt <m>D</m> und eine feste Hülfslinie <m>CB</m> ersetzt.
+    </p>
+    <!-- Original: Fig. 11 (set across the page between "die ursprüngliche" and "Darstellung der Parabel" in the paragraph above) -->
+    <figure xml:id="ch2-figure-11">
+        <caption/>
+        <image source="ch2-figure-11" width="59%">
+            <description>
+                <p>
+                    A parabolic arc from <m>A</m> at the lower left over its highest point near <m>B</m> down
+                    to <m>C</m> at the lower right, with the chord <m>AC</m> drawn horizontally; <m>D</m> and
+                    <m>Z</m> lie on the chord, <m>D</m> roughly in the middle.  The tangents at <m>A</m> and
+                    <m>C</m> meet high above at <m>G</m>.  Parallel slanting lines (diameters) run up from
+                    <m>D</m> through <m>K</m> and <m>B</m> to <m>F</m> on the tangent <m>CG</m>, and from
+                    <m>Z</m> through <m>T</m> and <m>E</m> to <m>L</m> on the same tangent.  A short horizontal
+                    segment joins <m>K</m> to the point <m>E</m> of the arc, crossing at <m>I</m> the line from
+                    <m>B</m> to <m>C</m>, which also passes through <m>T</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die fernere Umformung, welche an Satz 5 vorgenommen
+        wird, besteht nur in einer Vertauschung des Punktes <m>D</m> und
+        der Hülfslinie <m>CB</m> mit einer neuen Hülfslinie, nämlich der Tangente
+        <m>CF</m> in <m>C</m>.  Da, wie es ersichtlich auch zu Archimedes'
+        Zeit bekannt gewesen ist, <m>B</m> die Mitte von <m>DF</m> ist, so wird
+        <m>ZT = TL</m>, und der Kurvenpunkt <m>E</m> wird die Ordinate <m>ZL</m>,
+        welche an die Hülfslinie gezogen wird, nach demselben Verhältniss
+        teilen, wie <m>Z</m> die Sehne <m>AC</m> teilt.  Bezeichnen wir, wenn
+        <m>A</m> als Anfangspunkt betrachtet und <m>AC = a</m> gesetzt wird, die
+        <!-- The first letter inside the brackets is a Greek alpha by its shape (no stem), the second a Latin a. -->
+        <m>x</m> entsprechende Ordinate an diese Hülfslinie mit <m>y_1</m> (<m>= \alpha(a - x)</m>),
+        so wird die Gleichung der Parabel nunmehr
+        <md>
+            \frac{y}{y_1} = \frac{x}{a}.
+        </md>
+    </p>
+    <p>
+        Daß diese moderne Darstellung wirklich ein korrektes Bild
+        von dem giebt, was Archimedes mit der Umformung der Darstellung
+        der Parabel beabsichtigt, geht aus dem Gebrauch hervor,
+        den er weiterhin davon macht, und der im <xref ref="ch20" text="custom">20sten Abschnitt</xref>
+        dargestellt werden wird.
+    </p>
+    <p>
+        Bei Apollonius werden wir in der Regel nicht wie hier die
+        Gleichungen der Kegelschnitte als Proportionen dargestellt finden,
+        sondern als Gleichungen ersten Grades zwischen Flächen, wodurch
+        auch die Durchführung der Transformationen der Koordinaten
+        mittels der geometrischen Algebra der jetzt gebräuchlichen
+        Transformation näher gebracht werden wird.  Die Umwandlung
+        der hier erwähnten Darstellung mittels Proportionen in diese
+        Form wird etwas verschieden je nach der Art, wie die Proportionen
+        geschrieben werden.  Dieselben können z. B. werden
+        (<xref ref="ch2-figure-11" text="custom">Fig. 11</xref>):
+        <md>
+            <mrow>\amp EZ\cdot ZD = ET\cdot ZA</mrow>
+            <mrow>\text{und}\qquad \amp EZ\cdot ZC = EL\cdot ZA,</mrow>
+        </md>
+        woraus ersichtlich ist, daß beide Darstellungen als speciell in
+        einem Theorem einbegriffen betrachtet werden können, von
+        dem wir im <xref ref="ch7" text="custom">siebenten</xref> und <xref ref="ch8" text="custom">achten Abschnitt</xref> zeigen werden,
+        <!-- page 62 (PDF 79) -->
+        daß es bereits dem <em>Aristäus</em> und <em>Euklid</em> in einer Form bekannt
+        war, welche freilich unvollständig aber sicher allgemein
+        genug war um den vorliegenden Fall zu umfassen, nämlich in
+        dem Theorem von dem sogenannten <q><em>Ort zu vier Geraden</em></q>
+        (ὁ ἐπὶ τέσσαρας γραμμὰς τόπος).  Die erste der beiden Gleichungen
+        drückt nämlich die Gleichheit der beiden Rechtecke aus, welche
+        von den Abständen des beweglichen Punktes <m>E</m>, in den an der
+        Figur gezeigten Richtungen genommen, von den Linien <m>AC</m>,
+        <m>BD</m>, <m>CB</m> und dem durch <m>A</m> gezogenen Durchmesser <m>AG</m> gebildet
+        werden, und die zweite drückt die Gleichheit der Rechtecke
+        aus, welche von den Abständen von <m>AC</m>, dem Durchmesser
+        durch <m>C</m>, der Tangente <m>CG</m> und dem Durchmesser <m>AG</m> gebildet
+        werden.  Doch kann man nicht behaupten, daß Archimedes
+        diesen Umstand ausdrücklich beachtet hat<!-- Original: footnote 1 --><fn>
+        Am Schlusse des <xref ref="ch4" text="custom">4ten Abschnittes</xref> finden sich weitere Angaben über einige
+        Sätze bei Archimedes, die sich nicht bei Apollonius finden.</fn>.
+    </p>
+    <p>
+        Die Absicht, die wir in diesem Abschnitt mit der Betrachtung
+        der Stellen bei Archimedes verfolgten, welche die Lehre
+        von den Kegelschnitten betreffen, war die, auf das richtige
+        Verständnis der zusammenhängenden Lehre von den Kegelschnitten
+        vorzubereiten, welche wir nur bei Apollonius haben.
+        Wir haben besonders solche Stellen angeführt, in denen sich
+        einige Abweichungen in der Behandlungsart der beiden Schriftsteller
+        zeigen.  Damit glauben wir vorläufig nachgewiesen zu
+        haben, daß die Abweichungen hinsichtlich der fundamentalen
+        Sätze so gering sind, daß man in Wirklichkeit <em>Apollonius</em>
+        als den Hauptrepräsentanten der griechischen Lehre von den
+        Kegelschnitten betrachten und in seinen Beweisen dem Gedankengange
+        nachspüren darf, der auch vor seiner Zeit zu den
+        aufgestellten Sätzen geführt hat.  Denn das würde man nicht
+        können, wenn die von Apollonius benutzte planimetrische
+        Grundlage und damit die darauf gebauten Beweise wirklich
+        ganz neu gewesen wären.  Auf der anderen Seite werden die
+        Abweichungen, welche sich in der weiteren Durchführung der
+        Untersuchungen finden, dazu beitragen, daß man vermeidet,
+        Eigentümlichkeiten bei Apollonius als zur antiken Lehre von
+        <!-- page 63 (PDF 80) -->
+        den Kegelschnitten überhaupt zugehörig zu betrachten.  Wenn
+        übrigens, wie in dem eben angeführten Beispiel, Archimedes
+        vorzugsweise die Proportionslehre bei Untersuchungen anwendet,
+        bei denen Apollonius die mit unserer Algebra näher verwandten
+        Flächenoperationen vorzieht, so bin ich am meisten geneigt
+        zu glauben, daß vielmehr Archimedes es ist, welcher seine
+        persönlichen Eigentümlichkeiten an den Tag legt, als der sich an
+        die alexandrinischen Vorgänger genauer anschließende Apollonius.
+        Für diese Annahme spricht der Umstand, daß der im
+        zweiten Buche Euklids vorkommende Gebrauch der Flächenoperationen
+        bedeutend älter ist als die euklidische Proportionslehre
+        und also den Geometern, welche der Lehre von den
+        Kegelschnitten die erste Entwicklung gegeben haben, in größerem
+        Umfange zu Gebote gestanden hat.
     </p>
 </chapter>
