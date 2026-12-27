@@ -1,7 +1,293 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Printed heading: "Vorrede." (pp. VII-XIV, PDF 10-17).  The page number VII is not printed on the first page. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("31sten") are written on the line. -->
+<!-- Footnotes are numbered 1) afresh on each page in the original. -->
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Vorrede</title>
+
+    <!-- page VII (PDF 10) -->
+    <!-- The epigraph is set in small type, to the right, under a short rule.  PreTeXt allows no -->
+    <!-- epigraph in a preface, so it is a blockquote. -->
+    <blockquote>
+        <p>
+            Ce qui manque aux Mathématiques grecques,
+            ce sont moins les méthodes (les grand géomètres
+            en possédaient assez pour l'ordre des travaux qu'ils
+            poursuivaient) que des formules propres à l'exposition
+            des méthodes.
+        </p>
+        <attribution><line><em>Paul Tannery</em>, <pubtitle>Bulletin des sciences math.</pubtitle></line><line>März 1885.</line></attribution>
+    </blockquote>
+
     <p>
-        Not yet transcribed (printed pages VII-XIV).
+        In der Zeit vom sechsten bis zum zweiten Jahrhundert v. Chr.
+        wurde der Grund zu der mathematischen Wissenschaft von
+        den griechischen Mathematikern gelegt.  Die wichtigste Bedingung
+        dafür, daß dieser Grundbau eine Wissenschaft tragen
+        konnte, deren Wahrheiten erst dann ihre rechte Bedeutung
+        erhalten, wenn sie durch vollständige Beweise sicher gestellt
+        werden, bestand darin, daß er selbst die genannte Eigenschaft
+        hatte.  Jeder weiß, daß dies in hohem Maße für die griechische
+        Geometrie zutraf, welche sich sowohl gegen Einwendungen
+        wie gegen Fehlschlüsse durch die Entwicklung einer
+        strengen Darstellungsform sicherte, die geradezu das Ziel verfolgte,
+        die aufgestellten Wahrheiten unanfechtbar zu machen.
+    </p>
+    <p>
+        Dieses Ziel wird jedoch in den Schriften der Alten so ausschließlich
+        verfolgt, daß es nur auf Kosten der Übersichtlichkeit
+        erreicht wird.  Der Leser erfährt, was geschehen soll, was wahr
+        ist und weshalb es richtig ist; aber in welcher Absicht etwas
+        geschieht oder etwas untersucht wird, das läßt sich in jedem
+        Falle nur lange nachher beurteilen, wenn man die Folgen sieht.
+        <!-- page VIII (PDF 11) -->
+        Mitteilungen über die benutzten Entdeckungswege fehlen ganz,
+        wenn man die alle mathematische Forschung umfassende analytische
+        Methode ausnimmt.  Der Darstellungsform der Alten,
+        welche in logischer Hinsicht so vollkommen war, fehlten deshalb
+        die Eigenschaften, welche dieselbe zu einem bequemen
+        Mittel hätten machen können, den reichen <em>Inhalt</em> der griechischen
+        Geometrie <mdash/> geschweige die Arbeitsweise derselben <mdash/> auf
+        spätere Geschlechter zu übertragen.  Im <xref ref="ch22" text="custom">Schlußabschnitte</xref> dieses
+        Buches wird gezeigt werden, daß trotz des Eifers, mit dem die
+        Mathematiker der Renaissancezeit sich auf das Studium der
+        Schriften des Altertums geworfen hatten, dennoch während der
+        ganzen neueren Zeit neue Einflüsse von Seiten der griechischen
+        Geometrie sich noch geltend machen konnten, und im Verlauf der
+        Darstellung wird sich zeigen, daß <em>Chasles</em>' bekannter Nachweis,
+        <em>Euklid</em> habe einige von den kürzlich wiederentdeckten
+        Eigenschaften projektivischer Punktreihen gekannt, noch weiter
+        dahin ausgedehnt werden muß, daß man im Altertum die
+        Anwendung einiger solcher Reihen auf die Lehre von den
+        Kegelschnitten gekannt habe.  Daß so die antike Geometrie
+        trotz der außerordentlichen Entwicklung der modernen Mathematik
+        stets auf neue Weise ihre Bedeutung hat aufrecht
+        erhalten können, beweist nicht nur, wie groß der Wert
+        ihres Inhaltes ist, sondern zeigt auch, wie groß die Hindernisse
+        waren, die sich einer Verbreitung dieses Inhaltes entgegenstellten.
+        Diese Hindernisse liegen nicht allein in dem Verlust
+        wichtiger Schriften, sondern auch in den berührten schwachen
+        Seiten der Form, in der die überlieferten Schriften abgefaßt
+        sind.
+    </p>
+    <p>
+        In unserer Zeit, wo die Mathematiker durch die Aneignung
+        des reichen Materials, welches neuere Zeiten gebracht
+        haben und täglich bringen, so stark in Anspruch genommen
+        werden, fahren dieselben Ursachen fort ihre Wirkung auszuüben,
+        und selbst der, welcher sich einige Bekanntschaft mit
+        <!-- page IX (PDF 12) -->
+        den Schriften der Alten erworben hat, wird kaum geneigt sein,
+        die in diesen gewonnenen Resultate genügend hoch zu würdigen.
+        Denn ohne Kenntnis von dem gegenseitigen Zusammenhange,
+        in dem sie entstanden sind, gewinnt man leicht die Vorstellung,
+        daß dieser lose und zufällig sei, und daß die Alten deshalb
+        nicht die Bekanntschaft mit der Bedeutung und Brauchbarkeit
+        der Resultate besaßen, welche denselben erst ihren
+        vollen Wert verleiht.
+    </p>
+    <p>
+        Die Beschwerden jedoch, welche die antike Darstellungsform
+        darbieten kann, müßten eigentlich zu einer gerade entgegengesetzten
+        Ansicht führen.  Denn die Schwierigkeiten,
+        welche der Leser zu überwinden hat, und welche zum Teil
+        davon herrühren, daß jene Zeit nicht über die Darstellungsmittel
+        verfügte, welche die Gegenwart benutzen kann, müssen
+        auch auf den Verfasser hemmend und hindernd gewirkt haben.
+        Wenn nun Apollonius in einem so ausgedehnten Werke wie
+        in seinen Kegelschnitten diese Schwierigkeiten in dem Maße
+        überwindet, daß er die erstrebte Unanfechtbarkeit ebenso vollständig
+        erreicht wie Euklid in seinen Elementen, so zeugt dies
+        durchaus für eine große Herrschaft über den behandelten Stoff.
+        Er muß mit der Bedeutung jedes einzelnen Satzes vertraut
+        gewesen sein, um den rechten Platz für denselben im Lehrgebäude
+        finden zu können, und er muß, namentlich in den
+        ersten systematischen Büchern, um die für dieses Gebäude
+        passendsten Sätze finden zu können, mehrere von diesen
+        gekannt haben, zwischen denen er wählen konnte.
+    </p>
+    <p>
+        Daß man die Sätze und Konstruktionen, welche man
+        kannte, wirklich anzuwenden verstand, geht auch hervor aus
+        Apollonius' Vorreden und aus den Berichten des späteren
+        Altertums über Aufgaben, die man in Behandlung nahm.  Es
+        wird sich zeigen, daß die Geometrie bei den Alten nicht bloß
+        ihrer selbst wegen entwickelt wurde, sondern daß sie zugleich
+        als Organ für die allgemeine Größenlehre diente, ähnlich wie
+        <!-- page X (PDF 13) -->
+        die Algebra jetzt, und daß in dieser Beziehung <em>die Lehre
+        von den Kegelschnitten</em> über die elementaren Untersuchungen
+        hinausführte.  Diese Lehre, welche überdies mit
+        einer Vollständigkeit entwickelt worden ist, die der Behandlung
+        anderer Kurven nicht zuteil wurde, kann also ihre Stellung in
+        der Wissenschaft auch neben modernen Untersuchungen behaupten.
+        Sie verdient deshalb, daß man sie selbst kennen
+        lerne und sich nicht damit begnüge ihre Resultate zu sehen,
+        welche die Mathematik der Gegenwart in anderen Verbindungen
+        kennt.
+    </p>
+    <p>
+        Hierfür genügt eine bloß historische Darstellung nicht;
+        deshalb habe ich in gegenwärtiger Schrift versucht <em>eine geometrische
+        Wiederherstellung des Inhaltes und des
+        Zusammenhangs der antiken Lehre von den Kegelschnitten
+        zu geben und zu begründen</em>.
+    </p>
+    <p>
+        Eine solche mußte sich vorzugsweise an <em>Apollonius</em>' sieben
+        Bücher über diesen Gegenstand (von acht Büchern sind uns
+        sieben erhalten) anschließen.  Jedoch würde eine unmittelbare
+        Wiedergabe dieser Bücher sowie der Abschnitte aus <em>Euklids</em>
+        Elementen, welche besondere Anwendung in denselben finden,
+        und der Schriften von <em>Archimedes</em> und Apollonius, welche
+        sich auf denselben Gegenstand beziehen, nicht genügend gewesen
+        sein: ich mußte vielmehr alles dasjenige, was durch
+        die ausschließliche Rücksichtnahme der Alten auf logische Vollständigkeit
+        verdeckt wird, hervorsuchen und durch Benutzung
+        moderner Darstellungsmittel ans Licht ziehen<!-- Original: footnote 1 on p. X --><fn>Ein ähnliches Ziel verfolgt <em>Housels</em> Auseinandersetzung über das
+        Werk des Apollonius (<pubtitle>Liouville's Journal</pubtitle>, Bd. 23).  Diese ist jedoch
+        teils zu kurzgefaßt für meine Zwecke, teils hält sie sich so ausschließlich
+        an Apollonius' Schrift, daß man die Verbindung dieser mit der
+        vorhergehenden geometrischen Litteratur nicht erkennen kann.  Endlich
+        enthält diese Arbeit trotz ihrer Verdienste einige Mißverständnisse, die
+        gelegentlich Erwähnung finden werden und nicht ohne Bedeutung sind
+        für die ganze Auffassung des griechischen Hauptwerks über Kegelschnitte.</fn>.
+        Namentlich
+        <!-- page XI (PDF 14) -->
+        mußte ich die Übereinstimmungen aufsuchen, welche zwischen
+        den Hülfsmitteln, die in den verschiedenen Beweisen
+        benutzt werden, existieren, und auf den Wert, den diese
+        Hülfsmittel und die aufgestellten Sätze in der Hand der Alten
+        hatten, mußte ich durch das schließen, wozu die Alten
+        sie benutzten.  Die vorgefundenen logischen Anwendungen
+        mußten mir dabei eine Vorstellung davon geben, wie dieselben
+        Hülfsmittel haben angewandt werden können, um die verschiedenen
+        aufgestellten Sätze zu <em>finden</em>.  Wenn nun auch
+        die so gefundenen Entdeckungswege niemals zu so allgemein
+        zugänglichen Methoden, wie die Gegenwart sie kennt, zusammengestellt
+        gewesen sind, so darf man doch mit Bestimmtheit annehmen,
+        daß eine mündliche Tradition vom Lehrer zum Schüler
+        und praktische Übung in den Anwendungen sie zu etwas mehr
+        als dem Eigentum einzelner hervorragender Männer gemacht
+        hat.  Dieselben Wege haben sich dann auch bei der weiteren
+        Anwendung der in den erhaltenen Schriften aufgestellten Resultate
+        benutzen lassen.  Dadurch, daß ich diesen Wegen nachspürte
+        und über den geometrischen Gebrauch, der sich überhaupt
+        von den gewonnenen Resultaten machen läßt, nachdachte,
+        habe ich Mittel gewonnen um über die Beschaffenheit der
+        Anwendungen urteilen zu können, von denen die Alten in
+        ihren Vorreden sprechen, sowie über die Untersuchungen,
+        welche zum Teil den Inhalt solcher verlorenen Schriften ausmachten,
+        über welche <em>Pappus</em> in einer viel späteren Zeit
+        Mitteilungen macht<!-- Original: footnote 1 on p. XI, continued at the foot of p. XII --><fn>Da ich, wie sich ergeben wird, zu der Annahme gelangt bin, daß die
+        Untersuchungen sich auch auf Gegenstände erstreckt haben müssen,
+        von denen in den oft etwas zufälligen Mitteilungen, die uns erhalten
+        sind, nichts berichtet wird, so habe ich mir auch die etwas delikate
+        Frage gestellt, welche nicht erwähnten Untersuchungen man denn
+        imstande gewesen sei auszuführen.  Einer Beantwortung dieser Frage
+        habe ich mich nicht ganz entziehen können; denn ich würde mich
+        sonst der Gefahr aussetzen, daß man zu wenig oder zu viel in meine
+        <!-- page XII (PDF 15): the footnote continues -->
+        erwähnte Annahme hineinlegte.  Deshalb habe ich es beispielsweise
+        gewagt, meine auf außerordentlich wenige historische Daten gestützte
+        Vermutung über Eratosthenes' Mittelgrößen mit aufzunehmen, die für
+        mich selbst zunächst eine Probe dafür darstellte, ob ich mich so in
+        die Arbeitsweise der Alten hineinversetzt hätte, daß ich sie selbständig
+        anwenden konnte; den Leser aber bitte ich, sein Urteil über den
+        historischen Wert dieser Vermutung nicht auf solche Hypothesen
+        übertragen zu wollen, deren Wahrscheinlichkeit ich vollständiger begründe.</fn>.
+        Selbstverständlich habe ich umgekehrt
+        <!-- page XII (PDF 15) -->
+        nicht versäumt die Winke zu benutzen, welche von Pappus
+        sowie von <em>Proklus</em> und <em>Eutokius</em> oder anderswo in zufälligen
+        Mitteilungen für das Verständnis der Alten gegeben werden,
+        und welche teilweise Auszüge aus Schriftstellern sind, die
+        den Alten näher standen als die genannten Berichterstatter.
+    </p>
+    <p>
+        Daß nun das erforderliche Material für eine solche Arbeit
+        einem Mathematiker hat zugänglich sein können, das verdanke
+        ich teils den Philologen, welche neue Ausgaben von Archimedes
+        und Pappus mit guten lateinischen Übersetzungen zu der Ausgabe
+        des Apollonius von <em>Halleys</em> kundiger Hand hinzugefügt
+        haben, teils den Männern, welche in der neuesten Zeit die
+        mathematischen Überlieferungen in einem bis dahin unbekannten
+        Umfange ans Licht gezogen und historisch und chronologisch
+        beleuchtet haben.  Es liegt mir namentlich daran hier in der
+        Vorrede <em>Cantor</em>, den Führer unter den letzteren, zu nennen
+        und den Nutzen hervorzuheben, den mir seine <pubtitle>Vorlesungen
+        über Geschichte der Mathematik</pubtitle> gewährt haben, da ich wegen
+        meines von dem seinen verschiedenen Ausgangspunktes an
+        mehreren Stellen genötigt bin, mich seinen Ansichten polemisch
+        gegenüber zu stellen.
+    </p>
+    <p>
+        Obgleich ich wesentliche Anregungen empfangen habe von
+        <em>Hankel</em>, <pubtitle>Zur Geschichte der Mathematik im Altertum und
+        Mittelalter</pubtitle>, wodurch mir zuerst Interesse für den Gedankengang<!-- Original: footnote 1 on p. XII --><fn>Als Schüler von <em>Chasles</em> interessierte ich mich schon lange für die
+        im Altertum erreichten Resultate.</fn>
+        der griechischen Mathematiker eingeflößt wurde, von
+        <!-- page XIII (PDF 16) -->
+        <em>Bretschneider</em>, <pubtitle>Die Geometrie und die Geometer vor Euklid</pubtitle>,
+        und von <em>Allmanns</em> in <pubtitle>Hermathena</pubtitle> publicierten Untersuchungen,
+        <pubtitle>Greek Geometry from Thales to Euklid</pubtitle>, so beziehen sich diese zunächst
+        doch nur auf die Voraussetzungen für die griechische Lehre
+        von den Kegelschnitten<!-- Original: footnote 1 on p. XIII --><fn>Da <em>Maximilien Marie</em> in seiner <pubtitle>Histoire des Sciences Mathématiques
+        et Physiques</pubtitle> ebenso wie ich das Studium der überlieferten Schriften der
+        großen mathematischen Schriftsteller selbst zum Ausgangspunkt nimmt,
+        so durfte ich erwarten, daß zwischen meiner Arbeit und der seinen
+        sich Berührungspunkte finden würden.  Daß dies nur in geringem
+        Maße der Fall ist, beruht teils darauf, daß <em>Marie</em> in die Schriftsteller
+        des Altertums, namentlich in <em>Apollonius</em>, weniger tief eingedrungen
+        ist als in die mathematischen Schriften der neueren Zeit,
+        teils darauf, daß er fast gar keine Rücksicht auf die zahlreichen
+        historischen Ergebnisse genommen hat, welche wir der neueren Forschung
+        verdanken.  Die letzten Teile des angeführten umfangreichen
+        Werkes sind mir aber nützlich gewesen bei der Untersuchung des
+        Einflusses, den die antike Geometrie auf die der neueren Zeit ausgeübt
+        hat.</fn>.  Größere direkte Bedeutung für meine
+        Bearbeitung dieser Lehre aber haben die zahlreichen kleinen
+        Schriften von <em>Paul Tannery</em> gehabt, nicht nur durch die vielen
+        in denselben enthaltenen historischen Angaben, sondern auch
+        durch die bedeutenden Beiträge, welche er zum Verständnis
+        der Entwicklung der griechischen Mathematik geliefert hat.
+        Diese haben mir, wie sich ergeben wird, oft zur Führung
+        gedient.  Endlich ist es mir von großem Nutzen gewesen nicht
+        nur von <em>Heibergs</em> Schriften Einsicht zu nehmen, sondern
+        auch Gelegenheit zu haben mit diesem gründlichen Kenner
+        der Ausdrucksweise und des Gedankenganges der alten Geometer
+        mündlich zu verhandeln.  In sprachlicher Hinsicht habe
+        ich mich immer seiner Meinung gefügt, und wo ich seine
+        historisch-geometrische Auffassung nicht habe teilen können, da
+        haben seine Gründe mir die schwachen Seiten gezeigt, welche
+        die von mir aufgestellte Begründung noch hatte.
+    </p>
+
+    <!-- A short centred rule closes the text on p. XIII; the translator's note on p. XIV follows it. -->
+    <!-- page XIV (PDF 17) -->
+    <p>
+        Dieses Buch ist aus dem Dänischen übersetzt.  Das Original
+        wurde der Königlich dänischen Gesellschaft der Wissenschaften
+        am 31sten Oktober 1884 vorgelegt und im 3ten Bande der
+        Schriften der Gesellschaft, 6te Reihe, naturwissenschafliche und
+        mathematische Abteilung, abgedruckt.  Die Gesellschaft hat
+        die Holzstiche bereitwilligst zur Benutzung in dieser deutschen
+        Ausgabe hergegeben, in der einige kleine Zusätze im <xref ref="ch12" text="custom">12ten</xref>
+        und <xref ref="ch19" text="custom">19ten</xref>, sowie einige Verbesserungen im <xref ref="ch20" text="custom">20sten</xref> und <xref ref="ch22" text="custom">22sten</xref>
+        Abschnitt gemacht sind.  Daß die Übersetzung überall so
+        genau meine eigenen Gedanken wiedergiebt, dafür schulde ich
+        Dr. v. <em>Fischer-Benzon</em> herzlichen Dank, der <mdash/> ebenso wie
+        Herr Chr. <em>Höst</em>, der Verleger des Buches <mdash/> große Verdienste
+        hat um die Verbreitung der Schriften dänischer Mathematiker
+        in solchen Kreisen in denen meine Muttersprache nicht verstanden
+        wird.
+    </p>
+    <!-- Place and date set in small type at the left, the signature in bold sans-serif at the right. -->
+    <p>
+        Kjøbenhavn, den 28sten Mai 1886.
+    </p>
+    <p>
+        H. G. Zeuthen.
     </p>
 </preface>
