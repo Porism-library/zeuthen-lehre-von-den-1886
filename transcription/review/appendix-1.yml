@@ -1,0 +1,47 @@
+entry: appendix-1
+decisions:
+  - pdf_page: 516
+    where: "§ 1, Greek column, 'ἐξ αὐτῆς μεταδεδώκαμεν αὐτὰ,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["ά", "ὰ"]
+    note: "the page prints αὐτὰ with a grave accent; the transcription had an acute"
+  - pdf_page: 519
+    where: "§ 3, Greek column, 'διὰ τὸ φιλοτιμεῖσθαί σε'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the file already reads φιλοτιμεῖσθαί σε, with the second acute the page prints"
+  - pdf_page: 519
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page is Greek and German prose only; it sets no formula on a line of its own"
+  - pdf_page: 520
+    where: "§ 3, Greek column, 'ἐκτεθεικώς, τὰ δὲ λοιπὰ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["ὼ", "ώ"]
+    note: "the page prints ἐκτεθεικώς with an acute; the transcription had a grave"
+  - pdf_page: 520
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page is Greek and German prose only; it sets no formula on a line of its own"
+  - pdf_page: 521
+    where: "§ 4, footnote 1, 'Übersetznng'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page really prints 'Übersetznng' (a turned u); it is kept as printed, with a comment saying so"
+summary: "Two Greek accents corrected to match the page (αὐτὰ on p. 499, ἐκτεθεικώς on p. 503). The other findings were rejected: φιλοτιμεῖσθαί was already right, 'Übersetznng' is a real misprint already kept with a comment, and pages 502–503 have no displays."
