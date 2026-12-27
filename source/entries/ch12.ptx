@@ -1,8 +1,1182 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 12. Körperliche Aufgaben (Fortsetzung); Einschiebungen (νεύσεις) -->
+<!-- Printed heading: "Zwölfter Abschnitt." with the subtitle below it in sans-serif type. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("5ten") are written on the line. -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Körperliche Aufgaben (Fortsetzung); Einschiebungen (νεύσεις)</title>
+    <title>Körperliche Aufgaben (Fortsetzung); Einschiebungen (<foreign xml:lang="el">νεύσεις</foreign>)</title>
+
+    <!-- page 258 (PDF 275) -->
     <p>
-        Not yet transcribed (printed pages 258-283).
+        Nachdem <em>Pappus</em> im vierten Buche die Einteilung der
+        Aufgaben in ebene, körperliche und lineare angeführt hat, verleiht
+        er dieser Einteilung Nachdruck, indem er hinzufügt<!-- Original: footnote 1 --><fn xml:id="ch12-fn-hultsch-270">
+        Ausg. v. Hultsch, S. 270.  Mit Rücksicht auf weitere Anwendungen
+        will ich diese Stelle, 270, 28<ndash/>272, 4, hier vollständig anführen: <q>Die
+        Geometer scheinen aber einen nicht geringen Fehler zu begehen, wenn
+        die Lösung einer ebenen Aufgabe durch Kegelschnitte oder höhere
+        Kurven von jemand gefunden wird, und überhaupt wenn sie mit den
+        Hülfsmitteln einer fremden Gattung gelöst wird, wofür Beispiele sind
+        die Aufgabe über die Parabel im fünften Buche von Apollonius Kegelschnitten
+        und die im Buche über die Spirale von Archimedes vorgenommene
+        körperliche <foreign xml:lang="el">νεῦσις</foreign> mit Bezug auf einen Kreis; denn auch
+        ohne einen körperlichen Ort zu Hülfe zu nehmen ist es möglich, den
+        von ihm aufgestellten Satz zu finden ....</q> (über die Polarsubtangente
+        einer Archimedischen Spirale; Satz 18).  Ich habe mit Heiberg (<pubtitle>Zeitschr.
+        f. Math. u. Phys.</pubtitle>, hist. litt. Abt., XXIII, 4, S. 117) das <foreign xml:lang="el">στερεὰ</foreign> und <foreign xml:lang="el">κύκλου</foreign>
+        der Handschriften dem <foreign xml:lang="el">στερεοῦ</foreign> und <foreign xml:lang="el">κύκλον</foreign> von Hultsch vorgezogen.
+        Noch verständlicher würde mir die Mehrzahl <foreign xml:lang="el">αἱ λαμβανόμεναι στερεαὶ
+        νεύσεις</foreign>, die mit einigen Handschriften teilweise übereinstimmt, gewesen
+        sein.  Die gegen Archimedes und Apollonius erhobenen Beschuldigungen
+        werde ich ihm Verlauf dieses und des <xref ref="ch13" text="custom">folgenden Abschnittes</xref>
+        genauer untersuchen.</fn><!-- The line numbers "28" and "4" in "270, 28-272, 4" are set in smaller type. -->, daß man
+        es für einen nicht geringen Fehler ansehen müsse, eine <em>ebene</em>
+        Aufgabe durch Kegelschnitte und andere Kurven, und überhaupt
+        eine Aufgabe mit den Hülfsmitteln einer fremden Gattung
+        zu lösen.  Daß die erste hierin ausgesprochene Forderung
+        schon zu <em>Euklids</em> Zeit anerkannt war, sieht man aus seinen
+        Elementen, in denen die Gerade und der Kreis die einzigen
+        untersuchten Linien und die einzigen erlaubten Konstruktionsmittel
+        sind, und wo Satz 2 des ersten Buches zeigt, daß
+        auch eine solche unmittelbare Verlegung einer Strecke mit
+        Hülfe des Zirkels nicht gestattet wird, bei der <em>beide</em> Zirkelfüße
+        ihren Platz verändern.  Abgesehen von den Konstruktionen
+        in Apollonius' zweitem Buch, die namentlich zeigen, wie der
+        <!-- page 259 (PDF 276) -->
+        <em>gezeichnete Kegelschnitt</em> sich bei der Bestimmung zu ihm
+        gehöriger Linien benutzen läßt (S. 111<!-- XREF: ch5, page 111 (PDF 128), use of a drawn conic in Apollonius' second book -->), habe ich auch bei
+        <em>Archimedes</em> und <em>Apollonius</em> keine andere Abweichung
+        von dieser Regel gefunden als die von Pappus im 5ten Buche
+        von Apollonius' Kegelschnitten angedeutete, die später erklärt
+        werden soll.  Die hinzugefügte allgemeine Forderung muß unter
+        anderem den Sinn haben, daß man bei der Lösung von Aufgaben,
+        die sich durch Kegelschnitte lösen lassen, keine anderen
+        Kurven als diese nebst der Geraden und dem Kreise benutzen
+        darf.  Hierdurch will Pappus den Lösungen dieser Aufgaben durch
+        mechanische Hülfsmittel die Bedeutung keineswegs absprechen
+        <mdash/> er sieht dieselben im Gegenteil für praktisch nützlich an,
+        weil die Kegelschnitte schwierig in der Ebene zu konstruieren
+        sind<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 54.</fn>, und er erdenkt selbst solche Lösungen <mdash/>; aber er
+        betrachtet eine Lösung nicht eher als theoretisch vollständig,
+        bevor dieselbe allein durch Kegelschnitte bewerkstelligt ist.
+    </p>
+    <p>
+        Einige der überlieferten mechanischen Konstruktionen scheinen
+        denn auch aus den durch die Kegelschnitte erhaltenen
+        Lösungen abgeleitet zu sein.  Das gilt namentlich von der Konstruktion
+        zweier mittlerer Proportionalen, welche nach Eutokius<!-- Original: footnote 2 --><fn>
+        Archimedes, herausg. v. Heiberg, III, S. 76.</fn>
+        von <em>Apollonius</em> herrührt, und die wahrscheinlich dieselbe
+        ist, von der Pappus<!-- Original: footnote 3 --><fn>
+        Ausg. v. Hultsch, S. 56.</fn> sagt, er habe sie durch Kegelschnitte
+        gefunden.  Dies erklärt nämlich P. <em>Tannery</em><!-- Original: footnote 4 --><fn>
+        <pubtitle>Bulletin des Sciences mathématiques</pubtitle>, 2me série, T. VIII, 1884, S. 323.</fn><!-- "2me": the ending "me" is raised in the original. --> mit
+        gutem Grunde durch die Annahme, daß Apollonius die beiden
+        Parabeln <m>x^2 = ay</m> und <m>y^2 = bx</m> des Menächmus mit dem Kreise
+        <md>
+            x^2 + y^2 - bx - ay = 0
+        </md>
+        vertauscht und die mittleren Proportionalen <m>x</m> und <m>y</m> als die
+        Koordinaten des Punktes bestimmt habe, in dem dieser die
+        Hyperbel <m>xy = ab</m> außer in dem Punkte <m>(a, b)</m> schneidet.
+        Die zwischen diesen beiden Punkten abgeschnittene Sehne muß
+        dann dieselbe Mitte haben, wie das durch die Asymptoten
+        der Hyperbel abgeschnittene Stück derselben geraden Linie.
+        <!-- page 260 (PDF 277) -->
+        Die Schnittpunkte dieser Linie und der Asymptoten erhalten
+        also denselben Abstand vom Mittelpunkt des Kreises.  Auf
+        diese Weise gelangt man zu der von Eutokius mitgeteilten
+        Konstruktion, welche darin besteht, daß man ein Lineal sich
+        um den Punkt <m>(a, b)</m> drehen läßt, bis die Durchschnittspunkte
+        zwischen dem Lineal und den Asymptoten gleichen Abstand
+        vom Kreismittelpunkte <m>\left(\frac{a}{2}, \frac{b}{2}\right)</m> bekommen.
+    </p>
+    <p>
+        Genau dieselbe Konstruktion teilen Pappus und Eutokius
+        unter Herons Namen mit<!-- Original: footnote 1 --><fn>
+        Pappus, Ausg. v. Hultsch, S. 62 ff.; Archimedes, Ausg. v. Heiberg, III,
+        S. 70 ff.</fn>, und Eutokius führt unter dem
+        Namen Philons eine an<!-- Original: footnote 2 --><fn>
+        Archimedes, Ausg. v. Heiberg, III, S. 72 ff.</fn>, die von jener nur dadurch abweicht,
+        daß die gerade Linie so durch den Punkt <m>(a, b)</m> gelegt wird,
+        daß die zwischen dem Kreise und den Asymptoten abgeschnittenen
+        Stücke gleich groß werden.
+    </p>
+    <p>
+        Wo dagegen die Lösung einer Aufgabe, die sich durch
+        Kegelschnitte lösen <em>läßt</em>, von der aber keine Lösung durch
+        Kegelschnitte vorher bekannt war, von alten Schriftstellern auf
+        eine mechanische Operation zurückgeführt wird, da nimmt Pappus
+        an, daß der Hauptzweck dieser Zurückführung eine solche Anwendung
+        von Kegelschnitten gewesen ist, welche die mechanische
+        Operation ersetzen konnte.  Ob er hierin immer Recht
+        hat, dürfte jedoch einigem Zweifel unterworfen sein.  Die Forderung,
+        daß körperliche Aufgaben <mdash/> und diesen Namen nehmen
+        wir hier und im Folgenden in derselben weiteren Bedeutung
+        wie Pappus <mdash/> immer durch Kegelschnitte gelöst werden sollen,
+        setzt offenbar voraus, daß die Lehre von den Kegelschnitten
+        derartig entwickelt ist, daß man imstande ist diese als die
+        einfachsten Linien nächst der Geraden und dem Kreise aufzufassen.
+        Sie kann deshalb nicht sofort aufgestellt worden
+        sein, als man anfing Aufgaben mit Hülfe der Kegelschnitte zu
+        lösen, sondern sie hat erst einen vernünftigen Grund gehabt,
+        als die Lösung durch Kegelschnitte wirkliche Vorteile bringen
+        konnte.
+    </p>
+    <!-- page 261 (PDF 278) -->
+    <p>
+        Namentlich giebt es eine bestimmte mechanische Operation,
+        die so einfach ist und so oft von den Mathematikern des Altertums
+        angewandt und erwähnt wird, daß man annehmen darf,
+        die Zurückführung der Aufgaben auf dieselbe sei nicht ein
+        bloßes Durchgangsglied zur Konstruktion durch Kegelschnitte
+        gewesen.  Dies ist die sogenannte <q><foreign xml:lang="el">νεῦσις</foreign></q>, welche im allgemeinen
+        darin besteht, <em>durch einen gegebenen Punkt
+        eine gerade Linie so zu ziehen, daß zwischen zwei
+        gegebenen Linien ein Stück von gegebener Länge
+        abgeschnitten wird</em>.<!-- Between "Stück" and "von" the page shows a stray low mark like a comma, and a speck over the "t" of "Stück"; both read as print blemishes. -->  In Übereinstimmung mit dieser Bedeutung
+        wollen wir das Wort <foreign xml:lang="el">νεῦσις</foreign> durch <em>Einschiebung</em>
+        wiedergeben, nämlich Einschiebung des gegebenen Stückes zwischen
+        die gegebenen Linien, worunter dann gleichzeitig zu verstehen
+        ist, daß die eingeschobene Strecke oder ihre Verlängerung
+        durch einen gegebenen Punkt gehen soll.  Diese Aufgabe
+        läßt sich, wenn die eine der beiden gegebenen Linien eine
+        Gerade ist, dadurch lösen, daß man die andere von einer
+        <em>Konchoide</em> durchschneiden läßt, einer Kurve, die nach
+        Pappus' und Eutokius' Zeugnis von <em>Nikomedes</em> gefunden ist,
+        der nach <em>Cantor</em> in der Zeit zwischen 200 und 70 v. Chr.
+        gelebt haben soll, während <em>Tannery</em><!-- Original: footnote 1; a faint comma-like speck stands between "Tannery" and the mark --><fn>
+        <pubtitle>Bulletin des Sciences mathématiques</pubtitle>, 2me série, T. VII, S. 284.</fn> die Zeit seines Lebens
+        zwischen Archimedes und Apollonius verlegt.  Da man über
+        eine mechanische Konstruktion dieser Kurve verfügt, so erhält
+        man auch eine mechanische Ausführung solcher Einschiebungen,
+        bei denen die eine Linie eine Gerade ist.
+    </p>
+    <p>
+        Indessen können diese und andere Einschiebungen auch
+        früher auf mechanischem Wege ausgeführt worden sein, da es
+        nicht nötig ist dabei an die Konchoide oder an den geometrischen
+        Ort für irgendeinen beweglichen Punkt zu denken.  Man
+        braucht nämlich nur ein Lineal (oder ein zusammengefaltetes
+        Stück Papier) mit zwei Marken, deren Abstand gleich der
+        gegebenen Länge ist, so um den festen Punkt zu drehen, daß
+        die eine Marke der einen gegebenen Linie folgt, bis die andere
+        auf die andere Linie fällt.  <em>Nikomedes</em> kann dann gerade
+        durch den Gebrauch dieses Konstruktionsmittels dahin geführt
+        <!-- page 262 (PDF 279) -->
+        worden sein den Weg der zweiten Marke zu studieren und
+        durch genauere Behandlung dieser Kurve die Operation zu
+        veranschaulichen und umfassende Regeln für den Diorismus
+        der dadurch gelösten Aufgaben aufzustellen.  Nikomedes' Erfindung
+        der Konchoide ist also sehr weit davon entfernt ein
+        Hindernis für die Annahme zu sein, daß man in älterer Zeit
+        Einschiebungen auf mechanischem Wege ausgeführt habe.  Wir
+        glauben im Gegenteil, daß eine genauere Untersuchung zu
+        dem Resultat<!-- Original: footnote 1 --><fn>
+        Hierauf hat Professor <em>Oppermann</em> mich aufmerksam gemacht, indem
+        er namentlich als wahrscheinlich hervorhob, daß <em>Archimedes</em>
+        sich die im Buche über die Spiralen erwähnten Einschiebungen mechanisch
+        ausgeführt gedacht habe.  Da er zugleich berührte, daß
+        die zahlreichen Untersuchungen von Einschiebungen in der altgriechischen
+        Literatur auf eine allgemeine Benutzung hindeuteten, so habe
+        ich die Ideen, welche ich hier eingehender zu entwickeln suche, ausschließlich
+        dem Scharfsinn des verstorbenen Gelehrten zu verdanken.
+        <mdash/> Professor Oppermann machte mich auch darauf aufmerksam, daß
+        er sich in seiner Auffassung mit <em>Newton</em> begegnete, insofern dieser
+        in seiner <q>Appendix de aequationum constructione lineari</q> zur <pubtitle>Arithmetica
+        universalis</pubtitle> ohne weiteres voraussetzt, daß Archimedes
+        die Konchoide zur Dreiteilung des Winkels benutzt habe, ein Verfahren,
+        das Newton, der im Gegensatz zu Descartes das absolute geometrische
+        Vorrecht der Kegelschnitte bekämpft, vollkommen billigt.</fn><!-- "Arithmetica universalis" is letter-spaced. --> führen wird, daß die mechanische Ausführung
+        von Einschiebungen in der älteren Zeit nicht nur praktisch
+        angewandt, <em>sondern auch theoretisch als ein Hülfsmittel
+        anerkannt worden ist, dessen man sich bedienen
+        durfte, wenn eine Aufgabe nicht mittels Zirkel
+        und Lineal gelöst werden konnte</em>, und daß man sich
+        erst in einer späteren Zeit verpflichlet gefühlt hat <em>jedesmal</em>,
+        wo es möglich war, Kegelschnitte zur Ausführung derjenigen
+        Einschiebungen anzuwenden, die sich nicht in Konstruktionen
+        mittels Zirkel und Lineal umformen ließen.
+    </p>
+    <p>
+        Diese Annahme stützt sich namentlich auf die Aufgaben,
+        welche man in Einschiebungen umgeformt findet, ohne daß
+        hinterher weitere Regeln für ihre Behandlung gegeben werden.
+        In dieser Beziehung dienen die Aufgaben, welche sich in
+        <em>Archimedes'</em> Buch über die <em>Spiralen</em> finden, am besten
+        zur Erläuterung.  Die Beweise für die Sätze 5, 6 und 7 dieses
+        <!-- page 263 (PDF 280) -->
+        Buches stützen sich darauf, daß man durch einen Punkt einer
+        Kreisperipherie eine gerade Linie <m>AED</m> so ziehen kann, daß
+        das Stück <m>ED</m>, welches zwischen dem zweiten Schnittpunkt <m>E</m>
+        mit der Kreisperipherie und der <em>Verlängerung</em> einer gegebenen
+        Sehne abgeschnitten wird, eine gegebene Länge erhält,
+        und die Beweise für die Sätze 8<ndash/>9 stützen sich darauf, daß
+        man, wenn bereits durch einen Punkt der Kreisperipherie eine
+        Linie <m>AFG</m> (<xref ref="ch12-figure-43" text="custom">Fig. 43</xref>) gezogen ist, die
+        senkrecht auf der Sehne <m>BC</m> in einem
+        Punkte <m>F</m>, der nicht die Mitte der
+        Sehne ist, steht und den Kreis in <m>G</m>
+        schneidet, durch <m>A</m> noch eine andere
+        Linie <m>ADE</m> ziehen kann, auf der zwischen
+        der Sehne selbst und der Kreisperipherie
+        ein Stück <m>DE = FG</m> abgeschnitten
+        wird.
+    </p>
+    <!-- Original: Fig. 43 (set at the right of the text, which runs round it) -->
+    <figure xml:id="ch12-figure-43">
+        <caption/>
+        <image source="ch12-figure-43" width="40%">
+            <description>
+                <p>
+                    A circle with a horizontal chord <m>BC</m>.  A vertical line from <m>A</m>, on the arc below
+                    the chord, meets the chord at <m>F</m> and the circle again at <m>G</m> at the top.  A second
+                    line from <m>A</m> meets the chord at <m>D</m>, to the right of <m>F</m>, and the circle again
+                    at <m>E</m>, upper right.  The midpoint <m>R</m> of <m>BC</m> is marked by a short tick just
+                    right of <m>D</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Die Richtigkeit dieser Voraussetzungen,
+        die nicht genauer begründet
+        werden, ist nun allerdings hier, wo gar keine wirkliche Konstruktion
+        verlangt wird, sondern nur von der Existenz der
+        Lösungen die Rede ist, fast unmittelbar einleuchtend, aber es
+        sieht den Alten nicht ähnlich Behauptungen über die Existenz
+        von Figuren aufzustellen ohne zugleich Mittel zu ihrer Konstruktion
+        zu besitzen.  Daß auch Archimedes selbst sich eine
+        exakte Konstruktion ausgeführt gedacht habe, darauf deutet
+        der Umstand, daß er an den angeführten Stellen ausdrücklich
+        vermeidet Bogenlängen, die nicht in exakte Konstruktionen eingeführt
+        werden durften, zu benutzen, sondern stattdessen mit
+        geradlinigen Strecken operiert, welche das eine Mal größer,
+        das andere Mal kleiner als ein gewisser Bogen sind, mit Stücken
+        also, die man sich mit Sicherheit verschaffen kann.
+    </p>
+    <p>
+        Da die Konstruktionen sich nun nicht mittels Zirkel und
+        Lineal ausführen lassen, so liegt die Vermutung nahe, daß Archimedes
+        Kegelschnitte dazu benutzt habe<!-- Original: footnote 1 (it runs on to the foot of page 264) --><fn>
+        So meint Dr. <em>Heiberg</em>, daß man bei der Untersuchung über Archimedes'
+        Kenntnis der Kegelschnitte auch davon ausgehen müsse, daß
+        er diese Konstruktionen durch Kegelschnitte ausgeführt habe (<pubtitle>Zeitschr.
+        f. Math. u. Phys.</pubtitle>, hist. lit. Abt., XXV, 2, S. 66).</fn>.  Das konnte nicht
+        <!-- page 264 (PDF 281) -->
+        besonders schwierig sein, und namentlich muß die Anwendung
+        der körperlichen Örter, welche <em>Pappus</em> am Schlusse des 4ten
+        Buchs<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 298<ndash/>302.  Man vergleiche auch Heibergs Verbesserung
+        des Textes und die daran geknüpfte Auseinandersetzung
+        über die Anwendung in <pubtitle>Zeitschr. f. Math. u. Phys.</pubtitle>, hist. lit. Abt., XXIII,
+        4, S. 118.</fn> anführt und gerade für die Lösung der hier erwähnten
+        Aufgaben angewandt wissen will, sich leicht dargeboten haben.
+        Die Konstruktion wird dann etwa folgendermaßen gefunden
+        und ausgeführt worden sein.
+    </p>
+    <p>
+        Soll <m>DE</m> (in <xref ref="ch12-figure-43" text="custom">Fig. 43</xref>, die, mit Ausnahme der Lage der einzelnen
+        Teile und der diesen entsprechenden Diskussion, für
+        jede beliebige der hier erwähnten Bestimmungen verwendbar
+        ist) die Größe <m>k</m> haben, so erhält man aus der Figur, daß
+        <m>BD\cdot DC = k\cdot AD</m>, oder, wenn <m>BC = 2c</m>, der Abstand <m>DR</m>
+        des Punktes <m>D</m> von der Mitte <m>R</m> der Sehne <m>BC</m> gleich <m>x</m> gesetzt
+        wird, und wenn <m>RF = a</m> und <m>AF = b</m>, daß
+        <md>
+            c^2 - x^2 = k\sqrt{(a - x)^2 + b^2}.
+        </md>
+        Setzt man die beiden Seiten dieser Gleichung gleich <m>ky</m>, so
+        wird <m>x</m> bestimmt als Abscisse des Schnittpunktes zwischen der
+        Parabel
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch12-eq-1" number="yes">y = \frac{c^2 - x^2}{k}</mrow>
+        </md>
+        und der Hyperbel
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch12-eq-2" number="yes">y^2 = (a - x)^2 + b^2.</mrow>
+        </md>
+        Ist nun in dem durch die Figur dargestellten besonderen Falle
+        <m>k = FG</m>, so werden diese beiden Kurven durch <m>A</m> gehen (wenn
+        man die Ordinaten abwärts als positiv rechnet).  <m>A</m> wird ein
+        Scheitelpunkt der Hyperbel und <m>F</m> ihr Mittelpunkt.  Da aber
+        die Axe der Parabel durch <m>R</m>, und sie selbst durch <m>B</m> und <m>C</m>
+        geht, so ist es klar, daß sie die Hyperbel außer in <m>A</m> in noch
+        einem Punkte schneiden muß, dessen Projektion <m>D</m> auf die
+        Sehne <m>BC</m> selbst fällt.  Dieser Punkt wird mit <m>F</m> nur unter
+        der Voraussetzung (die Archimedes ausdrücklich ausschließt)
+        <!-- page 265 (PDF 282) -->
+        zusammenfallen, daß <m>F</m> selbst mit der Mitte <m>R</m> der Sehne
+        zusammenfällt.
+    </p>
+    <p>
+        Es unterliegt keinem Zweifel, daß bereits <em>Archimedes</em>,
+        wenn er gewollt hätte, diese Konstruktion von <m>ADE</m>, für die
+        nur Hülfsmittel angewandt werden, die zu seiner Zeit vollkommen
+        bekannt waren, etwa auf dieselbe Weise hätte ausführen
+        <em>können</em>, und daß er an diese Konstruktion die Begründung
+        seiner Behauptungen hätte anschließen können; aber die Begründung
+        ist zu weitläufig, als daß man annehmen dürfte, daß
+        er mit einigem Rechte habe glauben können, seine Leser würden
+        ohne weitere Anleitung imstande gewesen sein sich auf diese
+        Weise von der Richtigkeit seiner Behauptungen zu überzeugen.<!-- A low speck like a comma stands between "gewesen" and "sein"; read as a blemish. -->
+    </p>
+    <p>
+        Dagegen wird die Richtigkeit derselben einleuchtend genug
+        gewesen sein, um das Fortlassen jeder Begründung bei Archimedes
+        zu erklären, wenn man sich in allen genannten Fällen die
+        Konstruktion von <m>ADE</m> auf dem von uns angegebenen mechanischen
+        Wege ausgeführt denkt.  So wird in <xref ref="ch12-figure-43" text="custom">Fig. 43</xref> die Möglichkeit,
+        noch eine von <m>AFG</m> verschiedene Linie <m>ADE</m> zu ziehen, wenn
+        <m>AFG</m> senkrecht auf <m>BC</m> steht und wenn <m>F</m> nicht die Mitte
+        dieser Sehne ist, daraus hervorgehen, daß eine Drehung der
+        <m>ADE</m> von <m>AFG</m> aus gegen den Mittelpunkt des Kreises sogar,
+        wenn <m>E</m> sich auf einer durch <m>G</m> zu <m>BC</m> gezogenen Parallelen
+        bewegen müßte, <m>DE</m> dahin bringen würde größere Werte als
+        <m>FG</m> anzunehmen, also um so mehr, wenn <m>E</m> sich auf dem
+        über einer solchen Parallelen liegenden Kreisbogen bewegt,
+        daß also <m>FG</m> nicht der Maximalwert ist.  Noch verständlicher
+        wird das Fortlassen einer Begründung bei Archimedes, wenn
+        man bedenkt, daß die Anerkennung des erwähnten Konstruktionsmittels
+        wahrscheinlich verbunden war mit der Aufstellung
+        einiger Regeln für die Diskussion von Aufgaben, die sich auf
+        diesem Wege lösen ließen.
+    </p>
+    <p>
+        Eine sehr bekannte Aufgabe, die Dreiteilung des Winkels,
+        ist sogar auf verschiedenen Wegen auf Einschiebung zurückgeführt
+        worden.  Die eine von diesen wird insofern <em>Archimedes</em>
+        zugeschrieben, als sie sich in einem der Sätze angegeben
+        findet, die uns durch die Araber unter dem Namen von
+        <q>Archimedes' Wahlsätzen</q> überliefert sind.  Der achte von
+        <!-- page 266 (PDF 283) -->
+        diesen<!-- Original: footnote 1 --><fn>
+        Archimedes, herausg. v. Heiberg, II, S. 437.</fn> sagt, daß wenn man auf der Verlängerung einer Sehne
+        <m>AB</m> eines Kreises ein dem Radius gleiches Stück <m>BC</m> abträgt,
+        und durch <m>C</m> den Durchmesser <m>CFE</m> zieht (<xref ref="ch12-figure-44" text="custom">Fig. 44</xref>), der Bogen
+        <m>BF</m> ein Drittel des Bogens <m>AE</m> wird.  Einerlei ob dieser Satz,
+        der sich leicht beweisen läßt, von
+        Archimedes herrührt oder nicht, der
+        Zweck desselben hat sicherlich in
+        der Anwendung bestanden, welche
+        arabische Schriftsteller von ihm
+        machen, nämlich in der Dreiteilung
+        des zu <m>AE</m> gehörigen Centriwinkels.
+        Diese ist also auf eine Einschiebung
+        zurückgeführt, nämlich durch <m>A</m> die
+        Linie <m>AC</m> so zu ziehen, daß das zwischen ihrem zweiten Schnittpunkte
+        <m>B</m> mit dem Kreise und ihrem Schnittpunkte <m>C</m> mit dem
+        Durchmesser <m>EF</m> abgeschnittene Stück <m>BC</m> eine gegebene Länge
+        erhält.
+    </p>
+    <!-- Original: Fig. 44 (set at the left of the text, which runs round it) -->
+    <figure xml:id="ch12-figure-44">
+        <caption/>
+        <image source="ch12-figure-44" width="40%">
+            <description>
+                <p>
+                    A circle with centre <m>D</m> and horizontal diameter <m>EF</m>, <m>E</m> at the left, extended
+                    beyond <m>F</m> to a point <m>C</m> outside the circle.  A line from <m>A</m>, at the top of the
+                    circle, runs down to <m>C</m>, cutting the circle again at <m>B</m>, above and a little to the
+                    left of <m>F</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Diese Einschiebung gehört als specieller Fall unter diejenigen,
+        welche im Buche über die Spiralen benutzt werden,
+        und die sich mittels der oben beschriebenen körperlichen Örter
+        lösen lassen.  <em>Pappus</em> sagt von diesen<!-- Original: footnote 2 --><fn>
+        Ausg. v. Hultsch, S. 298.</fn>, daß sie sich auch
+        auf viele andere körperliche Aufgaben anwenden lassen als
+        diejenigen, welche die Spirale betreffen; doch nennt er die
+        Dreiteilung des Winkels nicht besonders.  Dies ist etwas
+        auffallend, da er ausführlich über die beiden anderen Dreiteilungen
+        des Winkels berichtet, welche im Verlaufe dieses
+        Abschnittes Erwähnung finden werden.  Vielleicht könnte dies
+        darauf hindeuten, daß die Dreiteilung des Winkels, welche hier
+        dem Archimedes beigelegt wird, nicht griechisch ist, sondern
+        von den Arabern herrührt.  Abgesehen von der interessanten
+        Übereinstimmung mit den Voraussetzungen in der Schrift über
+        die Spiralen, ist hierauf kein großes Gewicht zu legen, da die
+        Behandlung doch ganz auf griechischem Grunde aufgebaut ist
+        und keinenfalls unrichtige Vorstellungen über das Verfahren
+        <!-- page 267 (PDF 284) -->
+        der Griechen erwecken kann.  Das sieht man am besten durch
+        Betrachtung der einen von den Lösungen derselben Aufgabe,
+        die nach Pappus' Mitteilungen von den alten griechischen
+        Schriftstellern herrührt und durch welche die Aufgabe auf
+        eine andere Einschiebung zurückgeführt wird.
+    </p>
+    <p>
+        Ist (<xref ref="ch12-figure-45" text="custom">Fig. 45</xref>) <m>ABC</m> der Winkel, an dem die Dreiteilung
+        vorgenommen werden soll, und <m>EBC</m> ein Drittel desselben,
+    </p>
+    <!-- Original: Fig. 45 -->
+    <figure xml:id="ch12-figure-45">
+        <caption/>
+        <image source="ch12-figure-45" width="60%">
+            <description>
+                <p>
+                    A long horizontal rectangle: <m>B</m> at the lower left, <m>C</m> a little to its right
+                    on the bottom side, <m>A</m> on the top side above <m>C</m>, <m>E</m> at the upper right, and
+                    <m>I</m> at the upper left above <m>B</m>.  <m>AC</m> is perpendicular to <m>BC</m>, and <m>AE</m>
+                    runs along the top.  A line from <m>B</m> to <m>E</m> cuts <m>AC</m> at <m>D</m>; its midpoint
+                    between <m>D</m> and <m>E</m> is <m>H</m>, joined to <m>A</m>.  <m>BA</m> is drawn, and from
+                    <m>C</m> a line parallel to <m>BE</m> runs up to <m>F</m> on the right side.  Dashed lines: the
+                    vertical through <m>B</m> up to <m>I</m>, <m>IA</m> along the top, the vertical on the right
+                    through <m>E</m>, <m>F</m>, <m>G</m>, and horizontals through <m>F</m> and through <m>D</m>
+                    to <m>G</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        ist ferner <m>AC \perp BC</m>, <m>AE \perp AC</m> und <m>H</m> die Mitte von <m>DE</m>,
+        so wird <m>\angle AHD = 2\angle AED = \angle ABH</m>, folglich <m>AB =
+        AH = DH = HE</m>.  Es kommt also darauf an durch <m>B</m> eine
+        Linie <m>BE</m> so zu ziehen, daß die Linien <m>AC</m> und <m>AE</m> auf derselben
+        ein Stück <m>DE = 2AB</m> abschneiden, oder, wenn man
+        die Aufgabe verallgemeinert, daß <m>DE</m> einen gegebenen Wert <m>k</m>
+        erhält.
+    </p>
+    <p>
+        Indem Pappus nun zeigt, wie diese Einschiebung sich durch
+        Kegelschnitte ausführen läßt, schreibt er ausdrücklich<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 272, 12<ndash/>14.</fn><!-- The line numbers "12-14" are set in smaller type. --> den
+        Alten dieselbe Lösung zu; aber es steht nichts der Annahme im
+        Wege, daß dieselbe Aufgabe früher, ja vielleicht noch zu derselben
+        Zeit, wo man die Auflösung durch Kegelschnitte kannte,
+        durch Reduktion<!-- Original: footnote 2 (it runs on to the foot of page 268) --><fn>
+        Proklus sagt (Ausg. v. Friedlein, S. 272) eigentlich, daß dies <em>entweder</em>
+        mit dieser Lösung <em>oder</em> mit der in Archimedes' Wahlsätzen enthaltenen
+        der Fall gewesen ist, wenn er berichtet, daß <em>Nikomedes</em>
+        den Winkel durch die Konchoide in drei gleiche Teile geteilt habe;
+        denn die Benutzung dieser Kurve ist ja nur eine Illustration der mechanisch
+        ausgeführten Einschiebung.  Daß gerade dem Nikomedes die
+        Ehre für diese Lösung zuerkannt wird, hat wohl zunächst seinen
+        Grund darin, daß er der Erfinder der Konchoide ist, und schließt es
+        nicht aus, daß dieselbe früher rein mechanisch ausgeführt sein kann.</fn> auf eine Einschiebung als bereits gelöst
+        <!-- page 268 (PDF 285) -->
+        betrachtet werden konnte.  Daß man überhaupt die Lösung
+        durch eine solche Einschiebung gesucht hat, das ist es, was
+        wir besonders hervorheben möchten.
+    </p>
+    <p>
+        Die von Pappus mitgeteilte Lösung durch Kegelschnitte
+        geht darauf aus den Punkt <m>F</m> zu bestimmen, wenn <m>CF</m> parallel
+        und gleich <m>DE</m> gezogen gedacht ist.  Da <m>DE</m> gleich <m>k</m> gegeben
+        ist, so ist ein geometrischer Ort für den Punkt <m>F</m> ein Kreis
+        mit dem Mittelpunkt <m>C</m> und dem Radius <m>k</m>.  Einen zweiten
+        Ort erhält man dadurch, daß, wie die Figur zeigt, Rechteck
+        <m>FI</m> = Rechteck <m>GB</m> = Rechteck <m>AB</m> ist, nämlich eine Hyperbel
+        durch <m>C</m> mit den Asymptoten <m>IE</m> und <m>IB</m>.
+    </p>
+    <p>
+        Auch die Konstruktion von zwei mittleren Proportionalen
+        ist, wie wir bei Pappus<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 58<ndash/>61 und 246<ndash/>251.</fn> sehen, auf eine Einschiebung zurückgeführt
+        worden.  Die hierzu dienende Konstruktion kann aus
+        folgender Analysis auf natürliche Weise hervorgegangen sein.
+        Aus <m>x^3 = a^2 b</m> erhält man
+        <md>
+            \frac{x^2}{a^2} = \frac{b}{x} = \frac{bx}{x^2} = \frac{b^2}{bx} = \frac{(x + 2b)^2}{4\left(x^2 + bx + \frac{1}{4}a^2\right)},
+        </md><!-- A dot is printed after the first "=" ("=."), read as a stray mark. -->
+        oder
+        <md>
+            \frac{x}{\left(\frac{a}{2}\right)} = \frac{x + 2b}{\sqrt{x^2 + bx + \frac{1}{4}a^2}}.
+        </md>
+        <m>\sqrt{x^2 + bx + \frac{1}{4}a^2}</m> läßt sich darstellen als Seite <m>KF</m> eines Dreiecks
+        <m>KFC</m> (<xref ref="ch12-figure-46" text="custom">Fig. 46</xref>), dessen andere Seiten <m>CK = x</m> und <m>CF
+        = \frac{a}{2}</m> sind, wenn die Projektion <m>CE</m> der letzten auf die Verlängerung
+        <!-- page 269 (PDF 286) -->
+        der ersten <m>\frac{b}{2}</m> ist.  Die Konstruktion des Dreiecks
+        <m>CEF</m> ist dann unabhängig von <m>x</m> oder von dem unbekannten
+        Punkte <m>K</m>.  Macht man <m>CH = 2b</m>, und zieht <m>CD</m> parallel <m>HF</m>,
+        so zeigt die gefundene Proportion, daß <m>DK = \frac{a}{2}</m>.  Der Punkt <m>K</m>
+        wird dann dadurch bestimmt, daß man von <m>F</m> aus <m>\frac{a}{2}</m> zwischen
+        die der Lage nach bekannten Linien <m>CD</m> und <m>BK</m> einschiebt.
+    </p>
+    <!-- Original: Fig. 46 (printed on page 268, below the paragraph above) -->
+    <figure xml:id="ch12-figure-46">
+        <caption/>
+        <image source="ch12-figure-46" width="60%">
+            <description>
+                <p>
+                    A horizontal line with the points <m>H</m>, <m>B</m> (a short tick), <m>E</m>, <m>C</m>, <m>K</m>
+                    from left to right.  Below it lies <m>F</m>, directly under <m>E</m>, with <m>FE</m> drawn
+                    perpendicular to the line.  <m>F</m> is joined to <m>H</m>, to <m>C</m> and to <m>K</m>, and from
+                    <m>C</m> a line parallel to <m>HF</m> runs down to <m>D</m> on <m>FK</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Da es sich hier um eine Aufgabe handelt, deren Lösung
+        durch Kegelschnitte auf viel einfacheren Wegen bereits gewonnen
+        war, so hat der Erfinder hier eine solche nicht beabsichtigt.
+        Pappus bezeichnet die angeführte Konstruktion auch als Beispiel
+        für die Anwendung von Nikomedes' Konchoide.  Da er aber ausdrücklich
+        dem <em>Nikomedes</em> die benutzte Reduktion zuschreibt,
+        so haben wir hier, wenn er darin Recht hat, kein Beispiel für
+        eine noch frühere mechanische Ausführung von Einschiebungen.
+    </p>
+    <p>
+        Wenn wir nun nicht nur von dieser körperlichen Einschiebung,
+        sondern auch von denen, welche Archimedes vor Nikomedes'
+        Zeit benutzt hat, annehmen, daß man es für ebenso
+        berechtigt gehalten hat dieselben mechanisch auszuführen wie
+        durch körperliche Örter, so liegt die Frage nahe, ob es nicht
+        noch weiter rückwärts eine Zeit gegeben habe, wo man eine
+        solche mechanische Ausführung für gleichberechtigt mit der
+        Konstruktion durch Zirkel und Lineal gehalten hat, wo man
+        sich also, wenn eine Aufgabe sich nur auf eine Einschiebung
+        zurückführen ließ, hiermit begnügte ohne zu fragen, ob
+        dieselbe sich nicht auch mittels Zirkel und Lineal lösen lasse.
+        Eine Andeutung darüber, daß dies wirklich der Fall gewesen
+        ist, finde ich in einer Stelle des ältesten uns erhaltenen geometrischen
+        Fragments, nämlich in <em>Eudemus'</em> Bericht über
+        <em>Hippokrates'</em> Quadratur der Möndchen.  Wenn wir uns an
+        den von Simplicius' Zusätzen befreiten Text in der Form halten,
+        wie P. <em>Tannery</em><!-- Original: footnote 1 --><fn>
+        <pubtitle>Mémoires de l'Académie de Bordeaux</pubtitle>, 2me série, T. V, S. 219 und 222.</fn> denselben giebt, so wird durch einen
+        Punkt <m>B</m> auf einer Kreisperipherie (<xref ref="ch12-figure-47" text="custom">Fig. 47</xref>) eine Linie gezogen,
+        <!-- page 270 (PDF 287) -->
+        auf der zwischen dem zweiten Schnittpunkt <m>E</m> mit der Kreisperipherie
+        und dem Schnittpunkt <m>Z</m> mit einer gegebenen, auf
+        dem Durchmesser durch <m>B</m> senkrecht stehenden Sehne ein
+        Stück <m>EZ</m> von gegebener Länge
+        abgeschnitten wird.  Daß an dieser
+        Stelle nichts darüber gesagt wird,
+        wie man diese Konstruktion auszuführen
+        habe, hat wohl kaum
+        etwas zu bedeuten, da in dem
+        vorhergehenden Satze bei Eudemus
+        eine andere Konstruktion erwähnt
+        ist, nämlich die eines Trapezes
+        mit gegebenen Seiten, gleichfalls
+        ohne daß etwas über die Ausführung
+        der Konstruktion angegeben wird.  Dagegen stütze ich
+        mich auf die Thatsache, auf welche P. <em>Tannery</em> aufmerksam
+        macht, daß nämlich Eudemus, <em>nachdem</em> die Strecke <m>EZ</m>
+        mittels der erwähnten Einschiebung eingetragen ist, die Punkte
+        <m>B</m> und <m>Z</m> verbindet.  Bei der Erklärung dieses Umstandes
+        bleibe ich nicht mit Tannery bei der Annahme stehen, daß
+        man bereits damals solche ebenen Einschiebungen einer selbständigen
+        Behandlung unterworfen habe.  Diese Behandlung
+        würde hier nämlich nicht wohl in etwas anderem haben bestehen
+        können, als <mdash/> wie Tannery auch annimmt <mdash/> in einer
+        Bestimmung der Strecken <m>BE</m> und <m>BZ</m> mittels Flächenanlegung<!-- Original: footnote 1 --><fn>
+        Wenn Tannery die hier angeführte Stelle als Beweis dafür benutzt,
+        daß man zu Hippokrates' Zeit die geometrische Auflösung quadratischer
+        Gleichungen kannte, so wird ihre Beweiskraft hinfällig, sobald
+        man meine Anschauung teilt; in der Annahme aber, daß Hippokrates
+        diese Gleichung kannte und seine Einschiebung also mittels Zirkel
+        und Lineal ausführen <em>konnte</em>, stimme ich ganz mit Tannery überein.
+        <mdash/> Für den ferneren Gebrauch, den Tannery von dieser Konstruktion
+        gemacht wissen will, halte ich dieselbe mit <em>Allmann</em> für ganz überflüssig;
+        denn daß Winkel <m>KZB</m> stumpf ist, ergiebt sich am einfachsten
+        daraus, daß sein Nebenwinkel <m>EZK</m> spitz sein muß; derselbe liegt
+        nämlich in einem Dreieck einer Seite gegenüber, die nicht die größte
+        ist, denn im vorliegenden Falle ist <m>EZ = EK\sqrt{\frac{3}{2}}</m>.</fn>;
+        dann aber erscheint es mir am wahrscheinlichsten, daß man
+        <!-- page 271 (PDF 288) -->
+        die ganze Linie <m>BZE</m> auf <em>einmal</em> in die Figur hineingezeichnet
+        haben würde.  Bei der mechanischen Ausführung einer Einschiebung,
+        wie ich sie angegeben habe, kann ich mir dagegen
+        leichter denken, daß man in der Regel nur das Stück der
+        geraden Linie gezeichnet hat, welches eine gegebene Länge
+        haben sollte, so daß der Zeichenstift dem Lineal nur zwischen
+        den beiden abgesetzten Marken gefolgt ist.  Mag man nun darüber
+        auch denken wie man will, jedenfalls spricht das frühe
+        selbständige Auftreten von Einschiebungen für die Anschauung,
+        die ich hier aufgestellt habe.
+    </p>
+    <!-- Original: Fig. 47 (printed on page 270, at the left of the text, which runs round it) -->
+    <figure xml:id="ch12-figure-47">
+        <caption/>
+        <image source="ch12-figure-47" width="40%">
+            <description>
+                <p>
+                    A circle with centre <m>K</m> and a horizontal diameter ending at <m>B</m> on the right.
+                    A vertical chord stands on this diameter between <m>K</m> and <m>B</m>, in its upper half.
+                    A line from <m>B</m> runs up to the left, meeting the chord at <m>Z</m> and the circle again at
+                    <m>E</m>, upper left.  <m>KE</m> and <m>KZ</m> are drawn.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Nun gehen allerdings die Mehrzahl der übrigen Bestrebungen,
+        von denen uns etwas bekannt ist, stets darauf aus andere
+        Konstruktionen an Stelle der mechanischen Einschiebungen zu
+        setzen: so hat sich <em>Apollonius</em> in den beiden verlorenen
+        Büchern über <foreign xml:lang="el">νεύσεις</foreign> mit solchen Einschiebungen beschäftigt<!-- Original: footnote 1 --><fn>
+        Siehe Pappus, Ausg. v. Hultsch, S. 670<ndash/>673.</fn>,
+        die sich mittels Zirkel und Lineal ausführen lassen, und für
+        eine solche führt Pappus auch ein bemerkenswertes Beispiel
+        von <em>Heraklitus</em><!-- Original: footnote 2 --><fn>
+        Ausg. v. Hultsch, S. 782.  Seine Einschiebung werden wir bald genauer
+        besprechen.</fn> an.  Solche Arbeiten finden aber eben ihre
+        beste Erklärung, wenn man annimmt, daß die unbedingte Bevorzugung
+        des Gebrauchs von Zirkel und Lineal, die wir jedenfalls
+        bei Euklid finden, nicht uralt ist, sondern etwa erst von
+        der Zeit Platos herrührt.  Dann mußte man die Konstruktionen,
+        die früher mittels mechanischer Einschiebungen ausgeführt
+        wurden, ändern, und dies konnte oft dadurch geschehen, daß
+        man die früher gefundene Einschiebung unmittelbar durch die
+        bevorzugten Instrumente ausführte.  Die Untersuchung und Umformung
+        der ebenen Einschiebungen war um so nötiger, wenn,
+        wie wir annehmen, noch einige Zeit verging, bevor man die
+        unmittelbare mechanische Ausführung der nicht ebenen Einschiebungen
+        planmäßig und überall, wo es möglich war, durch
+        die Kegelschnitte ersetzte.  Die Gefahr sich einer falschen Benutzung
+        der Mittel schuldig zu machen wurde dadurch um so
+        größer.
+    </p>
+    <!-- page 272 (PDF 289) -->
+    <p>
+        Es ist jedoch wahrscheinlich, daß man in <em>Euklids</em> und
+        <em>Apollonius'</em> Jahrhundert, in welchem immer bessere Hülfsmittel
+        zur Auflösung von Aufgaben durch Kegleschnitte geschaffen
+        wurden, jede sich hierfür als brauchbar darbietende Aufgabe
+        als Material zur Entwicklung und Einübung solcher Konstruktionen
+        benutzte.  War dies der Fall, so haben die Einschiebungen,
+        welche man bei der Lösung bekannter Aufgaben benutzte
+        oder welche in Archimedes' Schriften vorkamen, willkommene
+        Beispiele abgegeben.  Dadurch kann man sich aber leicht
+        daran gewöhnt haben, die Lösungen durch Kegelschnitte, die
+        durch ihre ausgedehntere Anwendbarkeit und ihren systematischen
+        Charakter besonders ansprechend wirken mußten, als
+        das in theoretischer Beziehung allein berechtigte Mittel gegenüber
+        solchen Aufgaben zu betrachten, die sich überhaupt auf
+        diesem Wege und nicht mittels Zirkel und Lineal lösen ließen;
+        diese Auffassung finden wir bei <em>Pappus</em> ausgesprochen.
+    </p>
+    <p>
+        Daß man für solche Aufgaben, von denen man mechanische
+        Auflösungen besaß, einer Lösung durch Kegelschnitte
+        eine theoretische Bedeutung beilegte, hatte in der That auch
+        gewichtige Gründe.  Diese Bedeutung liegt namentlich in der
+        Forderung, die man an die vollständige Lösung einer vorgelegten
+        Aufgabe stellte, daß dieselbe nämlich von einem <em>Diorismus</em>
+        begleitet sein sollte, der <mdash/> wie wir S. 21<!-- XREF: ch1, page 21 (PDF 38), the paragraph introducing the Diorismus --> gezeigt haben <mdash/> wenigstens
+        die Angabe der Grenzen enthalten mußte, innerhalb
+        deren eine Aufgabe lösbar war, und der gewiß in der Regel
+        auch den Zweck hatte die Fälle abzugrenzen, in denen die
+        Aufgabe eine größere oder geringere Anzahl von Lösungen
+        haben konnte.  Bei synthetischen Darstellungen wurde der Diorismus
+        vor der eigentlichen Lösung aufgestellt; denn diese durfte
+        man nicht mit solchen Werten der gegebenen Größen in Angriff
+        nehmen, die auf Unmöglichkeiten führten.  Wie großes
+        Gewicht man auf Diorismen legte, geht daraus hervor, daß
+        Apollonius in den Vorreden zu seinen Kegelschnitten stets die
+        Bedeutung seiner neuen Sätze für die Bildung von Diorismen
+        hervorhebt.
+    </p>
+    <p>
+        Daß wir uns nun damit haben begnügen können, dem
+        Archimedes mechanische Einschiebungen im Buche über die
+        <!-- page 273 (PDF 290) -->
+        Spiralen beizulegen, beruht darauf, daß er durch einfache Überlegungen,
+        die an diese Einschiebungen angeknüpft waren, alles
+        das erhalten konnte, was er in dem vorliegenden Falle benutzen
+        mußte.  Gleichfalls konnte man irgend ein beliebiges Hülfsmittel
+        zur Dreiteilung des Winkels benutzen, da man, ganz
+        unabhängig von dem für die Konstruktion eingeschlagenen
+        Wege, wußte, daß diese Aufgabe sich immer lösen lasse und
+        <mdash/> wenn dieselbe nicht in der Weise wie in der neueren Zeit
+        erweitert wird <mdash/> nur éine Auflösung habe.
+    </p>
+    <p>
+        Wenn man dagegen weitere Anwendungen derselben Einschiebungen
+        machen wollte, so ließ es sich nicht vermeiden,
+        daß man auf Aufgaben stieß, deren Aflösbarkeit davon abhing,
+        ob diese Einschiebungen sich überhaupt als möglich erwiesen.
+        Dann war eine hierauf bezügliche Untersuchung, die namentlich
+        in einer Bestimmung der Maxima und Minima für die
+        zwischen die beiden Linien eingeschobene Strecke bestehen
+        mußte, notwendig, bevor man zu solchen Anwendungen überging.
+        Diese Untersuchung ist von rein theoretischer Art und
+        mußte in Übereinstimmung mit der geometrischen Form der
+        Algebra der Griechen an die Untersuchung der Kurven angeschlossen
+        werden, deren Berührung die gesuchten Grenzfälle
+        bestimmte.  Hierzu ließ sich das Studium der Konchoide und
+        ihrer Tangenten benutzen, aber noch besser eine Lösung durch
+        Kegelschnitte, und die Anwendung der bekannten Eigenschaften
+        dieser ließ erkennen, wann eine Berührung eintreten mußte.
+    </p>
+    <p>
+        Will man nun bei der ersten der hier erwähnten Einschiebungen
+        (<xref ref="ch12-figure-48" text="custom">Fig. 48</xref>, in der die Buchstaben dieselbe Bedeutung
+        haben wie in <xref ref="ch12-figure-43" text="custom">Fig. 43</xref>, nur nehmen wir nicht mehr <m>k = FG</m>)
+        den Maximalwert der zwischen die Sehne und den Kreisbogen
+        eingeschobenen Strecke <m>DE = k</m> bestimmen, so wird man
+        hierfür die bereits gegebene Lösung durch die Parabel <m>BPC</m>,
+        dargestellt durch
+        <!-- Original: (1), the second display so numbered in this chapter -->
+        <md>
+            <mrow xml:id="ch12-eq-3" number="yes">ky = c^2 - x^2</mrow>
+        </md>
+        und die gleichseitige Hyperbel <m>AP</m>, dargestellt durch
+        <!-- Original: (2), the second display so numbered in this chapter -->
+        <md>
+            <mrow xml:id="ch12-eq-4" number="yes">y^2 = (a - x)^2 + b^2</mrow>
+        </md>
+        benutzen können, und dann kommt es darauf an, wenn <m>a</m>, <m>b</m>
+        <!-- page 274 (PDF 291) -->
+        und <m>c</m> als gegeben betrachtet werden, <m>k</m> so zu bestimmen, daß
+        der erste von diesen Kegelschnitten zur Berührung mit dem
+        zweiten gelangt.
+    </p>
+    <!-- Original: Fig. 48 -->
+    <figure xml:id="ch12-figure-48">
+        <caption/>
+        <image source="ch12-figure-48" width="60%">
+            <description>
+                <p>
+                    The circle of Fig. 43 with the horizontal chord <m>BC</m>, extended to the left to <m>Q</m>.
+                    On the chord lie <m>F</m>, <m>D</m> and the midpoint <m>R</m>; <m>A</m> lies on the arc
+                    below <m>F</m>, and a line from <m>A</m> through <m>D</m> meets the circle at <m>E</m>, upper
+                    right.  A parabola opening upward passes through <m>B</m> and <m>C</m>, with its vertex
+                    <m>G</m> below <m>R</m>; a hyperbola branch with vertex <m>A</m> touches it at <m>P</m>, below
+                    <m>D</m>.  The tangent at <m>P</m> runs from <m>Q</m> down to <m>S</m> on the vertical through
+                    <m>R</m>; <m>PT</m> is horizontal, with <m>T</m> on that vertical, and <m>DP</m> and
+                    <m>FA</m> are vertical.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Nennen wir den Berührungspunkt <m>P</m> und nehmen wir an,
+        daß die Tangente in diesem Punkte die feste Sehne <m>BC</m> im
+        Punkte <m>Q</m> schneidet, während <m>D</m> die Projektion des Punktes <m>P</m>
+        auf <m>BC</m> bezeichnet, so muß
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch12-eq-5" number="yes">DF\cdot FQ = b^2</mrow>
+        </md>
+        sein, da beide Halbaxen der Hyperbel gleich <m>b</m> sind.  Aus der
+        Gleichung der Parabel, aus den ähnlichen Dreiecken der Figur
+        und aus dem Umstande, daß der Scheitelpunkt <m>G</m> der Parabel
+        die Mitte zwischen dem Schnittpunkt <m>S</m> der Tangente mit der
+        Axe und der Projektion <m>T</m> des Berührungspunktes <m>P</m> auf diese
+        ist, ergiebt sich ferner, daß
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch12-eq-6" number="yes">\frac{BR^2}{PT^2} = \frac{RG}{TG} = \frac{\frac{1}{2}RD + DQ}{\frac{1}{2}PT}.</mrow>
+        </md>
+        Führen wir nun in <xref ref="ch12-eq-5"/> und <xref ref="ch12-eq-6"/> dieselben Bezeichnungen ein,
+        die wir in den Gleichungen <xref ref="ch12-eq-3"/> und <xref ref="ch12-eq-4"/> der Kurven benutzt
+        haben, und setzen wir <m>FQ = z</m>, so sieht man, daß dieselben
+        die Formen
+        <!-- Original: (3') -->
+        <md>
+            <mrow xml:id="ch12-eq-7" number="yes">(a - x)z = b^2</mrow>
+        </md>
+        und
+        <!-- Original: (4') -->
+        <md>
+            <mrow xml:id="ch12-eq-8" number="yes">x(2a - x + 2z) = c^2</mrow>
+        </md>
+        <!-- page 275 (PDF 292) -->
+        annehmen.  Errichtet man ferner im Punkte <m>D</m> senkrecht auf <m>BC</m>
+        eine Ordinate von der Größe <m>z = FQ</m>, so werden die Gleichungen
+        <xref ref="ch12-eq-5"/> und <xref ref="ch12-eq-6"/><!-- Printed "(3) und (4)", without primes. --> zwei Hyperbeln darstellen.  Der Punkt <m>D</m>
+        von <m>BC</m>, durch den die möglichst große Linie <m>DE</m> gehen soll,
+        wird dann die Projektion des Schnittpunktes dieser Hyperbeln
+        auf <m>BC</m> sein.  Die Hyperbel <xref ref="ch12-eq-8"/><!-- Printed "(4')". --> läßt sich auch mit der Parabel
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="ch12-eq-9" number="yes">2az = x^2 - 2ax + 2b^2 + c^2</mrow>
+        </md>
+        vertauschen.
+    </p>
+    <p>
+        Wenn man auch zwischen die Verlängerungen der Sehne
+        <m>BC</m> und den Kreisbogen <m>BAC</m> Strecken von der Länge <m>k</m>
+        einschieben will, die <mdash/> entweder selbst oder nach ihrer Verlängerung
+        <mdash/> durch <m>A</m> gehen, so muß man dafür den zweiten
+        Ast der Hyperbel <xref ref="ch12-eq-4"/> benutzen, der von den Alten als eine
+        Kurve für sich betrachtet wurde.  Dieser schneidet die Parabel
+        immer in zwei Punkten, giebt also keine Veranlassung zu Grenzbestimmungen.
+    </p>
+    <p>
+        Vertauscht man die Linie <m>BC</m> mit einer Geraden, die den
+        Kreis nicht schneidet, so hat man die Gleichung <xref ref="ch12-eq-3"/> der Parabel
+        mit einer Gleichung von der Form
+        <md>
+            x^2 + c^2 = ky
+        </md>
+        zu vertauschen.  Der Diorismus, der in diesem Falle auf die
+        Bestimmung von einem Minimum oder von zwei Minima und
+        einem Maximum hinausläuft, läßt sich dann mittels derselben
+        Sätze durchführen, die in dem Falle, den wir ausführlich
+        behandelt haben, benutzt wurden.
+    </p>
+    <p>
+        Die Diorismen enthalten allerdings für beide Lagen der
+        geraden Linie Lösungen von neuen körperlichen Aufgaben.
+        Für die erste Lage besteht diese Aufgabe jedoch nur in der
+        Bestimmung einer solchen Grenze, deren Existenz, ebenso wie
+        ihre Eigenschaft als Maximum, sich erkennen läßt durch direkte
+        Betrachtung der vorgelegten Einschiebung selbst; sie kann also
+        keinen neuen Diorismus veranlassen.  Dagegen bedarf für die
+        zweite Lage die neue körperliche Aufgabe eines Diorismus.
+        Hat man diesen Fall überhaupt behandelt und die Gleichunge
+        <xref ref="ch12-eq-5"/> und <xref ref="ch12-eq-9"/> (mit <m>-c^2</m> statt <m>+c^2</m>) benutzt, so muß der zugehörige
+        Diorismus nahe verwandt gewesen sein mit dem, welcher
+        zu Archimedes Kugelteilung gehört.
+    </p>
+    <!-- page 276 (PDF 293) -->
+    <p>
+        Nachdem wir also gesehen haben, was eine Behandlung
+        der von <em>Archimedes</em> benutzten Einschiebung durch Kegelschnitte
+        in sich begreifen mußte, wenn sie den Forderungen
+        an Vollständigkeit, die überall in den aus der besten Zeit
+        herrührenden Schriften erfüllt sind, genügen sollte, so wollen
+        wir für einen Augenblick zu der Frage zurückkehren, ob nicht
+        Archimedes aus dem Grunde, weil eine solche Behandlung zu
+        seiner Zeit bekannt war, sich so kurz ausdrücken durfte, wie
+        er gethan hat, und ob er sich nicht doch, entgegen unserer
+        Annahme, die Einschiebung durch Kegelschnitte ausgeführt
+        dachte.  Wenn der Hülfssatz, der die Dreiteilung des Winkels
+        auf <em>dieselbe</em> Einschiebung zurückführt, von ihm herrühren
+        sollte, so könnte die wiederholte Benutzung derselben Einschiebung
+        hierauf hindeuten.  Bei der Durchführung des Diorismus
+        haben wir auch nur solche Sätze über Kegelschnitte angewandt,
+        die vor Archimedes' Zeit bekannt waren, und wenn auch die
+        Darstellung der verschiedenen Fälle und der Beweise dafür,
+        daß man wirklich ein Maximum oder Minimum erhielt, weitläufig
+        gewesen sein muß, so kann dieselbe trotzdem recht wohl
+        in einem von <em>Aristäus'</em> fünf Büchern über körperliche Örter
+        Platz gefunden haben.
+    </p>
+    <p>
+        Indessen wird unser Nachweis, daß dasjenige, was durch
+        eine Lösung durch Kegelschnitte erreicht werden sollte, vor
+        allem die Bestimmung des Grenzwertes der eingeschobenen
+        Strecke <m>k</m> war, auch gezeigt haben, daß Archimedes für diese
+        gar keine Verwendung gehabt hat.  Selbst in dem Falle, wo
+        die Strecke <m>k</m> zwischen die Sehne selbst und den Bogen eingeschoben
+        werden soll, wo sich also denken läßt, daß dieselbe
+        zu groß sein könnte, vergleicht er sie nicht mit dem
+        Maximalwerte, wie es eine möglichst unmittelbare Anwendung
+        einer vorhergehenden vollständigen Untersuchung erfordern
+        würde, sondern er führt besondere Gründe an, weshalb das
+        Maximum in dem vorliegenden Falle nicht erreicht sein kann,
+        und die Richtigkeit dieser Gründe ist leichter einzusehen ohne
+        eine Behandlung durch Kegelschnitte als mit einer solchen.
+        Wir halten deshalb an unserer Ansicht fest, daß kein Grund
+        für die Annahme vorliege, Archimedes habe <mdash/> einerlei ob die
+        <!-- page 277 (PDF 294) -->
+        Behandlung seiner Einschiebung durch Kegelschnitte vor oder
+        nach seiner Zeit ausgeführt worden ist <mdash/> eine Anwendung
+        von Kegelschnitten im Sinne gehabt, da ihm diese nicht den
+        geringsten Nutzen gewährte.
+    </p>
+    <p>
+        <em>Pappus</em><!-- Original: footnote 1 --><fn>
+        Vergl. die <xref ref="ch12-fn-hultsch-270" text="custom">Anmerkung zu Beginn dieses Abschnittes</xref>.</fn> sieht die Sache anders an.  Zu seiner Zeit war
+        die Benutzung von Kegelschnitten für Aufgaben, welche sich
+        durch diese lösen ließen, zu einer principiellen Forderung
+        geworden, und zwar unabhängig von den bestimmten Zielen,
+        die man ursprünglich auf diesem Wege zu erreichen suchte.
+        Pappus betrachtet es deshalb als etwas selbstverständliches,
+        daß Archimedes eine körperliche Einschiebung nicht benutzen
+        darf ohne sie durch Kegelschnitte auszuführen; anderenfalls
+        würde er Grund zu einer noch weiter gehenden Beschuldigung
+        haben, als die ist, welche er nun wirklich erhebt.  Da nun
+        aber der Satz, welcher bewiesen werden soll, sich ganz ohne
+        Benutzung der genannten Einschiebung beweisen läßt, so kann
+        er in diesem ein Beispiel für die Anwendung von Kegelschnitten
+        bei Konstruktionen erblicken, bei denen Kegelschnitte entbehrt
+        werden können.  Doch ist es nicht ganz korrekt, wenn Pappus
+        so spricht, als ob er damit ein Beispiel für die Ausführung
+        einer ebenen Konstruktion durch Kegelschnitte anführe, da die
+        benutzte Hülfskonstruktion selbst körperlich ist und von ihm
+        als körperlich anerkannt wird.  Daß aber diese Konstruktion
+        entbehrt werden kann, wird dadurch ersichtlich, daß die Behauptung
+        über ihre Möglichkeit, worauf es allein ankommt,
+        recht wohl, wie wir gesehen haben, ohne die Benutzung von
+        Kegelschnitten bewiesen worden sein kann.  Ließ man dann
+        den Beweis hierfür als ein Glied in dem Beweise des Satzes
+        über Spiralen, um dessen willen die erwähnte Einschiebung
+        eingeführt wird, auftreten, so kann man zu Pappus' Zeit ganz
+        vermieden haben über diese letztere zu sprechen.  Gleichzeitig
+        kann man diesen Beweis vereinfacht haben<!-- Original: footnote 2 (it runs on to the foot of page 278) --><fn>
+        Ein Beweis für den Satz über Spiralen, bei dem die körperliche Einschiebung
+        vermieden wird, der also derjenige sein kann, an den Pappus
+        gedacht hat, ist von P. Tannery aufgestellt (<pubtitle>Mémoires de la Société de
+        Bordeaux</pubtitle>, 2me série, T. V, S. 49).</fn>.
+    </p>
+    <!-- page 278 (PDF 295) -->
+    <p>
+        Indessen sind die verschiedenen Angaben von Pappus für uns
+        von Wichtigkeit, weil man aus denselben entnehmen kann, daß
+        man Archimedes' Einschiebungen später wenigstens durch Kegelschnitte
+        behandelt hat.  Wenn jemand eine Gesamtdarstellung
+        dieser Behandlung gegeben hat, so <em>muß</em> er nach Art der
+        Griechen die Diorismen mit angeführt haben; diese würden
+        dann etwa auf dem von uns bezeichneten Wege ausgeführt
+        worden sein.  Daß die Diorismen mit angeführt worden sind,
+        ist um so wahrscheinlicher, da sie die eigentliche Ausbeute
+        der Behandlung durch Kegelschnitte sein mußten.  Sollte man
+        denselben Weg eingeschlagen haben, der hier benutzt ist, aber
+        zugleich unter irgend einer Form dieselbe Bedingungsgleichung
+        in <m>x</m> für ein Maximum, die man durch Elimination von <m>z</m>
+        zwischen den Gleichungen <xref ref="ch12-eq-5"/> und <xref ref="ch12-eq-6"/><!-- Printed "(3) und (4)", without primes. --> erhält, gebildet haben,
+        so würde hier ein neues Beispiel, außer den im <xref ref="ch11" text="custom">vorhergehenden
+        Abschnitt</xref> angeführten, vorliegen für die Bildung einer kubischen
+        Gleichung und die Behandlung derselben durch Kegelschnitte.
+    </p>
+    <p>
+        Bei der zweiten Einschiebung, deren Ausführung durch
+        Kegelschnitte wir von Pappus gelernt haben, sind die festen
+        Linien, zwischen welche eine gegebene Strecke eingeschoben
+        werden soll, beide gerade.  Dieselbe wurde allerdings nur
+        (<xref ref="ch12-figure-45" text="custom">Fig. 45</xref>) in einem bestimmten Falle ausgeführt; die angegebene
+        Konstruktion läßt sich aber immer anwenden.  Nehmen wir
+        also an (<xref ref="ch12-figure-49" text="custom">Fig. 49</xref>, in der die Buchstaben dieselbe Bedeutung
+        haben wie in <xref ref="ch12-figure-45" text="custom">Fig. 45</xref>), daß die Einschiebung zwischen den Geraden
+        <m>AC</m> und <m>AE</m> vorgenommen werden soll, und daß <m>B</m>
+        der feste Punkt ist; zunächst konstruiert man das Parallelogramm
+        <m>AIBC</m>; die eingeschobene Linie <m>BDE</m> muß dann
+        der Linie <m>CF</m> parallel sein, die <m>C</m> mit dem Punkte <m>F</m> verbindet,
+        in dem der um <m>C</m> als Mittelpunkt mit der gegebenen Länge
+        der eingeschobenen Strecke <m>DE = k</m> als Radius beschriebene
+        Kreis die durch <m>C</m> gehende Hyperbel mit den Asymptoten
+        <m>IE</m> und <m>IB</m> schneidet.  Die beiden Schnittpunkte zwischen
+        <!-- page 279 (PDF 296) -->
+        dem Kreise und dem Hyperbelast, der durch <m>C</m> geht, geben
+        solche eingeschobene Strecken <m>DE</m>, deren Verlängerungen durch
+        <m>B</m> gehen.  Die beiden Einschiebungen werden für alle Werte
+        von <m>k</m> möglich sein.<!-- Small specks stand between "B" and "gehen" and between "von" and "k"; read as blemishes. -->
+    </p>
+    <!-- Original: Fig. 49 -->
+    <figure xml:id="ch12-figure-49">
+        <caption/>
+        <image source="ch12-figure-49" width="55%">
+            <description>
+                <p>
+                    A large circle about <m>C</m>, cut by a horizontal line through <m>E'</m>, <m>I</m>, <m>A</m>,
+                    <m>E</m>.  Two parallel lines slope up to the right, one through <m>B</m> and <m>I</m>, the
+                    other through <m>D'</m>, <m>C</m>, <m>D</m> and <m>A</m>.  One branch of a hyperbola runs
+                    from <m>C</m> out to <m>F</m> on the circle at the right; the other branch, at the upper left,
+                    meets the circle at <m>F'</m>.  <m>BDE</m> and <m>CF</m> are parallel, and so are
+                    <m>BD'E'</m> and <m>CF'</m>; <m>BC</m> is drawn.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Will man dagegen eine Strecke <m>D'E'</m> von der gegebenen
+        Länge <m>k</m> einschieben, welche selbst durch <m>B</m> geht, so muß man
+        dafür auf dieselbe Weise einen Schnittpunkt <m>F'</m> zwischen demselben
+        Kreise und dem zweiten Ast derselben Hyperbel benutzen.
+        Ob man hier 2, 1 oder 0 Auflösungen<!-- Original: footnote 1 --><fn>
+        Im Falle der Dreiteilung eines Winkels erhält man sehr leicht die eine
+        dieser Auflösungen, die aber mit der Dreiteilung nichts zu thun hat.</fn> erhält, beruht
+        darauf, ob die gegebene Strecke größer, gleich oder kleiner ist
+        als die von <m>C</m> an den zweiten Hyperbelast gezogene Normale.
+        Wie die Konstruktion einer Normale von einem gegebenen
+        Punkt an einen Kegelschnitt auszuführen ist, zeigt Apollonius,
+        wie wir im <xref ref="ch13" text="custom">folgenden Abschnitt</xref> sehen werden, im fünften
+        Buche.  Die vorliegende allgemeine Aufgabe, deren Behandlung
+        die Griechen, wie wir annehmen dürfen, kaum auf die Fälle
+        beschränkt haben werden, in denen dieselbe für die Dreiteilung
+        des Winkels benutzt wird, kann also eine von denen sein, auf
+        deren Diorismus Apollonius sein fünftes Buch angewandt wissen
+        will.  Der Diorismus dieser Aufgabe läßt sich übrigens auch
+        auf eine kubische Gleichung zurückführen und kann vielleicht
+        durch Anschließung an eine andere Lösung früher auf anderem
+        <!-- page 280 (PDF 297) -->
+        Wege behandelt worden sein (vergl. unseren <xref ref="ch14" text="custom">vierzehnten Abschnitt</xref>).
+    </p>
+    <p>
+        Außer durch die exakte Bestimmung des Minimums der
+        Strecke, welche in demselben Winkel, in dem der gegebene
+        Punkt liegt, zwischen die gegebenen Geraden eingeschoben
+        wird, zeigt die Lösung dieser Aufgabe durch Kegelschnitte ihre
+        Bedeutung auch dadurch, daß sie überhaupt ein deutliches
+        Bild von den Veränderungen in der Länge giebt, denen die
+        eingeschobene Strecke unterworfen ist.  Doch ist die theoretische
+        Bedeutung derselben hiermit nicht erschöpft.  Mit dieser selben
+        Aufgabe ist nämlich ein wichtiges Beispiel dafür verknüpft,
+        daß man bemüht war <em>solche Fälle zu entdecken, in denen
+        Aufgaben, zu deren Lösung im allgemeinen Kegelschnitte
+        erforderlich sind, sich mittels Zirkel und
+        Lineal lösen lassen</em>.  Da nun das Studium der allgemeinen
+        Lösung durch Kegelschnitte das beste Mittel gewährt solche
+        Fälle zu entdecken, so ist es ziemlich wahrscheinlich, daß man
+        wirklich diesen Weg eingeschlagen hat.
+    </p>
+    <p>
+        Die notwendige und ausreichende Bedingung dafür, daß
+        die Schnittpunkte zweier Kegelschnitte, die nicht so verschiedenartig
+        sind, daß die sie bestimmende Gleichung reducibel wird,
+        sich mittels Zirkel und Lineal finden lassen, ist die, daß
+        die Bestimmungsgleichung für die drei Punkte, welche dieselben
+        Polaren mit Beziehung auf beide Kegelschnitte haben,
+        reducibel ist, oder daß einer von diesen drei Punkten sich
+        unabhängig von den beiden anderen bestimmen läßt.  Daß
+        diese Bedingung notwendig ist, haben die Griechen gewiß nicht
+        beweisen können.  Lag dagegen ein solcher Fall vor, so
+        konnte die Möglichkeit einer Bestimmung durch Zirkel und
+        Lineal oder durch successive geometrische Lösung von zwei
+        Gleichungen zweiten Grades ihrer Aufmerksamkeit nicht entgehen.
+        Besonders auffallend muß dies für sie in den <mdash/> nach
+        unserer Auffassung hierher gehörigen <mdash/> Fällen gewesen sein,
+        wo entweder die Kegelschnitte denselben Mittelpunkt haben,
+        oder die Verbindungslinie der Mittelpunkte parallele Sehnen in
+        den beiden Kegelschnitten halbiert.  Daß man auf solche Mittel,
+        welche nützlich sein konnten um zu erkennen, daß eine Aufgabe,
+        <!-- page 281 (PDF 298) -->
+        die anfänglich körperlich zu sein schien, in Wirklichkeit
+        eben war, aufmerksam war, dürfen wir mit Sicherheit aus
+        Pappus' strengen Aussprüchen gegen die Lösung ebener Aufgaben
+        durch Kegelschnitte schließen.
+    </p>
+    <p>
+        Der letzte der angeführten Fälle, in denen die Reduktion
+        auf die Benutzung von Zirkel und Lineal möglich ist, tritt
+        offenbar bei der oben ausgeführten Einschiebung zwischen zwei
+        gerade Linien ein, wenn der feste Punkt <m>B</m> (<xref ref="ch12-figure-49" text="custom">Fig. 49</xref>) auf einer
+        von den Halbierungslinien der Winkel zwischen diesen Geraden
+        liegt; denn das Parallelogramm <m>AIBC</m> wird dann ein Rhombus,
+        also wird auch der Mittelpunkt <m>C</m> des bei der Konstruktion
+        benutzten Kreises auf der Halbierungslinie eines der Winkel
+        zwischen den Asymptoten der Hyperbel liegen müssen.  Indessen
+        besitzen wir doch nur in einem einzelnen hierher gehörigen
+        Falle eine positive Angabe darüber, daß die Griechen die Einschiebung
+        mittels Zirkel und Lineal ausgeführt haben, wenn
+        nämlich die gegebenen Geraden zugleich rechte Winkel bilden,
+        <m>AIBC</m> also ein Quadrat wird.
+    </p>
+    <p>
+        Um auf einfache Weise zu der hierzu dienenden Konstruktion
+        zu gelangen, die Pappus einem <em>Heraklitus</em> beilegt, können
+        wir (<xref ref="ch12-figure-50" text="custom">Fig. 50</xref>, in der alle Buchstaben dieselbe Bedeutung haben
+        wie in <xref ref="ch12-figure-45" text="custom">Fig. 45</xref> und <xref ref="ch12-figure-49" text="custom">49</xref>) dieselben Hülfslinien benutzen, welche
+        zu der Konstruktion durch Kegelschnitte
+        führten, und <m>EF</m> und <m>BC</m>
+        verlängern, bis sie sich in <m>K</m>
+        schneiden.  Das rechtwinklige Dreieck
+        <m>CFK</m> über der eingeschobenen
+        Strecke <m>CF = k</m> als Hypotenuse
+        ist ähnlich dem Dreieck <m>BDC</m> und,
+        wenn <m>CG \perp BD</m>, auch ähnlich dem Dreieck <m>BCG</m> über der
+        Hypotenuse <m>BC = a</m>.  Die Summe der Dreiecke <m>CFK</m> und
+        <m>BCG</m> läßt sich durch ein Dreieck von derselben Gestalt darstellen,
+        wenn man <m>EL</m> senkrecht auf <m>BE</m> in <m>E</m> zieht und
+        <m>CF</m> verlängert, bis sie diese Senkrechte in <m>M</m> schneidet.  Die
+        Figur zeigt dann nämlich, daß <m>\triangle ELK = \triangle BDC</m> und
+        <m>\triangle EFM = \triangle CDG</m>.  Durch Subtraktion erhält man also,
+        daß Viereck <m>FMLK = \triangle BCG</m>.  Es ergiebt sich mithin,
+        <!-- page 282 (PDF 299) -->
+        daß <m>\triangle CFK + \triangle BCG = \triangle CLM</m>, oder, da diese ähnlich
+        sind, daß
+        <md>
+            k^2 + a^2 = CL^2.
+        </md>
+        Hieraus wird <m>CL</m> bestimmt, und dann bestimmt ein Kreis mit
+        dem Durchmesser <m>BL</m> den Punkt <m>E</m>.
+    </p>
+    <!-- Original: Fig. 50 (printed on page 281, at the right of the text, which runs round it) -->
+    <figure xml:id="ch12-figure-50">
+        <caption/>
+        <image source="ch12-figure-50" width="45%">
+            <description>
+                <p>
+                    A long rectangle whose left part <m>IACB</m> is a square: <m>I</m>, <m>A</m>, <m>E</m> along the
+                    top, <m>B</m>, <m>C</m>, <m>K</m>, <m>L</m> along the bottom, with <m>IB</m> and <m>AC</m>
+                    vertical.  <m>BE</m> cuts <m>AC</m> at <m>D</m>; <m>CG</m> is the perpendicular from <m>C</m>
+                    to <m>BD</m>.  From <m>C</m> a line parallel to <m>BE</m> runs to <m>F</m> on the vertical
+                    <m>EK</m> and on to <m>M</m> on <m>EL</m>, which is perpendicular to <m>BE</m> at <m>E</m>
+                    and meets the bottom line at <m>L</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Diese elegante und einfache Relation zwischen <m>k</m>, <m>a</m> und
+        <m>CL</m> gehört <mdash/> wenigstens unmittelbar <mdash/> nur dem Falle an,
+        wo die gegebenen Geraden rechte Winkel mit einander bilden;
+        aber es ist keineswegs unwahrscheinlich, daß sie entstanden
+        ist als ein Mittel, um eine Konstruktion, von der man im voraus
+        wußte, daß sie sich mittels Zirkel und Lineal ausführen lasse,
+        noch weiter zu vereinfachen.  Die Ausführbarkeit kann dann
+        auf die zuerst angedeutete Weise gefunden sein, die den allgemeinen
+        Fall, wo der Winkel zwischen den gegebenen Geraden
+        beliebig ist, in sich begreift.  Dies scheint mir viel wahrscheinlicher
+        als die Annahme, daß die Entdeckung dieser ebenen
+        Konstruktion zufällig sein sollte; denn wenn man dieselbe
+        Aufgabe nur mittels rein elementar-geometrischer Hülfsmittel
+        behandelt, so liegt die Entdeckung, daß sie eben ist, ziemlich
+        fern.  Pappus' Beweis ist offenbar rein <em>a posteriori</em> und enthält
+        deshalb keinerlei Angaben darüber, wie Heraklitus' Satz
+        zuerst gefunden worden ist.
+    </p>
+    <p>
+        Wie groß die Übereinstimmung zwischen dem Gebrauch,
+        den die Alten nach meiner Meinung von ihren Lösungen durch
+        Kegelschnitte gemacht haben müssen, und der algebraischen
+        Behandlung der neueren Zeit ist, geht daraus hervor, daß
+        <em>Descartes</em> im dritten Buche seiner <pubtitle>Geometrie</pubtitle> gerade im Satz
+        von Heraklitus ein vortreffliches Beispiel findet für die <em>Anwendung
+        der algebraischen Auflösung</em> der Gleichung vierten
+        Grades auf die Entdeckung solcher Fälle, in denen solche irreducible
+        Gleichungen sich allein durch Quadratwurzeln lösen
+        lassen, und wo also die hiervon abhängigen Konstruktionen
+        eben sind.  Dies wird, wie sich ergiebt, dadurch erreicht, daß
+        die kubische Hülfsgleichung reducibel wird.  Im Gegensatz
+        hierzu nimmt Descartes im Anschluß an Pappus' synthetischen
+        Beweis an, daß die Alten ganz zufällig auf diese ebene Konstruktion
+        gestoßen seien und dann ebenso zufällig den Gedanken
+        <!-- page 283 (PDF 300) -->
+        gefaßt hätten dieselbe dadurch zu behandeln, daß sie die
+        Länge von <m>CL</m> suchten, die scheinbar mit der Aufgabe nichts
+        zu thun hat.  Wir dagegen haben die von Heraklitus herrührende
+        Relation mit der allgemeinen Aufgabe, die durch Kegelschnitte
+        gelöst wird, verglichen, und daraus geht hervor, daß
+        die Alten <em>nicht nur</em> direkte Mittel besaßen, um zu entdecken,
+        daß Aufgaben, wie die von Heraklitus, eben seien, <em>sondern
+        auch</em> Geduld, um die ebene Konstruktion auf eine möglichst
+        einfache Form zu reducieren.
+    </p>
+    <p>
+        Der Fall, wo die von <em>Archimedes</em> benutzte Einschiebung
+        sich mittels Zirkel und Lineal ausführen läßt, nämlich der,
+        wo der feste Punkt einer von den Endpunkten des Durchmessers
+        ist, der senkrecht auf der gegebenen Geraden steht,
+        könnte auch durch Betrachtung der mittels Kegelschnitte bewerkstelligten
+        Lösung der Aufgabe gefunden sein.  In dem
+        angeführten Falle erhalten nämlich die hierzu dienende Hyperbel
+        und Parabel dieselbe Axe.  Daß die Aufgabe eben ist in
+        diesem Falle, in welchem, wie wir sahen, schon Hippokrates
+        die Einschiebung benutzte, ergiebt sich indessen so leicht, daß
+        man einen solchen Weg nicht eingeschlagen zu haben braucht,
+        um es zu finden.
+    </p>
+    <p>
+        Obgleich wir uns in diesem Abschnitt sonst nur mit Einschiebungen
+        beschäftigt haben, so wollen wir doch, da wir
+        hierbei außer der Dreiteilung des Winkels, die vielleicht dem
+        Archimedes angehört, die eine der antiken Dreiteilungen durch
+        Kegelschnitte, welche Pappus mitteilt, angeführt haben, die
+        Gelegenheit benutzen auch die andere anzuführen<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 280 ff.</fn>.  Wegen
+        dieser Dreiteilung hat man den im <xref ref="ch10" text="custom">zehnten Abschnitt</xref> (S. 211<!-- XREF: ch10, page 211 (PDF 228), the locus of the vertex of a triangle on a fixed base with one base angle double the other -->)
+        erwähnten Ort für die Spitze eines Dreiecks mit fester Grundlinie
+        bestimmt, wenn der eine von den Winkeln an der Grundlinie
+        doppelt so groß ist wie der andere.  Ist nun die Grundlinie
+        Sehne eines Kreisbogens, der in drei gleiche Teile geteilt
+        werden soll, so wird der Schnittpunkt dieses Bogens mit dem
+        angeführten Ort, der eine Hyperbel ist, einer von den gesuchten
+        Teilpunkten.
     </p>
 </chapter>
