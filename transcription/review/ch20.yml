@@ -1,0 +1,3 @@
+entry: ch20
+decisions: []
+summary: "Both reviewers (claude, codex) checked PDF pages 449-472 and reported no findings, and there is no findings-checks.yml; nothing to settle, so source/entries/ch20.ptx is unchanged."

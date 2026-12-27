@@ -1,8 +1,987 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 20. Archimedes' Bestimmungen von Flächen, Rauminhalten und Schwerpunkten -->
+<!-- Printed heading: "Zwanzigster Abschnitt." with the subtitle below it in sans-serif type, ending in a full stop. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; book titles are <pubtitle>.  Raised ordinal endings ("5ten") are written on the line. -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Archimedes' Bestimmungen von Flächen, Rauminhalten und Schwerpunkten</title>
+
+    <!-- page 432 (PDF 449) -->
     <p>
-        Not yet transcribed (printed pages 432-455).
+        Wie bekannt benutzten die Alten den sogenannten <em>Exhaustionsbeweis</em>
+        um Resultate sicher zu stellen, die man
+        jetzt durch Infinitesimalrechnung findet.  Zu allen Zeiten hat
+        man die exakte Strenge dieser Beweisart bewundert, und ich
+        brauche dieselbe deshalb hier nicht nachzuweisen.  Wenn man
+        gleichzeitig über die große Beschwerlichkeit derselben geklagt
+        hat, so muß man bedenken, daß diejenigen, welche in unseren
+        Tagen die Principien der Infinitesimalrechnung mit ausreichender
+        Gründlichkeit darlegen wollen, auch nicht sonderlich leichter
+        davon kommen, ja zum Teil genau dieselben Betrachtungsarten
+        benutzen, welche dem Exhaustionsbeweise zu Grunde liegen<!-- Original: footnote 1 --><fn xml:id="ch20-fn-duhamel">
+        Man vergleiche z. B. die ausführliche Einleitung zu <em>Duhamel</em>,
+        <pubtitle>Éléments de Calcul infinitésimal</pubtitle>.</fn>.
+        Der Gebrauch jedoch, den die Alten von ihm machen, wird
+        dadurch beschwerlicher, daß sie den ganzen Beweis bei jeder
+        einzelnen Anwendung wiederholen, während die entsprechenden
+        Betrachtungen jetzt dazu dienen, ein für allemal die allgemeinen
+        Methoden zu begründen, die sich dann <em>hinterher</em> ohne die
+        in diesem Beweise liegende große Vorsicht anwenden lassen.
+    </p>
+    <p>
+        Dieser wichtige Unterschied, der zeigt, daß Untersuchungen
+        über Infinitesimalgrößen nicht zu einem Hülfsmittel entwickelt
+        waren, welches in Jedermanns Hand brauchbar war, kann
+        indessen kein großes Hindernis für diejenigen Mathematiker
+        <!-- page 433 (PDF 450) -->
+        abgegeben haben, welche auf diesem Gebiete Sicherheit genug
+        besaßen, um die einzelnen Anwendungen der erwähnten Beweisführung
+        machen zu können.  Diese konnten nicht zweifelhaft
+        sein, welche Voraussetzungen erfüllt werden mußten, damit
+        derselbe Beweis in gegebenen Fällen durchgeführt werden konnte.
+        Da dieser Beweis selbst einen rein demonstrativen und gar
+        keinen deduktiven Charakter hat, so ist es weniger wesentlich,
+        ob man denselben vor oder nach der Anwendung derjenigen
+        Zerlegungen und Transformationen führt, mit deren
+        Hülfe das Resultat gefunden wird: ob man, wie jetzt, diese
+        Zerlegungen erst benutzt, nachdem man zu Anfang der Infinitesimalrechnung
+        die Beweise für ihre Anwendbarkeit geführt
+        hat, oder ob man, wie es im Altertum der Fall gewesen sein
+        muß, damit beginnt, mit ihrer Hülfe Resultate und Gründe für
+        diese Resultate aufzusuchen, und sich dabei stets dessen bewußt
+        bleibt, was erforderlich ist, um hinterher den vollständigen formalen
+        Beweis aufzustellen.
+    </p>
+    <p>
+        Dasjenige also, wonach wir in Übereinstimmung mit dem
+        Zweck dieser ganzen Arbeit fragen müssen, sind nicht die
+        Formen des Exhaustionsbeweises, sondern der Umfang, in dem
+        die Alten die eben berührten deduktiven Hülfsmittel kannten
+        und benutzten, die der Art nach ganz mit denen übereinstimmen,
+        welche wir in unserer Infinitesimalrechnung benutzen.
+        Was wir davon finden, würde <mdash/> wenn wir von der damit
+        verwandten Proportionslehre im 5ten Buche Euklids absehen <mdash/>
+        unter die <em>Bestimmung von Tangenten</em>, unter die <em>Anwendung
+        konvergenter unendlicher Reihen</em> und unter
+        die <em>Anwendung von Integrationen</em> gehören, selbstverständlich
+        jedoch ohne daß die beiden letzten Begriffe aufgestellt
+        worden wären.
+    </p>
+    <p>
+        Für die Benutzung der Infinitesimalmethode zur <em>Bestimmung
+        von Tangenten</em> haben wir in dieser Arbeit keine
+        Verwendung, da diese Bestimmung hinsichtlich der Kegelschnitte,
+        wie wir (S. 81 ff.<!-- XREF: ch3, page 81 (PDF 98), the determination of tangents from the diorism of the quadratic equation -->) gesehen haben, auf den Diorismus der quadratischen
+        Gleichung gegründet wurde.  Wir haben ferner nachgewiesen,
+        wie andere Aufgaben über Berührung und über die
+        Bestimmung von Maximis und Minimis bei den Alten auch an
+        <!-- page 434 (PDF 451) -->
+        die Diorismen körperlicher Aufgaben angeschlossen wurden.
+        Bei <em>Archimedes</em> findet man dagegen eine Bestimmung einer
+        Tangente, nämlich der Tangente einer Spirale, welche sehr
+        genau mit der Art und Weise übereinstimmt, wie die Differentialrechnung
+        Tangenten an Kurven, die auf Polarkoordinaten
+        bezogen sind, bestimmt.  Hier ist indessen durchaus nicht von
+        etwas allgemeinem die Rede, und der große Apparat, den die
+        exakte Beweisführung verlangt, erhält nur diese eine Anwendung
+        in der uns überlieferten griechischen Geometrie.
+    </p>
+    <p>
+        Größeres Interesse beansprucht die mit der jetzigen vollkommen
+        gleichartige Anwendung des Hülfsmittels, welches wir
+        <em>konvergente unendliche Reihen</em> nennen, auf unter einander
+        verschiedene Untersuchungen.  Hierhin gehören bei <em>Euklid</em>
+        (XII, 2 und 5) die Beweise dafür, daß die Flächen zweier
+        Kreise sich wie die Quadrate der Radien, und zwei dreiseitige
+        Pyramiden mit derselben Höhe sich wie die Grundflächen verhalten.
+        Die vollkommene Übereinstimmung zwischen den Beweisen,
+        die wahrscheinlich von <em>Eudoxus</em> herrühren, ebensowohl
+        wie die unmittelbare Zusammenstellung von Anwendungen auf
+        verschiedenen Gebieten zeigen, daß man sich vollkommen bewußt
+        war, daß die beiden Beweise auf demselben Princip
+        aufgebaut sind.  Dieses Princip, das jedoch nicht ausgesprochen
+        wird, läßt sich nach moderner Ausdrucksweise vollkommen
+        genau folgendermaßen ausdrücken: wenn zwei Reihen von
+        Näherungswerten, die in einem konstanten Verhältnis stehen,
+        bestimmte Grenzwerte haben, so stehen diese in demselben
+        Verhältnis.  Diese Beweise, unter welche wir die Beweise für
+        Satz 1 nebst 3 und 4 desselben Buches mit einbegriffen denken
+        wollen, haben den Zweck, einmal in jedem der beiden Fälle
+        die Richtigkeit dieses gemeinschaftlichen Princips zu zeigen,
+        und zweitens den vollkommen exakten Nachweis zu führen,
+        daß alle Voraussetzungen, namentlich das Konvergieren gegen
+        die angegebenen Grenzen, wirklich vorhanden sind.
+    </p>
+    <p>
+        Im ersten Falle werden die Näherungswerte der Kreise
+        durch einbeschriebene Polygone dargestellt, deren Seitenzahl
+        beständig verdoppelt wird.  Wenn man will, so kann man
+        dieselben als Reihen betrachten, deren Glieder die Summen
+        <!-- page 435 (PDF 452) -->
+        der Dreiecke sind, welche bei jeder neuen Verdoppelung hinzugefügt
+        werden müssen.  Jeder Kreis wird dann in Wirklichkeit
+        als die Summe der unendlichen Reihe betrachtet, welche
+        man erhält, wenn man die Verdoppelung der Seitenzahl bis
+        ins Unendliche fortsetzt.
+    </p>
+    <p>
+        Diese Betrachtungsweise wird direkter auf die dreiseitigen
+        Pyramiden angewandt.  Jede von diesen wird nämlich in 2
+        Pyramiden und 2 Prismen zerlegt, alle mit einer Grundfläche,
+        die ein Viertel der Grundfläche oder einer Seitenfläche der
+        gegebenen Pyramide beträgt, und mit der halben dazu gehörigen
+        Höhe.  Werden die neuen Pyramiden, die den gegebenen
+        ähnlich sind, wieder auf dieselbe Weise zerlegt, so
+        entstehen vier neue Prismen mit halb so großen Längendimensionen
+        wie die beiden ersten.  Die nächste Zerlegung giebt
+        wieder 8 Prismen u. s. w.  Da nun ausdrücklich der Beweis
+        dafür geführt wird, daß bei Fortsetzung des Verfahrens das an
+        der Pyramide Fehlende kleiner gemacht werden kann als jede
+        gegebene Grenze, so wird die Pyramide wirklich durch eine
+        <mdash/> wie wir sagen <mdash/> konvergente unendliche Reihe dargestellt,
+        deren Glieder aus den Summen der Prismen gebildet werden,
+        welche bei jeder neuen Zerlegung des Restes entstehen.  Der
+        Beweis, daß die Pyramiden den Grundflächen proportional
+        sind, beruht auf der Proportionalität der einander entsprechenden
+        Glieder der beiden Reihen, welche die Pyramiden
+        darstellen.
+    </p>
+    <p>
+        Obgleich <em>Euklid</em> sich mit dieser Anwendung der Reihen
+        begnügt und für die weitere Bestimmung des Inhaltes einer
+        Pyramide die bekannte Teilung eines dreiseitigen Prismas in
+        drei Pyramiden benutzt, so kann es doch wegen des Vergleichs
+        mit der einen Bestimmung, welche <em>Archimedes</em> für die Fläche
+        eines Parabelsegmentes giebt, von Interesse sein anzuführen, daß
+        die zur Darstellung einer Pyramide benutzte Reihe, wenn man
+        nur die im voraus bekannten Sätze über Prismen benutzt, folgende
+        geometrische Reihe wird:
+        <md>
+            \Pi\left(\frac{1}{4} + \frac{1}{4^2} + \frac{1}{4^3} + \ldots\right),
+        </md>
+        wo <m>\Pi</m> ein Prisma mit derselben Grundfläche und Höhe wie die
+        <!-- page 436 (PDF 453) -->
+        Pyramide bedeutet.  Dieselbe unendliche Reihe benutzt und
+        summiert <em>Archimedes</em>.
+    </p>
+    <p>
+        Das Volumen der Pyramide ließe sich auch auf eine Weise
+        bestimmen, die mit der, durch welche <em>Archimedes</em> den
+        Schwerpunkt des Parabelsegmentes findet, Ähnlichkeit hat.
+        Dann müßte man zuerst aus der hier angewandten Auflösung
+        geschlossen haben, daß es zwischen den Pyramiden und Prismen
+        mit derselben Grundfläche und Höhe, welche bei der
+        Zerlegung entstehen, ein konstantes Verhältnis giebt.  Nennt
+        man dieses <m>x</m>, so erhält man offenbar
+        <md>
+            x = \tfrac{1}{4} + \tfrac{1}{4}x \quad\text{oder}\quad x = \tfrac{1}{3}.
+        </md>
+    </p>
+    <p>
+        Unter den die <em>Parabelsegmente</em> betreffenden Bestimmungen,
+        welche ich durch diese Bemerkungen vorbereitet habe,
+        ist diejenige, welche sich auf die Fläche des Parabelsegmentes
+        bezieht, die zweite von denen, welche sich in <em>Archimedes'</em>
+        Schrift über die <pubtitle>Quadratur der Parabel</pubtitle> [18<ndash/>24] finden.
+        Archimedes selbst nennt sie die <em>geometrische</em> im Gegensatz
+        zu der sogenannten <em>mechanischen</em>, die, wie er selbst sagt,
+        ihn zuerst zum Ziele führte, die wir aber erst hinterherher besprechen
+        wollen.<!-- "hinterherher" as printed (line 9 of p. 436, PDF 453) -->
+    </p>
+    <p>
+        In das Segment <m>ABC</m> (<xref ref="ch20-figure-74" text="custom">Fig. 74</xref>) wird das Dreieck <m>ABC</m>
+        beschrieben, dessen Spitze <m>B</m> auf dem zur Sehne <m>AC</m> gehörigen
+        Durchmesser <m>BD</m> liegt.  In die abgeschnittenen Segmente werden
+        Dreiecke <m>AEB</m> und <m>BFC</m> von gleicher Beschaffenheit beschrieben;
+        <m>EG</m> und <m>FH</m> sind die entsprechenden Abschnitte
+        der Durchmesser.  Da <m>DA = 2IE</m> ist, wo <m>IE</m> die zum Durchmesser
+        <!-- page 437 (PDF 454) -->
+        <m>BD</m> gehörige Ordinate von <m>E</m> bedeutet, so ergiebt sich,
+        daß <m>BI = \frac{1}{4}BD</m>, mithin <m>EG = ID - \frac{1}{2}BD = \frac{1}{4}BD</m>.  Ebenso
+        ist <m>FH = \frac{1}{4}BD</m>, woraus wiederum folgt, daß
+        <md>
+            \triangle AEB + \triangle BFC = \tfrac{1}{4}\triangle ABC.
+        </md>
+        Beschreibt man nun wieder in jedes der vier Segmente <m>AE</m>,
+        <m>EB</m>, <m>BF</m> und <m>FC</m> ein Dreieck von gleicher Beschaffenheit, so
+        wird jedes von ihnen <m>\frac{1}{8}</m> von jedem der eben erwähnten, ihre
+        Summe also gleich <m>\left(\frac{1}{4}\right)^2 . \triangle ABC</m>.  Fährt man auf diese Weise
+        fort, so wird jedesmal die Summe der neuen Dreiecke ein
+        Viertel von der Summe der eben vorher benutzten werden.
+        Es wird also
+        <md>
+            \text{Segment } ABC = \left(1 + \frac{1}{4} + \frac{1}{4^2} + \ldots\right)\triangle ABC = \frac{4}{3}\triangle ABC.
+        </md>
+        Es bedarf kaum der Erwähnung, daß Archimedes bei Anwendung
+        höherer Grenzen einen exakten Beweis dafür führt, daß
+        die Reihe gegen die beiden Werte konvergiert, deren Gleichheit
+        auf diesem Wege gefunden wird.
+    </p>
+    <!-- Original: Fig. 74 (set across the text block between the two parts of the sentence above, on p. 436) -->
+    <figure xml:id="ch20-figure-74">
+        <caption/>
+        <image source="ch20-figure-1" width="50%">
+            <description>
+                <p>
+                    A parabolic segment cut off by the horizontal chord <m>AC</m>, with vertex <m>B</m> at the top.
+                    The diameter <m>BD</m> runs slanting from <m>B</m> down to the midpoint <m>D</m> of <m>AC</m>.
+                    The triangle <m>ABC</m> is inscribed, and in the two segments left over the triangles <m>AEB</m>
+                    and <m>BFC</m>, with <m>E</m> and <m>F</m> on the parabola.  <m>EF</m> is drawn parallel to
+                    <m>AC</m>, meeting <m>BD</m> at <m>I</m>; <m>EG</m> and <m>FH</m>, parallel to <m>BD</m>, end
+                    at <m>G</m> on <m>AB</m> and <m>H</m> on <m>BC</m>, and <m>GH</m> meets <m>BD</m> at <m>O</m>.
+                    On <m>BD</m> are marked, from top to bottom, <m>I</m>, <m>K</m>, <m>N</m>, <m>O</m>,
+                    <m>S</m> and <m>T</m>.  <m>E</m> and <m>F</m> are also joined to <m>A</m> and <m>C</m>
+                    by the sides of the smaller triangles.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Diese Bestimmung beruht der Hauptsache nach darauf,
+        daß die Zerlegung des Parabelsegmentes in Dreiecke vollkommen
+        unabhängig von dessen eigener Gestalt und Größe ist.
+        Diese Bemerkung gilt indessen nicht nur für die Größenverhältnisse
+        der successiven Dreiecke, sondern auch, mit Rücksicht
+        auf die Beziehungen, welche bei Schwerpunktsbestimmungen
+        in Betracht kommen, für ihre gegenseitige Lage.  Der Schwerpunkt
+        des Dreiecks <m>ABC</m> teilt die Linie <m>BD</m> nach einem ganz
+        bestimmten Verhältnis, nämlich <m>2:1</m>; nach demselben Verhältnis
+        teilen die Schwerpunkte der gleich großen Dreiecke
+        <m>AEB</m> und <m>BFC</m> die Linien <m>EG</m> und <m>FH</m>.  Der Schwerpunkt
+        für die Summe dieser Dreiecke fällt auf <m>BD</m> und teilt diese
+        Linie nach einem ganz bestimmten Verhältnis.  Da ferner das
+        Verhältnis zwischen den Flächen von <m>\triangle ABC</m> und von <m>\triangle AEB
+        + \triangle BFC</m> ein bestimmtes ist, so teilt auch der Schwerpunkt
+        für die Summe aller 3 Dreiecke <m>BD</m> nach einem ganz bestimmten
+        Verhältnis.  Dasselbe ist der Fall, wenn man die
+        vier Dreiecke hinzufügt, die in die Segmente <m>AE</m>, <m>EB</m>, <m>BF</m>, <m>FC</m>
+        beschrieben werden, ferner wenn man die acht folgenden hinzufügt
+        <!-- page 438 (PDF 455) -->
+        u. s. w.  Der Schwerpunkt, der sich auch dadurch bestimmen
+        läßt, daß man die einbeschriebene Figur in Trapeze
+        zerlegt, deren Grundlinien <m>AC</m> parallel sind, wird sich auf <m>BD</m>
+        mehr und mehr von <m>D</m> entfernen; aber das Verhältnis, nach
+        dem derselbe <m>BD</m> teilt, hängt ausschließlich davon ab, wie
+        weit man in der Hinzufügung von Dreiecken geht, und ist
+        unabhängig von der Beschaffenheit des Parabelsegmentes, von
+        dem man ausgegangen ist.  Da man in der Hinzufügung von
+        Dreiecken so weit gehen kann, wie man will, so ergiebt sich,
+        daß <em>der Schwerpunkt eines Parabelsegmentes auf
+        dessen Durchmesser liegt</em>, und daß <em>die Stücke, in
+        welche die Durchmesserabschnitte zweier Parabelsegmente
+        von den Schwerpunkten der Segmente
+        geteilt werden, proportional sind</em>.
+    </p>
+    <p>
+        Ist <m>S</m> der Schwerpunkt des Parabelsegmentes <m>ABC</m> und
+        wird <m>BD</m> von <m>GH</m> in <m>O</m> geschnitten, so wird nach dem eben
+        angegebenen Hülfssatz der Schwerpunkt <m>N</m> für die Summe der
+        Segmente <m>AEB</m> und <m>BFC</m> bestimmt durch <m>ON = \frac{1}{4}DS</m>, da
+        wie oben bewiesen <m>GE = HF = \frac{1}{4}DB</m>.  Ist ferner <m>T</m> der
+        Schwerpunkt des Dreiecks <m>ABC</m>, so muß
+        <md>
+            TS = \tfrac{1}{3}SN
+        </md>
+        sein, da das Dreieck <m>ABC</m> dreimal so groß ist wie die Summe
+        der kleinen Segmente.  Setzt man nun <m>DS = x</m> und <m>DB = c</m>,
+        so erhält man, da <m>DT = \frac{1}{3}c</m> und <m>DO = \frac{1}{2}c</m>,
+        <md>
+            <mrow>x - \tfrac{1}{3}c = \tfrac{1}{3}\left(\tfrac{1}{2}c - x + \tfrac{1}{4}x\right) = \tfrac{1}{6}c - \tfrac{1}{4}x = \tfrac{1}{12}c - \tfrac{1}{4}\left(x - \tfrac{1}{3}c\right),</mrow>
+            <mrow>\text{woraus}\qquad x - \tfrac{1}{3}c = \tfrac{1}{15}c,</mrow>
+            <mrow>x = \tfrac{2}{5}c, \quad\text{oder}\quad \frac{BS}{SD} = \tfrac{3}{2};</mrow>
+        </md>
+        dadurch ist <m>S</m> bestimmt.
+    </p>
+    <p>
+        Diese algebraische Bestimmung ist eine möglichst treue
+        Wiedergabe von Archimedes' eigener Bestimmung, die sich in
+        seinem zweiten Buche über das Gleichgewicht ebener Figuren
+        [8] findet.  Nur sind bei ihm wie gewöhnlich die Abstände
+        von verschiedenen Punkten der Linie <m>BD</m> aus gerechnet.  So
+        führt Archimedes, statt den Ausdruck <m>\frac{1}{3}\left(\frac{1}{2}c - x + \frac{1}{4}x\right)</m>, der ja
+        nur eine andere Form für <m>\frac{1}{3}SN</m> ist, in <m>\frac{1}{6}c - \frac{1}{4}x</m> umzuformen,
+        <!-- page 439 (PDF 456) -->
+        einen Punkt <m>K</m> auf der Linie <m>BD</m> in die Figur ein, der dadurch
+        bestimmt ist, daß <m>BK = \frac{1}{3}BD</m>, also <m>KO = \frac{1}{6}BD</m>, <m>KN =
+        \frac{1}{6}c - \frac{1}{4}x</m> oder <m>SN = 3NK</m>.
+    </p>
+    <p>
+        Auch den Gedankengang, der Archimedes zu dem vorhergenannten
+        Hülfssatz geführt hat, glaube ich genau so wiedergegeben
+        zu haben, wie derselbe sich teils aus der Verwendung,
+        die Archimedes von ihm macht, teils aus der vorangehenden
+        Beweisreihe [2<ndash/>7] ergiebt.  Eine direkte Darstellung der Beweisreihe
+        würde nicht dasselbe geleistet haben; denn einmal
+        hat Archimedes wie gewöhnlich nicht die Absicht gehabt in
+        dieser den leitenden Gedankengang darzustellen, welcher der
+        Beweisführung vorangehen mußte, sondern er hat auf unanfechtbare
+        Weise das dadurch gewonnene Resultat beweisen
+        wollen, und zweitens muß der Text hier eine grobe Entstellung
+        erfahren haben.  Derselbe nennt und beweist in Wirklichkeit
+        nicht den von uns angeführten schönen Hülfssatz, welcher
+        hinterher in der oben wiedergegebenen schließlichen Bestimmung
+        des Schwerpunktes benutzt wird, sondern nur den Satz, daß
+        die Schwerpunkte zweier <em>ähnlichen</em> Parabelsegmente ihre
+        Durchmesserabschnitte in proportionale Teile teilen.  Es liegt
+        auf der Hand, daß ein Schriftsteller, der den allgemeinen Satz
+        über zwei <em>beliebige</em> Parabelsegmente kennt und anzuwenden
+        versteht, nicht geglaubt haben kann sich mit dem über zwei
+        ähnliche Parabelsegmente begnügen zu dürfen.  Die Unfruchtbarkeit
+        desselben springt in die Augen, wenn man bedenkt, daß
+        die Schwerpunkte von zwei beliebigen ähnlichen ebenen Figuren
+        ebensowohl einander homolog sind.  Die angeführten Beweise
+        des ausgesprochenen Satzes passen nicht auf beliebige ähnliche
+        Figuren, sind aber in allem wesentlichen auf zwei ganz beliebige
+        Parabelsegmente anwendbar.
+    </p>
+    <p>
+        Man muß deshalb annehmen, <em>entweder</em> daß diese
+        Beweise in Wirklichkeit von Archimedes für zwei beliebige
+        Parabelsegmente geführt worden sind, daß aber seine Ausdrücke,
+        Behauptungen und Figuren von einem ängstlichen
+        Herausgeber, der nicht die Tragweite seiner Begründung und
+        deren spätere Anwendung verstand, so verändert wurden, daß
+        nur noch von ähnlichen Segmenten die Rede war, <em>oder</em> daß
+        <!-- page 440 (PDF 457) -->
+        ein wichtiger Teil des Textes ausgefallen ist<!-- Original: footnote 1 --><fn xml:id="ch20-fn-heiberg-204">
+        Im überlieferten Texte, Heibergs Ausgabe, Bd. II, S. 204, 2,<!-- the line number "2" is printed in small figures --> wird, was
+        hier vollkommen überflüssig ist, vorausgesetzt, daß der Satz, welcher
+        in der ganzen Beweisreihe für ähnliche Segmente bewiesen wird, für
+        zwei gleich große, aber nicht ähnliche Segmente bekannt sei.  Vielleicht
+        könnte dieser Umstand darauf hindeuten, daß Archimedes zu
+        dem allgemeinen Satze dadurch gelangt ist, daß er den Satz zuerst für
+        gleich große und darauf für ähnliche Segmente bewies.  So wie diese
+        Stelle hier steht, ist sie ein fernerer Beweis für die Mißhandlung, die
+        der ursprüngliche Text erlitten haben muß.</fn>.  Dieser <em>kann</em>
+        übrigens sehr wohl ganz kurz gewesen sein und die Bemerkung
+        enthalten haben, daß <em>dieselben</em> Beweise, welche für ähnliche
+        Parabelsegmente geführt waren, sich auch für beliebige Parabelsegmente
+        führen ließen.  Archimedes beginnt nämlich durchgehends
+        mit den mehr speciellen Fällen und schließt seine
+        allgemeine Begründung an diese an.
+    </p>
+    <p>
+        Wir wollen uns nicht bei Archimedes' Bestimmung des
+        Schwerpunktes eines zwischen zwei Parallelen abgeschnittenen
+        Parabelstreifens aufhalten.  Das Interesse nämlich, welches sich
+        hieran knüpft, ist, wenn der Schwerpunkt des Segmentes erst
+        bestimmt ist, wesentlich statischer und algebraischer Natur.
+    </p>
+    <p>
+        Während die letzgenannte<!-- as printed --> Untersuchung keine absolute
+        Übereinstimmung mit der modernen Benutzung unendlicher
+        Reihen darstellt, stimmen die bei <em>Archimedes</em> vorkommenden
+        Bestimmungen von Flächen und Volumina durch Zerlegung in
+        Teile, die <em>alle</em> beliebig klein werden können, vollkommen genau
+        mit der Berechnung derselben durch <em>Integration</em> überein.  Daß
+        die Anzahl der Teile so groß gemacht werden kann, daß die
+        Summe ihrer Abweichungen von Größen, deren Summe man berechnen
+        kann, kleiner wird als eine beliebige gegebene Grenze,
+        ist nämlich dieselbe Betrachtung, welche uns in der Integralrechnung
+        erlaubt eine Größe als eine Summe von unendlich vielen
+        unendlich kleinen Größen zu berechnen.  Archimedes wendet
+        allerdings nur eine sehr begrenzte Anzahl hierher gehöriger
+        allgemeinen Sätze oder <mdash/> wie es bei unmittelbarer Übersetzung
+        in die Terminologie der Gegenwart heißen müßte <mdash/> Integrationsformeln
+        an (namentlich <xref ref="ch20-eq-4" text="custom">(4)</xref> und <xref ref="ch20-eq-5" text="custom">(5)</xref> im Folgenden); aber
+        <!-- page 441 (PDF 458) -->
+        da er dieselben auf ganz verschiedene Aufgaben<!-- Original: footnote 1 --><fn xml:id="ch20-fn-hermite">
+        <em>Hermite</em> sagt in der Einleitung zu seinem <q>Cours d'Analyse de l'École
+        Polytechnique</q>: <em>C'est l'application répétée de ces mêmes propriétés qui
+        constitue ce qu'on nomme la méthode infinitésimale.</em></fn> anwendet,
+        die teilweise umgeformt werden müssen, damit dies geschehen
+        kann, so giebt er deutlich zu erkennen, daß er sie als <em>allgemeines
+        Hülfsmittel</em> betrachtet.  Archimedes, der diese Sätze
+        einzeln und vollständig begründet, hat also einen soliden Grund
+        für die Integralrechnung gelegt und auf diesem Grunde ist sie
+        auch, wie wir später zeigen werden,<!-- XREF: ch22, Zweiundzwanzigster Abschnitt (probably) --> wirklich in der neueren
+        Zeit aufgebaut.
+    </p>
+    <p>
+        Übersetzen wir die Umformungen von Quadraturen und
+        Kubaturen in Summierungen, welche sich bei <em>Archimedes</em>
+        finden, in die moderne Zeichensprache, so können wir sagen,
+        daß er, von der formalen Aufstellung abgesehen, folgende
+        Integrale kannte und anwandte: erstens
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="ch20-eq-1" number="yes">\alpha\int_a^b k\,dx</mrow>
+        </md>
+        als Ausdruck für eine Fläche, bei welcher auf der der Abscisse
+        <m>x</m> entsprechenden Ordinate die Sehne <m>k</m> abgeschnitten wird,
+        während <m>a</m> und <m>b</m> die Grenzwerte für <m>x</m> sind und <m>\alpha</m> eine Konstante,
+        welche von dem Winkel zwischen Abscissen und Ordinaten<!-- Original: footnote 2 --><fn xml:id="ch20-fn-faktor">
+        Man hat zu beachten, daß die Alten in ihren geometrischen Sätzen
+        nicht das Verhältnis von Strecken, Flächen oder Rauminhalten zu
+        einer im <em>voraus angenommenen Einheit</em> angeben, sondern nur
+        ihr <em>Verhältnis zu einander</em> bestimmen oder homogene Gleichungen
+        zwischen ihnen entwickeln.  In unserer Darstellung müssen wir also,
+        wenn die Koordinaten nicht rechtwinklig sind, einen Faktor <m>\alpha</m> hinzufügen,
+        der nicht in den Bestimmungen der Alten vorkommt, da er den
+        Größen gemeinsam ist, deren Verhältnis bestimmt wird.</fn>
+        abhängt; zweitens
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="ch20-eq-2" number="yes">\alpha\int_a^b A\,dx</mrow>
+        </md>
+        als Ausdruck für ein Volumen, bei dem auf der durch einen
+        gewissen Wert von <m>x</m> bestimmten Ebene die Fläche <m>A</m> abgeschnitten
+        wird.  Des Zusammenhangs wegen wollen wir noch
+        hinzufügen, daß Archimedes in der Schrift über die Spiralen
+        <!-- page 442 (PDF 459) -->
+        die Formel für die Bestimmung des Flächeninhalts bei Polarkoordinaten:
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="ch20-eq-3" number="yes">\frac{1}{2}\int_s^r r^2\,\frac{d\vartheta}{dr}\,dr</mrow>
+        </md>
+        auf die genannten Kurven anwendet, für die jedoch <m>\dfrac{\vartheta}{r} = \dfrac{d\vartheta}{dr}</m>
+        konstant ist<!-- Original: footnote 1 --><fn xml:id="ch20-fn-faktor-halb">
+        Bei Archimedes kommt, da er das Verhältnis der Fläche zu einem
+        Kreise bestimmt, der Faktor <m>\frac{1}{2}</m> ebensowenig vor wie der Faktor <m>\alpha</m> in
+        <xref ref="ch20-eq-1" text="custom">(1)</xref> und <xref ref="ch20-eq-2" text="custom">(2)</xref>.</fn>.
+        Ferner besitzt Archimedes, da er den Satz
+        über <em>das statische Moment</em> kennt, dasselbe Mittel wie die
+        moderne Mathematik, um die Bestimmung der Entfernung <em>des
+        Schwerpunktes</em> von einer Ebene oder einer Linie auf Integrationen
+        zurückzuführen.  Die wichtigste von allen seinen
+        Integrationen, die <em>Berechnung der Kugeloberfläche</em> durch
+        Umformungen, die aus unseren Elementarbüchern bekannt sind,
+        liegt uns hier ferner.
+    </p>
+    <p>
+        Für die weitere Berechnung stehen Archimedes vor allem
+        die Sätze zu Gebote, welche folgenden Integrationsformeln entsprechen:
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="ch20-eq-4" number="yes">\int_0^c x\,dx = \tfrac{1}{2}c^2</mrow>
+        </md>
+        und
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="ch20-eq-5" number="yes">\int_0^c x^2\,dx = \tfrac{1}{3}c^3.</mrow>
+        </md>
+        Dieselben werden selbständig aufgestellt, der erste in der Einleitung
+        zu der Schrift über Konoide und Sphäroide<!-- Original: footnote 2 --><fn>
+        Ausg. v. Heiberg, I, S. 290.</fn>, der zweite
+        in einem Korollar zu Satz 10 der Schrift über die Spiralen<!-- Original: footnote 3 --><fn>
+        Ausg. v. Heiberg, II, S. 40 ff.</fn>,
+        und würden in mehr unmittelbarer Übertragung folgende Formen
+        annehmen:
+        <!-- Original: (4 b), one label for both lines, joined by a brace on the right -->
+        <!-- The h^2 at the end of the second line is printed so (PDF 459, checked at 600 dpi). -->
+        <md>
+            <mrow xml:id="ch20-eq-4b">\left.\begin{aligned} \amp h + 2h + 3h + \ldots + nh \gt \frac{n^2}{2}h\\ \amp h + 2h + 3h + \ldots + (n - 1)h \lt \frac{n^2}{2}h^2 \end{aligned}\right\} \tag{4b}</mrow>
+        </md>
+        <!-- page 443 (PDF 460) -->
+        und
+        <!-- Original: (5 b), one label for both lines, joined by a brace on the right -->
+        <!-- The h^2 at the end of the first line is printed so (PDF 460, checked at 600 dpi). -->
+        <md>
+            <mrow xml:id="ch20-eq-5b">\left.\begin{aligned} \amp h^2 + (2h)^2 + (3h)^2 + \ldots + (nh)^2 \gt \frac{n^3}{3}h^2\\ \amp h^2 + (2h)^2 + (3h)^2 + \ldots + ((n - 1)h)^2 \lt \frac{n^3}{3}h^3. \end{aligned}\right\} \tag{5b}</mrow>
+        </md>
+        Bei dem ersten Satze bemerkt Archimedes, daß der Beweis
+        leicht sei; die Richtigkeit desselben folgt auch aus den Ausdrücken
+        für die beiden Summen, welche im Altertum unter
+        dem Namen <q>Dreieckszahlen</q> bekannt waren.  Die Richtigkeit
+        des zweiten Satzes folgt aus der Gleichung
+        <md>
+            <mrow>3\left[h^2 + (2h)^2 + (3h)^2 + \ldots + (nh)^2\right]</mrow>
+            <mrow>= (n + 1)(nh)^2 + h(h + 2h + 3h + \ldots + nh),</mrow>
+        </md>
+        die in demselben Satz 10 über die Spiralen aufgestellt und
+        bewiesen wird.  Um hieraus auch die letzte Ungleichheit <xref ref="ch20-eq-5b" text="custom">(5 b)</xref>
+        zu erhalten, hat man nur die letzte Ungleichheit<!-- Original: footnote 1 --><fn xml:id="ch20-fn-cantor">
+        Der Umstand, daß der genaue Ausdruck <m>\dfrac{n(n - 1)}{2}h</m> hier nicht benutzt
+        wird oder nicht bereits benutzt ist, um den Ausdruck [über die
+        Spiralen 10] für die Summe der Quadrate der Glieder zu reducieren,
+        hat bei <em>Cantor</em> (<pubtitle>Vorlesungen</pubtitle>, S. 269) einigen Zweifel wach gerufen,
+        ob Archimedes direkte Kenntnis von der Form besaß, unter der wir
+        die Summe einer arithmetischen Reihe berechnen.  Dieser Zweifel
+        erscheint mir unbegründet, wenn man bedenkt, einmal daß Archimedes
+        hier nur Verwendung für die Ungleichheiten hat, und zweitens
+        daß die Einführung jenes Ausdrucks <em>ihm das Aussprechen</em> des
+        Satzes 10 <em>durchaus nicht erleichtert haben würde</em>; nur in
+        <em>unserer Zeichensprache</em> wird dasselbe durch diesen Ausdruck
+        vereinfacht. <mdash/> Zu bemerken ist noch, daß ein Kunstgriff bei der Berechnung
+        der Summe der Quadrate im Beweise für 10 darauf hindeutet,
+        daß die Alten den Ausdruck für die Summe der Glieder auf
+        dieselbe Weise gefunden haben, wie es jetzt geschieht, nur in geometrischer
+        Darstellung.</fn> in <xref ref="ch20-eq-4b" text="custom">(4 b)</xref> zu
+        benutzen und zu beachten, daß
+        <md>
+            n(n - 1)^2 + \frac{n^2}{2} \lt n^3.
+        </md>
+    </p>
+    <p>
+        Daß Archimedes die Ungleichheiten <xref ref="ch20-eq-4b" text="custom">(4 b)</xref> und <xref ref="ch20-eq-5b" text="custom">(5 b)</xref> auf
+        dieselbe Weise benutzen konnte, wie wir die Integrale <xref ref="ch20-eq-4" text="custom">(4)</xref>
+        und <xref ref="ch20-eq-5" text="custom">(5)</xref> gebrauchen, ergiebt sich, wenn man <m>h = dx</m> und
+        <!-- page 444 (PDF 461) -->
+        <m>nh = c</m> setzt.  Neben diesen benutzt er, wie sich aus den
+        Anwendungen ergeben wird, auch einige von den Integrationsprincipien,
+        die am unmittelbarsten der Auffassung der Integrale
+        als Grenzen für Summen entsprechen.  Auch diese werden
+        zum Teil unabhängig von den geometrischen Anwendungen aufgestellt.
+    </p>
+    <p>
+        Es könnte den Anschein haben, als ob eine weniger direkte
+        Ableitung den Alten näher gelegen habe als die selbständige
+        Aufstellung und Anwendung der den Integrationsformeln <xref ref="ch20-eq-4" text="custom">(4)</xref>
+        und <xref ref="ch20-eq-5" text="custom">(5)</xref> entsprechenden Relationen <xref ref="ch20-eq-4b" text="custom">(4 b)</xref> und <xref ref="ch20-eq-5b" text="custom">(5 b)</xref>.  Die in den
+        Formeln <xref ref="ch20-eq-1" text="custom">(1)</xref> und <xref ref="ch20-eq-2" text="custom">(2)</xref> ausgedrückten Bestimmungen von Flächen
+        und Rauminhalten lassen sich nämlich auch auf Dreieck und
+        Pyramide anwenden.  Die im voraus bekannten Ausdrücke für
+        diese werden dann die Bestimmungen von <m>\int_0^c x\,dx</m> und <m>\int_0^c x^2\,dx</m>
+        geben.  Traf man dann bei anderen Untersuchungen auf diese
+        Integrale, so konnte man sie mit der Fläche eines Dreiecks
+        oder dem Volumen einer Pyramide vertauschen.
+    </p>
+    <p>
+        Diese indirekte Bestimmung liegt der direkten Aufstellung
+        von <xref ref="ch20-eq-4b" text="custom">(4 b)</xref> und <xref ref="ch20-eq-5b" text="custom">(5 b)</xref> nicht so fern, wie die moderne Darstellung
+        vermuten lassen könnte.  Das ergiebt sich, wenn man beachtet,
+        daß die benutzten Summen von den Alten als <em>Dreieckszahlen</em>
+        und <em>Pyramidalzahlen</em> dargestellt werden.  Die
+        angeführte Vertauschung findet ausdrückliche Anwendung in
+        dem neuen Beweise für Archimedes' Bestimmung der Fläche
+        des ersten Umganges einer Spirale, welcher sich in <em>Pappus'</em>
+        viertem Buche<!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 236.</fn> findet.  In diesem Beweise nämlich wird das
+        Integral <xref ref="ch20-eq-5" text="custom">(5)</xref> dadurch vermieden, daß durch Operationen, die
+        den Formeln <xref ref="ch20-eq-3" text="custom">(3)</xref> und <xref ref="ch20-eq-2" text="custom">(2)</xref> entsprechen, gezeigt wird, daß
+        die Fläche in einem bekannten Verhältnis zu dem Volumen
+        eines Kegels steht.  Auch <em>Archimedes</em> weist bei einer Anwendung
+        des Integrals <xref ref="ch20-eq-4" text="custom">(4)</xref> in Satz 21 der Schrift über Konoide
+        und Sphäroide deutlich auf dessen Zusammenhang mit der
+        Dreiecksfläche hin.  Das geschieht durch eine bei der Darstellung
+        benutzte Hülfslinie <m>AB</m>.
+    </p>
+    <!-- page 445 (PDF 462) -->
+    <p>
+        Archimedes benutzt auch andere Übertragungen von derselben
+        Art wie die hier beschriebene.  So werden wir gleich
+        sehen, daß die Fläche der Ellipse durch die des Kreises ausgedrückt
+        wird, und im folgenden Beispiele wendet Archimedes
+        die im voraus bekannte Lage des Schwerpunktes eines Dreiecks
+        bei seiner ersten Bestimmung der Fläche eines Parabelsegmentes
+        an.  Die Integration, welche er dadurch vermeidet, würde
+        übrigens gleichbedeutend sein mit derjenigen, die er an einer
+        anderen Stelle, nämlich bei der Berechnung des Volumens eines
+        Ellipsoids, auf Anwendungen der Integrale <xref ref="ch20-eq-4" text="custom">(4)</xref> und <xref ref="ch20-eq-5" text="custom">(5)</xref> zurückführt;
+        wahrscheinlich kannte er aber damals noch nicht das
+        Integral <xref ref="ch20-eq-5" text="custom">(5)</xref>.  Ein bekanntes und sehr umfassendes Mittel zur
+        Übertragung von Integrationsresultaten von einem Gebiete auf
+        ein anderes ist der später als <em>Guldinsche Regel</em> bezeichnete
+        Satz, der sich bei <em>Pappus</em><!-- Original: footnote 1 --><fn>
+        Ausg. v. Hultsch, S. 682.</fn> findet.
+    </p>
+    <p>
+        Nun wollen wir die Anwendungen auf die Lehre von den
+        Kegelschnitten und auf Flächen zweiter Ordnung anführen, die
+        <em>Archimedes</em> von den zusammengestellten Principien macht.
+        Wir beginnen mit seiner Anwendung der Formel <xref ref="ch20-eq-1" text="custom">(1)</xref> zur Bestimmung
+        der Fläche der Ellipse.  Er konstruiert einen Kreis
+        über der einen Axe <m>a</m> als Durchmesser.  Wir wollen annehmen,
+        daß die Abscissen auf dieser gerechnet werden, und daß der
+        Kreis auf der Senkrechten auf dieser Axe die Sehne <m>k_1</m> abschneidet,
+        während die Ellipse auf derselben Senkrechten die
+        Sehne <m>k</m> abschneidet.  Ist nun <m>b</m> die zweite Axe, so erhält man
+        [Über Konoide und Sphäroide 4] für alle Werte von <m>x</m>:
+        <md>
+            \frac{b}{a} = \frac{k}{k_1} = \frac{k\,dx}{k_1\,dx} = \frac{\displaystyle\int_0^a k\,dx}{\displaystyle\int_0^a k_1\,dx} = \frac{\text{Ellipse}}{\text{Kreis}}.
+        </md>
+    </p>
+    <p>
+        In den folgenden Sätzen [5<ndash/>6] werden hieraus Ausdrücke
+        abgeleitet für das Verhältnis zwischen den Flächen einer Ellipse
+        und eines beliebigen Kreises oder zwischen zwei Ellipsen,
+        <!-- page 446 (PDF 463) -->
+        im besonderen der Satz, daß ähnliche Ellipsen sich wie die
+        Quadrate über den großen oder über den kleinen Axen verhalten.
+        Es ist klar, daß Archimedes ebenso leicht ein Segment
+        hätte bestimmen können, das von einer auf der Axe senkrechten
+        Sehne begrenzt wird, oder, bei Benutzung schiefwinkliger
+        Koordinaten, ein von einer beliebigen Sehne begrenztes
+        Segment.  Der Gedanke hieran kann ihm auch nicht fern
+        gelegen haben, da er die entsprechenden Bestimmungen am
+        Ellipsoid vornimmt; aber die Flächenbestimmung ist nur eine
+        Hülfsuntersuchung, und von solchen berücksichtigt er für gewöhnlich
+        nur dasjenige, wofür er Verwendung hat.
+    </p>
+    <p>
+        Archimedes' zweite Anwendung derselben Formel <xref ref="ch20-eq-1" text="custom">(1)</xref> hat
+        die Bestimmung der Fläche eines Parabelsegmentes zum Gegenstand.
+        Die hierauf abzielende Umformung der Gleichung der
+        Parabel haben wir bereits im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> erwähnt.
+        Daselbst wurde (S. 59 ff.<!-- XREF: ch2, page 59 (PDF 76), Archimedes' transformation of the equation of the parabola referred to a chord and the tangent at its end -->) bewiesen, daß, wenn (Fig. 11<!-- XREF: ch2, Fig. 11 -->) eine
+        Sehne <m>AC = a</m> einer Parabel zur Abscissenaxe genommen
+        wird, und zwar ihr Endpunkt <m>A</m> zum Anfangspunkt, während
+        <!-- page 447 (PDF 464) -->
+        die Ordinaten dem Durchmesser <m>BD</m> der Sehne parallel sind,
+        das Verhältnis <m>\dfrac{y}{y_1}</m> zwischen den Ordinaten der Parabel und ihrer
+        Tangente in <m>C</m>, welche derselben Abscisse <m>x</m> entsprechen, gleich
+        <m>\dfrac{x}{a}</m> sei.  Dies wird angewandt für die Transformation
+        <md>
+            a\int_0^a y\,dx = \int_0^a y_1 x\,dx.
+        </md>
+    </p>
+    <!-- Fig. 11 printed again across the text block on p. 446 (PDF 463), in the middle of the sentence above, with its caption "Fig. 11.". -->
+    <!-- It is the woodcut of ch2 (PDF 77), so it is set here as an image without a figure of its own, not numbered again. -->
+    <image source="ch20-figure-11r" width="40%">
+        <shortdescription>Fig. 11 printed again: parabolic segment ABC with diameter BD and the lines AG and CG meeting at G.</shortdescription>
+    </image>
+    <p>
+        Diese Gleichung drückt Archimedes aus, indem er sagt,
+        daß die Fläche des Segments, angebracht an dem Ende eines
+        Hebelarms, dessen Länge gleich dem senkrechten Abstande
+        des Punktes <m>C</m> von der Linie <m>AG</m> ist, einem Dreieck <m>AGC</m> das
+        Gleichgewicht hält, welches so an dem anderen Hebelarm
+        angebracht ist, daß <m>A</m> im Unterstützungspunkte liegt und die
+        Schwere parallel <m>AG</m> wirkt.  Dann werden sich nämlich die
+        demselben Werte von <m>x</m> entsprechenden Elemente das Gleichgewicht
+        halten.  Da nun der Abstand des Schwerpunktes des
+        Dreiecks von <m>AG</m> gleich <m>\frac{1}{3}</m> des Abstandes des Punktes <m>C</m> von
+        derselben Geraden ist, so ist das Parabelsegment gleich <m>\frac{1}{3}\triangle AGC
+        = \frac{4}{3}\triangle ABC</m>.
+    </p>
+    <p>
+        Nun hat Archimedes, wie am Schlusse des <xref ref="ch4" text="custom">vierten Abschnittes</xref>
+        (S. 103<!-- XREF: ch4, page 103 (PDF 120), the theorem that inscribed triangles such as ABC are equal when their diameter segments are equal -->) angeführt ist, bewiesen [Über Konoide und
+        Sphäroide 3], daß bei derselben Parabel die Flächen solcher
+        einbeschriebenen Dreiecke wie <m>ABC</m> gleich groß sind, wenn
+        die Durchmesserabschnitte <m>BD</m> es sind.  Dadurch ist dann, wie
+        er am selben Ort bemerkt, auch bewiesen, daß Segmente derselben
+        Parabel gleich groß sind, wenn die in denselben enthaltenen
+        Abschnitte der zu den begrenzenden Sehnen gehörenden
+        Durchmesser gleich groß sind.
+    </p>
+    <p>
+        Weder in der hier mitgeteilten Bestimmung, noch in der
+        späteren <q>geometrischen</q>, die wir bereits angeführt haben,
+        benutzt Archimedes die Zerlegung des Parabelsegmentes durch
+        Parallelen zur Grundlinie <m>AC</m>; dadurch vermeidet er das Integral
+        <m>\int\sqrt{x}\,dx</m>.  Dagegen wird die entsprechende Zerlegung der
+        Segmente von Umdrehungsflächen zweiter Ordnung, nämlich
+        durch Ebenen parallel der Grundfläche, benutzt bei der Bestimmung
+        <!-- page 448 (PDF 465) -->
+        des Volumens dieser Segmente in der Schrift über
+        Konoide.
+    </p>
+    <p>
+        Wie Archimedes selbst [19<ndash/>22] wollen auch wir mit dem
+        <em>Paraboloid</em> beginnen; aber während er zuerst ein Segment
+        durch einen senkrecht zur Axe geführten Schnitt abschneidet,
+        wollen wir hier und bei den übrigen Flächen sofort zu seiner
+        Benutzung eines beliebigen Schnittes (wie der ist, dessen Projektion
+        auf die senkrecht auf ihm stehende Meridianebene in
+        <xref ref="ch20-figure-75" text="custom">Fig. 75</xref> durch <m>AC</m> dargestellt wird) übergehen.  Die Fläche der
+        Ellipse, in der das Paraboloid geschnitten wird, bezeichnen wir
+        mit <m>G</m>, das Stück <m>BG</m>, welches auf dem durch den Mittelpunkt
+        dieser Ellipse gezogenen Durchmesser abgeschnitten wird, mit <m>c</m>,
+        und auf demselben Durchmesser rechnen wir die Abscissen <m>x</m>
+        von seinem Schnittpunkt <m>B</m> mit der Fläche als Anfangspunkt.
+        Bestimmt wird das Verhältnis des Paraboloidsegments zu einem
+        Cylinder mit der Grundfläche <m>G</m>, der zwischen dieser und der
+        ihr parallelen Berührungsebene des Paraboloids abgeschnitten
+        wird.  Man erhält dann durch <xref ref="ch20-eq-2" text="custom">(2)</xref> und <xref ref="ch20-eq-4" text="custom">(4)</xref>, wenn <m>y</m> und <m>q</m>
+        (<m>= GC</m>) diejenigen Halbaxen des durch <m>x</m> bestimmten Schnittes
+        und der Grundfläche bedeuten, welche in die auf <m>G</m> senkrechte
+        Meridianebene des Paraboloids fallen,
+        <md>
+            \frac{\text{Segment}}{\text{Cylinder}} = \frac{\displaystyle\int_0^c A\,dx}{\displaystyle\int_0^c G\,dx} = \frac{\displaystyle\int_0^c \frac{y^2}{q^2}G\,dx}{\displaystyle\int_0^c G\,dx} = \frac{\displaystyle\int_0^c \frac{x}{c}G\,dx}{\displaystyle\int_0^c G\,dx} = \frac{1}{2}.
+        </md>
+    </p>
+    <p>
+        Hieraus zieht Archimedes [23] den Schluß, daß wenn in
+        zwei Segmenten die zugehörigen Durchmesserabschnitte gleich groß<!-- printed "gleich-" / "grofs" across a line end; the entry writes "gleich groß" as two words elsewhere -->
+        sind, die Segmente es auch sind.  Denn sind (<xref ref="ch20-figure-75" text="custom">Fig. 75</xref>)
+        <m>(ABC)</m> und <m>(DEF)</m> zwei Segmente mit den in <m>AC</m> und <m>DF</m>
+        projicierten Ellipsen als Grundflächen<!-- Original: footnote 1 --><fn>
+        Daß beide Grundflächen senkrecht auf derselben Meridianebene stehen,
+        erreicht Archimedes dadurch, daß er die eine senkrecht zur Axe
+        sein läßt.</fn>, während <m>BG</m> und <m>EH</m>
+        die zugehörigen Durchmesserabschnitte darstellen, und sind
+        <!-- page 449 (PDF 466) -->
+        ferner <m>y</m> und <m>z</m> die in <m>G</m> und <m>H</m> senkrecht auf der gezeichneten
+        Meridianebene errichteten Ordinaten des Paraboloids, so erhält
+        man aus dem gefundenen Resultat, daß
+        <md>
+            \frac{(ABC)}{(DEF)} = \frac{\triangle ABC}{\triangle DEF}\cdot\frac{y}{z}.
+        </md>
+    </p>
+    <p>
+        Ist nun <m>BG = EH</m>, so ist <m>\triangle ABC = \triangle DEF</m>, wie am
+        Schlusse des <xref ref="ch4" text="custom">vierten Abschnittes</xref> bewiesen wurde, und <m>y = z</m>,
+        weil die auf der Meridianebene senkrechten Schnitte durch <m>BG</m>
+        und <m>EH</m> kongruente Parabeln sind.  Im allgemeinen verhalten
+        sich Segmente desselben Paraboloids wie die Quadrate von <m>BG</m>
+        und <m>EH</m>.  Bei dem Beweise dieses Satzes [24] kann Archimedes
+        sich auf Grund des bereits gewonnenen Resultates an
+        den Fall halten, wo die Grundflächen senkrecht auf der Axe
+        stehen.
+    </p>
+    <!-- Original: Fig. 75 (set across the text block between the two parts of the sentence above, on p. 449) -->
+    <figure xml:id="ch20-figure-75">
+        <caption/>
+        <image source="ch20-figure-2" width="45%">
+            <description>
+                <p>
+                    The trace of a paraboloid in a meridian plane: a parabola opening downward with points
+                    <m>A</m>, <m>D</m>, <m>B</m>, <m>E</m>, <m>C</m>, <m>F</m> on it, <m>E</m> near the top.
+                    The chords <m>AC</m> and <m>DF</m> are the traces of the two bases; the triangles
+                    <m>ABC</m> and <m>DEF</m> are drawn.  From <m>B</m> a vertical segment runs down to
+                    <m>G</m> on <m>AC</m>, and from <m>E</m> a vertical segment runs down to <m>H</m> on
+                    <m>DF</m>; these are the diameter segments <m>BG</m> and <m>EH</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Ein Segment eines Hyperboloids wird auf dieselbe Weise
+        bestimmt [25<ndash/>26], nur tritt der Unterschied ein, daß man
+        hier wegen der Gleichung der Hyperbel erhält:
+        <md>
+            \frac{y^2}{q^2} = \frac{x(a + x)}{c(a + c)}.
+        </md>
+        Unter Hinweis auf die anderswo gefundene Bestimmung der
+        Integrale <xref ref="ch20-eq-4" text="custom">(4)</xref> und <xref ref="ch20-eq-5" text="custom">(5)</xref> wird hier nachgewiesen [2], daß
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="ch20-eq-6" number="yes">\int_0^c x(a + x)\,dx = c^2\left(\tfrac{1}{2}a + \tfrac{1}{3}c\right).</mrow>
+        </md>
+    </p>
+    <p>
+        Durch eine Vertauschung von <m>+</m> mit <m>-</m> würde dieselbe
+        Bestimmung sich auf das Ellipsoid anwenden lassen; aber
+        <!-- page 450 (PDF 467) -->
+        merkwürdig genug benutzt Archimedes nicht die Flächenanlegung,
+        um hier die Gleichung der Ellipse ebenso darzustellen,
+        wie früher die Gleichung der Hyperbel.  Dagegen stellt er sie
+        in seiner Bestimmung des Volumens eines halben Ellipsoids
+        durch einen Gnomon dar, d. h. durch die Differenz zwischen
+        zwei Quadraten, die einen Winkel gemeinsam haben; mit anderen
+        Worten: er bedient sich nicht der Scheitelgleichung der Ellipse,
+        <m>y^2 = \varkappa x(a - x)</m>, wo <m>\varkappa</m> eine Konstante hedeutet,<!-- "hedeutet" as printed (PDF 467, checked at 600 dpi) --> sondern ihrer
+        Mittelpunktsgleichung, <m>y^2 = \varkappa\left(\dfrac{a^2}{4} - x^2\right)</m>.  Dieser Umstand giebt
+        Archimedes Gelegenheit, das Integral <m>\int_0^c x^2\,dx</m> in einer neuen
+        Verbindung zu gebrauchen, nämlich:
+        <md>
+            \int_0^{\frac{a}{2}}\left(\frac{a^2}{4} - x^2\right)dx = \frac{a^2}{4}\cdot\frac{a}{2} - \frac{1}{3}\left(\frac{a}{2}\right)^3 = \frac{2}{3}\left(\frac{a}{2}\right)^3.
+        </md>
+    </p>
+    <p>
+        Da Archimedes auf diesem Wege die Stücke des Ellipsoids,
+        die durch einen Diametralschnitt senkrecht zur Axe [27] und
+        durch einen beliebigen Diametralschnitt [28] abgeschnitten
+        werden, gesondert bestimmt, und da er vorher bewiesen hat
+        [18], daß man in beiden Fällen das halbe Ellipsoid erhält, so
+        hat er hier <em>indirekt</em> den Beweis für den Satz geführt, der
+        mit Bezug auf das Umdrehungsellipsoid dem einen von Apollonius'
+        Sätzen über Durchmesser im 7ten Buche entspricht, und
+        der sich unter anderem folgendermaßen ausdrücken läßt: alle
+        umbeschriebenen Cylinder eines Umdrehungsellipsoids sind gleich
+        groß.
+    </p>
+    <p>
+        Bei der Berechnung eines von einem halben Ellipsoid verschiedenen
+        Segments wird das Integral <xref ref="ch20-eq-6" text="custom">(6)</xref> in einer neuen Verbindung
+        bennutzt.<!-- "bennutzt" as printed (PDF 467, checked at 600 dpi) -->  <xref ref="ch20-figure-76" text="custom">Fig. 76</xref> möge eine Meridianebene und <m>AC</m>
+        die Spur einer darauf senkrechten Ebene vorstellen, die das
+        Ellipsoidsegment <m>(ABC)</m> abschneidet.  Dann werde der durch
+        die Mitte <m>D</m> der Sehne <m>AC</m> gezogene Durchmesser zur Abscissenaxe
+        und <m>D</m> zum Anfangspunkt genommen.  Setzen wir
+        nun <m>OD = e</m> und wie vorhin <m>DC = q</m>, so ergiebt sich:
+    </p>
+    <!-- page 451 (PDF 468); the page opens with Fig. 76 -->
+    <!-- Original: Fig. 76 -->
+    <figure xml:id="ch20-figure-76">
+        <caption/>
+        <image source="ch20-figure-3" width="40%">
+            <description>
+                <p>
+                    An ellipse, a meridian section of the ellipsoid, with a diameter through the centre
+                    <m>O</m> running from the left end of the ellipse to <m>B</m> on the right.  The chord
+                    <m>AC</m>, from <m>A</m> at the top to <m>C</m> at the bottom, crosses this diameter at
+                    its midpoint <m>D</m>, a little to the right of <m>O</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        <md>
+            <mrow>\frac{y^2}{q^2} = \frac{\dfrac{a^2}{4} - e^2 - 2ex - x^2}{\left(\dfrac{a}{2} - e\right)\left(\dfrac{a}{2} + e\right)}</mrow>
+            <mrow>= \frac{\left(\dfrac{a}{2} - e\right)\left(\dfrac{a}{2} + e\right) - x(2e + x)}{\left(\dfrac{a}{2} - e\right)\left(\dfrac{a}{2} + e\right)}.</mrow>
+        </md>
+        Es kommt also darauf an, das Integral
+        <md>
+            \int_0^{\frac{a}{2} - e}\left[\left(\frac{a}{2} - e\right)\left(\frac{a}{2} + e\right) - x(2e + x)\right]dx
+        </md>
+        zu bestimmen, welches, da das erste Glied in der Klammer
+        konstant ist, von selbst zerfällt in
+        <md>
+            \left(\frac{a}{2} - e\right)^2\left(\frac{a}{2} + e\right) - \int_0^{\frac{a}{2} - e} x(2e + x)\,dx.
+        </md>
+        Hier ist das letzte Integral dasjenige, welches wir <xref ref="ch20-eq-6" text="custom">(6)</xref> genannt
+        haben, und dessen Wert Archimedes ausdrücklich vorher bestimmt
+        [2] und bei der Berechnung des Hyperboloidsegments
+        benutzt hat.
+    </p>
+    <p>
+        Die Unbeholfenheit, die Archimedes an den Tag zu legen
+        scheint, indem er verschiedene Behandlungsarten auf das Hyperboloid
+        <!-- page 452 (PDF 469) -->
+        und das Ellipsoid anwendet und sich dadurch hinsichtlich
+        des letzteren scheinbar selbst Schwierigkeiten schafft, muß uns
+        allerdings befremden.  Aber bei einem genaueren Eingehen auf
+        die Sache müssen wir zugeben, daß ein großer Teil der Unbeholfenheit
+        seinen Grund hat in der Dürftigheit<!-- "Dürftigheit" as printed (PDF 469, checked at 600 dpi) --> der <em>Darstellungsmittel</em>,
+        die ihm zu Gebote standen, namentlich
+        dann, wenn es sich um etwas so neues wie Integrationen handelte,
+        und in den im Verhältnis hierzu äußerst strengen Forderungen
+        an die Vollständigkeit der Darstellung, und daß diese
+        formalen Schwierigkeiten hier wie so oft in den Schriften der
+        griechischen Mathematiker dem Verfasser Gelegenheit geben,
+        sachliche Stärke zu zeigen.
+    </p>
+    <p>
+        Um gerecht urteilen zu können, müssen wir davon ausgehen,
+        daß die Sprache nun einmal so beschaffen war, daß
+        es mit formalen Schwierigkeiten verbunden gewesen sein würde,
+        den Beweis für <xref ref="ch20-eq-6" text="custom">(6)</xref> so zu führen, daß gleichzeitig bewiesen
+        wurde, es sei
+        <md>
+            \int_0^c x(a - x)\,dx = c^2\left(\tfrac{1}{2}a - \tfrac{1}{3}c\right).
+        </md>
+    </p>
+    <p>
+        Der Satz, welcher sich in unserer mathematischen Sprache
+        durch diese Formel ausdrücken ließe, würde also ein neuer
+        Hülfssatz sein.  Da vor ihm keine Integralrechnung existierte,
+        so konnte Archimedes sich nicht auf einen von früher her
+        existierenden Satz stützen wie der ist, den wir durch die Gleichung
+        <!-- Original: (7) -->
+        <md>
+            <mrow xml:id="ch20-eq-7" number="yes">\int[\varphi(x) + \psi(x)]\,dx = \int\varphi(x)\,dx + \int\psi(x)\,dx,</mrow>
+        </md>
+        ausdrücken, wie klar auch das in diesem enthaltene Princip
+        ihm vor Augen gestanden haben mag.  Ein vollständiger Beweis
+        dieses Satzes, der sowohl auf positive wie negative <m>\psi</m> Rücksicht
+        nehmen mußte, ließ sich auch nicht ohne Zerlegung in mehrere
+        Sätze führen.  Um den Apparat, der vorher bewiesen werden
+        mußte, so viel wie möglich einzuschränken, begnügt sich deshalb
+        Archimedes, der aus der Schrift über die Spiralen die
+        Formeln <xref ref="ch20-eq-4" text="custom">(4)</xref> und <xref ref="ch20-eq-5" text="custom">(5)</xref> zur Verfügung hat, damit außer Satz 1,
+        der an Stelle von <m>\int a\,dx = a\int dx</m> tritt, in Satz 2 die Formel <xref ref="ch20-eq-6" text="custom">(6)</xref>
+        zu beweisen.  Statt die Anzahl von allgemeinen Integrationsformeln
+        <!-- page 453 (PDF 470) -->
+        noch weiter zu vermehren, bemüht er sich vielmehr,
+        die verlangten Kubaturen auf die wenigen zurückführen, die
+        hier angegeben sind.  Das gelingt auf die dargestellte Art und
+        Weise, da die vorher nicht bewiesene Formel <xref ref="ch20-eq-7" text="custom">(7)</xref> in den Fällen,
+        wo <m>\varphi(x)</m> konstant ist, einfach genug wird, um die Beweise für
+        ihre Anwendung in die einzelnen Beweise hineinziehen zu
+        können.
+    </p>
+    <p>
+        Hierzu stimmt es, daß Archimedes in der Schrift über die
+        Spiralen nicht <m>\int_a^b = \int_0^b - \int_0^a</m> als allgemeines Princip aufstellt,
+        sondern sich damit begnügt, nachdem er <m>\int_0^c x^2\,dx</m> gefunden hat
+        [in 10], <m>\int_c^d x^2\,dx</m> besonders zu berechnen [11].
+    </p>
+    <p>
+        Wir wollen nicht bei den Formen verweilen, in denen
+        Archimedes die gefundenen Resultate hervortreten läßt, sondern
+        nur bemerken, daß er an diese einige Aufgaben anschließt,
+        welche er wahrscheinlich selbst gelöst hat, und aus denen wir
+        deshalb einige Beispiele für körperliche Aufgaben, die von den
+        Alten behandelt worden sind, haben entnehmen können.<!-- XREF: ch11, Elfter Abschnitt, „Körperliche Aufgaben“ (probably; the problems on segments of the sphere and of conoids) -->
+    </p>
+    <p>
+        Noch eine hierher gehörige Bestimmung hat <em>Archimedes</em>,
+        wie sich ergiebt, gekannt, nämlich die des <em>Schwerpunktes
+        von einem Segment eines Umdrehungsparaboloids</em>, das
+        durch eine beliebige Ebene abgeschnitten wird<!-- Original: footnote 1 --><fn xml:id="ch20-fn-schwimmende">
+        Die Lage dieses Schwerpunktes wird direkt und indirekt im ganzen
+        zweiten Buch der Schrift über <pubtitle>schwimmende Körper</pubtitle> benutzt.  Als
+        Beispiel für eine Stelle, an der die Lage für ein schief abgeschnittenes
+        Segment bestimmt angegeben wird, will ich S. 397, 9 und 11<!-- the line numbers "9" and "11" are printed in small figures --> des 2ten
+        Bandes von Heibergs Ausgabe anführen.</fn>.  Diese Bestimmung
+        kann nicht wohl auf ähnlichem Wege vorgenommen
+        worden sein wie die entsprechende beim Parabelsegment; aber
+        ebenso wie die Bestimmung vom Schwerpunkte dieses letzteren
+        sich an die von dessen Fläche anschließt, könnte man auch
+        den Versuch machen, ob die Bestimmung vom Schwerpunkte
+        des Paraboloidsegments sich nicht auch an die von dessen
+        Volumen angeschlossen haben könne.  Macht man diesen Versuch,
+        so gelangt man zu demselben Verfahren, welches die
+        <!-- page 454 (PDF 471) -->
+        Integralrechnung jetzt anwendet, und es zeigt sich, daß weder
+        die Anwendung des Satzes vom statischen Moment noch die
+        Integrationen irgendwelche Schwierigkeit dargeboten haben
+        können, die Archimedes nicht anderswo überwunden hätte.
+    </p>
+    <p>
+        Eine Form, unter welcher der Satz vom statischen Moment
+        angewandt worden sein kann, lernten wir kennen bei der Anwendung
+        des statischen Moments eines Dreiecks auf die Berechnung
+        des Parabelsegments.  Diese wollen wir auf den
+        gegenwärtigen Fall übertragen.  <m>ABC</m> sei die Spur des Paraboloidsegmentes
+        in der Meridianebene, welche senkrecht auf
+        dessen Grundfläche steht, <m>BF</m> der durch die Mitte <m>F</m> der Sehne
+        <m>AC</m> gezogene Durchmesser, und das Segment sei so an einem
+        horizontalen Hebel <m>BE</m> mit dem Unterstützungspunkt in <m>B</m>
+        angebracht, daß die Schwere parallel zu der Spur <m>AC</m> der
+        Grundfläche wirkt.  <m>BD</m> sei der andere Arm des Hebels, an
+        dessen Endpunkt <m>D</m> das ganze Gewicht <m>\Pi</m> des homogenen
+        Paraboloidsegments aufgehängt ist.  Dann wird Gleichgewicht
+        stattfinden, wenn <m>BD = z</m> gleich dem Abstande des Schwerpunktes
+        von der Berührungsebene in <m>B</m> ist.
+    </p>
+    <!-- Original: Fig. 77 (set across the text block between the two parts of the paragraph above, on p. 454) -->
+    <figure xml:id="ch20-figure-77">
+        <caption/>
+        <image source="ch20-figure-4" width="35%">
+            <description>
+                <p>
+                    The trace <m>ABC</m> of the paraboloid segment in a meridian plane: a parabolic arc
+                    bulging to the left, from <m>C</m> at the top through its leftmost point <m>B</m> down
+                    to <m>A</m>, closed on the right by the vertical chord <m>AC</m>.  From <m>B</m> the
+                    horizontal lever runs right to <m>E</m> on <m>AC</m> and left to <m>D</m>; the diameter
+                    <m>BF</m> runs down to the right to the midpoint <m>F</m> of <m>AC</m>, with the
+                    centre of gravity <m>G</m> marked on it.  From <m>D</m> a short vertical line hangs down
+                    to a rectangle marked <m>\Pi</m>, the weight of the whole segment.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <!-- page 455 (PDF 472) -->
+    <p>
+        Zerlegt man das Segment durch Schnitte parallel der Grundfläche
+        und setzt die Summen der Momente der einzelnen Scheiben,
+        einmal an ihrem eigenen Platze gelassen und zweitens
+        in <m>D</m> (als Teile von <m>\Pi</m>) angebracht, einander gleich, so erhält
+        man
+        <md>
+            z\int_0^c y^2\,dx = \int_0^c y^2 x\,dx,
+        </md>
+        wo die Ordinaten der Parabel diejenigen sind, welche zum
+        Durchmesser <m>BF</m> des Segments gehören, während die Abscissen
+        auf <m>BE</m> gerechnet werden und <m>BE</m> gleich <m>c</m> ist.  Hieraus erhält
+        man, wenn <m>G</m> der Schwerpunkt ist,
+        <md>
+            \frac{BG}{BF} = \frac{z}{c} = \frac{\displaystyle\int_0^c y^2 x\,dx}{c\displaystyle\int_0^c y^2\,dx} = \frac{\displaystyle\int_0^c x^2\,dx}{c\displaystyle\int_0^c x\,dx} = \frac{2}{3}.
+        </md>
+    </p>
+    <p>
+        Versucht man andere Arten der Bestimmung, so wird man
+        gewiß finden, daß Archimedes' eigene Bestimmung von der
+        hier dargestellten kaum in anderen Dingen sonderlich abweichend
+        gewesen sein kann, als darin, daß er vielleicht die Benutzung
+        von Integrationsformeln vermieden hat durch Zurückführung
+        auf die Bestimmung des Schwerpunktes eines Dreiecks;
+        dieser läßt sich durch dieselben Formeln bestimmen, welche
+        hier benutzt sind, ist aber von Archimedes schon früher im
+        ersten Buch über das Gleichgewicht ebener Figuren [14] als
+        Durchschnittspunkt der Medianen gefunden worden.
     </p>
 </chapter>
