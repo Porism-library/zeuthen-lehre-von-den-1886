@@ -196,11 +196,7 @@
         und deren Anwendung in dazu gehörigen Diorismen ich nun
         zeigen werde.
     </p>
-    <p>
-        Haben <m>O</m> und <m>H</m> (<xref ref="ch13-figure-52" text="custom">Fig. 52</xref>) dieselbe Bedeutung wie in
-        <xref ref="ch13-figure-51" text="custom">Fig. 51</xref>, so wurden nach Gleichung <xref ref="ch13-eq-1" text="custom">(1)</xref> die Fußpunkte der von
-    </p>
-    <!-- Original: Fig. 52 -->
+    <!-- Original: Fig. 52 (printed inside the following paragraph, after "die Fußpunkte der von") -->
     <figure xml:id="ch13-figure-52">
         <caption/>
         <image source="ch13-figure-52" width="40%">
@@ -219,6 +215,8 @@
         </image>
     </figure>
     <p>
+        Haben <m>O</m> und <m>H</m> (<xref ref="ch13-figure-52" text="custom">Fig. 52</xref>) dieselbe Bedeutung wie in
+        <xref ref="ch13-figure-51" text="custom">Fig. 51</xref>, so wurden nach Gleichung <xref ref="ch13-eq-1" text="custom">(1)</xref> die Fußpunkte der von
         <m>O</m> an eine Parabel gezogenen Normalen durch die Schnittpunkte
         dieser Kurve mit einer gleichseitigen Hyperbel bestimmt, deren
         Asymptoten die Axe der Parabel und die Senkrechte <m>EI</m> auf
@@ -474,11 +472,7 @@
         werden, den bewiesenen Sätzen eine unmittelbare Anschaulichkeit
         verleihen.
     </p>
-    <p>
-        Wir wollen uns, um mit éiner Figur (<xref ref="ch13-figure-54" text="custom">Fig. 54</xref>) auskommen
-        zu können, an die Ellipse halten [10].  Zu Anfang des fünften
-    </p>
-    <!-- Original: Fig. 54 -->
+    <!-- Original: Fig. 54 (printed inside the following paragraph, after "Zu Anfang des fünften") -->
     <figure xml:id="ch13-figure-54">
         <caption/>
         <image source="ch13-figure-54" width="50%">
@@ -496,6 +490,8 @@
         </image>
     </figure>
     <p>
+        Wir wollen uns, um mit éiner Figur (<xref ref="ch13-figure-54" text="custom">Fig. 54</xref>) auskommen
+        zu können, an die Ellipse halten [10].  Zu Anfang des fünften
         Buches [1<ndash/>3] hat Apollonius der Mittelpunktsgleichung derselben
         folgende graphische Darstellung gegeben: in einem Endpunkte
         <m>C</m> einer Axe wird eine Senkrechte <m>CN</m>, die gleich <m>\frac{p}{2}</m>
