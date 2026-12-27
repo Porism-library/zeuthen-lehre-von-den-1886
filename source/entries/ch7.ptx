@@ -1,8 +1,1092 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 7. „Der Ort zu drei oder vier Geraden“ -->
+<!-- Printed heading: "Siebenter Abschnitt." with the subtitle below it in sans-serif type, in quotation marks and followed by a full stop. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>.  Raised ordinal endings ("7ten") are written on the line. -->
+<!-- Products printed with a baseline dot (RM . MS) are written \cdot.  Ranges printed with a long dash (54—56) are <ndash/>. -->
+<!-- Figure labels ("Fig. 28.") are PreTeXt's own figure numbers; captions are left empty, as in the other entries. -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title><q>Der Ort zu drei oder vier Geraden</q></title>
+
+    <!-- page 126 (PDF 143) -->
     <p>
-        Not yet transcribed (printed pages 126-150).
+        Wie wir gesehen haben, soll Apollonius' drittes Buch den
+        Schlüssel zu der antiken Bestimmung<!-- Original: footnote 1 --><fn>
+        In der Vorrede wird eigentlich die <em>Synthesis</em> der Örter genannt,
+        d. h. die <em>synthetische Darstellung</em> der Beschaffenheit der geometrischen
+        Örter und ihrer genaueren Bestimmung durch die gegebenen
+        Stücke; aber die Voraussetzung für diese Darstellung ist die Kenntnis
+        <em>der Bestimmung selbst</em> <mdash/> und diese ist es, welche uns interessiert.</fn>
+        <q>der Örter zu drei
+        oder vier Geraden</q> enthalten, und man darf nicht unterlassen
+        das Mittel, welches diese Mitteilung über die Absicht und
+        Bedeutung der aufgestellten Sätze giebt, zu benutzen um ein
+        tieferes Verständnis der Arbeit und der Betrachtungsarten,
+        welche der griechischen Lehre von den Kegelschnitten ihre Entwicklung
+        verliehen haben, und der Bedeutung der Resultate,
+        welche dieselbe erreicht hat, zu gewinnen.
     </p>
+    <p>
+        <q><em>Der Ort zu vier Geraden</em></q>, von dem der Ort zu drei
+        Geraden ein specieller Fall ist, ist<!-- Original: footnote 2 --><fn>
+        Pappus, Ausgabe von Hultsch, S. 678; mitgeteilt in unserem <xref ref="appendix-2" text="custom">Anhang 2</xref>.</fn> <em>der geometrische Ort</em>
+        <!-- page 127 (PDF 144) -->
+        <em>für die Punkte, deren Abstände</em> <m>x, y, z, u</m> <em>von vier
+        geraden Linien der Gleichung</em>
+        <md>
+            \frac{xz}{yu} = \text{constans}
+        </md>
+        <em>genügen</em>.  (Von diesen Linien wollen wir <m>x = 0</m> und <m>z = 0</m>
+        <em>gegenüberliegende</em> nennen, ebenso <m>y = 0</m>, <m>u = 0</m>).
+    </p>
+    <p>
+        Die Abstände werden nicht nur auf den auf die Geraden
+        gefällten Senkrechten gemessen, sondern auch allgemeiner auf
+        Schiefen, die in gegebenen Richtungen gezogen sind, was übrigens,
+        wenn gleichzeitig die Konstante sich entsprechend verändert,
+        keine andere Bestimmung des Ortes liefert.
+    </p>
+    <p>
+        Wir werden bald zeigen, <em>welche</em> Lösung dieser Aufgabe
+        Apollonius wahrscheinlich kannte und <mdash/> wie er sagt <mdash/> durch
+        die Verbesserungen der Theorie, welche er in seinem dritten
+        Buche einführte, vervollständigte; aber zuerst wollen wir einigen
+        falschen Auffassungen entgegentreten, die ebenso wie ein früher
+        erwähntes Mißverständnis ihren stärksten Ausdruck bei <em>Descartes</em>
+        gefunden und sicherlich das Ihrige dazu beigetragen
+        haben, daß man sich auch später so wenig bemühte den
+        Mitteln der Alten zur Bestimmung von Örtern nachzuspüren.
+    </p>
+    <p>
+        Aus Äußerungen in der Vorrede geht unzweifelhaft hervor,
+        daß<!-- "daß" is set in a bold face here, a wrong font --> Apollonius eine vollständige Lösung besaß.  Da Apollonius,
+        so weit mir bekannt, sich nirgendwo auf mathematischem Gebiete
+        als unzuverlässig erweist, so verdient er volles Vertrauen,
+        und zu seinen Worten stimmen auch die <mdash/> dem Apollonius
+        nicht freundlich gesinnten <mdash/> Äußerungen des Pappus in der
+        Einleitung zum 7ten Buch<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-2" text="custom">Anhang 2</xref>.  Dasselbe, was wir hier geltend machen, wird auch
+        von Heiberg hervorgehoben (<pubtitle>Litterargeschichtliche Studien über Euklid</pubtitle>,
+        S. 84<ndash/>85).</fn>.  Er sagt nämlich in vollkommenster
+        Übereinstimmung mit Apollonius' eigenen Äußerungen, daß
+        dieser selbst die Aufgaben <em>allein durch die Sätze, die zu
+        Euklids Zeit bekannt waren</em>, nicht vollständig hätte lösen
+        können.  <em>Descartes</em>, der diese Worte so verstanden hat, als
+        <!-- page 128 (PDF 145) -->
+        ob Apollonius die Lösung der erwähnten Aufgabe überhaupt
+        nicht vollendet habe, bemerkt ferner<!-- Original: footnote 2; the mark in the text is printed "1)", the note "2)", the only note on the page --><fn>
+        <pubtitle>Geometria</pubtitle>, Ausgabe von van Schooten, S. 10.</fn>, daß Pappus sage, der
+        geometrische Ort werde ein Kegelschnitt.  Aber, fährt er fort,
+        Pappus läßt sich nicht darauf ein diesen Kegelschnitt zu bestimmen
+        oder zu beschreiben.  Wunderlich genug gelangt Descartes
+        durch diese Worte, welche augenscheinlich dazu bestimmt
+        sind die Vorzüge der neuen Methode, der analytischen Geometrie,
+        zu zeigen, gerade dahin der alten Geometrie einen
+        der wichtigsten dieserVorzüge<!-- As printed, with no space: "dieserVorzüge". --> beizulegen um ihr dagegen solche
+        abzusprechen, welche sie jedenfalls vor seiner eigenen Behandlung
+        derselben Aufgabe vorausgehabt haben muß.  Einer der
+        großen Vorteile der analytisch-geometrischen Bestimmung eines
+        geometrischen Ortes ist nämlich die Leichtigkeit, mit der sie
+        zeigt, <em>daß</em> dieser Ort eine Gerade, ein Kegelschnitt u. s. w. ist,
+        während die genauere Bestimmung der gefundenen Linie mit
+        mehr Schwierigkeit verbunden ist.  Bei der Benutzung von
+        Methoden, die einen geringeren Grad von Allgemeinheit besitzen,
+        wird dagegen der Nachweis, daß eine Kurve ein Kegelschnitt
+        ist, direkter darauf ausgehen zu zeigen, daß dieselbe mit
+        einem vollkommen bestimmten Kegelschnitt zusammenfällt.  Was
+        nun Descartes' eigene fernere Bestimmung desselben gometrischen<!-- As printed: "gometri-schen". -->
+        Ortes betrifft, so begnügt er sich damit ein Paar konjugierter
+        Durchmesser und die Form zu finden, welche die Gleichung
+        durch Beziehung auf diese annimmt.  Dadurch ist die
+        Kurve allerdings bestimmt, aber nur weil man dann auch weiß,
+        daß die Gleichung der Kurve dieselbe Form durch Beziehung
+        auf ein Paar rechtwinkliger Axen, die sich dann auch bestimmen
+        lassen, behält.  Für diese letztere Bestimmung, welche,
+        wie aus der elementaren analytischen Geometrie bekannt ist,
+        den schwierigsten Teil der Bestimmung eines durch die allgemeine
+        Gleichung zweiten Grades gegebenen Kegelschnittes ausmacht,
+        giebt Descartes in seiner Geometrie keine Anleitung,
+        sondern er bezieht sich ganz einfach auf Apollonius.  Dazu ist
+        er selbstverständlich vollkommen berechtigt, aber seine herabsetzenden
+        <!-- page 129 (PDF 146) -->
+        Bemerkungen über die Geometrie der Alten werden
+        dadurch noch unbilliger.
+    </p>
+    <p>
+        Wie Descartes die Beweise dafür, daß Apollonius wirklich
+        die erwähnte Aufgabe gelöst hat, übersehen haben kann, wird
+        übrigens dadurch erklärlich, daß Apollonius seine Lösung nicht
+        ausdrücklich mitteilt, und dieser Umstand mag auch auffallend
+        erscheinen.  Ich vermag denselben nicht anders als dadurch
+        zu erklären, daß er angenommen hat, die Bestimmung eines
+        geometrischen Ortes, selbst wenn derselbe ein Kegelschnitt
+        wird, gehöre nicht in ein systematisch und synthetisch dargestelltes
+        Werk über die Eigenschaften der Kegelschnitte.  Der
+        Beweggrund hierfür kann wiederum der gewesen sein, daß
+        die Lehre von der Bestimmung der Örter weitläufig genug
+        war um ein ganzes selbständiges Werk zu füllen.  Für die
+        Richtigkeit dieser Erklärung spricht der Umstand, daß kein
+        Theorem bei Apollonius direkt aussagt, daß ein gewisser geometrischer
+        Ort ein Kegelschnitt sei, wenn dieselben auch oft
+        Ortstheoreme sind, insofern sie zeigen, daß umgekehrt alle
+        Punkte eines Kegelschnittes eine gewisse Eigenschaft haben.
+        Hierzu stimmen ferner die ältesten bekannten Titel für Werke
+        über Kegelschnitte, nämlich <em>Euklids</em> vier Bücher über <q><em>Kegelschnitte</em></q>
+        im Gegensatz zu <em>Aristäus</em> fünf Büchern über
+        <q><em>körperliche Örter</em></q>.  Das erste von diesen ist nach Pappus'
+        Bemerkung (vergl. <xref ref="appendix-2" text="custom">Anhang 2</xref>) durch Apollonius' vollständigeres
+        Werk ersetzt.  Das zweite hat, nach seinem Platze
+        in Pappus' wohlgeordnetem Verzeichnisse von Werken, die zu
+        der antiken analytischen Geometrie<!-- Original: footnote 1 --><fn>
+        Ausgabe von Hultsch, S. 636.  <em>Viviani</em> ist bei seinem Versuche die
+        verlorene Schrift des <em>Aristäus</em> wiederherzustellen von derselben
+        <em>allgemeinen</em> Auffassung ihres Inhaltes ausgegangen, die hier geltend
+        gemacht wird.</fn> gehörten, um eine Stufe
+        höher gestanden <mdash/> wenn es auch vor den hier erwähnten
+        Lehrbüchern der Kegelschnitte geschrieben worden ist <mdash/>, und
+        auf Grund der Übereinstimmung seines Titels mit dem von
+        Apollonius' ebenen Örtern muß man annehmen, daß es geometrische
+        Örter behandelt habe, welche Kegelschnitte werden.
+        <!-- page 130 (PDF 147) -->
+        Das stimmt auch zu Pappus' Äußerungen über die angeführten
+        Bücher.  Wenn nämlich Pappus, zu dessen Zeit Aristäus' Werk
+        noch existierte, sagt<!-- Original: footnote 1 --><fn>
+        Ausgabe von Hultsch, S. 676 (unser <xref ref="appendix-2" text="custom">Anhang 2</xref>).  Meine Auffassung der
+        Worte stimmt mit der überein, welche <em>Heiberg</em>, <pubtitle>Litterargeschichtliche
+        Studien über Euklid</pubtitle>, S. 84<ndash/>86, geltend gemacht hat und woraus
+        er sicherlich mit Recht schließt, daß, wie Apollonius sagt, die älteren
+        Lösungen der Aufgaben über <q>Örter zu drei und vier Geraden</q> nicht
+        vollständig waren.</fn>, daß Euklid weder (dem noch lebenden)
+        Aristäus zuvorkommen (nämlich mit Beziehung auf mögliche
+        weitere Entdeckungen) noch einen neuen Grund für dieselbe
+        Lehre legen wolle, so folgt hieraus, daß Euklid in seinem Werke
+        ein <em>anderes</em> Ziel verfolgte als Aristäus; denn bezweckte sein
+        Werk dasselbe wie das des Aristäus, so mußte er ja eben die
+        Absicht haben auf diesem Gebiete etwas besseres hervorzubringen
+        als das, was bereits vorlag.  Pappus muß also meinen,
+        daß Euklid, der ebenso wie Apollonius die allgemeine Lehre
+        von den Kegelschnitten behandelte, dieselbe mit Beziehung auf
+        den Punkt, auf den es hier ankommt, nicht weiter führte als
+        notwendig war um Aristäus' unvollständige Bestimmung <q>des
+        Orts zu drei oder vier Geraden</q> zu begründen oder synthetisch
+        darzustellen; dessen Werk ist also nicht eine allgemeine Lehre
+        von den Kegelschnitten gewesen, sondern hat in Übereinstimmung
+        mit seinem Namen nur die zu dieser Lehre gehörenden
+        Bestimmungen geometrischer Örter behandelt<!-- Original: footnote 2 --><fn>
+        Mit Rücksicht darauf, daß nicht nur Apollonius seinen Tadel allein
+        gegen <em>Euklid</em> richtet, sondern auch Pappus bei <q>dem, der zuerst
+        darüber schrieb</q>, an <em>Euklid</em> zu denken scheint, kann man vielleicht
+        an meiner Berechtigung zweifeln, die teilweise Bestimmung des Orts
+        zu vier Geraden auf <em>Aristäus</em> zurückzuführen.  Dieser Zweifel würde
+        indessen die Hauptsache, nämlich die Begrenzung der älteren Bestimmung
+        und die Art, wie die Bestimmung ausgeführt wird, gar nicht
+        treffen.  Unsere im Folgenden gegebenen Erklärungen werden auch
+        dann ihre Gültigkeit behalten, wenn Pappus nur meint, daß Euklids
+        Bestimmung unvollständig sein <em>mußte</em>, weil er dieselbe allgemeine
+        Auffassung der Kegelschnitte benutzte, die Aristäus bei anderen ähnlichen
+        Bestimmungen von Örtern anwandte.  Das oben aufgestellte
+        Verhältnis zwischen Euklid und Aristäus laßt<!-- As printed, without the umlaut: "lafst". --> sich doch gewiß noch
+        festhalten, wenn man beachtet, daß das, wovon bei Euklid die Rede
+        ist, die <em>Synthesis</em> des Orts oder die synthetische Darstellung von
+        <!-- the footnote continues at the foot of the next printed page -->
+        dessen Bestimmung ist.  Aristäus hat dann vielleicht die Bestimmung
+        des Orts analytisch bis zu einem Satze zurückgeführt, den er von der
+        allgemeinen Lehre von den Kegelschnitten her als bekannt voraussetzte;
+        nach der Auffassung, die im Folgenden geltend gemacht wird,
+        müßte dies der Potenzsatz sein.  <em>Waren</em> dieser und die zugehörigen
+        Bestimmungen damals vollständig, so wie sie es bei Apollonius sind,
+        so würde Aristäus' Analysis auch vollständig sein und die Mittel zur
+        synthetischen Bestimmung des Orts würden vorliegen.  Deshalb hält
+        sich Apollonius an Euklid als denjenigen, bei dem man das vermißt,
+        was an der vollständigen Bestimmung fehlt.  Daß Euklid etwas jünger
+        ist als Aristäus, ist im übrigen Grund genug dafür, daß Apollonius als
+        Vertreter des Standpunktes, über den er selbst zunächst sich erhebt,
+        den ersteren nennt.</fn>.
+    </p>
+    <!-- page 131 (PDF 148) -->
+    <p>
+        Indessen bleibt es doch auffallend, daß Apollonius auch
+        nicht die der Bestimmung des Orts zu vier Geraden entsprechende
+        <em>theoretische Umkehrung des Satzes</em> mit aufgenommen
+        hat, daß <em>jeder vorgelegte Kegelschnitt</em> <mdash/> und
+        zwar in Beziehung auf <em>jedes einbeschriebene Viereck</em> <mdash/>
+        die Eigenschaften besitzt, welche den Ort zu vier Geraden charakterisieren.
+        Der Grund mag wohl der sein, daß man, in
+        Anspruch genommen von der größeren Beschwerlichkeit, welche
+        die Bestimmung des Orts verursacht hat, den theoretischen
+        Satz nur als Appendix zu dieser betrachtet hat.  Aus der
+        Natur der Sache und allen vorliegenden Angaben geht hervor,
+        daß derselbe aller Wahrscheinlichkeit nach ein Durchgangsglied
+        war und jedenfalls denen nicht unbekannt gewesen ist, welche
+        sich auf eingehende Weise mit dem Ort zu vier Geraden beschäftigt
+        haben.  Ist derselbe also bekannt gewesen, und zwar
+        teilweise dem <em>Aristäus</em> und <em>Euklid</em> und vollständig dem
+        <em>Apollonius</em>, so ist der Name <em>Theorem des Pappus</em>, den
+        Chasles demselben gegeben hat, nicht zutreffend <mdash/> um so
+        weniger, als auch Pappus nur die Bestimmung des Orts und
+        nicht das umgekehrte Theorem erwähnt.  Wir werden dasselbe
+        deshalb in der Folge <em>den Satz vom einbeschriebenen
+        Viereck</em> nennen.
+    </p>
+    <p>
+        Wenn man nun nach allen vorliegenden Erläuterungen,
+        namentlich nach den von Pappus bestätigten Worten des
+        <em>Apollonius</em> in der Vorrede, eine Wiederherstellung der antiken
+        Bestimmung des Orts zu vier Geraden unternimmt, so muß
+        <!-- page 132 (PDF 149) -->
+        dieselbe einer doppelten Forderung genügen: sie muß sich vor
+        Apollonius' Zeit teilweise haben ausführen lassen, und sie muß
+        durch Apollonius' Sätze im dritten Buch vervollständigt werden
+        können.  Damit Apollonius' Äußerungen für Mathematiker seiner
+        Zeit verständlich sein konnten, muß überdies angenommen
+        werden, daß diese Anwendung seines dritten Buchs so nahe
+        gelegen habe, daß seine Sätze unmittelbar von denen benutzt
+        werden konnten, die <mdash/> vielleicht durch <em>Aristäus</em> <mdash/> die frühere
+        Bestimmung kannten.
+    </p>
+    <p>
+        Da der Satz vom einbeschriebenen Viereck in der modernen
+        Geometrie im wesentlichen nur ein anderer Ausdruck für die Erzeugung
+        der Kegelschnitte durch projektivische Büschel ist, so
+        liegt es nahe die Hülfsmittel für die Bestimmung des Orts zu vier
+        Geraden in der letzten Satzgruppe des dritten Buchs [53<ndash/>56]
+        zu suchen.  Die Art, wie die Projektivität der Büschel hier
+        bestimmt wird, ist indessen <mdash/> wie wir Gelegenheit nehmen
+        werden im <xref ref="ch8" text="custom">nächsten Abschnitt</xref> ausführlicher zu zeigen <mdash/> nicht
+        wohl geeignet als Übergang zu der allgemeinen Bestimmung
+        des Orts zu <em>vier</em> Geraden zu dienen.  Aber es giebt eine andere
+        Art, wie sich die zwischen dem Inhalt der angeführten Satzgruppe
+        und dem Ort zu vier Geraden existierende Verwandtschaft
+        benutzen läßt, nämlich durch einen Versuch, ob nicht
+        eine etwas veränderte Anwendung derselben <em>Beweisführung</em>,
+        welche sich in der Satzgruppe findet, zur Bestimmung des Orts
+        führen könne.
+    </p>
+    <p>
+        Betrachten wir nun diese Beweisführung, die wir am
+        Schlusse des <xref ref="ch6" text="custom">vorigen Abschnitts</xref> mitgeteilt haben, so ergiebt
+        sich sofort, daß die darin durch eine einfache Anwendung des
+        Potenzsatzes gefundene und darauf weiter umgeformte Relation
+        (Fig. 27<!-- XREF: ch6, Fig. 27 -->)
+        <md>
+            \frac{RM\cdot MS}{RC^2} = \text{constans}
+        </md>
+        die specielle Form ist, welche der Satz vom einbeschriebenen
+        Viereck annimmt, wenn zwei gegenüberliegende Seiten desselben
+        in Tangenten übergehen, wodurch die beiden anderen
+        in der Berührungssehne zusammenfallen.  Mit Ausnahme konstanter
+        Faktoren sind nämlich <m>RM</m> und <m>MS</m> die Abstände des
+        <!-- page 133 (PDF 150) -->
+        Kurvenpunktes <m>M</m> von den Tangenten <m>BA</m> und <m>BC</m>, und <m>RC</m>
+        der Abstand von der Berührungssehne <m>AC</m>, oder diese Strecken
+        sind eben die Abstände, in bestimmten schiefen Richtungen
+        gemessen.  Der so gefundene specielle Fall des Satzes vom
+        einbeschriebenen Viereck erhält ein besonderes Interesse dadurch,
+        daß der geometrische Ort eines Punktes <m>M</m>, der umgekehrt
+        durch die hier gefundene Relation bestimmt wird, derjenige
+        ist, den <em>Apollonius</em> unter dem Namen <em>Ort zu drei Geraden</em>
+        besonders erwähnt.  Dadurch gewährt die Satzgruppe
+        auch Aufklärung über die Bestimmung dieses Orts, und dieselbe
+        ist vielleicht gerade am Schlusse des Buchs als Beispiel für den
+        in der Vorrede erwähnten Gebrauch angeführt, der sich vom
+        Inhalte des Buchs zur Vervollständigung der Bestimmungen
+        solcher geometrischen Örter machen läßt, die früher nur teilweise
+        bekannt waren.
+    </p>
+    <p>
+        Wir wollen uns nicht besonders mit dem Ort zu drei
+        Geraden beschäftigen, sondern uns damit begnügen, denselben
+        als einen Specialfall des Orts zu vier Geraden zu betrachten,
+        aber wir wollen versuchen, ob uns nicht auch ein
+        Wink mit Beziehung auf die Bestimmung dieses letzteren
+        gegeben sein sollte.  Es zeigt sich dann sofort, daß die gemachte
+        Anwendung des Potenzsatzes sich weiter ausdehnen und zu
+        <em>einem Beweise für den Satz von einbeschriebenen
+        Vierecken in allen den Fällen</em> machen läßt, <em>wo diese
+        Paralleltrapeze sind</em>.
+    </p>
+    <p>
+        Wenn <m>AB</m> (<xref ref="ch7-figure-28" text="custom">Fig. 28</xref>) eine feste
+        Sehne eines Kegelschnittes ist und
+        <m>MN</m> eine Sehne von gegebener
+        Richtung, welche <m>AB</m> in <m>R</m> schneidet,
+        so wird nach dem Potenzsatze
+        <md>
+            \frac{MR\cdot RN}{AR\cdot RB} = \text{constans.}
+        </md>
+    </p>
+    <!-- Original: Fig. 28, set at the right of the text, PDF 150 -->
+    <figure xml:id="ch7-figure-28">
+        <caption/>
+        <image source="ch7-figure-28" width="45%">
+            <description>
+                <p>
+                    An oval conic, slightly tilted, with points marked on it.  The chord <m>AB</m> runs from
+                    <m>A</m> on the upper left to <m>B</m> at the top right; the chord <m>CD</m> runs from
+                    <m>C</m> at the lower left to <m>D</m> at the bottom.  The lines <m>AC</m> and <m>BD</m>
+                    are parallel and slant steeply, so that <m>ABDC</m> is an inscribed trapezium.  A movable
+                    chord <m>MN</m>, parallel to them, runs from <m>M</m> near the top down to <m>N</m> at the
+                    bottom; it meets <m>AB</m> at <m>R</m> and <m>CD</m> at <m>S</m>.  A chord <m>EF</m> crosses
+                    the figure from <m>E</m> on the left to <m>F</m> on the right.  A tangent touches the curve
+                    at <m>G</m>, near the top, and runs to <m>H</m> at the upper left; from <m>H</m> a second
+                    line runs down past <m>A</m>, touching the curve near <m>E</m>, and continues below
+                    towards <m>C</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Trägt man nun auf der beweglichen
+        Sehne <m>MS = RN</m> ab,
+        so ist nach den Sätzen über
+        Durchmesser der geometrische
+        Ort für den Punkt <m>S</m> eine Sehne
+        <!-- page 134 (PDF 151) -->
+        <m>CD</m>, welche den Durchmesser der Sehnen <m>MN</m> in demselben
+        Punkte schneidet wie <m>AB</m>, und deren Endpunkte <m>C</m> und <m>D</m> auf
+        den der <m>MN</m> parallelen Linien <m>AC</m> und <m>BD</m> liegen.  Die Abstände
+        <m>x, y, z, u</m> des beweglichen Kurvenpunktes <m>M</m> von den
+        Seiten des Trapezes <m>ABDC</m> werden also der Bedingung
+        <md>
+            \frac{xz}{yu} = \text{constans}
+        </md>
+        genügen.
+    </p>
+    <p>
+        Da <m>ABDC</m> ein beliebiges einbeschriebenes Paralleltrapez
+        sein kann, so ist der Satz vom einbeschriebenen Viereck nun
+        für ein solches bewiesen.
+    </p>
+    <p>
+        Soll man <em>umgekehrt</em> den geometrischen Ort für einen
+        Punkt <m>M</m> bestimmen, dessen Abstände <m>x, y, z, u</m> von den
+        Seiten eines Trapezes dieser Bedingung genügen, so kann man
+        durch eine passende Veränderung der gegebenen Konstante die
+        Abstände in denselben Richtungen wie in <xref ref="ch7-figure-28" text="custom">Fig. 28</xref> rechnen, so
+        daß man erhält
+        <md>
+            \lambda = \frac{MR\cdot MS}{AR\cdot RB} = \frac{MR\cdot RN}{AR\cdot RB},
+        </md>
+        wo <m>\lambda</m> eine gegebene Konstante ist.  Darauf muß man versuchen
+        einen Kegelschnitt in Übereinstimmung mit dem bewiesenen
+        Satze zu bestimmen, und zwar muß man die Bestimmung so
+        vornehmen, daß man mittels derselben synthetisch den Beweis
+        dafür durchführen kann, daß die Punkte des gefundenen Kegelschnitts
+        wirklich für den gegebenen Wert von <m>\lambda</m> die gegebene
+        Bedingung erfüllen; denn von vornherein weiß man nicht, daß
+        der geometrische Ort immer ein Kegelschnitt wird.
+    </p>
+    <p>
+        Bevor wir dies nun genauer durchführen, wollen wir doch
+        versuchen uns darüber zu vergewissern, daß wir wirklich auf
+        der richtigen Spur nach der antiken Bestimmung des Orts zu
+        vier Geraden sind<!-- Original: footnote 1; printed in two paragraphs, joined here since a footnote holds no paragraphs --><fn>
+        Nachdem ich in möglichst genauem Anschluß an die eigenen Schriften
+        der Alten die hier und im <xref ref="ch8" text="custom">folgenden Abschnitt</xref> dargestelle<!-- As printed: "dargestelle". --> Restitution
+        der antiken Bestimmung des Orts zu vier Geraden durchgeführt hatte,
+        habe ich diese durch eine Zusammenstellung mit der Bestimmung
+        dieses Orts geprüft, welche sich zu Anfang der Sectio V von <em>Newtons</em>
+        <!-- the footnote continues at the foot of the next printed page -->
+        <pubtitle>Principia</pubtitle> findet; wohl beabsichtigt Newton keine solche Restitution,
+        aber da er mit seiner gründlichen Kenntniss und seiner wohlbekannten
+        Wertschätzung der Schriften der Alten die Grundlage für seine Bestimmung
+        ausdrücklich Apollonius zuschreibt, so ist es einigermaßen wahrscheinlich,
+        daß er vielfach dieselben Wege eingeschlagen hat, die
+        Apollonius hat bahnen wollen.
+        <!-- second paragraph of the footnote -->
+        Bei dieser Prüfung ergab sich, daß Newton eben dieselben Beweise
+        für den Satz vom einbeschriebenen Viereck, sowohl wenn dasselbe ein
+        Trapez ist, als wenn es eine beliebige Form hat, geführt hat, die wir
+        hier und in dem <xref ref="ch8" text="custom">folgenden Abschnitt</xref> den Alten beilegen.  Dagegen
+        verfährt Newton etwas anders bei dem Beweise dafür, daß der Ort
+        zu vier Geraden immer ein Kegelschnitt ist, und bei der hieran geknüpften
+        Bestimmung des Kegelschnittes.  Den ersteren erhält er, indem
+        er sich darauf stützt, daß ein Kegelschnitt durch 5 Punkte vollkommen
+        bestimmt ist, wonach reichliche Mittel zur genaueren Bestimmung des
+        Orts zur Verfügung stehen.  Da Apollonius <em>im vierten Buche</em> selbst
+        beweist, daß zwei Kegelschnitte sich höchstens in 4 Punkten schneiden,
+        so benutzt Newton hierbei in Wirklichkeit keinen Satz, der Apollonius
+        unbekannt war.  Da indessen besonders <em>das dritte Buch</em> bei der
+        Bestimmung des erwähnten geometrischen Orts benutzt werden soll,
+        und man die genaueren Untersuchungen dieses Buches nicht nötig
+        hat, wenn man zuerst davon ausgeht, daß die Kurve durch 5 Punkte
+        vollkommen bestimmt ist, so glaube ich nicht, daß Newtons Bestimmung
+        mit der der Alten vollkommen übereinstimmt.  Das Verfahren,
+        welches wir im folgenden den Alten zuschreiben, ist ein umgekehrtes,
+        und stützt sich in großem Umfange auf Apollonius' drittes Buch.  Wir
+        nehmen an, daß die Alten den Beweis dafür, daß der Ort ein Kegelschnitt
+        wird, an die wirkliche Bestimmung dieses Kegelschnittes angeschlossen
+        haben.  Die Durchführung desselben zeigt nun allerdings,
+        <em>daß</em> ein solcher Kegelschnitt durch 5 Punkte bestimmt ist, aber nur
+        indem sie zeigt, <em>wie</em> er bestimmt wird.
+        <!-- third paragraph of the footnote -->
+        Ähnliche Gründe in Verbindung mit mehreren, über die wir später
+        berichten werden, hindern uns unsere Restitution der antiken Bestimmung
+        des Orts zu vier Geraden auf eine Konstruktion einer Ellipse
+        durch 5 Punkte aufzubauen, die sich bei <em>Pappus</em> findet.  Auch mit
+        dieser Konstruktion stimmt dieselbe indessen teils darin überein, daß
+        sie auf Anwendung des Potenzsatzes beruht, teils darin, daß der Fall,
+        wo zwei von den Geraden <mdash/> bei Pappus zwei von den Verbindungslinien
+        zwischen den fünf Punkten <mdash/> parallel sind, erst für sich behandelt
+        wird, wonach die allgemeine Aufgabe hierauf zurück geführt
+        wird.</fn>.
+    </p>
+    <!-- page 135 (PDF 152) -->
+    <p>
+        Erst haben wir uns dadurch, daß wir die Beweise für die
+        Sätze 54<ndash/>56 in Apollonius' drittem Buche zum Ausgangspunkt
+        genommen haben, überzeugt, daß der <em>Gebrauch</em>, den wir
+        <!-- page 136 (PDF 153) -->
+        vom <em>Potenzsatze</em> gemacht haben und ferner von den daran
+        geknüpften Bestimmungen vom Werte des konstanten Verhältnisses
+        machen werden, derartig ist, daß auch Apollonius mit
+        ihm vertraut sein konnte.
+    </p>
+    <p>
+        Dagegen könnte es bedenklich erscheinen, daß man auf
+        dem eingeschlagenen Wege nur zur Bestimmung des Orts zu
+        vier Geraden gelangt, wenn diese ein Trapez bilden.  Hierin
+        liegt eine Aufforderung zu versuchen, ob man nicht durch
+        andere Anwendungen der Sätze in Apollonius' drittem Buche
+        weiter gelangen könnte.  Das läßt sich indessen kaum durchführen,
+        wenigstens nicht auf eine hinreichend einfache Art.
+        Dagegen ist es <mdash/> wie wir im <xref ref="ch8" text="custom">folgenden Abschnitt</xref> sehen werden
+        <mdash/> nicht schwierig, <em>die Bestimmung, wodurch eine
+        Kurve als Ort zu vier beliebigen Geraden definiert
+        wird, in eine solche umzuwandeln, wodurch sie auf
+        dieselbe Weise auf die Seiten eines Trapezes bezogen
+        wird</em>.  Da diese Umwandelung durch Mittel vollzogen wird,
+        welche vor der Zeit des Apollonius vollständig bekannt waren,
+        so hat Apollonius in dieser Beziehung nichts zu vervollständigen
+        gehabt.  Aber da die Voraussetzung dafür, daß diese Umformung
+        vollen Nutzen gewähren soll, darin besteht, daß man
+        die Aufgabe vollständig behandeln kann, wenn die Linien ein
+        Trapez bilden, so gelangen wir zu voller Übereinstimmung mit
+        den Äußerungen in Apollonius' Vorrede, wenn sich nur nachweisen
+        läßt, daß <em>die Bestimmung des Orts zu vier Geraden,
+        welche ein Trapez bilden, teilweise mit Hülfe
+        dessen durchgeführt werden kann, was vor Apollonius'
+        Zeit bekannt war, aber erst vollständig durch
+        das, welches sich in Apollonius' drittem Buche findet</em>.
+    </p>
+    <p>
+        Was das war, das man vor Apollonius' Zeit vermißte,
+        wird deutlich durch die Verbindung zwischen dem Ort zu vier
+        Geraden und dem Theorem vom einbeschriebenen Viereck.  In
+        Übereinstimmung mit diesem Satze sollte der gesuchte Ort ein
+        Kegelschnitt sein, der um das aus den vier Geraden gebildete
+        Viereck beschrieben war <mdash/> sei es nun, daß dieses ein Trapez
+        war oder nicht <mdash/>.  Das ist auch nach moderner Auffassung
+        immer der Fall.  Indem die Griechen dagegen einen einzelnen
+        <!-- page 137 (PDF 154) -->
+        Hyperbelast als einen vollständigen Kegelschnitt betrachteten,
+        so hat in dem Falle, wo der geometrische Ort nach unserer
+        Auffassung eine vollständige Hyperbel sein würde, der eine
+        oder andere von deren Ästen einen solchen selbständigen Teil
+        derselben gebildet, daß sie sich <mdash/> wenigstens vorläufig <mdash/> mit
+        dessen Betrachtung begnügt haben.  Welcher von den Ästen es
+        dann sein sollte, ist von einer genaueren Bestimmung abhängig
+        gewesen, die auch dann schon notwendig war, wenn der Ort nicht
+        aus den beiden vollständigen Kegelschnitten zusammengesetzt
+        sein sollte, die man jetzt als den Werten <m>\pm\lambda</m> der Konstanten
+        entsprechend erhalten würde.  Diese genauere Bestimmung kann
+        möglicherweise darin bestanden haben, daß der konstante
+        Wert des Verhältnisses durch einen Punkt des gesuchten Orts
+        bestimmt wurde, durch den dann auch der Kegelschnitt oder
+        bloß der Hyperbelast, den man eben als den Ort zu vier Geraden
+        auffassen wollte, gehen sollte.
+    </p>
+    <p>
+        Um nun zu beweisen, daß ein solcher Hyperbelast, der
+        nicht durch alle Eckpunkte des Vierecks geht, der Ort zu den
+        vier Geraden sein kann, und um also auch den Ort zu bestimmen,
+        welcher dem Werte von <m>\lambda</m>, der zu einer solchen Hyperbel
+        führt, entspricht, ist es notwendig, <em>daß man die Verbindung
+        des Hyperbelastes mit dem anderen Aste derselben
+        vollständigen Kurve kennt</em>, und namentlich, daß
+        man die hierauf bezüglichen Erweiterungen aller der Sätze und
+        Bestimmungen kennt, welche beim Beweise des Satzes vom
+        einbeschriebenen Viereck und bei der umgekehrten Bestimmung
+        solcher Örter benutzt werden.
+    </p>
+    <p>
+        Aus der Vorrede zu Apollonius' viertem Buche<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> sieht man
+        nun allerdings, daß andere vor ihm zusammengehörige Hyperbeläste
+        betrachtet und Verständnis für deren Bedeutung bei
+        Untersuchungen gehabt haben, welche, wie wir im <xref ref="ch9" text="custom">neunten
+        Abschnitt</xref> zeigen werden, der Bestimmung des Orts zu vier
+        Geraden mindestens nahe gestanden haben; aber die vollständige
+        Durchführung der hierher gehörigen Untersuchungen und
+        Beweise ist sicher das Werk des Apollonius.  Die Gründe,
+        <!-- page 138 (PDF 155) -->
+        welche uns dahin bringen dies zu behaupten, wollen wir hier,
+        wo wir ausdrücklich Gebrauch davon machen, zusammenstellen.
+    </p>
+    <p>
+        Daß Apollonius über zusammengehörige Hyperbeläste etwas
+        neues und vollständigeres, als bis dahin bekannt war, bringt,
+        wird ausdrücklich in der ersten Vorrede gesagt<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn>.  Die Worte
+        derselben über die vollständigere und allgemeinere Bearbeitung
+        im ersten Buch beziehen sich wohl zugleich auf die Eigenschaften
+        eines einzelnen Kegelschnitts, aber wenigstens in Betreff der
+        planimetrischen Eigenschaften führt ein Vergleich mit dem, was
+        sich bei Archimedes findet, dahin, die Verallgemeinerung vorzugsweise
+        auf dem Gebiete der zusammengehörigen Hyperbeläste
+        zu suchen, vielleicht auch in der bereits in diesem Buche
+        mitgeteilten ersten Erweiterung des Flächensatzes, welche, in
+        Verbindung mit den ferneren Erweiterungen im dritten Buch,
+        eben dazu benutzt wird den Potenzsatz und den Satz über die
+        Polaren auf die aus zwei Hyperbelästen zusammengesetzte
+        Kurve auszudehnen.  Auf diese verschiedenen Erweiterungen,
+        welche als besondere Sätze auftreten, deuten gewiß die Worte
+        der Vorrede über neue und bemerkenswerte Theoreme, welche
+        sich im dritten Buche finden.
+    </p>
+    <p>
+        Daß das Studium zusammengehöriger Hyperbeläste etwas
+        neues bei Apollonius war, darauf deutet auch der Umstand,
+        daß er trotz der Vollständigkeit, mit der die Übereinstimmung
+        zwischen der aus solchen zusammengesetzten Kurve und einem
+        einfachen Kegelschnitt nachgewiesen wird, stets fortfährt dieselben
+        als zwei von einander unabhängige Kurven zu behandeln.
+        Damit fährt er fort trotz der Weitläufigkeit, die dadurch
+        notwendig wird um jene Erweiterungen, welche immer den
+        Sätzen über die einfachen Kegelschnitte folgen, alle zu erhalten,
+        und die vermieden worden wäre, wenn man von vornherein
+        die Sätze über die beiden Hyperbeläste mit denen über
+        einen einfachen Kegelschnitt zusammengezogen und darauf in
+        der weiteren Entwicklung auf den so verallgemeinerten Sätzen
+        weiter gebaut hätte.  Diese Weitläufigkeit steht in starkem
+        <!-- page 139 (PDF 156) -->
+        Gegensatze zu der Geschicklichkeit, mit der er Sätze und Beweise
+        über eine Ellipse, eine Parabel und einen einzelnen Hyperbelast
+        zusammenzufassen versteht.  Dies letztere konnte er thun,
+        weil der gemeinsame Begriff Kegelschnitt und die daran geknüpften
+        Untersuchungen und Bearbeitungen ihm überliefert
+        waren.  War dagegen, wie wir annehmen, etwas neues in Betreff
+        der Eigenschaften der beiden verbundenen Hyperbeläste beizubringen,
+        so ist leicht zu begreifen, daß dies seine natürliche
+        Stelle in hinzugefügten Erweiterungen der im voraus bekannten
+        Sätze über einfache Kegelschnitte fand.
+    </p>
+    <p>
+        Die hier verfochtene Auffassung, die, wie wir sehen werden,
+        noch weiter durch die Angaben bestätigt wird, welche
+        die oben citierte Vorrede zum vierten Buch enthält, giebt nun
+        eine Erklärung dafür, weshalb Apollonius den Ort zu vier Geraden
+        vollständiger behandeln konnte als seine Vorgänger.
+        Diese Erklärung ist so einfach und stimmt so gut zu allen
+        übrigen bekannten Umständen, daß man sogar umgekehrt durch
+        dieselbe ein neues und wichtiges Argument dafür erhält, daß
+        die Ausdehnung der Sätze über Kegelschnitte auf die aus zwei
+        zusammengehörigen Hyperbelästen zusammengesetzte Kurve wirklich
+        dem Apollonius angehört.
+    </p>
+    <p>
+        Der angeführte Beweis für den Satz über das in einen
+        Kegelschnitt beschriebene Trapez besaß auch vor Apollonius
+        volle Gültigkeit, wenn das Wort Kegelschnitt in antikem Sinne
+        als eine Ellipse, Parabel oder ein einzelner Hyperbelast genommen
+        wird.  Derselbe war nämlich auf dem Potenzsatze aufgebaut,
+        der, wie wir gesehen haben, zu Archimedes' Zeit vollkommen
+        bekannt war, sofern er nicht auf zwei Hyperbeläste angewandt
+        werden sollte.  In dieser begrenzten Ausdehnung gewährt der
+        Potenzsatz auch genügende Mittel um umgekehrt den Ort zu
+        vier Geraden, von denen zwei gegenüberliegende parallel sind,
+        in allen den Fällen zu bestimmen, wo dieser Ort wirklich die
+        hier geforderte Beschaffenheit erhält.  Die Vorgänger von Apollonius
+        hätten z. B. recht wohl die Bestimmung der Endpunkte
+        des Durchmessers <m>EF</m>, der (<xref ref="ch7-figure-28" text="custom">Fig. 28</xref>) die Sehnen <m>AC</m> und <m>BD</m>
+        halbiert, auf die Konstruktion solcher Punkte dieser Linie
+        <!-- page 140 (PDF 157) -->
+        zurückführen können, für welche das Quadrat ihres Abstandes
+        von einem bekannten Punkt derselben Linie in einem gegebenen
+        Verhältnis zu dem Rechteck aus den Abständen von
+        den beiden anderen steht, worauf der Kegelschnitt leicht näher
+        zu bestimmen ist.  Statt dessen konnten sie auch das folgende
+        Verfahren benutzen, welches wir sowohl ihnen wie Apollonius
+        lieber beilegen möchten, weil dasselbe durch die Erweiterung
+        des Potenzsatzes auf zwei zusammengehörige Hyperbeläste,
+        die sich in Apollonius' drittem Buche findet, anwendbar
+        wird, um den Ort zu vier Geraden in <em>allen</em> Fällen
+        zu bestimmen.  Vor Apollonius ist dann nur die Behandlung
+        des ersten der nachfolgenden Hauptfälle durchgeführt gewesen.
+    </p>
+    <p>
+        Wenn die verschiedenen Ausdrücke in Apollonius' drittem
+        Buche für das konstante Verhältnis im Potenzsatz auf die
+        Konstruktion des (vollständigen) um ein gegebenes Trapez beschriebenen
+        Kegelschnittes angewandt werden sollen, der für
+        einen gegebenen Wert des Verhältnisses <m>\lambda</m> Ort zu den vier
+        Seiten des Trapezes ist, so kann dies am besten auf eine Weise
+        geschehen, die alle Fälle umfaßt, wenn man vorläufig einen
+        Kegelschnitt zu bestimmen sucht, der dem gesuchten ähnlich
+        ist.  Doch denken wir hierbei nicht an Ähnlichkeit der Kurven
+        selbst, welche erst eine vollständige Behandlung in Apollonius'
+        sechstem Buche erhalten hat, sondern wir wollen diesen Ausdruck
+        nur der Übersichtlichkeit wegen benutzen um zu bezeichnen,
+        daß wir <em>die Gestalt gewisser zum Kegelschnitt
+        gehörigen geradlinigen Figuren</em> suchen.  Daß eine solche
+        Bestimmung einer Figur durch vorhergehende Bestimmung ihrer
+        Gestalt wirklich eine antike Methode ist, dafür haben wir teils
+        ein Beispiel am Schlusse von Apollonius' zweitem Buche (vergl.
+        S. 113<!-- XREF: ch5, page 113 (PDF 130), the determination of a figure by first finding its shape, at the end of Apollonius' second book -->) gesehen, teils geht es daraus hervor, daß Euklid in den
+        <pubtitle>Data</pubtitle><!-- letter-spaced on the page --> ausdrücklich Sätze aufstellt, welche aussagen, daß eine
+        Figur, welche gewissen gegebenen Bedingungen unterworfen
+        ist, <em>der Gestalt nach gegeben</em> ist.
+    </p>
+    <p>
+        Bei der vorliegenden Aufgabe kennt man nun zur Bestimmung
+        des Kegelschnittes, welcher dem um das Trapez <m>ABDC</m>
+        beschriebenen (<xref ref="ch7-figure-28" text="custom">Fig. 28</xref>) ähnlich sein soll, den Wert <m>\lambda</m> des Verhältnisses
+        <!-- page 141 (PDF 158) -->
+        <m>\dfrac{MR\cdot RN}{AR\cdot RB}</m><!-- Original: footnote 1 --><fn>
+        Da wir nur hoffen dürfen das Wesentliche von der Behandlung der
+        Alten zu geben, so können wir keine Rücksicht auf die Möglichkeit
+        nehmen, daß dieselben die Operationen dadurch erschwert haben,
+        daß sie diese Bedingung in einer Form ausdrückten, durch welche in
+        <em>gleicher Weise</em> Rücksicht auf die Sehnen <m>AB</m> und <m>CD</m> genommen
+        wurde, ebenso wie Apollonius in III, 54<ndash/>56 die beiden Tangenten
+        <m>BA</m> und <m>BC</m> (Fig. 27<!-- XREF: ch6, Fig. 27 -->) in gleicher Weise berücksichtigt.</fn> zwischen Produkten von Strecken in
+        zwei gegebenen Richtungen, sowie die Richtung des Durchmessers
+        <m>EF</m>, der die Sehnen in der einen der gegebenen Richtungen
+        halbiert.  Dies wird in Übereinstimmung mit Apollonius'
+        verschiedener Bestimmung der Konstanten des Potenzsatzes
+        auf verschiedene Weise in den folgenden verschiedenen
+        Hauptfällen benutzt:
+    </p>
+    <!-- The run-in case numbers 1) to 4) are kept as words of their paragraphs. -->
+    <p xml:id="ch7-case-1">
+        1) <em>Der Kegelschnitt hat</em> (was immer der Fall sein
+        muß, wenn ein <em>einfacher</em> Kegelschnitt im antiken Sinne
+        wirklich um <m>ABDC</m> beschrieben werden soll) <em>Tangenten in
+        beiden gegebenen Richtungen</em>.  Dann kennt man das
+        Verhältnis
+        <md>
+            \frac{HE}{HG} = \sqrt{\lambda}
+        </md>
+        zwischen diesen Tangenten.  Wenn man dann in der ähnlichen
+        Hülfsfigur <mdash/> deren entsprechende Punkte wir durch gestrichelte
+        Buchstaben bezeichnen wollen <mdash/> <m>E'H'</m> beliebig wählt, so kennt
+        man: die Lage eines Durchmessers, seinen einen Endpunkt <m>E'</m>,
+        die zugehörige Sehnenrichtung, sowie einen Punkt <m>G'</m> mit zugehöriger
+        Tangente.  Der Punkt, welcher <m>E'</m> harmonisch zugeordnet
+        ist mit Beziehung auf die Durchschnittspunkte des Durchmessers
+        mit der Ordinate von <m>G'</m> und der Tangente in <m>G'</m> wird
+        nach dem ersten Buch der andere Endpunkt <m>F'</m> des Durchmessers
+        sein, und der Kegelschnitt ist also bestimmt.
+    </p>
+    <p xml:id="ch7-case-2">
+        2) <em>Der Kegelschnitt</em> (welches Wort wir der Einfachheit
+        wegen im modernen Sinne nehmen wollen, so daß die aus
+        zwei Hyperbeln zusammengesetzte Kurve mit einbegriffen ist)
+        <em>hat in keiner der beiden gegebenen Richtungen Tangenten</em>.
+        In diesem Falle kennt man das Verhältnis zwischen
+        <!-- page 142 (PDF 159) -->
+        den in den gegebenen Richtungen an die konjugierte Hyperbel
+        des gesuchten ähnlichen Kegelschnittes gezogenen Tangenten,
+        und kann diese dann auf die hier gezeigte Weise bestimmen.
+    </p>
+    <p xml:id="ch7-case-3">
+        3) <em>Der Kegelschnitt hat Tangenten, welche den
+        parallelen Seiten</em> <m>AC</m> <em>und</em> <m>BD</m> <em>des Trapezes</em> (<xref ref="ch7-figure-29" text="custom">Fig. 29</xref>),
+        <em>aber nicht solche, welche der zweiten gegebenen Richtung</em>
+        (der von <m>AB</m>) <em>parallel sind</em>.  In diesem Falle hat Apollonius
+        das konstante Verhältnis <m>\lambda</m> als das Verhältnis zwischen
+        den Quadraten der Tangente <m>EI</m> und der Hälfte <m>IK</m> der zu
+        <m>AB</m> parallelen Sehne <m>LK</m> bestimmt, welche in <m>I</m> von der Tangente
+        <m>EI</m> halbiert wird.  Man kennt also
+        <md>
+            \frac{EI}{IK} = \frac{EI}{LI} = \sqrt{\lambda}.
+        </md>
+    </p>
+    <!-- Original: Fig. 29, set across the text block, PDF 159 -->
+    <figure xml:id="ch7-figure-29">
+        <caption/>
+        <image source="ch7-figure-29" width="74%">
+            <description>
+                <p>
+                    A quadrilateral <m>ABDC</m>: <m>A</m> at the upper left, <m>B</m> at the upper right,
+                    <m>D</m> below <m>B</m>, and <m>C</m> at the lower left, with the sides <m>AC</m> and
+                    <m>BD</m> nearly vertical and parallel.  The two branches of a hyperbola pass through its
+                    corners: the left branch from <m>A</m> through its vertex <m>F</m> down to <m>C</m> (where
+                    <m>L</m> is marked beside it), the right branch from beyond <m>B</m> through its vertex
+                    <m>E</m> and through <m>D</m>, continuing down to <m>K</m> at the lower right.  The
+                    diameter <m>FE</m> joins the vertices, and the diagonal <m>CD</m> is drawn.  A dashed line
+                    runs from <m>L</m> to <m>K</m>, parallel to <m>AB</m>, and a dashed line from <m>E</m>
+                    meets it at <m>I</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wählt man <m>E'I'</m> beliebig, so hat man also zur Bestimmung
+        des ähnlichen Kegelschnittes einen Durchmesser nebst Sehnenrichtung,
+        sowie den einen Endpunkt <m>E'</m> und noch zwei Kurvenpunkte
+        <m>K'</m> und <m>L'</m>.  Nennt man die Ordinaten dieser Punkte,
+        bezogen auf den Durchmesser, <m>y_1</m> und <m>y_2</m>, die Abscissen von
+        <m>E'</m> aus <m>x_1</m> und <m>x_2</m>, und die vom anderen Endpunkt <m>F'</m> des
+        Durchmessers aus <m>x'_1</m> und <m>x'_2</m>, so hat man
+        <md>
+            \frac{y_1^2}{x_1 x'_1} = \frac{y_2^2}{x_2 x'_2},
+        </md>
+        <!-- page 143 (PDF 160) -->
+        woraus <m>\dfrac{x'_1}{x'_2}</m> bestimmt wird.  Der Punkt <m>F'</m> wird also bestimmt
+        durch das Verhältnis zwischen seinen Abständen von zwei
+        gegebenen Punkten der geraden Linie, auf der er liegen soll.
+    </p>
+    <p xml:id="ch7-case-4">
+        4) <em>Der Kegelschnitt hat keine Tangenten, welche
+        den parallelen Seiten des Trapezes parallel sind,
+        dagegen solche, welche der zweiten gegebenen Richtung
+        parallel sind</em>.  Die Konstruktion ließe sich hier auf
+        dieselbe Bestimmung der konjugierten Hyperbel zurückführen,
+        welche im vorhergehenden Falle auf die gesuchte angewandt
+        wurde, aber dazu giebt Apollonius' drittes Buch keine Anleitung.
+        Man ist deshalb eher auf eine neue unmittelbare Anwendung
+        derselben Bestimmung des konstanten Verhältnisses
+        angewiesen.  Nimmt man nun an (<xref ref="ch7-figure-30" text="custom">Fig. 30</xref>), daß die der <m>AB</m>
+        parallele Tangente <m>PO</m> den bekannten Durchmesser zu <m>AC</m>
+        und <m>BD</m> in <m>O</m> schneidet, und ist <m>OQ</m> die zu diesem Durchmesser
+        gehörige Ordinate in <m>O</m>, so ist
+        <md>
+            \frac{OQ}{OP} = \sqrt{\lambda} = \frac{O'Q'}{O'P'}.
+        </md>
+    </p>
+    <!-- Original: Fig. 30, set across the text block in the middle of the paragraph, PDF 160 -->
+    <figure xml:id="ch7-figure-30">
+        <caption/>
+        <image source="ch7-figure-30" width="56%">
+            <description>
+                <p>
+                    A quadrilateral with <m>C</m> at the upper left, <m>A</m> to the right of the middle,
+                    <m>B</m> at the lower right and <m>D</m> at the lower left; the sides <m>CA</m> and
+                    <m>DB</m> slope gently down to the right, and <m>CD</m> and <m>AB</m> are the other two
+                    sides.  The two branches of a hyperbola pass through the corners: the left branch through
+                    <m>C</m> and <m>D</m>, opening to the left; the right branch from beyond <m>Q</m> at the
+                    upper right down through <m>A</m> and <m>P</m> towards <m>B</m>.  A long straight line,
+                    the diameter, runs steeply from <m>O</m> at the top down through <m>U</m> and <m>T</m>.
+                    Dashed lines: <m>OQ</m> across the top; <m>O</m> to <m>P</m>, the tangent at
+                    <m>P</m>, parallel to <m>AB</m>; <m>TP</m>; <m>T</m> to <m>Q</m>, crossing the
+                    tangent at <m>V</m>; <m>P</m> to <m>Q</m> through <m>X</m>; and <m>U</m> through
+                    <m>V</m> and <m>A</m> to <m>X</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wird eine von diesen letzten Strecken beliebig gewählt, so
+        hat man den Durchmesser <m>O'T'</m>, die Kurvenpunkte <m>P'</m> und <m>Q'</m>
+        <!-- page 144 (PDF 161) -->
+        (deren Ordinaten den Durchmesser in <m>O'</m> und <m>T'</m> treffen) und
+        die Tangente <m>O'P'</m> in dem ersten von diesen.  Da diese Tangente
+        zugleich den Schnittpunkt <m>O'</m> des Durchmessers mit der
+        Ordinate von <m>Q'</m> trifft, so wird, wenn <m>U'</m> der Mittelpunkt und
+        <m>a'</m> <q>die Länge</q> des Durchmessers <m>O'T'</m> ist, während <m>b'</m> die
+        Länge des konjugierten Durchmessers bedeutet, <m>O'U'\cdot U'T' = \left(\dfrac{a'}{2}\right)^2</m>
+        (wie im ersten Buch gezeigt).  Hieraus folgt wiederum,
+        daß <m>T'Q'</m> Tangente in <m>Q'</m> ist.  Nach den Sätzen des zweiten
+        Buchs wird ferner die Verbindungslinie zwischen dem Schnittpunkt
+        <m>V'</m> der beiden Tangenten und der Mitte <m>X'</m> der Sehne
+        <m>P'Q'</m> ein Durchmesser sein und den Mittelpunkt <m>U'</m> bestimmen.
+        Der ähnliche Kegelschnitt wird darauf leicht zu bestimmen
+        sein.  Im besonderen ergiebt sich das Verhältnis zwischen
+        den konjugierten Durchmessern als
+        <md>
+            \frac{O'Q'^2}{O'U'\cdot O'T'} = \frac{b'^2}{a'^2} = \frac{b^2}{a^2};
+        </md>
+        dies ist nämlich einer von den Sätzen über Tangenten im
+        ersten Buch (III b<!-- XREF: ch3, III b --> unseres <xref ref="ch3" text="custom">dritten Abschnittes</xref>).
+    </p>
+    <p>
+        Wir haben also in allen 4 Fällen gesehen, wie man eine
+        Figur bestimmen kann, die der gesuchten ähnlich ist.  Man
+        kann sich dann den Übergang zu der gesuchten Figur auf viele
+        Arten vollzogen denken, z. B. dadurch, daß die ähnliche Figur
+        sofort die Richtung des zur gegebenen Sehne <m>AB</m> gehörigen
+        Durchmessers ergiebt, wodurch der Mittelpunkt <m>U</m> bestimmt wird.
+        Das Verhältnis zwischen <m>UA</m> und dem ihr parallelen Halbmesser
+        <m>U'A'</m> der ähnlichen Figur wird dann Mittel zum Übergange
+        darbieten.
+    </p>
+    <p>
+        Die hierzu gehörende Bestimmung der Länge des Halbmessers
+        <m>U'A'</m>, welche die Griechen unzweifelhaft ausführen
+        <em>konnten</em><!-- Original: footnote 1 --><fn>
+        Vergl. den S. 106<!-- XREF: ch5, page 106 (PDF 123), the proof of Satz 1 of Apollonius' second book (probably) --> angeführten Beweis für Satz 1 des 2ten Buchs.</fn>, verlangt indessen eine gewisse Arbeit, und es
+        ließe sich erwarten, daß Apollonius, wenn er diesen Weg
+        eingeschlagen hätte, auch im dritten Buche die hierzu dienenden
+        Hülfssätze aufgeführt haben würde.  Das hat er nicht, aber wie
+        <!-- page 145 (PDF 162) -->
+        bereits bemerkt enthält das genannte Buch [in 24<ndash/>29] einige
+        andere Sätze, die an und für sich nicht so interessant und vollständig
+        sind, daß es wahrscheinlich wäre, daß sie ihrer selbst
+        wegen entwickelt worden seien, und von denen man also annehmen
+        kann, daß sie eben als Hülfsmittel für die noch fehlende
+        Bestimmung entwickelt sind.  Daß sie in der That ein
+        sogar in hohem Grade natürliches Hülfsmittel hierfür enthalten,
+        wird sich am besten zeigen, wenn wir annehmen, <em>daß die
+        ähnlichen Figuren nur benutzt sind um das Verhältnis
+        zwischen den Längen des den parallelen Sehnen
+        parallelen Durchmessers</em> <m>b</m> <em>und ihres konjugierten
+        Durchmessers</em> <m>a</m> <em>zu finden</em>, und wenn wir dann durch
+        analytische Geometrie die noch fehlende Bestimmung suchen.
+        Auf diesem Wege wird man nämlich direkt dazu geführt,
+        Apollonius' Satz 27 über die Ellipse anzuwenden, und dann
+        wird der Zusammenhang mit den übrigen Sätzen über die Hyperbel
+        <mdash/> wie später gezeigt werden soll <mdash/> verständlich.
+    </p>
+    <p>
+        Die Aufgabe, welche gelöst werden
+        soll, ist also folgende: Durch zwei Punkte
+        <m>A</m> und <m>B</m> einen Kegelschnitt zu legen,
+        dessen einer Durchmesser auf einer gegebenen
+        Geraden liegen soll, wenn zugleich
+        die zu diesem Durchmesser gehörige
+        Sehnenrichtung, sowie das Verhältnis
+        zwischen seiner Länge <m>a</m> und der
+        Länge des konjugierten Durchmessers <m>b</m>
+        gegeben sind.
+    </p>
+    <!-- Original: Fig. 31, set at the right of the text, PDF 162 -->
+    <figure xml:id="ch7-figure-31">
+        <caption/>
+        <image source="ch7-figure-31" width="29%">
+            <description>
+                <p>
+                    A narrow, slightly slanting parallelogram-like figure: a left side from <m>O</m> at the
+                    top down through <m>A</m> to <m>C</m> at the bottom, and a right side from <m>B</m> at the
+                    top down to <m>D</m>; <m>CD</m> closes it at the bottom, and a horizontal segment crosses
+                    it halfway down.  At the top a line runs from <m>O</m> through <m>B</m> and on to
+                    <m>Y</m> at the right, and the segment <m>AB</m> is drawn.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wenn wir den Kegelschnitt, den wir vorläufig eine Ellipse
+        sein lassen wollen, auf diese beiden Durchmesser beziehen, und
+        die Koordinaten von <m>B</m> und <m>A</m> mit <m>x_1, y_1</m> und <m>x_2, y_2</m> bezeichnen,
+        so erhalten wir
+        <md>
+            <!-- Original: (1) -->
+            <mrow xml:id="ch7-eq-1" number="yes">\left.\begin{aligned}
+                \frac{x_1^2}{\left(\frac{a}{2}\right)^2} + \frac{y_1^2}{\left(\frac{b}{2}\right)^2} \amp = 1,\\
+                \frac{x_2^2}{\left(\frac{a}{2}\right)^2} + \frac{y_2^2}{\left(\frac{b}{2}\right)^2} \amp = 1,
+            \end{aligned}\right\}</mrow>
+        </md>
+        <!-- page 146 (PDF 163) -->
+        worin <m>y_1</m>, <m>y_2</m>, <m>\dfrac{a}{b}</m> und <m>x_2 - x_1</m> gegeben sind, während die Lage
+        des Mittelpunkts und die absoluten Werte von <m>a</m> und <m>b</m> gesucht
+        werden.
+    </p>
+    <p>
+        Die Subtraktion der Gleichungen ergiebt
+        <md>
+            <!-- Original: (2) -->
+            <mrow xml:id="ch7-eq-2" number="yes">\frac{(x_2 - x_1)(x_2 + x_1)}{(y_1 - y_2)(y_1 + y_2)} = \frac{a^2}{b^2}.</mrow>
+        </md>
+    </p>
+    <p>
+        Zieht man nun parallel dem Durchmesser die Linie <m>BO</m>,
+        welche die Ordinate von <m>A</m> in <m>O</m>, und die Ellipse zum zweiten
+        Male in <m>Y</m> schneidet, so kann man der gefundenen Gleichung
+        die Form
+        <md>
+            <!-- Original: (3) -->
+            <mrow xml:id="ch7-eq-3" number="yes">\frac{OB\cdot OY}{OA\cdot OC} = \frac{a^2}{b^2}</mrow>
+        </md>
+        geben; dies ist nur der Potenzsatz, angewandt auf Parallelen
+        zu konjugierten Durchmessern.  Diese Gleichung giebt den
+        Punkt <m>Y</m>, worauf man <mdash/> wenn man will <mdash/> leicht den Mittelpunkt
+        finden kann, also <m>x_1</m> und <m>x_2</m>, und dadurch die absoluten
+        Werte von <m>a</m> und <m>b</m>.  Man kann indessen die gegebenen Gleichungen
+        auf eine Weise benutzen, welche direkter zu dieser
+        letzten Bestimmung führt.  Multipliciert man dieselben mit
+        <m>\left(\dfrac{a}{2}\right)^2</m> und addiert, so folgt
+        <md>
+            <!-- Original: (4) -->
+            <mrow xml:id="ch7-eq-4" number="yes">x_1^2 + x_2^2 + \frac{a^2}{b^2}(y_1^2 + y_2^2) = \frac{a^2}{2}</mrow>
+        </md>
+        oder
+        <md>
+            <!-- Original: (5) -->
+            <mrow xml:id="ch7-eq-5" number="yes">(x_2 - x_1)^2 + (x_2 + x_1)^2 + \frac{a^2}{b^2}[(y_1 - y_2)^2 + (y_1 + y_2)^2] = a^2,</mrow>
+        </md>
+        und das ist nach der Figur
+        <md>
+            <!-- Original: (6) -->
+            <mrow xml:id="ch7-eq-6" number="yes">OB^2 + OY^2 + \frac{a^2}{b^2}(OA^2 + OC^2) = a^2.</mrow>
+        </md>
+    </p>
+    <p>
+        Dadurch ist der eine Durchmesser bestimmt, und den
+        anderen bestimmt man auf dieselbe Weise.  Die letzte Gleichung
+        drückt eben Satz 27 des 3ten Buchs aus, dessen Bestimmung
+        also vollkommen verständlich wird.  Daß derselbe gerade da
+        vorkommt, wo wir Verwendung für ihn haben, bestätigt ferner
+        die Richtigkeit der Erklärung, die wir im ganzen von der Anwendung
+        <!-- page 147 (PDF 164) -->
+        des 3ten Buchs zur Bestimmung des Orts zu vier
+        Geraden und zu ähnlichen Bestimmungen geben.
+    </p>
+    <p>
+        Die Ableitung von Satz 27 mittels der Sätze in Euklids
+        zweitem Buche steht der analytisch-geometrischen Ableitung
+        zu nahe um einer genaueren Auseinandersetzung zu bedürfen.
+        Apollonius' Beweis ist eine synthetische Umformung dieser Ableitung.
+    </p>
+    <p>
+        Ganz dasselbe Verfahren, welches hier auf die Ellipse angewandt
+        wurde, ließe sich auch auf die Hyperbel anwenden.
+        Daß Apollonius daran nicht gedacht hat, geht daraus hervor,
+        daß er den dem Satz 27 entsprechenden Satz für die Hyperbel
+        nicht angeführt hat.  Dieser Umstand läßt sich indessen vollkommen
+        erklären, wenn Apollonius für die Hyperbel eine
+        andere, bequemere oder ebenso bequeme Konstruktion der
+        Längen der Durchmesser gekannt hat.  Da man erwarten darf,
+        daß eine solche sich auf das stützen wird, was die Hyperbel
+        vor der Ellipse voraus hat, nämlich die Asymptoten, so braucht
+        man nicht lange danach zu suchen.  Der Mittelpunkt der Kurve
+        kann zuerst bestimmt worden sein, indem man, wie wir es
+        für die Ellipse angenommen haben, den zweiten Schnittpunkt <m>Y</m>
+        einer durch <m>B</m> zum Durchmesser gezogenen Parallelen <mdash/> wenn
+        wir dieselben Bezeichnungen wie in <xref ref="ch7-figure-31" text="custom">Fig. 31</xref> gebrauchen <mdash/> konstruiert
+        hat, oder indem man, wie früher angedeutet, die ähnliche
+        Figur bereits hierfür benutzt hat.  Die Asymptoten sind
+        dann durch das Verhältnis <m>\dfrac{a}{b}</m> der Durchmesser bestimmt.
+        Schneiden diese die Sehne <m>AC</m> in den Punkten <m>S</m> und <m>T</m>, so
+        wird darauf nach einigen der ersten und wichtigsten Sätze
+        über Asymptoten, welche im zweiten Buch entwickelt sind,
+        der zu <m>AC</m> parallele Halbmesser <m>b</m> als mittlere Proportionale
+        zwischen <m>AS</m> und <m>AT</m> bestimmt sein, oder <mdash/> wodurch man
+        die Konstruktion der einen Asymptote spart <mdash/> zwischen <m>AS</m>
+        und <m>SC</m>.
+    </p>
+    <p>
+        Wenn die gesuchte Kurve eine Parabel wird, so muß sich
+        dies schon bei der Bestimmung der ähnlichen Figur <mdash/> die in
+        diesem Falle auf die erste von den vier Arten vorgenommen
+        werden kann <mdash/> dadurch zeigen, daß in dieser Figur der eine
+        <!-- page 148 (PDF 165) -->
+        Schnittpunkt <m>E'</m> des Durchmessers die Mitte des zwischen einer
+        Tangente und der zugehörigen Ordinate abgeschnittenen Stücks
+        wird.  Die Bestimmung der gesuchten Kurve selbst geht in
+        diesem Falle so leicht aus der Gleichung der Parabel hervor,
+        daß für Apollonius kein Grund für einen hierher gehörigen
+        Hülfssatz gewesen sein kann, um so weniger, als die Bestimmung
+        in diesem Falle <mdash/> nach unserer Annahme <mdash/> vor seiner
+        Zeit bekannt gewesen ist.
+    </p>
+    <p>
+        Wie einfach und natürlich die dem Apollonius von uns
+        zugeschriebene Bestimmung des Orts zu vier Geraden ist, von
+        denen zwei gegenüberliegende parallel sind, wird vielleicht
+        etwas verdeckt worden sein durch alles das, was wir haben
+        anführen müssen um zu begründen, daß dieselbe wirklich nahe
+        mit derjenigen übereinstimmt, welche er bei der Abfassung des
+        dritten Buches vor Augen gehabt hat.  Wir wollen dieselbe
+        deshalb kurz rekapitulieren:
+    </p>
+    <p>
+        Durch die Wahl der konstanten Richtungen läßt sich die
+        Eigenschaft, welche den Ort definiert, folgendermaßen ausdrücken
+        (<xref ref="ch7-figure-28" text="custom">Fig. 28</xref>):
+        <md>
+            \lambda = \frac{MR\cdot MS}{AR\cdot RB} = \frac{MR\cdot RN}{AR\cdot RB}.
+        </md>
+    </p>
+    <p>
+        Durch die in Apollonius' 3tem Buche gegebenen Formen
+        des Potenzsatzes läßt sich dann das Verhältnis <m>\dfrac{a}{b}</m> zwischen
+        dem Durchmesser, der die parallelen Sehnen halbiert, und
+        seinem konjugierten Durchmesser bestimmen.  Die Bestimmung
+        nimmt eine der vier Formen an, welche wir beschrieben haben.
+        Der Mittelpunkt der Kurve kann <em>entweder</em> schon in Verbindung
+        mit dem Verhältnisse <m>\dfrac{a}{b}</m> durch die ähnliche Figur bestimmt
+        sein, <em>oder</em> er kann hinterher indirekt durch Konstruktion
+        des Punktes <m>Y</m> (<xref ref="ch7-figure-31" text="custom">Fig. 31</xref>) bestimmt werden, in dem eine Parallele
+        zu dem unmittelbar gegebenen Durchmesser durch eine
+        der Ecken des Trapezes die Kurve zum zweiten Male schneidet;
+        diese letzte Bestimmung wird durch Gleichung <xref ref="ch7-eq-3"/> vorgenommen,
+        welche unter den Potenzsatz gehört.  Die wirkliche Länge des
+        Durchmessers erhält man dann für die Ellipse aus dem in
+        <!-- page 149 (PDF 166) -->
+        Gleichung <xref ref="ch7-eq-6"/> ausgedrückten Satz 27, und für die Hyperbel
+        auf die soeben beschriebene einfachere Weise.
+    </p>
+    <p>
+        Dadurch daß ich so sehr ins Einzelne gegangen bin, wie
+        es hier geschehen ist, habe ich mich wahrscheinlich der Gefahr
+        ausgesetzt, daß meine Angaben auch in Einzelheiten fehlgehen
+        können.  Eine Hauptprobe dafür, ob meine Bestimmung des
+        geometrischen Orts im ganzen mit der der Alten übereinstimmen
+        könne, mußte sich indessen durch den Versuch ergeben, ob
+        dieselbe sich im einzelnen durch Mittel durchführen <em>ließ</em>, die
+        den Alten zu Gebote standen.  Diese Probe ist besonders gut
+        ausgefallen, da manche Einzelheiten sich sogar unmittelbar
+        gerade an Apollonius' drittes Buch, aus dem die Hauptzüge
+        entnommen waren, anschließen ließen.
+    </p>
+    <p>
+        Bei der Art, wie das hier geschehen ist, habe ich doch
+        nur éinen<!-- printed with the accent, for emphasis --> Satz der Gruppe [24<ndash/>29] benutzt, die, wie ich angenommen
+        habe, nur zu solchen Bestimmungen wie der des
+        Orts zu vier Geraden dienen sollte.  Ich habe den Satz 27
+        angewandt, der von der Ellipse handelte.  Die übrigen, welche
+        sich auf Hyperbeln beziehen, namentlich <mdash/> wie wir bald sehen
+        werden <mdash/> auf die Verbindung zwischen konjugierten Hyperbeln,
+        können vielleicht hin und wieder Anwendung bei der
+        synthetischen Darstellung und Begründung einiger von eben
+        den Operationen gefunden haben, durch welche wir die Aufgabe
+        gelöst haben.  Wenn man in der Benutzung der konjugierten
+        Hyperbel, die wir nur im 2ten Falle benutzten, aber
+        auch im 4ten Fall benutzen konnten, etwas weiter gehen wollte
+        als wir, so konnten namentlich die Sätze 24<ndash/>26 sich nützlich
+        erweisen, um die aus der Konstruktion hervorgehenden
+        Eigenschaften der konjugierten Hyperbel auf die gesuchte Kurve
+        selbst zu übertragen.  Im übrigen ist es, da Apollonius in der
+        Vorrede die Anwendung zur Bestimmung körperlicher Örter im
+        allgemeinen erwähnt, nicht einmal wahrscheinlich, daß <em>alle</em>
+        diese Sätze zur Anwendung auf den besonders hervorgehobenen
+        Ort zu vier Geraden bestimmt gewesen sein sollten.
+    </p>
+    <p>
+        Wie dem aber auch sein möge, so wird der Gebrauch,
+        den ich von Satz 27 gemacht habe, die Art der Anwendungen
+        zeigen, die sich auch von den übrigen Sätzen der
+        <!-- page 150 (PDF 167) -->
+        Gruppe, deren Inhalt wir nun in Kürze mitteilen wollen, machen
+        läßt.
+    </p>
+    <p>
+        Die Sätze 24<ndash/>26 drücken aus, daß, wenn man durch
+        einen beliebigen Punkt <m>P</m> Linien zieht, die einem Paar konjugierter
+        Durchmesser von der Länge <m>a</m> und <m>b</m> von zwei konjugierten
+        Hyperbeln parallel sind, und diese die Kurven beziehungsweise
+        in <m>M</m> und <m>N</m> und in <m>Q</m> und <m>R</m> schneiden, dann
+        folgende Relation stattfindet:
+        <md>
+            MP\cdot NP + \frac{a^2}{b^2}\cdot QP\cdot RP = \tfrac{1}{2}a^2.
+        </md>
+        24 sagt nämlich aus, daß dieser Satz richtig ist, wenn <m>P</m> auf
+        der konvexen Seite beider Kurven liegt, und 25 und 26 drücken
+        die Sätze aus, welche anderen Lagen entsprechen und welche
+        für uns in derselben Gleichung einbegriffen sind, wenn wir die
+        Strecken mit Vorzeichen nehmen.  28 sagt aus, daß für dieselbe
+        Bedeutung der Bezeichnungen sich
+        <md>
+            \frac{MP^2 + NP^2}{QP^2 + RP^2} = \frac{a^2}{b^2}
+        </md>
+        ergiebt, und 29, daß, wenn die erste der beiden geraden Linien
+        die gemeinschaftlichen Asymptoten in <m>S</m> und <m>T</m> schneidet, sich
+        ergiebt, daß
+        <md>
+            \frac{SP^2 + TP^2 - \frac{1}{2}a^2}{QP^2 + RP^2} = \frac{a^2}{b^2}.
+        </md>
+    </p>
+    <!-- The entry ends here, before the heading "Achter Abschnitt." on the same page. -->
+
 </chapter>
