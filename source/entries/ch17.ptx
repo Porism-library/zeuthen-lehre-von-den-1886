@@ -1,8 +1,397 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Original: 17. Ähnliche Kegelschnitte; Apollonius' sechstes Buch -->
+<!-- Original: 17. Ähnliche Kegelschnitte; Apollonius' 6tes Buch -->
+<!-- Printed heading: "Siebzehnter Abschnitt." with the subtitle below it in sans-serif type; the "tes" of "6tes" is raised. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck), names included, are <em>; letter-spaced book titles are <pubtitle>.  Raised ordinal endings ("6ten") are written on the line. -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Ähnliche Kegelschnitte; Apollonius' sechstes Buch</title>
+    <title>Ähnliche Kegelschnitte; Apollonius' 6tes Buch</title>
+
+    <!-- page 384 (PDF 401) -->
     <p>
-        Not yet transcribed (printed pages 384-393).
+        Für die Aufgabe, die ich mir gestellt habe, nämlich ans
+        Licht zu ziehen, was die Griechen überhaupt von den Kegelschnitten
+        wußten, sowie zu untersuchen, wie sie dieses Wissen
+        erwarben, befestigten und anwandten, hat Apollonius' 6tes
+        Buch keine große Bedeutung.  Denn die Sätze über Kongruenz
+        und Ähnlichkeit, welche dasselbe enthält, sind meistenteils
+        solche, welche man in der Regel als unmittelbar einleuchtend
+        ansieht, die man deshalb ohne Bedenken vor Apollonius' Zeit
+        benutzt haben würde, und für die Beweise enthält das erste
+        Buch eine so gute Grundlage, daß derjenige, der mit diesem
+        vertraut ist, nicht in Zweifel darüber sein kann, wie man sie
+        zu führen habe.  Außer diesen Sätzen enthält das 6te Buch
+        ein Paar hübscher Konstruktionen im Raume, von denen die
+        eine allerdings nur eine weitere Ausführung einer Konstruktion
+        ist, die in einer bestimmten Absicht im ersten Buche vorgenommen
+        wurde, während die zweite eine Behandlung einer
+        verwandten Aufgabe darstellt.
+    </p>
+    <p>
+        Aus diesen Gründen werden wir im 6ten Buche keine Gelegenheit
+        haben zu sehen, daß Apollonius irgendwie neue,
+        eigentlich geometrische Schwierigkeiten überwindet.  Dagegen
+        sind die Verdienste des Buches von mehr ordnender und
+        systematisierender Natur, indem dasselbe durch Hinführung auf
+        bestimmte Definitionen und Beweise, welche sich an das im
+        ersten Buche aufgestellte System anschließen, zur Beherrschung
+        des scheinbar unmittelbaren Wissens verhilft, so daß der
+        weniger sichere Forscher vor Irrtümern behütet und der vorsichtige
+        der Unbequemlichkeit enthoben wird, für jeden einzelnen
+        von den Fällen, die unter das in diesem Buche behandelte
+        allgemeinere Gebiet gehören, Beweise aufzustellen.
+    </p>
+    <p>
+        Das sechste Buch dient also nicht dazu, der Lehre von
+        den Kegelschnitten einen größeren Inhalt, sondern ausschließlich
+        dazu, derselben größere Festigkeit zu geben.  Wenn indessen
+        <!-- page 385 (PDF 402) -->
+        Apollonius selbst dasselbe unter die für besondere Untersuchungen
+        bestimmten letzten Büchern gestellt hat, so muß
+        das darin seinen Grund gehabt haben, daß die ausdrückliche
+        Aufstellung der in demselben enthaltenen Sätze wenigstens
+        teilweise neu war.  Wir dürfen also in diesem Buche ein Beispiel
+        für solche systematisierende Specialuntersuchungen erblicken,
+        die gewiß auch zu ihrer Zeit der Aufführung anderer Teile
+        des griechischen geometrischen Lehrgebäudes vorangegangen
+        sein müssen, und die dazu gedient haben diesem Gebäude seine
+        bewunderungswürdige Festigkeit und Zuverlässigkeit zu geben.
+    </p>
+    <p>
+        Der Umstand, daß die geometrischen Schwierigkeiten, welche
+        im 6ten Buche zu überwinden waren, an und für sich so gering
+        sind und daß der Inhalt dieses Buches sich so genau an den
+        des ersten anschließt, liefert eine Bestätigung für unsere im
+        <xref ref="ch13" text="custom">dreizehnten Abschnitt</xref> aufgestellte Behauptung, daß nicht der
+        Gegenstand der Untersuchung den Unterschied zwischen den
+        vier letzten und den vier ersten Büchern von Apollonius' Kegelschnitten
+        ausmacht.
+    </p>
+    <p>
+        Daß man sich auch vor Apollonius mit kongruenten und
+        ähnlichen Kegelschnitten und Bogen von solchen beschäftigt
+        habe, wird <mdash/> wie es scheint <mdash/> durch die letzten Worte der
+        Vorrede zum 6ten Buche zu erkennen gegeben; diese drücken
+        aus, daß die in diesem Buche enthaltenen Dinge vollständiger
+        und klarer behandelt werden als von denen geschehen ist, die
+        früher darüber geschrieben haben.  Zwar wäre es möglich,
+        daß diese Bemerkung sich nur auf die im selben Buche behandelten
+        Konstruktionen bezöge; aber es giebt jedenfalls
+        eine erhaltene ältere Schrift, in der ein sehr umfassender Gebrauch
+        von ähnlichen Kegelschnitten gemacht und der Begriff
+        Ähnlichkeit sogar auf Umdrehungsflächen zweiter Ordnung angewandt
+        wird, nämlich <em>Archimedes'</em> <pubtitle>Buch über Konoide
+        und Sphäroide</pubtitle>.
+    </p>
+    <p>
+        Wie man aus diesem Buche ersieht, muß es bekannt gewesen
+        sein, daß alle Parabeln ähnlich sind, da Archimedes
+        den hiermit verwandten Satz, daß alle Umdrehungsparaboloide
+        ähnlich sind, als unmittelbar einleuchtend betrachtet<!-- Original: footnote 1 --><fn xml:id="ch17-fn-heiberg-278">
+        Ausg. v. Heiberg, I, S. 278.</fn>.  Das
+        <!-- page 386 (PDF 403) -->
+        von ihm benutzte Kennzeichen für die Ähnlichkeit von Ellipsen
+        und Hyperbeln erfahren wir ausdrücklich, indem gesagt wird,
+        daß parallele Schnitte derjenigen Umdrehungsflächen zweiter Ordnung,
+        mit denen Archimedes sich beschäftigt, ähnlich sind, weil
+        die Quadrate der unter rechten Winkeln errichteten Ordinaten
+        bei allen diesen Schnitten in demselben Verhältnis zu den Rechtecken
+        aus den Abständen der Ordinaten von den Scheitelpunkten
+        stehen<!-- Original: footnote 1 --><fn>
+        a. a. O. I, S. 356.</fn>.  Bestimmt man die Länge der zweiten
+        Hyperbelaxe auf dieselbe Weise, wie es von Apollonius (und
+        den Mathematikern<!-- a faint speck stands after "Mathematikern" --> der Gegenwart) geschieht, so ist dieses
+        Kennzeichen gleichbedeutend mit dem, daß die Axen proportional
+        sind.  In Übereinstimmung hiermit werden Umdrehungsellipsoide,
+        deren Axen proportional sind, ähnlich genannt<!-- Original: footnote 2 --><fn>
+        a. a. O. I, S. 283.</fn>,
+        und unter den von Archimedes betrachteten Umdrehungshyperboloiden
+        diejenigen, deren Asymptotenkegel ähnlich sind.  Hierzu
+        werden noch Definitionen für die Ähnlichkeit von Segmenten
+        hinzugefügt.
+    </p>
+    <p>
+        Mit Rücksicht auf diese verschiedenen Aussprüche ist man
+        <mdash/> wie schon bei <em>Euklids</em> speciell für geradlinige Figuren oder
+        Umdrehungskegel geltenden Definitionen der Ähnlichkeit <mdash/> in
+        einiger Verlegenheit, ob man sie vom rein logischen Gesichtspunkte
+        aus Definitionen oder Behauptungen nennen soll.  In
+        Wirklichkeit nämlich haben alle diese Fälle etwas gemeinsam,
+        was man nicht aussprach, für dessen Erkennung man aber
+        einen sicheren <em>praktischen</em> Blick deutlich zeigte, indem man
+        jedesmal gerade den Figuren, die dieses gemeinsam hatten,
+        und keinen anderen den Namen <sq>ähnlich</sq> beilegte.  Dem Mangel
+        einer Definition dieses <sq>gemeinsamen</sq> half man<!-- a speck stands over the a of "man" --> dadurch ab,
+        daß man in den einzelnen Fällen das als Definitionen betrachtete,
+        was unter der Voraussetzung einer allgemeinen Definition
+        der Ähnlichkeit Sätze darstellen würde; hierbei spielen
+        jedoch die Parabel und das Paraboloid eine besondere Rolle,
+        da der undefinierte, aber deutlich erfaßte allgemeine Begriff
+        <!-- page 387 (PDF 404) -->
+        <sq>Ähnlichkeit</sq> auf sie <em>alle</em> paßt, also kein Raum blieb für
+        Aufstellung einer ausscheidenden Definition.
+    </p>
+    <p>
+        Einen solchen Weg schlägt Archimedes ein, jedenfalls mit
+        Bezug auf Flächen.  Was dagegen die Kurven betrifft, so ist
+        es möglich, daß er sich auf frühere Arbeiten stützt, welche die
+        Ähnlichkeit direkt behandelten, und daß Apollonius' angeführte
+        Worte in der Vorrede auf solche hindeuten.  In einer solchen
+        Schrift war vielleicht eine Definition für die Ähnlichkeit von
+        Kegelschnitten gegeben, die ebenso beschaffen war wie diejenige,
+        welche sich bei Apollonius findet, nämlich [Def. 2]:
+        Solche Kegelschnitte heißen ähnlich, bei denen die Ordinaten,
+        die senkrecht auf den Axen errichtet werden, den entsprechenden
+        Abscissen, die von einem Scheitelpunkt an gerechnet
+        werden, proportional sind, wenn zugleich diese Abscissen den
+        Axen proportional sind.
+    </p>
+    <p>
+        Diese Definition ist von allgemeiner Natur, wenn sie auch
+        unmittelbar nur an Kegelschnitte angeschlossen ist, die auf eine
+        Axe und eine Scheitelpunktstangente als Koordinatenaxen bezogen
+        sind.  Sie ist nämlich nur eine specielle, für den Augenblick
+        verwendbare Form von folgender Definition <mdash/> welche
+        die Alten allerdings nicht ausgesprochen haben <mdash/>: Kurven
+        heißen ähnlich, wenn sie auf ein rechtwinkliges Koordinatensystem
+        sich so beziehen lassen, daß die beiden Koordinaten
+        entsprechender Punkte in einem und demselben konstanten Verhältnis
+        stehen.  Dadurch wird es ein <em>Satz</em>, daß alle Parabeln
+        ähnlich sind [11], und gleichfalls ein Satz, daß Ellipsen oder
+        Hyperbeln ähnlich sind, wenn, nach Apollonius' Ausdrucksweise,
+        ihre <q>Figuren</q> über einer Axe ähnlich sind, d. h. wenn ihre
+        eine Axe und der zugehörige Parameter in demselben Verhältnis
+        stehen [12].  Die von Archimedes benutzten Kennzeichen
+        gehen aus diesen ohne weiteres hervor.
+    </p>
+    <p>
+        Wenn ich es nicht für unmöglich halte, daß man auch
+        vor Apollonius für die Kegelschnitte diese Definition aufgestellt
+        hat, so geschieht das deshalb, weil noch ein anderer bestimmter
+        Fortschritt Apollonius veranlaßt haben kann die Lehre von
+        der Ähnlichkeit zu behandeln.  Durch die gegebene Definition
+        sowohl wie durch die früher bei <em>Archimedes</em> vorgefundenen
+        <!-- page 388 (PDF 405) -->
+        Kennzeichen war nämlich nur Rücksicht genommen auf Kegelschnitte,
+        die auf die Axen bezogen waren.  <em>Apollonius</em>, der
+        <mdash/> wie er selbst in der Vorrede zum fünften Buch hervorhebt <mdash/>
+        bestrebt war seinen Sätzen eine so allgemeine Form zu geben,
+        daß sie alle beliebigen konjugierten Durchmesser mit gleicher
+        Vollständigkeit umfaßten, mußte ein Kennzeichen wünschen,
+        das auch an diese sich anschloß.  In Satz 13 beweist er, daß
+        Kegelschnitte ähnlich sind, wenn die <q>Figuren</q> über solchen
+        Durchmessern, welche gleiche Winkel mit den zugehörigen Ordinaten
+        bilden, ähnlich sind (d. h. wenn diese Durchmesser den
+        zugehörigen Parametern proportional sind).  Der Beweis, welcher
+        sich auf die zu den Axen gehörende Definition stützen muß,
+        läßt sich leicht führen durch den im ersten Buch gezeigten
+        Übergang von einem Koordinatensystem mit einem beliebigen
+        Durchmesser zu einem solchen mit einer Axe.  In Wirklichkeit
+        beruht er nur darauf, daß die geradlinigen Figuren, mittels
+        deren dieser Übergang vollführt wird, ähnlich sind.
+    </p>
+    <p>
+        Ich will hier bemerken, daß es in allen einzelnen Fällen,
+        in denen das zuletzt erwähnte Kennzeichen für Ähnlichkeit zur
+        Verwendung kommen mußte, an und für sich ebenso nahe
+        gelegen hat die Kegelschnitte als ähnlich zu betrachten, wie
+        wenn die Koordinaten rechtwinklig waren, und daß namentlich
+        die Ähnlichkeit der auf gleichartige Weise mit den Kegelschnitten
+        verbundenen geradlinigen Figuren ebenso leicht erkennbar gewesen
+        sein muß.  Deshalb steht dem nichts im Wege, daß
+        solche Fälle früher<!-- a short vertical mark stands between "früher" and "behandelt" --> behandelt worden sein können, und namentlich
+        dem nichts, daß man die Bestimmung von einem Paare
+        konjugierter Durchmesser eines Ortes zu vier<!-- a speck like an apostrophe stands before "Geraden" --> Geraden so durchgeführt
+        haben kann, wie ich im <xref ref="ch7" text="custom">siebenten Abschnitt</xref> angenommen
+        habe.  Man muß im Gegenteil geradezu annehmen, daß
+        die Beschäftigung mit solchen Fällen dazu beigetragen hat
+        Apollonius' sechstes Buch hervorzurufen, indem sie zeigte, wie
+        wünschenswert es sei, die Ähnlichkeit der Kegelschnitte selbst
+        nicht zu trennen von der Ähnlichkeit der zugehörigen geradlinigen
+        Figuren, die man benutzte.  Ebenso muß man, wenn
+        Eratosthenes' <pubtitle>Örter für Mittelgrößen</pubtitle> die Kegelschnitte
+        gewesen sind, die wir im <xref ref="ch14" text="custom">vierzehnten Abschnitt</xref> angeführt
+        <!-- page 389 (PDF 406) -->
+        haben, jedenfalls die Ähnlichkeit derselben bemerkt und gewiß
+        auch <mdash/> wie wir vermutungsweise aussprachen <mdash/> zu benutzen
+        verstanden haben.  Man konnte dieselbe dann entweder als
+        einleuchtend betrachten, oder man konnte besondere Beweise
+        für sie führen.  In beiden Fällen lag hierin eine Aufforderung
+        zu einer so allgemeinen Behandlung, wie die ist, welche <em>Apollonius</em>
+        im 6ten Buche giebt.
+    </p>
+    <p>
+        Es liegt kein Grund vor bei den Sätzen des Buches zu
+        verweilen, die über Kongruenz oder über solche Fälle handeln,
+        in denen Kegelschnitte nicht kongruent oder ähnlich sein können,
+        ebenso wenig wie bei den entsprechenden Sätzen über Bogen
+        von Kegelschnitten oder über die Segmente, welche von Sehnen
+        abgeschnitten werden (z. B. daß Bogen von Kegelschnitten, die
+        selbst nicht ähnlich sind, nicht ähnlich sein können, oder daß
+        ein Bogen einer Ellipse nur drei anderen Bogen derselben
+        Ellipse kongruent ist, daß kein Teil eines Kegelschnittes ein
+        Kreisbogen ist u. s. w.).
+    </p>
+    <p>
+        Dagegen wollen wir die Konstruktionen am Schlusse des
+        Buches berühren.  Die letzte von diesen stellt nur von einer
+        Konstruktion, die bereits im ersten Buch ausgeführt worden
+        ist, eine Wiedergabe in neuer Form dar.  Damals kam es
+        <mdash/> wie wir im <xref ref="ch3" text="custom">dritten Abschnitt</xref> sahen <mdash/> im Grunde nur
+        darauf an zu zeigen, daß eine Gleichung von der Form
+        <m>y^2 = px + ax^2</m> immer einen Schnitt eines Umdrehungskegels
+        darstellt.  Da eine solche Darstellung einer Kurve in schiefwinkligen
+        Koordinaten auf eine Darstellung derselben Form in
+        rechtwinkligen Koordinaten zurückgeführt wird, so war es
+        hierbei nur nötig, irgendeinen Umdrehungskegel durch eine auf
+        die angegebene Weise dargestellte Kurve zu legen, wobei eine
+        Axe und der zugehörige Parameter gegeben waren.  Um das
+        zu erreichen, wählte Apollonius von vornherein <mdash/> wenn auch
+        nur indirekt durch Einführung eines Kreises, auf dem der
+        Scheitelpunkt liegen sollte <mdash/> den Winkel an der Spitze beliebig,
+        für die Hyperbel allerdings mit einer gewissen Grenzbedingung.
+    </p>
+    <p>
+        Der Unterschied besteht nun bloß darin, daß die Aufgabe,
+        einen Umdrehungskegel zu konstruieren, der einem gegebenen
+        ähnlich ist und eine gegebene Hyperbel [32] oder Ellipse [33]
+        <!-- page 390 (PDF 407) -->
+        enthält, im sechsten Buche selbständig gestellt und gelöst und
+        in der für Konstruktionsaufgaben hergebrachten synthetischen
+        Form behandelt wird.  Diese Form verlangt hinsichtlich der
+        Hyperbel im voraus eine Aufstellung des erforderlichen Diorismus
+        und eine besondere Untersuchung für den Grenzfall.
+        Sowohl für die Ellipse wie für die Hyperbel werden zugleich
+        Beweise dafür geführt, daß man <em>alle</em> Lösungen erhält, etwas,
+        das sich aus der der synthetischen Darstellung entsprechenden
+        Analysis unmittelbar ergeben haben würde.  Da nicht gesagt
+        wird, wie man sich den gegebenen Kegelschnitt gegeben zu
+        denken hat, so ist es allerdings auch möglich, daß man sich
+        denselben gezeichnet gedacht hat, und daß die Axe mit zugehörigem
+        Parameter, die <mdash/> ebenso wie im ersten Buch <mdash/> bei
+        der Konstruktion benutzt wird, erst mit Hülfe des zweiten
+        Buches hat konstruiert werden müssen.  Der Sache nach aber
+        findet gar kein Unterschied von dem statt, was im ersten
+        Buche steht.
+    </p>
+    <p>
+        Auch für die Parabel wählte Apollonius im ersten Buch
+        indirekt den Winkel an der Spitze des geraden Kegels, den er
+        durch die Kurve legte.  Daher hat auch die im sechsten Buche
+        [31] gegebene Lösung der Aufgabe, einen geraden Kegel, der
+        einem gegebenen ähnlich ist, durch eine gegebene Parabel zu
+        legen, kein weiteres Interesse.
+    </p>
+    <p>
+        Vor den genannten Aufgaben behandelt Apollonius die
+        folgende: an einem gegebenen geraden Kegel ebene Schnitte
+        herzustellen, die einer gegebenen Parabel [28], Hyperbel [29]
+        oder Ellipse [30] kongruent sind.  Die Lösung dieser Aufgaben
+        hätte sich leicht aus den Lösungen der umgekehrten Aufgaben
+        ableiten lassen, auf die wir nun zweimal gestoßen sind; aber
+        Apollonius leitet neue Lösungen ab aus den im ersten Buche
+        gegebenen Bestimmungen eines beliebigen, durch einen beliebigen
+        Kreiskegel gelegten Schnittes.
+    </p>
+    <p>
+        Ist <mdash/> indem wir von dem einfachen Falle absehen, wo
+        die Kurve eine Parabel ist <mdash/> <m>A</m> (<xref ref="ch17-figure-13" text="custom">Fig. 13</xref>) die Spitze des Kegels
+        und <m>ABC</m> das durch die Axe desselben gelegte Dreieck, dessen
+        Ebene die Grundfläche des Kegels in einem Durchmesser <m>BC</m>
+        schneidet, der senkrecht auf der Spur des vorgelegten Schnittes
+        <!-- page 391 (PDF 408) -->
+        in der Grundfläche steht; ist ferner <m>TZ</m> die Schnittlinie der
+        Schnittebene mit der Ebene der Figur, und <m>AD \parallel TZ</m>, so
+        wurde das Verhältnis zwischen dem Durchmesser <m>a</m> des Schnittes
+        und dem entsprechenden Parameter <m>p</m> im ersten Buche bestimmt
+        durch <m>\frac{p}{a} = \frac{CD\cdot DB}{AD^2}</m>.  Beschreibt man einen Kreis
+        um <m>ABC</m>, und schneidet dieser <m>AD</m> in <m>E</m>, so ergiebt sich
+        hieraus, daß
+        <md>
+            \frac{p}{a} = \frac{AD\cdot DE}{AD^2} = \frac{DE}{AD}\text{;}
+        </md>
+        dadurch läßt sich, wenn <m>\frac{p}{a}</m> gegeben ist, die Linie <m>AD</m> leicht
+        konstruieren.  Ist die Kurve wie in <xref ref="ch17-figure-13" text="custom">Fig. 13</xref> eine Hyperbel, so
+        erhält man eine Bedingung für die Lösbarkeit.  Innerhalb der
+        Möglichkeitsgrenze erhält die Aufgabe für die Hyperbel zwei
+        Lösungen, für die Ellipse immer.
+    </p>
+
+    <!-- Original: Fig. 13 (a repeat of the Fig. 13 of the third Abschnitt, PDF 83; printed at the top of page 391, inside the paragraph above, between "so" and "wurde") -->
+    <figure xml:id="ch17-figure-13">
+        <caption/>
+        <image source="ch17-figure-13" width="50%">
+            <description>
+                <p>
+                    A triangle <m>ABC</m> with its vertex <m>A</m> at the top and its base <m>BC</m>
+                    horizontal, <m>C</m> at the left, <m>B</m> at the right, inscribed in a large dotted
+                    circle.  A line from <m>A</m> meets <m>BC</m> at <m>D</m> and the circle again at
+                    <m>E</m>, below the base.  A line through <m>T</m>, above <m>A</m>, parallel to
+                    <m>AD</m>, crosses <m>AC</m> at <m>Z</m> and ends on <m>BC</m>; <m>T</m> is joined to
+                    <m>A</m> by the continuation of <m>BA</m>.  A smaller dotted circle passes through
+                    <m>T</m>, <m>A</m> and <m>Z</m>; a dotted horizontal line from <m>A</m> meets
+                    <m>TZ</m> at <m>U</m> and the small circle at <m>V</m> on its left.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Die Richtung des Durchmessers des gesuchten Schnittes
+        ist also bestimmt.  Ist die Länge <m>a</m> desselben zugleich bekannt,
+        so hat man nur zwischen die Linien <m>AB</m> und <m>AC</m> eine Strecke
+        <!-- page 392 (PDF 409) -->
+        <m>TZ</m> von der gegebenen Länge parallel der gefundenen Linie
+        <m>AD</m> einzuschieben.
+    </p>
+    <p>
+        <em>Apollonius</em> indessen behandelt nur die Aufgabe, einen
+        gegebenen Kegelschnitt auf einem gegebenen <em>geraden</em> Kegel
+        anzubringen.  Die Ebene der Figur kann dann ein beliebiger
+        Axenschnitt dieses Kegels sein, und es ist <m>AB = AC</m>.
+    </p>
+    <p>
+        Da diese letzte Specialisierung durchaus keine Vereinfachung
+        der Konstruktion herbeiführt, so kann es von Interesse sein zu
+        erfahren, welche allgemeinere Aufgabe denn sich eben so leicht
+        lösen läßt, wie die von Apollonius behandelte.  Das ist die
+        folgende: wenn ein schiefer Kegel und ein beliebiger Axenschnitt
+        desselben gegeben sind, einen Schnitt so anzubringen, daß derselbe
+        in der Ebene des Axenschnittes einen Durchmesser von
+        gegebener Länge erhält, daß der zugehörige Parameter gleichfalls
+        von gegebener Länge wird und daß endlich die Spuren
+        der beiden Schnitte in der Ebene der Grundfläche auf einander
+        senkrecht stehen.  Mag nun die Lösung auch eben so einfach
+        sein, so wird die Aufgabe dennoch künstlicher, da der Kegelschnitt
+        nicht mehr einem gegebenen Kegelschnitte kongruent
+        wird; deshalb ist es verständlich, daß Apollonius sich um diese
+        allgemeinere Aufgabe nicht bekümmert hat.
+    </p>
+    <p>
+        Anders stellt sich die Sache, wenn man zwar den Kegel
+        schief sein läßt, aber annimmt, daß die Ebene der Figur die
+        Symmetrieebene des Kegels ist.  Dann würde die gelöste Aufgabe
+        darin bestehen: einen gegebenen Kegelschnitt auf einem gegebenen
+        Kreiskegel senkrecht zu dessen Symmetrieebene anzubringen.
+        Es leuchtet ein, daß Apollonius ebenso wohl die
+        Lösung dieser Aufgabe hätte finden können als die derjenigen,
+        wo der Kegel gerade war, wenn ihm daran gelegen gewesen
+        wäre.
+    </p>
+    <p>
+        Dasselbe gilt für die oben erwähnte, sowohl im sechsten
+        wie im ersten Buche dargestellte Lösung der Umkehrung derselben
+        Aufgabe <mdash/> die im Grunde nur eine andere Lösung der
+        Aufgabe selbst ist.  Deshalb war es uns am bequemsten<!-- Original: footnote 1 --><fn>
+        Vergl. S. 74<!-- XREF: ch3, footnote 1, page 74 (PDF 91), why Fig. 13 was kept although AB is not equal to AC there -->.</fn> auch
+        diese an dieselbe Figur anzuschließen, da weder der Umstand,
+        <!-- page 393 (PDF 410) -->
+        daß <m>AB = AC</m>, noch der, daß der Kegel gerade wurde,
+        irgendwelche Erleichterung herbeiführte.  Indes hatte es im
+        ersten Buche, wie wir gezeigt haben, seine guten Gründe, wenn
+        Apollonius eben einen geraden Kegel wünschte.  Dagegen ist
+        es auffallend, daß er seiner in zwei Formen auftretenden Aufgabe
+        im sechsten Buche nicht die erweiterte Form giebt, welche
+        seine beiden Lösungen unmittelbar erhalten können, wenn man
+        die Voraussetzungen nur nicht willkürlich beschränkt.
     </p>
 </chapter>
