@@ -1,8 +1,548 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 6. Apollonius' drittes Buch, 1—40, 44 und 53—56 -->
+<!-- Printed heading: "Sechster Abschnitt." with the subtitle below it in sans-serif type; it begins partway down page 114, after the end of the fifth Abschnitt. -->
+<!-- The book sets every ß as the ligature long s + s ("dafs", "Gröfse"); this file writes ß throughout (conventions.md). -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  Raised ordinal endings ("3ten") are written on the line. -->
+<!-- Products printed with a dot between two lengths ("ZD . ZT") are written \cdot, as in ch1 and ch2. -->
+<!-- Bracketed numbers ("[in 23]", "[16, 18-20]") are Apollonius' propositions in his third book, kept as printed. -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Apollonius' drittes Buch, 1<mdash/>40, 44 und 53<mdash/>56</title>
+
+    <!-- page 114 (PDF 131) -->
     <p>
-        Not yet transcribed (printed pages 114-126).
+        In seiner allgemeinen Vorrede vor dem ersten Buch<!-- Original: footnote 1 --><fn>
+        Vergl. <xref ref="appendix-1" text="custom">Anhang 1</xref>.</fn> sagt
+        Apollonius über das dritte Buch, daß es manche merkwürdige
+        Theoreme enthalte, welche nützlich seien für <q>die Bestimmung
+        und den Diorismus körperlicher Örter</q> (<foreign xml:lang="el">τόποι στερεοί</foreign>), und
+        unter diesen körperlichen Örtern, d. h. geometrischen Örtern,
+        welche Kegelschnitte sind, nennt er besonders <q>den Ort zu 3
+        oder 4 Geraden</q>, der, wie er sagt, bis dahin keine vollständige
+        Behandlung gefunden habe und auch nicht ohne das, was in
+        diesem Buch gegeben werde, vollständig behandelt werden könne.
+    </p>
+    <p>
+        Da uns durch die angedeuteten Anwendungen, mit denen
+        wir uns in den folgenden Abschnitten beschäftigen werden, ein
+        weiterer Ausblick über den Inhalt des dritten Buches hinaus
+        eröffnet wird, so erhält dieses eine erhöhte Bedeutung als
+        Hauptquelle für die Kenntnis der weitergehenden und nicht
+        <!-- page 115 (PDF 132) -->
+        unmittelbar überlieferten Untersuchungen der Griechen.  Aber
+        auch die Sätze selbst, welche wir in dem Buche ausdrücklich
+        aufgestellt finden, verdienen unser Interesse im höchsten Grade
+        durch die Allgemeinheit, zu der sie sich erheben; denn zum
+        größten Teile schließen sie sich nicht mehr, wie die im ersten
+        und zweiten Abschnitt<!-- As printed; the sense points to the theorems of Apollonius' first and second books (this book's third and fifth Abschnitte), so no link is made. -->, an solche besonderen Linien wie Durchmesser
+        und Asymptoten an, sondern sie nehmen im Gegenteil
+        dieselbe Natur an, wie die, welche sich in der analytischen
+        Geometrie an die Darstellung durch die allgemeine Gleichung
+        zweiten Grades anschließen, oder wie die, welche der planimetrischen
+        Behandlung der Kegelschnitte in der modernen projektivischen
+        Geometrie zu Grunde liegen.  Das gilt besonders
+        von den Satzgruppen des Buches, auf die wir in diesem Abschnitt
+        genauer eingehen wollen, und an die sich die von Apollonius
+        hervorgehobenen Anwendungen geknüpft haben müssen.
+    </p>
+    <p>
+        Die in unserem <xref ref="ch4" text="custom">vierten Abschnitt</xref> besprochenen Umformungen
+        und Erweiterungen des <em>Flächensatzes</em> finden sich
+        in Satz 1<ndash/>15 des 3ten Buchs.  Daß hierfür so viele Sätze
+        notwendig sind, wird dadurch begreiflich, daß nicht nur der
+        Hauptsatz, sondern auch seine schon genannten Umformungen
+        zu der Form erweitert werden müssen, welche sie annehmen,
+        wenn die verschiedenen darin vorkommenden Punkte auf
+        verschiedenen Hyperbelästen liegen, oder wenn die in ihnen
+        benutzten Richtungen von Geraden nicht den Tangenten an
+        die Kurve selbst, sondern nur den Tangenten an die konjugierte
+        Hyperbel parallel sind.  Eine eigentliche Vollständigkeit
+        auch der Form nach wird übrigens nur hinsichtlich des
+        Flächensatzes selbst erreicht; aber seine Umformungen geschehen,
+        wie wir gesehen haben, so unmittelbar, daß sie
+        auch in solchen Fällen zur Verfügung stehen, wo ihre Richtigkeit
+        nicht besonders nachgewiesen wird, ja Apollonius benutzt
+        sogar selbst in einem späteren Beweise [für 23] eine zum
+        ersten Male in 3 dargestellte Umformung in einem Falle, wo
+        er die Richtigkeit derselben nicht ausdrücklich nachgewiesen
+        hat.  Das einzige, was ein moderner Leser in Betreff des Hauptsatzes
+        selbst vermißt, ist ein derartig <em>zusammenfassendes
+        Aussprechen</em> des einzelnen <em>allgemeinen Satzes</em>, wie wir
+        <!-- page 116 (PDF 133) -->
+        es im <xref ref="ch4" text="custom">vierten Abschnitt</xref> gegeben haben, wenn der Beweis desselben
+        auch immerhin in den verschiedenen Fällen etwas verschieden
+        lauten müßte.  Daß Apollonius indessen trotz der Zerstückelung
+        die Einheit im Auge gehabt habe, geht teils daraus
+        hervor, daß er Sätze und Beweise so gleichartig ausdrückt,
+        wie die Umstände es zulassen, teils daraus, daß er hinsichtlich
+        des Hauptsatzes alle Fälle berücksichtigt.  Dasselbe gilt <mdash/> bis
+        auf eine unwesentliche Ausnahme <mdash/> von den folgenden, gleichfalls
+        zerstückelten, allgemeinen Hauptsätzen, welche nunmehr
+        aus dem Flächensatze abgeleitet werden.
+    </p>
+    <p>
+        Der erste von diesen ist das sogenannte Newtonsche Theorem,
+        oder, wie wir es im <xref ref="ch2" text="custom">zweiten Abschnitt</xref> (S. 53<!-- XREF: ch2, page 53 (PDF 70), the paragraph "Diese legt er auch an den Tag ..." where the Newtonsche Satz is named the Potenzsatz -->) genannt
+        haben, der <em>Potenzsatz</em>.  Wir sahen, daß schon Archimedes
+        diesen in dem Umfange als bekannt voraussetzen konnte, den
+        derselbe annehmen kann, wenn man nicht mehr als éinen
+        Hyperbelast betrachtet.  Apollonius beweist denselben, dehnt
+        seine Gültigkeit auch auf zwei zusammengehörige Hyperbeläste
+        aus, und behandelt specielle Fälle.  Der Satz sagt aus, daß,
+        <em>wenn man (<xref ref="ch6-figure-25" text="custom">Fig. 25</xref>) durch einen beliebigen Punkt <m>Z</m>
+        der Ebene Geraden in gegebenen Richtungen zieht,
+        von denen ein Kegelschnitt die Sehnen <m>EK</m> und <m>DT</m>
+        abschneidet, das Verhältnis <m>\frac{ZD\cdot ZT}{ZE\cdot ZK}</m> konstant ist</em>.
+        Derselbe wird in 16<ndash/>23 entwickelt.
+    </p>
+    <!-- Original: Fig. 25 (set across the page below the paragraph above) -->
+    <figure xml:id="ch6-figure-25">
+        <caption/>
+        <image source="ch6-figure-25" width="60%">
+            <description>
+                <p>
+                    An ellipse, wider than it is tall.  A horizontal line runs from <m>G</m>, inside
+                    the ellipse on the left, through <m>H</m> and <m>B</m> on the right part of the
+                    curve, and on outside it through <m>O</m> and <m>X</m> to <m>P</m>.  From <m>G</m>
+                    a line rises to the upper right through <m>I</m> and <m>A</m> (on the curve) to
+                    <m>L</m> and <m>M</m> above the ellipse.  A long chord runs from <m>K</m> at the top
+                    left of the curve down to <m>P</m>; parallel to it lines run through <m>A</m> and
+                    <m>C</m> to <m>X</m> and <m>O</m>.  Near-vertical lines descend from <m>L</m>,
+                    <m>M</m> and <m>N</m> through the point <m>Z</m>, the points <m>D</m> and
+                    <m>E</m>, to <m>T</m> on the lower part of the curve.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 117 (PDF 134) -->
+    <p>
+        Indem wir zuerst, wie es von Apollonius in 17 und bei
+        unserer Figur, welche die gebrauchten Bezeichnungen erläutert,
+        geschieht, voraussetzen, daß sich Tangenten an die Kurve in
+        den gegebenen Richtungen ziehen lassen, welches zutrifft, wenn
+        die Sehnen nicht beide Hyperbeläste schneiden, so läßt sich der
+        Beweis mit unseren Bezeichnungen folgendermaßen schreiben:
+        <md>
+            \frac{KZ\cdot ZE}{CA^2} = \frac{IE^2 - IZ^2}{CA^2} = \frac{\triangle IEM - \triangle IZL}{\triangle ACN} = \frac{ZEML}{\triangle ACN},
+        </md>
+        und ebenso ist
+        <md>
+            \frac{TZ\cdot ZD}{CB^2} = \frac{ZDXO}{\triangle BCP}.
+        </md>
+    </p>
+    <p>
+        Nun erhält man, wenn man den Flächensatz<!-- Original: footnote 1 --><fn>
+        Apollonius wendet denselben nicht unmittelbar an, sondern zuerst die
+        im 3ten Buch [3] und dann die im 3ten Buch [1] (vergl. d. Anm.
+        S. 94<!-- XREF: ch4, page 94 (PDF 111), the footnote there on the Umformungen of the Flächensatz in the 3rd book -->) enthaltene Umformung.  Um indessen nicht voraussetzen zu
+        müssen, daß der Leser diese Umformungen seinem Gedächtnisse eingeprägt
+        habe, führe ich die Anwendungen (durch die in Klammern
+        angegebenen Operationen) auf den Hauptsatz zurück.</fn> auf die
+        Punkte <m>E</m> und <m>D</m> anwendet,
+        <md>
+            <mrow>ZEML\ (= GOEM - GOZL = GXDL - GOZL)</mrow>
+            <mrow>= ZOXD,</mrow>
+        </md>
+        und wenn man denselben auf <m>A</m> und <m>B</m> anwendet,
+        <md>
+            <mrow>\triangle ACN\ (= \triangle GBN - GBCA = \triangle GPA - GBCA)</mrow>
+            <mrow>= \triangle BPC.</mrow>
+        </md>
+    </p>
+    <p>
+        Der Satz ist also für diesen Fall bewiesen, da das in demselben
+        erwähnte Verhältnis dem <em>Verhältnis zwischen den
+        Quadraten der den Sekanten parallelen Tangenten</em>,
+        diese von ihrem Schnittpunkt bis an die Berührungspunkte
+        gerechnet, gleich wird.  Ist weder die eine noch die andere
+        Sekantenrichtung einer Tangente parallel, so sieht man ganz
+        auf dieselbe Weise [in 23], daß das Verhältnis dem <em>zwischen
+        den Quadraten der an die konjugierte Hyperbel gezogenen
+        Tangenten</em> gleich ist.  Ist endlich die eine Sekante
+        einer Tangente parallel, die andere nicht, so wird das Verhältnis
+        ausgedrückt durch dasjenige <em>zwischen dem Quadrate
+        dieser Tangente, dieselbe vom Berührungspunkte
+        <!-- page 118 (PDF 135) -->
+        bis zum Schnittpunkte mit dem Durchmesser gerechnet,
+        der die auf der anderen Sekantenreihe abgeschnittenen
+        Sehnen halbiert, und dem Quadrate der
+        Hälfte von der Sehne in dieser Reihe, welche diesen
+        Punkt zur Mitte hat</em>.  Der Beweis bleibt der Hauptsache
+        nach unverändert [21].
+    </p>
+    <p>
+        Vor den allgemeinen Sätzen behandelt Apollonius [16, 18<ndash/>20]
+        einige der einfacheren Fälle, in denen die eine Sekante mit einer
+        Tangente vertauscht wird.  Dagegen findet er es für die Ellipse
+        überflüssig den Fall besonders zu behandeln, wo die Sekanten
+        einem Paar konjugierter Durchmesser parallel sind, obwohl
+        sein allgemeiner Beweis hier nicht anwendbar ist; aber der
+        Satz ist dann eine unmittelbare Folge der auf diese Durchmesser
+        bezogenen Gleichung der Kurve.  Wenn er trotzdem
+        diesen Fall für die Hyperbel [in 22] behandelt, so beruht das
+        vermutlich darauf, daß die minder gewohnte Behandlung der
+        beiden Hyperbeläste hier größere Forderungen an seine Aufmerksamkeit
+        stellte oder als etwas neues hervorgehoben werden
+        sollte.
+    </p>
+    <p>
+        An die Anwendungen des Potenzsatzes auf die Fälle, wo
+        die Sehnen konjugierten Durchmessern parallel sind, schließen
+        sich noch einige Sätze [24<ndash/>29]<!-- Original: footnote 1 --><fn>
+        Vielleicht ist es die Hinzufügung dieser Sätze, welche in <em>Housel</em>
+        (<pubtitle>Liouville</pubtitle>, 2 Reihe III, S. 168) die wunderliche Vorstellung hervorgerufen
+        hat, daß Apollonius Newtons Theorem nur in dem Fall beweist,
+        wo die Koordinatenrichtungen konjugiert sind.  Wäre das der
+        Fall gewesen, so würde die Entstehung des erwähnten Theorems,
+        welches jetzt gerade durch seine große Allgemeinheit interessiert,
+        keinen Anspruch auf sonderliche Beachtung haben.  Eine spätere
+        Äußerung zeigt, daß Housel die Sätze, in denen Apollonius die umfassenderen
+        Formen des Theorems aufstellt und beweist, als Hülfssätze
+        für dessen Beweis der engeren Form auffaßt, in der er das Resultat
+        der Untersuchung erblickt.  Wie unrichtig diese Auffassung ist, ergiebt
+        sich unter anderem daraus, daß eben diese engere Form sich als
+        Grenzfall dem allgemeinen Beweise entzieht.  Daß die Alten dem
+        allgemeinen Satz Gewicht beilegten, sieht man auch daraus, daß derselbe
+        von Archimedes in dem vollen Umfange benutzt ist, den derselbe
+        annehmen konnte, so lange man nur einen Hyperbelast betrachtete.</fn>.
+        Es mag wohl Interesse
+        darbieten, in den meisten von diesen den Zusammenhang zwischen
+        <!-- page 119 (PDF 136) -->
+        konjugierten Hyperbeln ausführlicher behandelt zu sehen,
+        als man jetzt zu thun pflegt, aber dieselben haben doch geringere
+        Bedeutung und sind weniger vollständig als die übrigen Sätze
+        und Satzgruppen des dritten Buchs.  Daher liegt es nahe dieselben
+        als Hülfssätze zu betrachten, welche bei der Bestimmung
+        geometrischer Örter, wozu das Buch im ganzen nützlich sein
+        soll, benutzt werden sollen.  In dieser Vermutung bin ich bestärkt
+        worden, während ich den Versuch machte, diesen Bestimmungen
+        von Örtern nachspüren.  Darüber werde ich im
+        <xref ref="ch7" text="custom">nächsten Abschnitt</xref> berichten, und da ich dort Gelegenheit
+        finden werde die Sätze anzuführen, so übergehe ich dieselben
+        an dieser Stelle.
+    </p>
+    <p>
+        Von viel größerer Bedeutung als diese letzteren sind diejenigen
+        Sätze, welche in 30<ndash/>40 wieder aus dem Flächensatze
+        abgeleitet worden, und die sich in den beiden Hauptsätzen
+        zusammenfassen lassen, welche in der modernen Theorie der
+        Polaren Punkte der Polare eines äußeren oder inneren Punktes
+        bestimmen.  Die erste dieser beiden Bestimmungen ist in dem
+        Satze enthalten, daß, <em>wenn man von einem Punkte eine
+        Sekante und zwei Tangenten an einen Kegelschnitt
+        zieht, die von der Sekante abgeschnittene Sehne
+        durch den Punkt und den Durchschnittspunkt mit
+        der Berührungssehne harmonisch geteilt wird</em>.
+    </p>
+    <p>
+        Der allgemeine Beweis für diesen Satz, der bereits im
+        ersten Buch für den Fall bewiesen ist, wo die Sekante ein
+        Durchmesser ist, wird [in 37] auf folgende Weise geführt.
+    </p>
+    <p>
+        Es werden <mdash/> wie in <xref ref="ch6-figure-26" text="custom">Fig. 26</xref>, wo der Umstand, daß <m>CI</m>
+        eine Axe ist, unwesentlich ist <mdash/> die durch den gegebenen
+        Punkt <m>C</m> und den einen Berührungspunkt <m>A</m> gehenden Durchmesser
+        <m>CI</m> und <m>AI</m> gezogen, und um den Flächensatz benutzen
+        zu können werden durch die Endpunkte <m>D</m> und <m>Z</m><!-- The page sets this Z in upright type. --> der abgeschnittenen
+        Sehne Linien in den diesen beiden Durchmessern
+        konjugierten Richtungen gezogen, und diese Linien werden verlängert
+        bis sie denjenigen der beiden Durchmesser schneiden,
+        dem ihre Richtungen nicht konjugiert sind (die Linien <m>DN</m>
+        und <m>DP</m>, sowie <m>ZK</m> und <m>ZR</m>).  Aus der Figur ergiebt sich
+        dann, daß
+        <!-- page 120 (PDF 137) -->
+        <md>
+            \frac{CZ^2}{CD^2} = \frac{\triangle CLM}{\triangle CXO} = \frac{\triangle RZM}{\triangle PDO} = \frac{CLZR}{CXDP}.
+        </md>
+    </p>
+    <!-- Original: Fig. 26 (set at the top of page 120, above the display that ends the paragraph above) -->
+    <figure xml:id="ch6-figure-26">
+        <caption/>
+        <image source="ch6-figure-26" width="40%">
+            <description>
+                <p>
+                    A tall ellipse with its long axis vertical.  The point <m>C</m> lies above it on
+                    the axis, and the two tangents from <m>C</m> touch the ellipse at <m>A</m> on the
+                    left and <m>B</m> on the right; the chord of contact <m>AB</m> is horizontal and
+                    meets the axis at <m>S</m>, with <m>E</m> on it between <m>A</m> and <m>S</m>.  The
+                    axis runs down from <m>C</m> through <m>P</m>, <m>O</m>, <m>S</m>, <m>R</m> and
+                    <m>I</m> to <m>M</m> at the bottom.  A secant from <m>C</m> crosses the ellipse at
+                    <m>D</m> near the top and at <m>Z</m> at the bottom.  A horizontal line through
+                    <m>D</m> runs left through <m>X</m> (on the tangent <m>CA</m>) to <m>N</m>, and to
+                    the right to <m>U</m> on the curve; a horizontal line at the bottom runs through
+                    <m>L</m> (on the tangent <m>CA</m> produced), <m>Z</m> and <m>M</m> to <m>K</m>.
+                    The diameter through <m>A</m> runs from <m>N</m> through <m>A</m> and <m>I</m> down
+                    to <m>K</m>.  Further lines run up from <m>Z</m> to <m>P</m> and to <m>R</m> on the
+                    axis.  Dashed lines: <m>CT</m> horizontal at the top, and a line from <m>T</m> down
+                    past <m>U</m> and <m>S</m> to <m>Z</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Wendet man nun den Flächensatz<!-- Original: footnote 1 --><fn>
+        Apollonius wendet diesen nicht unmittelbar an, sondern die im dritten
+        Buch [2] enthaltene Umformung.  An dieser Stelle sind die Citate in
+        Halleys Ausgabe wider Gewohnheit nicht ganz genau.</fn> auf die Punkte <m>Z</m>
+        und <m>A</m> an, so ist
+        <md>
+            CLZR\ (= CLKI - ZKIR = CLKI - AIC) = \triangle LKA,
+        </md>
+        und auf dieselbe Weise erhält man
+        <md>
+            CXDP = \triangle XNA.
+        </md>
+        Folglich wird
+        <md>
+            \frac{CZ^2}{CD^2} = \frac{\triangle LKA}{\triangle XNA} = \frac{AL^2}{AX^2} = \frac{EZ^2}{ED^2}.
+        </md>
+        Der Satz ist also bewiesen.
+    </p>
+    <p>
+        Den zweiten Hauptsatz können wir leicht an dieselbe <xref ref="ch6-figure-26" text="custom">Fig. 26</xref>
+        anschließen, in der <m>S</m> die Mitte der Sehne <m>AB</m> bezeichnet und
+        <m>CT</m> parallel der <m>AB</m> ist.  Man erhält dann nämlich mittels des
+        <!-- page 121 (PDF 138) -->
+        bewiesenen Satzes, daß <m>ZS</m> durch den anderen Endpunkt <m>U</m> der
+        Sehne <m>DO</m><!-- As printed (the figure's horizontal chord through D ends at U). --> geht, und daß <m>S</m> und <m>T</m> die Sehne <m>ZU</m> harmonisch
+        teilen.  Da <m>Z</m> ein beliebiger Punkt der Kurve sein kann, so
+        wird die Polare <m>CT</m> des inneren Punktes <m>S</m> durch dieselbe
+        harmonische Eigenschaft charakterisiert wie die Polare des
+        äußeren Punktes.  Apollonius, der keinen der Ausdrücke <q>harmonisch</q>
+        oder <q>Polare</q> benutzt, beweist diesen zweiten allgemeinen
+        Hauptsatz in 38, wo man indessen statt der hier
+        angedeuteten Anwendung des vorhergehenden Satzes 37 eine
+        <mdash/> auch nur angedeutete <mdash/> Wiederholung des Beweises für
+        diesen Satz findet.
+    </p>
+    <p>
+        Die übrigen Sätze derselben Gruppe [30<ndash/>40] rühren teils
+        davon her, daß wie gewöhnlich besondere Rücksicht auf solche
+        Fälle genommen wird, wo die Punkte auf verschiedenen Ästen
+        derselben Hyperbel liegen, teils auch rühren sie von der besonderen
+        Behandlung solcher Grenzfälle her, wo der eine der
+        vier harmonischen Punkte sich bis ins Unendliche entfernt, und
+        der ihm zugeordnete die Mitte zwischen den beiden letzten
+        wird, oder wo der gegebene Punkt auf einer Asymptote liegt.
+        Diese Grenzfälle ließen sich nach griechischer Darstellungsweise
+        der Form nach nicht in den allgemeinen Sätzen miteinbegreifen.
+        Daß Apollonius dennoch ihre Bedeutung als Grenzfälle von
+        diesen vollkommen richtig aufgefaßt hat, sieht man aus der
+        Art und Weise, wie dieselben in dieser Satzgruppe angebracht
+        werden.
+    </p>
+    <p>
+        Zur Theorie der Polaren gehört noch der Satz 44, welcher
+        aussagt, daß die Polare eines äußeren Punktes mit Beziehung
+        auf eine Hyperbel zwei von den Linien parallel ist,
+        welche die Schnittpunkte zwischen den vom Punkt aus gezogenen
+        Tangenten und den Asymptoten mit einander verbinden.
+        Dieser Satz ist von den übrigen Sätzen über Polaren getrennt,
+        weil für seinen Beweis der erst in 43 bewiesene Satz benutzt
+        wird, daß eine bewegliche Tangente einer Hyperbel auf den
+        Asymptoten Stücke abschneidet, welche, vom Mittelpunkt aus
+        gerechnet, ein Rechteck von konstantem Inhalt bilden.
+    </p>
+    <p>
+        Der letzgenannte Satz gehört zu einer kleinen Satzgruppe
+        41<ndash/>43, welche in keiner anderen als der hier angeführten Verbindung
+        <!-- page 122 (PDF 139) -->
+        mit dem früheren Inhalt des Buches steht, die aber eine
+        besondere Aufmerksamkeit verdient, da sie das giebt, was wir
+        mit einem modernen Namen <em>die Erzeugung</em> der verschiedenen
+        Kegelschnitte <em>durch eine bewegte Gerade</em> nennen können.
+    </p>
+    <p>
+        Da sich auf anderem Wege nachweisen läßt, daß die
+        Alten wirklich eine mit diesem Namen stimmende Anwendung
+        von diesen Sätzen gemacht haben, während die übrigen Sätze
+        des dritten Buchs es vorzugsweise mit den Kegelschnitten als
+        Erzeugnissen von Punkten oder als Örtern für Punkte zu thun
+        haben, so wollen wir die genauere Besprechung dieser kleinen
+        Satzgruppe bis zu einem späteren (dem <xref ref="ch15" text="custom">15ten</xref>) Abschnitt verschieben,
+        wo wir dieselbe mit ihren Anwendungen in Verbindung
+        setzen können.
+    </p>
+    <p>
+        Ebenso wollen wir die nächste Satzgruppe 45<ndash/>52, welche
+        die einfachsten Eigenschaften der <em>Brennpunkte</em> der Ellipse
+        und Hyperbel enthält, und die in keiner anderen Verbindung
+        mit dem übrigen Inhalt des Buchs steht, als daß sie auf dem
+        von allen übrigen Sätzen des Buchs unabhängigen Satze 42
+        aufgebaut ist, in einem besonderen Abschnitt (dem <xref ref="ch16" text="custom">16ten</xref>) über
+        die Brennpunkte der Kegelschnitte besprechen.
+    </p>
+    <p>
+        Ich habe den Eindruck empfangen, als ob diese beiden
+        Satzgruppen zunächst nur deshalb ihren Platz im dritten Buch
+        gefunden haben, weil sich kein anderer und passenderer Platz
+        für sie darbot, indem dann die hier erwähnte Verbindung
+        zwischen einem einzelnen Satze [43] und dem übrigen Inhalt
+        des Buchs als Veranlassung benutzt ist auch die übrigen mitzunehmen.
+        Zugleich scheint mir der Umstand, daß, wie wir
+        sehen werden, in diesen Gruppen in wenigen Sätzen ohne Umschweife
+        die einfachsten und deshalb wichtigsten Eigenschaften
+        mitgeteilt werden, darauf hinzudeuten, daß hier nicht die Absicht
+        ist etwas Neues geltend zu machen, sondern einige bekannte
+        aber wichtige Eigenschaften der Kegelschnitte zusammenzustellen.
+    </p>
+    <p>
+        Dagegen muß ich vorläufig den Versuch aufschieben zu
+        erklären, weshalb die Satzgruppe 53<ndash/>56 bis an den Schluß
+        des Buchs geschoben ist.  Ihrem Inhalt nach schließt dieselbe
+        sich nämlich ganz an die ersten Satzgruppen des Buchs, den
+        <!-- page 123 (PDF 140) -->
+        Flächensatz, den Potenzsatz und die Sätze über Polaren an,
+        indem sie <em>die Kegelschnitte als geometrische Örter
+        für die Durchschnittspunkte zwischen den sich entsprechenden
+        Strahlen von zwei projektivischen Büscheln</em> behandelt.  Diese Grundlage für die Bestimmung der
+        Kegelschnitte als geometrischer Örter in der modernen projektivischen
+        Geometrie wird in der That in voller Allgemeinheit
+        bewiesen, doch so, daß die Projektivität der Büschel auf eine
+        bestimmte Weise ausgedrückt wird, nämlich durch die einfache
+        Relation, welche zwischen den Punktreihen stattfindet, die sie
+        auf Linien bestimmen, welche durch jeden Scheitelpunkt der
+        Büschel parallel zu der Tangente im anderen gezogen sind;
+        aber diese bestimmte Art die Projektivität auszudrücken kann
+        es allerdings mit sich gebracht haben, daß die Anwendbarkeit
+        viel geringer wurde als jetzt, wo man in den Worten: die
+        Büschel sind projektivisch, alle die projektivischen Eigenschaften
+        ausdrückt, welche die moderne Geometrie als bekannt voraussetzt.
+    </p>
+    <p>
+        Es seien <m>A</m> und <m>C</m> (<xref ref="ch6-figure-27" text="custom">Fig. 27</xref>) die festen Punkte, <m>AB</m> und <m>CB</m>
+        die Tangenten in denselben und <m>CP</m> und <m>AQ</m> Parallelen zu
+        diesen; ferner sei <m>M</m> ein beweglicher Punkt des Kegelschnittes,
+        welcher<!-- A speck after "welcher" on the page; no punctuation is meant. --> durch <m>AMP</m> und <m>CMQ</m> mit den festen Punkten verbunden
+        wird.  Daß die von diesen Linien gebildeten Büschel,
+        in denen die Tangenten der Linie <m>AC</m> so entsprechen, daß <m>P</m>
+        auf <m>C</m> fällt, wenn <m>Q</m> sich bis ins Unendliche entfernt, und <m>Q</m>
+        auf <m>A</m> fällt, wenn <m>P</m> sich bis ins Unendliche entfernt, projektivisch
+        sind, läßt sich dann ausdrücken durch
+        <md>
+            CP\cdot AQ = \text{constans.}
+        </md>
+    </p>
+    <p>
+        Diese Relation beweist Apollonius in 54 für den Fall, wo
+        die Kurve eine Ellipse, eine Parabel oder ein einzelner Hyperbelast
+        ist, in 55 für den, wo <m>A</m> und <m>C</m> jeder auf einen von
+        zwei zusammengehörigen Hyperbelästen fallen, während <m>M</m> sich
+        auf einem derselben bewegt, und in 56 für den Fall, wo <m>A</m>
+        und <m>C</m> auf dem einen Hyperbelast liegen, während <m>M</m> sich auf
+        dem anderen bewegt.
+    </p>
+    <p>
+        Der Hauptsache nach ist der Beweis folgender.  Wenn
+        man durch <m>M</m> die Sehne <m>MN</m> parallel <m>AC</m> zieht und diese die
+        <!-- page 124 (PDF 141) -->
+        Tangenten in <m>S</m> und <m>R</m> schneidet, so wird <m>RN = MS</m>, weil
+        der Schnittpunkt mit dem Durchmesser der parallelen Sehnen
+        die gemeinsame Mitte für <m>SR</m> und <m>MN</m> ist.  Das nach dem
+        Potenzsatz konstante Verhältnis <m>\frac{RC^2}{RN\cdot RM}</m> läßt sich also, indem
+        man zugleich die ähnlichen Dreiecke der Figur benutzt, folgendermaßen
+        umformen:
+        <md>
+            <mrow>\frac{RC^2}{RN\cdot RM} = \frac{RC^2}{MS\cdot RM} = \frac{BC}{BA}\cdot\frac{SA}{MS}\cdot\frac{RC}{RM}</mrow>
+            <mrow>= \frac{BC}{BA}\cdot\frac{CP\cdot AQ}{AC^2}.</mrow>
+        </md>
+    </p>
+    <!-- Original: Fig. 27 (set at the top of page 124, between "zieht und diese die" and "Tangenten in S und R" in the paragraph above) -->
+    <figure xml:id="ch6-figure-27">
+        <caption/>
+        <image source="ch6-figure-27" width="45%">
+            <description>
+                <p>
+                    An ellipse leaning to the right, with the chord <m>AC</m> across its upper part,
+                    <m>A</m> on the left and <m>C</m> on the right.  The tangents at <m>A</m> and
+                    <m>C</m> meet above the ellipse at <m>B</m>, and the diameter from <m>B</m> runs
+                    down through <m>E</m> on the curve and <m>G</m> on the chord <m>AC</m> to the
+                    bottom of the ellipse.  <m>M</m> is a point on the arc between <m>E</m> and
+                    <m>C</m>.  The line <m>AM</m> runs on to <m>P</m> at the upper right, where it meets
+                    the line from <m>C</m> parallel to <m>AB</m>; the line <m>CM</m> runs on to <m>Q</m>
+                    at the upper left, where it meets the line from <m>A</m> parallel to <m>CB</m>.
+                    A line through <m>M</m> parallel to <m>AC</m> meets the curve again at <m>N</m> and
+                    the tangents at <m>S</m> and <m>R</m>; a second line parallel to it, through
+                    <m>E</m>, meets the tangents at <m>D</m> and <m>F</m>.
+                </p>
+            </description>
+        </image>
+    </figure>
+    <p>
+        Bezeichnet man den konstanten Wert dieses Ausdrucks
+        mit <m>\varkappa</m>, so erhält man
+        <md>
+            CP\cdot AQ = \frac{BA}{BC}\cdot\varkappa\cdot AC^2,
+        </md>
+        und der Satz ist dann bewiesen.
+    </p>
+    <p>
+        Der konstante Wert erhält einen mehr symmetrischen Ausdruck,
+        wenn man den Wert einführt, der nach dem Potenzsatz
+        <!-- page 125 (PDF 142) -->
+        <m>\varkappa</m> zukommt.  Dieser ist, wenn wie in <xref ref="ch6-figure-27" text="custom">Fig. 27</xref> der Durchmesser
+        <m>BG</m> der Sehne <m>AC</m> die Kurve in <m>E</m> schneidet,
+        <md>
+            \varkappa = \frac{FC^2}{FE^2} = \frac{EG^2}{BE^2}\cdot\frac{BC^2}{GC^2} = \frac{EG^2}{BE^2}\cdot\frac{BC^2}{\frac{1}{4}AC^2},
+        </md>
+        wodurch man erhält:
+        <md>
+            CP\cdot AQ = 4\,\frac{EG^2}{BE^2}\cdot BA\cdot BC.
+        </md>
+    </p>
+    <p>
+        Diesen Ausdruck <mdash/> oder richtiger den darin einbegriffenen
+        für <m>\frac{CP\cdot AQ}{AC^2}</m> <mdash/> findet Apollonius in 54 und 56.
+    </p>
+    <p>
+        In 55 dagegen, wo <m>BG</m> die Kurve nicht schneidet, zieht
+        man durch <m>B</m> eine Parallele zur Sehne <m>AC</m>, welche in diesem
+        Falle die Kurve schneiden muß, da <m>AC</m> beide Äste schneidet.
+        Ist <m>H</m> der Schnittpunkt der Parallelen mit einem der Äste, so
+        wird der Ausdruck für <m>\varkappa</m>, wie wir beim Potenzsatze bemerkt
+        haben,
+        <md>
+            \varkappa = \frac{BC^2}{BH^2},
+        </md>
+        und dann erhält man
+        <md>
+            CP\cdot AQ = \frac{AB\cdot BC}{BH^2}\cdot AC^2.
+        </md>
+    </p>
+    <p>
+        Apollonius' Entwicklung weicht außer in der Form der
+        Darstellung von der hier gegebenen eigentlich nur dadurch ab,
+        daß die hier benutzten Ausdrücke für <m>\varkappa</m> gleich eingeführt werden.
+    </p>
+    <p>
+        In<!-- The n of "In" is broken on the page (it looks like "Il"). --> dem den allgemeinen Sätzen vorangehenden Satz 53
+        wird der einfache Fall besonders behandelt, wo die Sehne <m>AC</m>
+        ein Durchmesser, die Kurve eine Ellipse oder Hyperbel ist.
+        In diesem Falle läßt sich der Beweis ohne Benutzung des
+        Potenzsatzes allein mit Hülfe der Gleichungen für die Kurve
+        durchführen.
+    </p>
+    <p>
+        Dieser Satz 53 ist, ebenso wie 42, einer von den wenigen, in
+        denen <em>gleich</em> auf die aus zwei zusammengehörigen Hyperbelästen
+        zusammengesetzte Kurve Rücksicht genommen wird, eine Rücksicht,
+        die im übrigen so einfach ist, daß sie nicht im Beweise
+        erwähnt zu werden braucht, wo der bewegliche Punkt doch
+        nur als einem Hyperbelast zur Zeit angehörig betrachtet wird.
+        Für moderne Leser ist es viel eher auffallend, daß gesagt wird,
+        <!-- page 126 (PDF 143) -->
+        der Satz gelte außer für zusammengehörige Hyperbeläste auch
+        für eine einfache Hyperbel (d. h. einen Hyperbelast); aber man
+        muß bedenken, daß man auch für einen solchen den Punkt
+        eines Durchmessers, der in Wirklichkeit auf dem anderen Hyperbelast
+        liegt, als einen Endpunkt bezeichnet, und was die
+        Tangenten in den Endpunkten betrifft, so werden diese in
+        diesem Satz und in 42 nur als in der Richtung der zum Durchmesser
+        gehörenden Ordinaten gezogen bezeichnet.  Die Sätze beginnen
+        nämlich folgendermaßen: Wenn man in einer Hyperbel,
+        einer Ellipse, einem Kreise oder in entgegengesetzten Schnitten
+        (d. h. zusammengehörigen Hyperbelästen) von den Endpunkten
+        eines Durchmessers Parallelen zu dessen Ordinaten zieht <ellipsis/>.<!-- The page prints four spaced dots, ". . . ." -->
     </p>
 </chapter>
