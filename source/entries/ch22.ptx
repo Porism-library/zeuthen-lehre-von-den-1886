@@ -1,8 +1,1168 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: 22. Verfall der griechischen Geometrie; Ausblick auf die spätere Entwickelung und Bedeutung der Lehre von den Kegelschnitten -->
+<!-- Printed heading: "Zweiundzwanzigster Abschnitt." with the subtitle below it in sans-serif type, ending in a full stop. -->
+<!-- Every ß in this file stands for the printed ligature long s + s ("dafs", "grofs"), as conventions.md settles. -->
+<!-- Letter-spaced words (Sperrdruck) are <em>.  The accented "éiner", "éinem" (stressed "one") are kept as printed. -->
 <chapter xml:id="ch22" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Verfall der griechischen Geometrie; Ausblick auf die spätere Entwickelung und Bedeutung der Lehre von den Kegelschnitten</title>
+
+    <!-- page 469 (PDF 486) -->
     <p>
-        Not yet transcribed (printed pages 469-498).
+        Aus der Zeit nach Apollonius kennen wir keinen einzigen
+        wesentlichen Fortschritt in der griechischen Lehre von den
+        Kegelschnitten.  Jedoch darf man hieraus nicht schließen, daß
+        kein solcher gemacht worden sei.  Wir haben stets darauf hingewiesen,
+        daß diese Lehre nicht in einer so entwickelten Gestalt
+        wie bei Apollonius auftreten konnte, ohne daß man gleichzeitig
+        vieles fand, was in seinem Werke keinen Platz erhalten
+        konnte; aber man muß auch sagen, daß dieses und die daran
+        angeschlossenen Untersuchungen so viele Keime, so viele Aufgaben
+        enthielten, welche tüchtige Schüler der großen Geometer,
+        sogar ohne neue Bahnen zu brechen, zur Entwickelung bringen
+        oder lösen konnten, daß außerordentlich gewichtige äußere
+        Gründe nötig waren, um die Entwickelung unmittelbar nach
+        <!-- page 470 (PDF 487) -->
+        Apollonius zum Stillstand zu bringen.  Einen wesentlichen
+        Grund dafür, daß solche Arbeiten spurlos haben verloren
+        gehen können, haben wir bereits angeführt, nämlich den, daß
+        sie, die auf der bei Aristäus, Euklid, Archimedes und Apollonius
+        vorgefundenen Grundlage weiter aufgebaut wurden, zu
+        schwierig waren, als daß sie die Männer interessieren konnten,
+        welche im späteren Altertum die mathematischen Studien
+        wiederaufnahmen, und denen wir die Erhaltung einiger Schriften
+        der genannten Schriftsteller und Angaben über andere verdanken.
+    </p>
+    <p>
+        Indessen ist zugleich in dieser unserer Annahme enthalten,
+        daß wir Apollonius' Nachfolgern keine Entdeckungen zuschreiben,
+        die bedeutend genug gewesen wären, um bis zu der Grundlage
+        selbst durchzudringen und diese zu vereinfachen.  Das Entstehen
+        solcher Entdeckungen, die ihrerseits wieder neue Untersuchungen
+        hätten hervorrufen müssen, würde in noch höherem Maße die
+        Erklärung des Verfalls erschweren, der ganz sicher nach diesem
+        <q>Zeitalter der Epigonen</q><!-- Original: footnote 1 --><fn>Cantor, <pubtitle>Vorlesungen</pubtitle>, S. 301.</fn> nicht ausgeblieben ist.
+    </p>
+    <p>
+        Ein sehr wesentlicher Teil der Gründe für diesen Verfall
+        lag in äußeren Umständen; damit aber diese so stark wirken
+        konnten, daß über anderthalb Jahrtausende dahin gingen,
+        bevor eine so kräftig entwickelte Wissenschaft wie die griechische
+        Geometrie neue Früchte ansetzte, mußten auch gewisse
+        <em>innere Bedingungen</em> vorhanden sein.  Diese wollen wir
+        hier zusammenzustellen versuchen, wenn wir auch schon im
+        Vorhergehenden auf dieselben hingewiesen haben.
+    </p>
+    <p>
+        Wir haben schon mehrfach hervorgehoben, daß bei den
+        Griechen, namentlich wegen der zahlreichen Verwendung von
+        Figuren, die schriftliche Mitteilung weit hinter der mündlichen
+        zurückstand.  Dieser Umstand hat die fortgesetzte Blüte der
+        Geometrie in hohem Grade von Zufälligkeiten abhängig gemacht,
+        und eine Wirkung dieses Umstandes läßt sich schon darin
+        erkennen, daß die Mathematik in ihrer besten Zeit mit einer
+        einzelnen Stadt, Alexandria, so eng verknüpft war, daß sich
+        so weit man weiß nur éiner der großen Mathematiker außer<!-- page 471 (PDF 488) -->halb
+        dieser Stadt aufhielt, mit der er jedoch in unausgesetzter
+        Verbindung stand.  Unglücksfälle, welche diese Stadt trafen,
+        mußten deshalb auch die Wissenschaft treffen; sie mußten die
+        mündliche Tradition unterbrechen, und für diese gewährte das
+        schwierige Studium der überlieferten Schriften keinen genügenden
+        Ersatz.  Ziemlich unbedeutende Umstände konnten deshalb
+        einen wesentlichen Rückschritt bewirken oder es doch vorläufig
+        so schwierig machen die einmal gewonnenen Grenzen
+        festzuhalten, daß man nicht daran denken konnte dieselben
+        durch Hineinziehen neuer Gesichtspunkte zu erweitern.
+    </p>
+    <p>
+        Welches waren nun die Grenzen, welche die griechische
+        Mathematik nicht überschreiten konnte ohne neue Hülfsmittel
+        zu schaffen?  Oder, welcher Begrenzung unterlagen ihre Hülfsmittel
+        an und für sich?
+    </p>
+    <p>
+        Die Antwort darf nicht lauten, daß es an einer Algebra
+        oder an einem Organ für die Behandlung allgemeiner Größen
+        gefehlt habe; denn ein solches Organ besaß man in der geometrischen
+        Darstellung dieser Größen durch Strecken, Flächen
+        und zum Teil durch Volumina.  Die Begrenzung bestand darin,
+        daß dieses Organ, wie vortrefflich <mdash/> wenigstens beim Selbststudium
+        und bei persönlicher Mitteilung <mdash/> es auch in seiner
+        Anwendung auf Operationen vom zweiten oder höchstens
+        dritten Grade sein mochte, doch äußerst schwierig zu handhaben
+        war, wenn man zu Ausdrücken höherer Grade gelangte,
+        die durch Zusammensetzung von Verhältnissen dargestellt werden
+        mußten.  Eine höhere Potenz mußte nämlich immer als
+        ein bestimmtes Glied einer fortlaufenden Proportion oder, was
+        dasselbe ist, einer geometrischen Reihe dargestellt werden.
+        Dadurch wurde es bedingt, daß man einerseits in der direkten
+        Behandlung quadratischer Gleichungen sowie in der Lehre von
+        den Kegelschnitten und der daran angeschlossenen Behandlung
+        von Gleichungen dritten und vierten Grades oder doch von
+        Aufgaben, die von diesen abhingen, sich so hoch erheben
+        konnte, während andererseits alle Untersuchungen, welche hierüber
+        hinausgingen, wie verdienstlich dieselben auch einzeln
+        genommen sein mochten, durchaus der Allgemeinheit und Voll<!-- page 472 (PDF 489) -->ständigkeit
+        <!-- PDF 489, first line: "entbehrten, die wir in" looks slanted on the scan (a warp of the page); the letter forms are roman, so it is not marked. -->
+        entbehrten, die wir in der Lehre von den Kegelschnitten
+        kennen gelernt haben.
+    </p>
+    <p>
+        Indessen dürfen wir bei der Thatsache nicht stehen bleiben,
+        daß diese Grenze nun einmal existierte und daß keine
+        sonderliche Aussicht vorhanden war dieselbe zu überschreiten,
+        <em>nachdem</em> die Zeit des Verfalls einmal begonnen hatte: es
+        sind positive Gründe erforderlich, um zu erklären, weshalb dieselbe
+        nicht bereits während der Blütezeit entweder durch Bildung
+        einer wenn auch rudimentären Zeichensprache oder möglicherweise
+        auf andere Weise überschritten wurde.  Denn eine
+        Zeichensprache entsteht nicht plötzlich durch eine geniale Idee,
+        wird also auch nicht dauernd vermißt, wenn sie nicht von
+        selbst sich bei dem einen oder anderen einstellt: sie wird sich,
+        mit Abkürzungen beginnend, einfinden, wenn das Bedürfnis
+        danach vorhanden ist, und daß sie griechischer Denkweise
+        nicht fremd war, sehen wir bei <em>Diophantus</em>.  Nun sollte
+        man glauben, daß dieses Bedürfnis leicht Gelegenheit gefunden
+        haben müßte sich geltend zu machen zu der Zeit, wo die
+        Geometrie sich so kräftig entwickelte.  Allerdings konnten die
+        neuen Ideen, welche in das Gebiet, das die griechische Algebra
+        beherrschen konnte, hineingetragen wurden, die Mathematiker
+        zur Genüge beschäftigen; aber zwischen den mathematischen
+        Aufgaben findet auch ein solcher Zusammenhang statt, daß
+        Beschäftigung auf éinem Gebiete die Gedanken stets auf ein
+        anderes hinüberleitet.  Wie oft wird sich beispielsweise gezeigt
+        haben, daß eine Aufgabe, die ein Geometer als ebene Aufgabe
+        zu lösen versuchte, die Benutzung einer Kurve höherer Ordnung
+        verlangte; diese ist dann manchmal in dem einzelnen
+        Falle bestimmt worden.  Das Eintreten mehrerer solcher Fälle
+        mußte dann die Aufforderung enthalten, solche gemeinsamen
+        Darstellungsmittel für diese linearen Örter zu suchen wie die
+        sind, welche man für die Kegelschnitte besaß.  Auch in mannigfachen
+        anderen Formen mußte die Aufforderung zur Erweiterung
+        der Algebra sich darbieten.
+    </p>
+    <p>
+        Um zu verstehen, weshalb die Algebra dennoch keine
+        solche Erweiterung erfuhr, muß man sich vergegenwärtigen,
+        was die Griechen in <em>theoretischer Beziehung</em> dadurch
+        <!-- page 473 (PDF 490) -->
+        gewannen, daß sie die Algebra an eine geometrische Darstellung
+        und an die Lehre von den Proportionen anschlossen.  Wir
+        haben im <xref ref="ch1" text="custom">ersten Abschnitt</xref> erwähnt, daß man die arithmetische
+        Bedeutung des Produktes zweier Zahlen dadurch nicht fahren
+        ließ, daß man dasselbe durch eine Fläche darstellte.  Wenn
+        die Seiten <m>a</m> und <m>b</m> eines Rechtecks in einem <em>rationalen</em>
+        Verhältnis standen, so wurde das Rechteck geradezu benutzt,
+        um das Produkt der Zahlen darzustellen, welche das Verhältnis
+        der Seiten zu einem gemeinschaftlichen Maß ausdrückten.  Waren
+        <m>a</m> und <m>b</m> dagegen inkommensurabel, so existierten nach griechischer
+        Auffassung ebenso wenig solche Zahlen wie ein Produkt
+        derselben.  Das Rechteck war dann für die Griechen <em>kein</em> Produkt,
+        aber es <em>trat an die Stelle</em> eines solchen und gewährte
+        ihnen denselben Nutzen wie dasjenige, was wir das Produkt
+        von zwei irrationalen Zahlen nennen.  Durch die geometrische
+        Darstellung waren sie also imstande die Vorteile zu genießen,
+        welche diese Erweiterung des Begriffes <sq>Produkt</sq> den Mathematikern
+        der neueren Zeit gewährt, ohne daß sie nötig hatten
+        diesen Begriff einzuführen, dessen Definition Schwierigkeiten
+        verursacht haben würde.  Daß die Griechen mit einigem Recht
+        die Bedeutung desselben ohne eine solche Definition nicht als
+        einleuchtend betrachteten, wird von den Mathematikern unserer
+        Zeit, die ja gerade auch auf diesem Gebiete eine möglichst
+        große Stringenz erstreben, eingeräumt.  Daß die Alten ihrerseits
+        sich in der That dieselben Skrupel machten und nicht
+        bloß durch die geometrische Darstellung praktische Vorteile
+        erstrebten, sehen wir aus ihrer Proportionslehre, wo die genannte
+        Schwierigkeit nicht umgangen sondern überwunden
+        wird, wo aber die allgemeine Größe, welche rational oder
+        irrational sein kann, in der für praktische Operationen wenig
+        günstigen Form eines Verhältnisses auftritt, das nicht unmittelbar
+        den für Zahlen geltenden Rechenoperationen unterworfen,
+        sondern durch eine Zusammenkettung von Sätzen behandelt
+        wird.
+    </p>
+    <p>
+        Es mußte also die theoretische Bedeutung, welche die
+        angeführten Mittel der Darstellung besaßen, Furcht davor erwecken
+        dieselben mit anderen Hülfsmitteln zu vertauschen;
+        <!-- page 474 (PDF 491) -->
+        denn diese mußten mit einer ähnlichen Befestigung wie die
+        elementare Geometrie und die Proportionslehre umgürtet werden,
+        bevor man sich für berechtigt halten durfte sie in Arbeiten,
+        die Anspruch auf wissenschaftliche Stringenz erheben
+        sollten, anzuwenden.  Der Umstand aber, daß auch nicht die
+        Zwecke des praktischen Lebens die Furcht davor aufhoben mit
+        irrationalen Größen so zu operieren, als ob es Zahlengrößen
+        wären, findet seine Erklärung in der scharfen Trennung, welche
+        zwischen Geometrie auf der einen und Landmessen und Logistik
+        auf der anderen Seite bestand, und die ihren Grund in
+        den strengen logischen Forderungen hatte, die man innerhalb
+        der Geometrie stellte.  Das Bedürfnis nach einer Rechnung
+        mit Größen, die nur mit einer gewissen Annäherung bekannt
+        waren, mußte sich häufig einstellen.  Eine exakte Behandlung
+        solcher Aufgaben verlangte indessen jedesmal eine genaue Bestimmung
+        der Grenzen, innerhalb deren der Fehler fiel.  Daß
+        solche Bestimmungen, die freilich jedesmal eine ziemlich bedeutende
+        Arbeit verlangten, den Griechen nicht fremd waren,
+        wissen wir von <em>Aristarch</em> von Samus und von <em>Archimedes</em>.
+        Ob dagegen eine Annäherung in einem praktisch vorkommenden
+        Falle genau genug war, ließ sich in der Regel durch eine
+        Schätzung entscheiden<!-- Original: footnote 1 --><fn>Daß der Näherungswert <m>\pi = \frac{22}{7}</m> bekannt war,<!-- PDF 491: the mark after "war" prints as a dot; read as a comma whose tail did not print. -->
+        bevor Archimedes die Richtigkeit desselben genau bewies, wird z. B. sowohl von <em>Weissenborn</em>
+        (<pubtitle>Die irrationalen Quadratwurzeln bei Archimedes und Heron</pubtitle>,
+        Berlin 1883) als von <em>Heiberg</em> in seiner Anzeige dieser Schrift in der
+        <pubtitle>Revue Critique</pubtitle> von 1884 angenommen.</fn>.  Jedoch war diese Entscheidung nicht
+        wissenschaftlich, jedenfalls nicht geometrisch, und wurde in die
+        Logistik verwiesen.  Auf diese Weise gewöhnte man sich sicherlich
+        daran vieles in die Logistik zu verweisen und dadurch
+        einer gründlicheren mathematischen Prüfung zu entziehen, was
+        umgekehrten Falls einen befruchtenden Einfluß auf die Mathematik
+        selbst hätte ausüben können.
+    </p>
+    <p>
+        Was wir hier gesagt haben und was vor allem von der
+        Rücksichtnahme auf irrationale Größen gilt, läßt sich auch
+        von anderen ähnlichen Beziehungen sagen.  Die Mathematik
+        <!-- page 475 (PDF 492) -->
+        verschärfte ihre Forderungen an strenge Beweisführung mehr
+        und mehr; um diese zu sichern, band sie sich immer mehr an
+        bestimmte, erprobte Formen, und was sich in diese nicht hineinpassen
+        ließ, schloß sie von sich aus und entzog es dadurch
+        einer tiefer gehenden wissenschaftlichen Behandlung.  Jedoch
+        soll hiermit nicht gesagt sein, daß Logistik und Landmessen
+        sich unabhängig von der Mathematik entwickelten.  Was man
+        in dieser bewiesen hatte, kam selbstverständlich jenen zu gute;
+        aber die Probleme, zu denen diese praktischen Fächer Veranlassung
+        geben konnten, nahm die Mathematik nicht mit besonderem
+        Interesse für weitere Behandlung und Entwickelung
+        auf.
+    </p>
+    <p>
+        Diese Verhältnisse mußten schärfer hervortreten zur Zeit
+        des Verfalls, wo die einzelnen Forscher mehr und mehr ihre
+        mathematische Bildung in der Litteratur suchen mußten und
+        nicht mehr durch mündlichen Unterricht aufmerksam gemacht
+        werden konnten auf die freiere Gedankenbewegung, welche
+        innerhalb oder hinter den strengen Formen möglich war und
+        deren Ausbeute sich später immer zur Übereinstimmung mit
+        diesen bringen ließ.
+    </p>
+    <p>
+        Daß der Rückgang der Geometrie begleitet war von einer
+        Verschärfung der formalistischen Forderungen, kann man aus
+        <em>Pappus' Hülfssätzen</em> zu den Schriften der großen Mathematiker
+        erkennen.  Mir fehlen die Bedingungen, um an den
+        Untersuchungen darüber, zu welcher Zeit diese Hülfssätze entstanden
+        sind<!-- Original: footnote 1 --><fn><em>P. Tannery</em> hat im <pubtitle>Bulletin des Sciences Math.</pubtitle> 2me série, T. VII,<!-- PDF 492: "me" is a raised suffix, written on the line. -->
+        S. 241 die Aufmerksamkeit darauf gelenkt, daß die Hülfssätze dem
+        Pappus kaum persönlich zu verdanken seien.</fn>, teilnehmen zu können.  Ich möchte nur darauf
+        aufmerksam machen, ob nicht die höchst verschiedene geometrische
+        Beschaffenheit dieser Hülfssätze erfordert, dieselben in
+        verschiedene Zeiten zu verlegen oder verschiedenen Verfassern
+        zuzuschreiben.  Einige derselben enthalten Sätze von wirklicher
+        Bedeutung.  So fanden wir in Pappus' Hülfssäten<!-- As printed (PDF 492, zoomed): "Hülfssäten". --> zu Euklids
+        Oberflächenörtern den Beweis für den Satz über Brennpunkt
+        und Leitlinie, und in den Hülfssätzen zu den Porismen den,
+        <!-- page 476 (PDF 493) -->
+        daß der Wert eines anharmonischen Verhältnisses durch Projektion
+        nicht verändert wird.  Wurden diese Sätze in den
+        kommentierten Werken, die verloren sind, ohne Beweise benutzt<!-- Original: footnote 1 --><fn>Da wir nicht gut annehmen können, daß in den kommentierten alten
+        Werken wirklich bedeutende Lücken auszufüllen waren, so müssen
+        solche Sätze entweder aus anderen bekannten Werken entlehnt sein
+        oder implicite vom Beweise begleitet gewesen sein, während sie in den
+        Hülfssätzen selbständig aufgestellt und bewiesen werden, vielleicht in
+        einer etwas allgemeineren Form.  Dies gilt, wie sich erkennen läßt,
+        für einige der schwierigeren Hülfssätze zu der überlieferten Schrift vom
+        Verhältnisschnitt.</fn>, so hatte der Verfasser der Hülfssätze Grund genug
+        solche zu geben, wenn er sich nicht damit begnügen konnte
+        oder wollte auf die Werke hinzuweisen, die möglicherweise
+        Euklid erlaubt hatten von einem Beweise dieser Sätze abzusehen.
+        Der Umstand, daß gerade zu mehreren verlorenen
+        Werken solche Hülfssätze gegeben sind, ist uns im Vorhergehenden
+        von großem Nutzen gewesen.
+    </p>
+    <p>
+        Während man diese Sätze reale Hülfssätze nennen könnte,
+        sind andere <mdash/> und auf diese deutete ich oben hin <mdash/> von
+        rein <em>formaler Art</em>.  Das gilt z. B. von den Hülfssätzen zu
+        Apollonius' Kegelschnitten, die uns allerdings keine Vorstellung
+        von dem Inhalte dieses Werkes würden geben können,
+        wenn es verloren wäre.  Sie schließen sich nämlich nur an
+        solche Fälle an, in denen der Beweis nicht bis in alle Einzelheiten
+        ausgeführt ist aus dem einfachen Grunde, weil die
+        Sache sofort jedem einleuchten mußte, der überhaupt die zum
+        Lesen dieses Werkes erforderliche Reife besaß, und weil ein
+        solcher Leser, wenn er den Wunsch hatte, leicht selbst die
+        gegebenen Beweise vervollständigen konnte.  Beim Lesen der
+        alten Schriftsteller, die sonst so wenig für die Übersichtlichkeit
+        thun, gewähren derartige kleine Sprünge sogar eine Erleichterung.
+        Der Verfasser der Hülfssätze scheint aber gemeint zu
+        haben, daß sie Lücken in der Beweisführung darstellten, die
+        ausgefüllt werden mußten.
+    </p>
+    <p>
+        Hierbei wollen wir von den vollkommen überflüssigen
+        Hülfssätzen zu solchen Stellen absehen, an denen Apollonius
+        <!-- page 477 (PDF 494) -->
+        unmittelbar einen bekannten Satz anwendet, wo der Beweis
+        also, den der Hülfssatz liefert, nur darin besteht diesen Satz
+        anzuführen, beispielsweise den Hülfssatz 3 zum dritten Buch,
+        der nur aussagt, daß das Dreieck, welches von einem anderen
+        durch eine Parallele zu einer Seite abgeschnitten wird, zu
+        diesem anderen in dem Verhältnis der Quadrate homologer
+        Seiten steht.  Ein deutlicheres Beispiel für die Hülfssätze, an die
+        ich hier denke, ist dagegen der folgende Satz: haben ein Dreieck
+        und ein gleichgroßes Paralleltrapez einen Winkel gemeinsam,
+        so ist das Rechteck aus den Dreiecksseiten, welche den Winkel
+        einschließen, gleich dem Rechteck, welches aus der Summe
+        der parallelen Seiten des Trapezes und derjenigeu<!-- As printed (PDF 494, zoomed): "derjenigeu", the last letter a turned n. --> von den
+        anderen Seiten gebildet wird, welche dem Winkel anliegt.
+        Dieser Satz, der ohne genauer angeführt oder bewiesen zu
+        werden in Apollonius' Beweis für Satz 50 des ersten Buches
+        benutzt wird, ist als Hülfssatz 8 zu diesem Buche aufgestellt.
+        Daß derselbe keinem Mangel abhilft, der sich während des
+        Lesens von Apollonius' Schrift fühlbar gemacht haben könnte,
+        wird sofort klar, wenn man beachtet, daß auch in dem Beweise
+        des Hülfssatzes als bekannt vorausgesetzt wird, daß ein
+        Trapez halb so groß ist wie das aus der Höhe und der halben
+        Summe der Seiten gebildete Rechteck.  Die Absicht kann also
+        nicht die sein, Kenntnisse, die in dieser Beziehung möglicherweise
+        fehlen könnten<!-- Original: footnote 1 --><fn>Jedoch weicht dieses Beispiel von den meisten übrigen dadurch ab,
+        daß der bekannte Satz, zu dem man zurückgeführt wird, und dessen
+        Beweis als vorher bekannt vorausgesetzt wird, sich nicht bei Euklid
+        findet.</fn>, zu ergänzen, sondern sie wird wohl
+        im wesentlichen darin bestanden haben, Apollonius' Beweis
+        eine möglichst große Vollständigkeit zu geben.
+    </p>
+    <p>
+        Beispiele ähnlicher Art, bei denen Apollonius auch ohne
+        sie namhaft zu machen die Proportionalität von zwei Strecken
+        (in dem angeführten Beispiele war es die Proportionalität der
+        Höhe und einer Seite in jeder Figur) benutzt hat, die demjenigen
+        unmittelbar in die Augen fallen mußte, der während
+        des Lesens Apollonius' Figur verfolgte, liefern die Hülfssätze
+        <!-- page 478 (PDF 495) -->
+        7<ndash/>11 zum zweiten Buch, 12 zum dritten und sämtliche Hülfssätze
+        zum sechsten Buch.
+    </p>
+    <p>
+        Eine andere Hauptklasse von thatsächlich wenig nützlichen
+        Hülfssätzen besteht aus solchen, welche gewisse Relationen
+        zwischen Punkten, die auf irgend eine Art auf einer Geraden
+        bestimmt werden, angeben, Relationen, von deren Richtigkeit
+        man sich, wenn dieselbe einem nicht bekannt ist oder nicht
+        sofort einleuchtet, heutigen Tages leicht durch eine Rechnung
+        überzeugen kann.  In der Zeit, wo Apollonius die Bücher
+        schrieb, zu denen diese Hülfssätze gehören, muß man wohl
+        durch ähnliche bequeme Hülfsmittel dasselbe haben erreichen
+        können; denn wenn Apollonius die oft recht hübschen Kunstgriffe
+        für nötig gehalten hätte, durch welche die Begründung
+        seiner Sätze bei Pappus auf bekannte Sätze, namentlich auf
+        Sätze in Euklids zweitem Buche zurückgeführt wird, so würde
+        er die Begründung kaum dem Leser überlassen haben.  Man
+        muß annehmen, daß Apollonius sich den Beweis durch unmittelbare
+        Anwendung der mit unserer Buchstabenrechnung
+        gleichbedeutenden geometrischen Algebra ausgeführt gedacht
+        habe; ja für den, der in dieser Fertigkeit besaß, ist die Richtigkeit
+        der Behauptung vielleicht unmittelbar einleuchtend gewesen.
+        Die Hülfssätze haben dann eine ähnliche Bedeutung
+        gehabt, wie wenn in einem modernen Buche ein Rechnungsresultat,
+        das sich leicht als richtig nachweisen ließe und der
+        Übersichtlichkeit wegen ohne Durchführung der Rechnung hingeschrieben
+        wäre, kommentiert würde, nicht durch eine einfache
+        Ausführung der Rechnung, sondern durch eine Verwandlung
+        derselben in eine <mdash/> vielleicht elegantere <mdash/> Anwendung
+        solcher Formeln wie derjenigen für <m>(a + b)^2</m>, <m>(a + b) (a - b)</m>
+        u. s. w.
+    </p>
+    <p>
+        Ein Beispiel für einen Hülfssatz dieser Art habe ich am
+        Schlusse des <xref ref="ch1" text="custom">ersten Abschnittes</xref> angeführt; dort machte ich
+        zugleich aufmerksam auf die guten Mittel zur Einübung der
+        geometrischen Algebra, die gerade diese Art von Hülfssätzen
+        gewähren kann, nicht durch Betrachtung der zu diesen Hülfssätzen
+        gehörenden Beweise, sondern indem man den Mitteln
+        <!-- page 479 (PDF 496) -->
+        nachspürt, die so unmittelbar zum Resultate führen, daß Apollonius
+        berechtigt war die Beweise fortzulassen.
+    </p>
+    <p>
+        Am nächsten würde die Annahme liegen, daß die bei
+        Pappus aufbewahrten Hülfssätze zu einer Zeit entstanden seien,
+        wo man noch im wesentlichen mit dem Wissen der besten
+        Zeit vertraut war, wo man sich jedoch mehr dafür interessierte,
+        die Formen, in welche dasselbe eingeschlossen war, möglichst
+        unangreifbar zu machen als es selbst zu erweitern.  Sollten
+        dagegen die Hülfssätze Pappus selbst zu verdanken sein, so
+        stammen sie aus einer Periode des Aufblühens nach langem
+        und tiefem Schlafe.  In diesem Falle würden die hervorgehobenen
+        Eigenschaften zeigen, daß es die strenge, in den
+        Einzelheiten ausgearbeitete Form der Alten war, die man
+        später mit so großer Begierde ergriff, daß man absichtlich
+        die Fälle aufsuchte, in denen sich noch etwas in dieser
+        Hinsicht hinzufügen ließ.  Auch folgende Überlegung macht
+        es wahrscheinlich, daß man dies gethan habe.  Nur durch
+        ein Eindringen in die Form konnte man den Inhalt kennen
+        lernen.  Je größere Schwierigkeiten die Form darbot, um so
+        gründlicher mußte dieses Eindringen sein, um so mehr mußte
+        der Inhalt untrennbar werden von der durch die Autorität der
+        Alten so ehrwürdigen Form, und um so mehr konnte man
+        auch dahin gelangen, einen offenen Blick für das in Wahrheit
+        bewunderungswürdige dieser Form zu gewinnen.  Zu diesen
+        bewunderungswürdigen Eigenschaften indessen gehört <em>nicht</em>
+        die, ein bequemes Organ für die Ideenassociationen zu sein,
+        aus denen das Gerüst für neue Anbauten aufgebaut wird; in
+        dieser Beziehung waren also diejenigen, welche nur durch
+        schriftliche Überlieferung Schüler der Alten sein konnten, nicht
+        gut ausgerüstet.
+    </p>
+    <p>
+        Hierfür würden Pappus' Hülfssätze zu Apollonius' Kegelschnitten
+        ein Beispiel abgeben, <em>wenn</em> sie von ihm herrühren
+        sollten und nicht vielmehr <mdash/> wie wir zuerst annahmen <mdash/>
+        bereits aus dem Anfange der Verfallzeit herstammen.  Wegen
+        der Wahrscheinlichkeit dieser letzteren Annahme ist <em>Eutokius'</em>
+        Kommentar zu derselben Schrift ein zuverlässigeres Beispiel.
+        Derselbe rührt aus einer noch späteren Zeit des Aufblühens
+        <!-- page 480 (PDF 497) -->
+        her, die unsere größte Anerkennung verdient wegen der Beiträge,
+        die sie für unsere Kenntnis der altgriechischen mathematischen
+        Litteratur geliefert hat; aber der Kommentar selbst
+        giebt uns nur formalistische Zusätze von der Art, auf welche
+        wir am wenigsten Wert legen.  Wenn wir z. B. die Fertigkeit
+        bewundern, mit der Apollonius (ohne das Mittel zu besitzen,
+        welches die Benutzung von Vorzeichen uns gewährt) Sätze und
+        Beweise zusammenzufassen versteht, welche Ellipse, Parabel
+        und Hyperbel betreffen und sich auf verschieden gestaltete dazu
+        gehörige Figuren auféinmal beziehen, so gewährt es nur wenig
+        Befriedigung von Eutokius zu erfahren, wieviele einzelne Fälle
+        jeder einzelne Satz umfaßt.  Er scheint die Zerlegung in solche
+        für einen wesentlichen Teil des vollen Verstehens zu halten.  Als
+        Beispiel mag angeführt werden, daß er, wenn ein Schnitt an
+        einem Kegel eine Ellipse wird, es für nötig hält zwischen den
+        Fällen zu unterscheiden, in denen diese eine verschiedene Lage
+        gegen die kreisförmige Grundfläche des Kegels einnimmt.  Diese
+        Unterscheidung ist allerdings in sofern richtig, als der Schnitt,
+        wenn dessen Ebene die Grundfläche trifft, keine ganze Ellipse
+        sondern nur ein Teil einer solchen wird; sie ist auch in der
+        That nur eine weitere Fortführung der Zerstückelung, zu der
+        die Alten selbst an vielen Stellen sich geneigt zeigen und die
+        namentlich auch von Apollonius benutzt wird sowohl in seiner
+        Schrift über den Verhältnisschnitt, als auch überall da, wo in
+        seinen Kegelschnitten neue Sätze angeführt werden, die sich
+        auf zusammengehörende Hyperbeläste beziehen.
+    </p>
+    <p>
+        Die alte griechische Geometrie besaß also Eigenschaften,
+        die in dem Zeitraum des späteren griechischen Altertums, bis
+        zu dem sie sich fortpflanzte, einen hemmenden Druck auf
+        neue, freiere Untersuchungen ausüben mußten.
+    </p>
+    <p>
+        Einen Druck ähnlicher Art übte die griechische Geometrie in
+        ihrer Größe und ihrer strengen Form auch später auf die Völker
+        aus, welche dieselbe durch die überlieferten Schriften kennen
+        lernten und sich in größerem oder geringerem Grade den bedeutenden
+        Inhalt derselben und die in ihrer Art einzige Schärfe
+        des Gedankens, von der sie ganz durchdrungen ist, aneigneten.
+        Durch die Schriften konnte man sich die Forschungsweise der
+        <!-- page 481 (PDF 498) -->
+        griechischen Geometer selbst nicht aneignen, die imponierende
+        Größe des Bauwerkes mußte die Hoffnung niederdrücken, daß
+        man die Grenzen, welche erreicht waren, überschreiten könne,
+        und die Strenge der Formen mußte die Befürchtung erwecken,
+        daß die tastenden Versuche, ohne welche selten etwas neues
+        erreicht wird, innerhalb der Mathematik unzulässig seien.
+    </p>
+    <p>
+        Doch gilt das gesagte selbstverständlich nur von den Völkern,
+        welche direkt auf den Werken der griechischen Mathematiker
+        weiter gebaut haben.  Ich habe mit großem Interesse in
+        <em>Cantors</em> <pubtitle>Vorlesungen</pubtitle> den Nachweis über den Einfluß gelesen,
+        den die griechische Geometrie auf die <em>indische Mathematik</em>
+        ausgeübt hat, und im wesentlichen bin ich dadurch überzeugt
+        worden<!-- Original: footnote 1 --><fn>In einer Arbeit über <em>Brahmaguptas Trapez</em> (<pubtitle>Tidsskrift for Mathematik</pubtitle>
+        1876) ging ich im Anschluß an Hankel von einer entgegengesetzten
+        Anschauung aus.  Mit einer gewissen Modifikation jedoch
+        werde ich die Erklärungen, welche ich damals gab, festhalten können.
+        Namentlich hege ich keinen Zweifel über den Zusammenhang zwischen
+        dem sogenannten Trapez von Brahmagupta und den Formeln für
+        <m>\sin (\alpha \pm \beta)</m>.</fn>.  Daß dieser Einfluß sich nicht nur auf eigentliche
+        geometrische Sätze und deren Anwendung, sondern auch auf
+        wichtige algebraische Operationen, namentlich auf die Auflösung
+        der Gleichungen zweiten Grades erstreckt hat<!-- Original: footnote 2 --><fn>Cantor, <pubtitle>Vorlesungen</pubtitle>, S. 530.</fn>, räume ich um
+        so bereitwilliger ein, als ich die numerische Lösung dieser Gleichungen
+        bei den Griechen viel weiter zurückführe, als Cantor
+        thut.  Indessen ist dieser Einfluß nicht ausgeübt worden durch
+        Schriften oder in solchen Formen, die drückend wirken konnten,
+        sondern vielmehr durch die griechische von der Geometrie
+        beeinflußte Logistik, oder durch mündliche Mitteilung von
+        Regeln ohne Hinzufügung einer Begründung, die vor Gefahren,
+        für welche die Inder doch kein Verständnis hatten, schützen
+        sollte; er begegnete sich mit dem Zahlensinn und der großen
+        Rechenfertigkeit der Inder, konnte also nur befruchtend wirken.
+        Die schönste wissenschaftliche Ausbeute hiervon ist, wenn wir
+        von den mehr praktischen Ergebnissen absehen, die systematische
+        Behandlung von unbestimmten Gleichungen zweiten
+        <!-- page 482 (PDF 499) -->
+        Grades durch die Inder, welche die sporadische Behandlung
+        von Diophantus bei weitem übertrifft.
+    </p>
+    <p>
+        Daß die <em>Araber</em> dagegen den erwähnten Druck der
+        gewaltigen griechischen Geometrie gefühlt haben, kann ich
+        allerdings nicht aus ihren Schriften selbst nachweisen, weil ich
+        dieselben nur aus zweiter Hand kenne, nämlich durch die
+        Werke von Hankel, Matthiessen und Cantor; jedoch glaube ich
+        es daraus schließen zu können, daß sie einerseits den Griechen
+        ihre ursprüngliche Kenntnis der Geometrie verdankten und fortfuhren
+        ihren Lehrern eine Ehrerbietung zu zeigen, durch welche
+        verschiedene Hauptwerke aufbewahrt worden sind, und daß
+        sie andererseits in keinem einzigen Punkte der <em>theoretischen</em>
+        Geometrie und der damit verbundenen Algebra hinsichtlich
+        des Inhalts über das hinausgelangt sind, womit die
+        griechischen Geometer in der besten Zeit vertraut gewesen sein
+        müssen.  Wenn ich diese letzte Behauptung auf die Beschaffenheit
+        der sogenannten Fortschritte stütze, welche man den
+        Arabern beilegt, und auf den Umstand, daß die wirklichen
+        Fortschritte erst der europäischen Renaissance zugeschrieben
+        werden, so muß ich doch die Möglichkeit zugestehen, daß eine
+        Erweiterung unserer noch mangelhaften Kenntnis der arabischen
+        Mathematiker klarlegen könnte, daß verschiedene von diesen
+        <em>letzteren</em> Fortschritten den Arabern nicht unbekannt waren.
+        Ein späterer Forscher wird vielleicht von den Arabern gegenüber
+        den Europäern der neueren Zeit etwas ähnliches behaupten
+        können wie das, was ich jetzt von den alten Griechen gegenüber
+        den Arabern behaupte.
+    </p>
+    <p>
+        Was zunächst die eigentliche Lehre von den Kegelschnitten
+        betrifft, so erinnere ich mich nicht in dem, was den Arabern
+        zugeschrieben wird, einen einzigen wirklichen Fortschritt in
+        dieser Lehre gesehen zu haben.  Man erhält vielmehr den
+        gerade entgegengesetzten Eindruck, wenn Cantor<!-- Original: footnote 1 --><fn><pubtitle>Vorlesungen</pubtitle>, S. 640.</fn> es für der
+        Mühe wert hält über zwei Konstruktionen von Punkten einer
+        Parabel bei Abû'l Wafâ zu berichten, die nur unmittelbare
+        Anwendungen der bekanntesten Konstruktionen von mittleren
+        <!-- page 483 (PDF 500) -->
+        Proportionalen auf die Bestimmung einer Ordinate als mittlerer
+        Proportionale zwischen der Abscisse und dem Parameter enthalten,
+        also keine genauere Kenntnis der Parabel erkennen
+        lassen als diejenige ist, welche bereits Menächmus besaß.  Daß
+        die Araber sich dennoch in anzuerkennender Weise die griechische
+        Lehre von den Kegelschnitten aneigneten, das beweist
+        am besten die Form, in der sie uns die letzten Bücher von
+        Apollonius, die sonst verloren gegangen sein würden, überliefert
+        haben.  Die so erhaltene Ausgabe können wir allerdings nur
+        durch ihren mathematischen Wert kontrolieren; aber dieser
+        Wert zeigt uns, daß der Übersetzer, einerlei ob die arabische
+        Übersetzung mehr oder minder genau mit dem griechischen
+        Original übereinstimmt, sich vollkommen in den Inhalt hineinversetzt
+        hatte.
+    </p>
+    <p>
+        Man denkt mehr an die Behandlung der Gleichungen,
+        wenn man den Arabern einen wesentlichen Fortschritt gegenüber
+        den Griechen beilegt.  Doch ist das hinfällig mit Bezug
+        auf die quadratischen Gleichungen; denn die Griechen
+        besaßen bereits vollständige Kenntnisse auf diesem Gebiete,
+        da Euklids geometrische Behandlung die theoretische Begründung
+        von Operationen darstellt, die man sehr wohl arithmetisch
+        anzuwenden verstand.  Nur der Unterschied (der allerdings
+        an und für sich von großer Bedeutung ist, aber uns hier
+        weniger angeht) mag stattgefunden haben, daß die Araber
+        eine größere Rechenfertigkeit besaßen, also mit größerer Leichtigkeit
+        das Ausziehen von Wurzeln und andere Rechnungen
+        bei der numerischen Anwendung der quadratischen Gleichungen
+        durchführen konnten.
+    </p>
+    <p>
+        Was ferner Gleichungen dritten und vierten Grades und
+        solche Aufgaben betrifft, welche sich nur mit Hülfe dieser
+        lösen lassen, so kannten die Araber sowohl wie die Griechen
+        nur die Behandlung derselben durch Kegelschnitte.  Allerdings
+        treffen wir bei ihnen Aufgaben und Lösungen an, welche wir
+        bei griechischen Schriftstellern nicht gefunden haben, z. B.
+        neue Dreiteilungen des Winkels, und sie haben gewiß auch
+        viel von dem selbständig erreicht, was den Griechen vorher
+        schon bekannt war; aber in ihrer Gesamtheit ist diese Behand<!-- page 484 (PDF 501) -->lungsart
+        eine Entlehnung von der griechischen Behandlung körperlicher
+        Aufgaben.  Daß sie nur eine Entlehnung ist, folgt
+        auch aus dem Umstande, daß die Araber in der Regel unterlassen
+        haben an diese Behandlung das anzuschließen, was derselben
+        bei den Griechen wirklichen Wert verlieh.  Da sie keineswegs
+        ein bequemes Mittel für praktische Lösungen ist, so
+        haben wir ihren eigentlichen Zweck in der Anwendung auf
+        Diorismen und in den hieran angeschlossenen theoretischen
+        Untersuchungen gesucht; aber hierfür scheinen die Araber kein
+        großes Interesse gehabt zu haben.
+    </p>
+    <p>
+        Dagegen darf man annehmen, daß der Beschäftigung der
+        Araber mit diesem Gegenstande ein Bestreben zu Grunde gelegen
+        hat, das allerdings bei ihnen selbst nicht mit Erfolg gekrönt
+        wurde, das aber die Formulierung einer Aufgabe enthielt,
+        deren Lösung später von der größten Bedeutung werden sollte.
+        Wir sehen nämlich, daß arabische Schriftsteller sich sorgfältig
+        mit der kubischen Gleichung beschäftigen, die verschiedenen
+        Formen betrachten, welche dieselbe annehmen kann, und an
+        jede derselben eine Lösung durch Kegelschnitte anschließen.
+        Nun haben wir freilich im <xref ref="ch11" text="custom">elften Abschnitt</xref> angenommen, daß
+        bereits die Griechen sich auch eine Zeitlang mit eigentlichen
+        kubischen Gleichungen beschäftigten, daß sie aber gleich nach
+        Archimedes' Zeit die besondere Beschäftigung mit diesen Gleichungen
+        aufgaben, weil sie, nachdem sie eine geometrische
+        Aufgabe auf diese reduciert hatten, doch nur über dieselben
+        Hülfsmittel verfügten, welche sie direkt ohne diese Reduktion
+        benutzen konnten.  Für die Araber dagegen, welche sich gewiß,
+        ebenso wie die Inder, mehr als die Griechen mit eigentlich
+        numerischen Gleichungen beschäftigten, erhielt die kubische
+        Gleichung eine erneute Bedeutung, und es ist wahrscheinlich,
+        daß sie eine Reduktion auf Ausziehen von Kubikwurzeln
+        <em>gesucht</em> haben, also das, was wir unter <em>einer Lösung der
+        kubischen Gleichungen</em> verstehen.  Von diesem Bestreben
+        zeugt die eifrige Beschäftigung mit diesen Gleichungen, ja wir
+        besitzen sogar ein ausdrückliches Zeugnis dafür, daß Al Mâhânî
+        versucht hat diese Gleichungen zu lösen<!-- Original: footnote 1 --><fn><em>Hankel</em>, <pubtitle>Zur Geschichte der Mathematik</pubtitle> etc., S. 266.</fn>.
+    </p>
+    <!-- page 485 (PDF 502) -->
+    <p>
+        War das aber der Fall, so kommt den Arabern das Verdienst
+        zu die Aufgabe <em>gestellt zu haben</em>, durch deren
+        Lösung die Europäer, diesmal die <em>Italiener</em>, im fünfzehnten
+        Jahrhundert wieder auf den mathematischen Schauplatz traten,
+        und wodurch seit den Zeiten der alten Griechen der erste
+        bedeutungsvolle Fortschritt auf dem Gebiete der immer noch
+        eng an die Geometrie angeschlossenen Algebra gemacht wurde.
+    </p>
+    <p>
+        Wenn auch auf diese thatsächliche Überschreitung der
+        alten Grenzen der alten Mathematik bald die Lösung der Gleichung
+        vierten Grades folgte, und wenn auch innerhalb der
+        Mathematik im ganzen ein kräftiges Leben sich zu regen begann,
+        so war dennoch das damit verbundene Gefühl selbständiger
+        Kraft noch nicht stark genug, um den Druck von Seiten
+        der antiken Geometrie, den wir hervorgehoben haben, abzuschütteln.
+        Das tritt auf eigentümliche Weise bei <em>Vieta</em> hervor
+        in seinen <em>beiden</em> Darstellungen von Gleichungen höherer
+        Grade.  Die erste derselben hat allerdings dem Wortlaut nach
+        die alte geometrische Form behalten, denn die verschiedenen
+        Potenzen der Unbekannten heißen <em>latus</em>, <em>quadratum</em> und <em>cubus</em>,
+        und die gegebenen Koefficienten haben solche Benennungen
+        (<em>planum</em> und <em>solidum</em>), daß eine geometrische Homogenität
+        hervorgebracht wird; daß aber dennoch keine anderen Gebilde
+        gemeint sind als solche, die aus einfacher arithmetischer Multiplikation
+        hervorgehen, ergiebt sich daraus, daß Vieta <mdash/> ebenso
+        wie <em>Diophantus</em> <mdash/> diese Benennungen über den wirklichen
+        Raum hinausführt, indem er höhere Potenzen der Unbekannten
+        mit <em>quadrato-quadratum</em>, <em>quadrato-cubus</em>, <em>cubo-cubus</em>, und gegebene
+        Größen höheren Grades mit <em>plano-planum</em>, <em>plano-solidum</em>
+        und <em>solido-solidum</em> bezeichnet.  Indessen kann es sich ereignen,
+        daß die Größen, welche auf diese Weise zu multiplicieren
+        sind, irrational werden.  Gegen die Einwände, welche sich
+        deshalb gegen die Allgemeingültigkeit der Darstellung erheben
+        lassen, sichert sich Vieta durch eine zweite Darstellung der
+        Gleichungen, welche er die <em>geometrische</em> nennt, und welche
+        namentlich in einer Darstellung der verschiedenen Potenzen
+        als Glieder einer fortlaufenden Proportion (geometrischen Reihe)
+        besteht.  Da der Name <sq>geometrisch</sq> etwas bezeichnen soll,
+        <!-- page 486 (PDF 503) -->
+        das wissenschaftlich strenger begründet ist, so ersieht man,
+        daß Vieta sich auf diesem Wege in den Schutz der Proportionslehre
+        in Euklids fünftem Buche hat stellen wollen und
+        zwar mit dem vollen Bewußtsein von der Bedeutung der
+        daselbst gegebenen exakten Begründung.
+    </p>
+    <p>
+        Erst <em>Descartes</em> sprach gegenüber den Fesseln der alten
+        Geometrie das befreiende Wort und wurde dadurch der <em>Stifter
+        der Mathematik der neuern Zeit</em>.  Er durchschnitt nicht
+        diese Fesseln durch eine resolute aber unkritische Anerkennung
+        der auf Arithmetik aufgebauten Algebra und der reichen Hülfsquellen,
+        welche diese zu schaffen im Begriff war; nein! es
+        gelang ihm dieselben Hülfsquellen durchaus von der Euklidischen
+        Proportionslehre abhängig zu machen und dadurch die
+        <em>Anwendung der neueren Formen der Algebra und
+        namentlich der damit verbundenen Zeichensprache
+        zu vereinigen mit der Beobachtung der strengen
+        Forderungen, welche die alte Geometrie an die Stringenz
+        der Beweisführung stellte</em>.  Dies erreichte er auf
+        der ersten Seite seiner Geometrie auf eine Weise, die so einfach
+        und scheinbar so naheliegend ist, daß <mdash/> ein Genie ersten Ranges
+        nötig war, um dieselbe zu finden.  Er nimmt nämlich nur
+        eine willkürliche Größe zur <em>Einheit</em> und verwendet diese für
+        <em>erweiterte Definitionen</em> der Multiplikation, Division und
+        der aus diesen gebildeten Rechnungen: <em>die vierte Proportionale
+        zu der Einheit und zwei anderen Größen
+        suchen</em>, nennt er die beiden letzteren <em>multiplicieren</em>
+        u. s. w.  Er fügt hinzu, daß er, <q>um leichter verstanden zu
+        werden, sich nicht scheut diese arithmetischen Ausdrücke in
+        die Geometrie einzuführen</q>, und giebt dadurch zu erkennen,
+        daß er immer noch auf dem soliden Unterbau steht, den die
+        Alten der Geometrie gegeben hatten.  Das geht auch daraus
+        klar hervor, daß er fortfährt eine allgemeine Größe durch
+        eine Strecke darzustellen, die also mit der Einheit inkommensurabel
+        sein kann, nicht durch eine Zahl, weshalb er auch im
+        folgenden den Zusammenhang zwischen der Bestimmung von
+        Größen durch Formeln und durch geometrische Konstruktion
+        erklärt.  Jedoch setzt der Zusammenhang mit der Geometrie
+        <!-- page 487 (PDF 504) -->
+        der Bildung von Formeln keineswegs eine Grenze; denn er bemerkt,
+        daß die Forderung nach geometrischer Homogenität
+        fortfällt, wenn die Einheit einen bestimmten Wert hat.
+    </p>
+    <p>
+        Die einfache arithmetische Ausdrucksweise und die zu
+        dieser gehörende <em>Zeichensprache</em> hatte also vollkommene
+        Freiheit erhalten und vollkommene Berechtigung für die Anwendung
+        auf alle Gebiete der Mathematik.  Möglicherweise
+        sind Descartes' Nachfolger, für welche die allgemeine Größenlehre
+        sich mehr und mehr an die algebraische Darstellung
+        anschloß, während die Geometrie nur ein Mittel zur Veranschaulichung
+        wurde, sich nicht immer bewußt gewesen, daß
+        diese Berechtigung sich auf eine Entlehnung aus Euklids Geometrie
+        gründete <mdash/> so lange man nicht eine entsprechende
+        Grundlage schuf.  Aber gleichviel!  Die Hauptsache bestand
+        vorläufig darin, daß man die erworbene Freiheit benutzte.
+        Die arithmetische Auffassung der Größen, die bei den Indern
+        die allein herrschende gewesen war und bei den Arabern in
+        beständigem Kampf mit der geometrischen gelegen hatte, war
+        deutlich genug hinter den letzten großen Fortschritten in der
+        Theorie der Gleichungen erkennbar gewesen, wenn man auch
+        glaubte eine exakte und sogenannte geometrische Begründung
+        hinzufügen zu müssen.  Die dieser Auffassung entsprechende,
+        also der Zeit selbst eigentümliche Sprache durfte man nunmehr
+        sprechen, statt jedesmal, wenn es sich um exakte Darstellung
+        handelte, zu den geometrischen Darstellungsmitteln einer längst
+        verschwundenen Zeit greifen zu müssen, zu Mitteln, mit denen
+        man nur schwierig ganz vertraut werden konnte und die nicht
+        einmal zu der Zeit, wo sie entstanden und wo man so gut
+        verstand dieselben bei persönlicher Arbeit und bei mündlichen
+        Mitteilungen zu benutzen, zu schriftlicher Darstellung wohl
+        geeignet waren.  Deshalb konnte nun selbst die höhere Mathematik
+        auf weitere Kreise ausgedehnt und angewandt werden.
+        Gleichzeitig konnte der Forscher die neuen Darstellungsmittel
+        benutzen, um seine eigenen Gedanken festzuhalten, und dadurch
+        wurde den größten Fortschritten in der Mathematik der Weg
+        gebahnt.
+    </p>
+    <!-- page 488 (PDF 505) -->
+    <p>
+        <em>Descartes</em> wandte die neuen Hülfsmittel, die dazu bestimmt
+        waren, die geometrische Darstellung von der gesamten
+        reinen Mathematik abzulösen, auf die Geometrie selbst an.
+        Dadurch mußte die <em>analytische Geometrie</em> von selbst
+        entstehen.  Denn, wie wir gesehen haben, kannte und benutzte
+        man Parallelkoordinaten im Altertum und bezog eine Kurve
+        durch eine Gleichung, die in der geometrischen Algebra dargestellt
+        war, auf dieselben.  Indem er statt durch diese die
+        bekannte Grundeigenschaft einer Kurve durch die neue Algebra
+        ausdrückte, gelangte Descartes zu der jetzt gebräuchlichen analytisch-geometrischen
+        Darstellung einer Kurve.  Da diese Darstellungsform
+        der Hülfslinien nicht bedarf, welche die geometrische
+        Algebra benutzt und welche oft das zu Grunde gelegte
+        Koordinatensystem verbergen, sondern sich mit reinen Parallelkoordinaten
+        begnügt, so mußte sie wegen ihrer Einfachheit
+        und Anschaulichkeit Descartes und seinen nächsten Nachfolgern
+        als ein so vortreffliches Werkzeug erscheinen, daß sie glaubten,
+        dasselbe mit Beiseitesetzung der Arbeiten der Alten sofort ausschließlich
+        benutzen zu können.
+    </p>
+    <p>
+        Eine solche Auffassung wurde ohne Zweifel unterstützt
+        durch die rasche Entwicklung der analytischen Geometrie selbst
+        und durch die leichte und weitgehende Anwendbarkeit derselben
+        auf die Lehre von den Kegelschnitten; aber in Wirklichkeit
+        dürften diese Umstände eine gerade entgegengesetzte
+        Ursache haben und geradezu der großen geometrischen Übereinstimmung
+        zu verdanken sein, die zwischen der Behandlung
+        stattfindet, welche die antike Lehre von den Kegelschnitten
+        und die analytische Geometrie denselben Fragen zu Teil werden
+        lassen.  Wir haben hier also ein wichtiges Beispiel für den
+        Einfluß der antiken Geometrie, dem wir nachspüren.  Die erste
+        Aufgabe, welche der analytischen Geometrie gestellt war, bestand
+        in der Wiederentwicklung der Resultate, welche aus
+        dem Altertum bekannt waren.  Nun ist die analytische Geometrie
+        ihrer ganzen Form nach besonders wohl geeignet zur
+        Wiederherstellung im voraus bekannter Resultate, und diese
+        mußte noch mehr erleichtert werden, wenn es sich um Resultate
+        handelte, deren erste Ableitung durch solche geometrische
+        <!-- page 489 (PDF 506) -->
+        Untersuchungen gewonnen war, welche abgesehen von der
+        Form dieselben Wege wie die analytische Geometrie eingeschlagen
+        hatten.  Ohne daß man eine Ahnung davon hatte,
+        wie eng man sich an die Methoden der Alten anschloß, konnte
+        man die eigentümlich einfachen Darstellungsmittel der analytischen
+        Geometrie benutzen, um die Resultate weit größeren
+        Kreisen als früher leicht zugänglich zu machen.  Dagegen
+        konnte die analytische Geometrie innerhalb des von den Alten
+        behandelten Gebietes, also namentlich in der Lehre von den
+        Kegelschnitten, <em>nicht zu neuen</em> Resultaten führen, bevor
+        sie neue Impulse aus anderen Gebieten der Wissenschaft empfangen
+        hatte.
+    </p>
+    <p>
+        Ein Hauptgrund für die eigentümliche und außerordentlich
+        rasche <em>Entwickelung</em> der analytischen Geometrie war also
+        der, daß sie sich in so hohem Maße auf die griechische Lehre
+        von den Kegelschnitten stützen konnte.  Ein Hauptgrund dafür,
+        daß sie eine so große wissenschaftliche <em>Bedeutung</em> erhielt,
+        lag dagegen in dem von uns erwähnten Unterschiede von der
+        antiken Lehre von den Kegelschnitten.  An Stelle der geometrischen
+        Algebra, auf der diese ruhte, und die sehr schwerfällig
+        arbeitete, wenn sie sich über Formen des zweiten Grades erhob,
+        war eine Algebra getreten, die formell Ausdrücke von allen
+        möglichen Graden ebenso leicht darstellen konnte wie solche
+        vom zweiten Grade und nur durch faktische Schwierigkeiten
+        daran verhindert wurde, Probleme von allen Graden mit gleicher
+        Leichtigkeit zu behandeln.
+    </p>
+    <p>
+        Die nächste Folge hiervon war die, daß man für die Behandlung
+        irgendwelcher algebraischen Kurven eine ebenso allgemeine
+        Form erhielt wie für die Behandlung der Kegelschnitte.
+        Dieser Vorteil wurde deutlich von Descartes erkannt, der sich
+        desselben namentlich gegenüber den Kurven bedient, deren geometrische
+        Definition in Pappus' siebentem Buch<!-- Original: footnote 1 --><fn>Ausg. v. Hultsch, S. 680.</fn> als Erweiterung
+        der Definitionen von Örtern zu drei und vier Geraden
+        aufgestellt wird.  Freilich begeht Descartes einen Irrtum, da er
+        anzunehmen scheint, daß der Ort zu <m>2n - 1</m> oder <m>2n</m> Geraden
+        <!-- page 490 (PDF 507) -->
+        der allgemeine Typus einer Kurve <m>n</m>ter Ordnung sei<!-- Original: footnote 1 --><fn><pubtitle>Geometria</pubtitle>, Ausg. v. van Schooten, 1659, S. 25.  Daß Descartes die
+        Kurven von den Ordnungen <m>2r - 1</m> und <m>2r</m> zu éiner Klasse vereinigt,
+        kommt hier gleichfalls nicht in Betracht.</fn>; <mdash/> wenn
+        es so wäre, so würde auch das Altertum in Pappus' Definitionen
+        der genannten Örter eine allgemeingültige Grundlage für
+        das Studium der Eigenschaften einer solchen Kurve besessen
+        haben.  Aber das Princip selbst: <sq>Einteilung algebraischer Kurven
+        nach ihren Ordnungen</sq> gehört ganz und gar Descartes' analytischer
+        Geometrie an.
+    </p>
+    <p>
+        Die Früchte der neuen analytischen Geometrie hat man
+        also nicht in der Lehre von den Kegelschnitten zu suchen;
+        aber innerhalb der Geometrie stellen die Lehre von den Kurven
+        <em>dritter und vierter Ordnung</em> und die Lehre von den
+        <em>allgemeinen Eigenschaften algebraischer Kurven</em> Gebäude
+        dar, zu denen Descartes den besonderen Grund gelegt
+        hat.  Von der Behandlung von Kurven beliebiger Ordnung ist
+        man in der neuesten Zeit durch eine neue Abstraktion dazu
+        übergegangen, in der sogenannten <em>abzählenden Geometrie</em>
+        die Ordnungen und überhaupt die Grade beliebiger Gleichungen
+        unter dem Namen <sq>Anzahl der Auflösungen</sq> als solche ganze
+        Zahlen zu behandeln, welche die Unbekannten in einer Aufgabe
+        sein können.  Die abzählende Geometrie ruht also gerade
+        auf dem Neuen in Descartes' Algebra und analytischer Geometrie,
+        und durch Zurückführung auf diese erhält sie in der That
+        erst die erforderliche wissenschaftliche Sicherheit und Bedeutung.
+        Ich hebe dies hervor, weil man so oft sieht, daß sie wegen
+        des Umstandes, daß die Gleichungen, mit deren Graden operiert
+        wird, nicht hingeschrieben werden, als eine Art von <q>reiner</q>
+        Geometrie betrachtet wird, die von der analytischen unabhängig
+        sei.
+    </p>
+    <p>
+        Indessen gelangten die erwähnten Theorien erst in unserem
+        Jahrhundert, und nachdem die Lehre von den imaginären
+        Größen und die projektivische Betrachtungsweise neue Gesichtspunkte
+        eröffnet hatten, zu voller Entwicklung.  Vorläufig hatte
+        die analytische Geometrie eine für die gesamte Mathematik
+        <!-- page 491 (PDF 508) -->
+        und deren Anwendungen viel bedeutendere Leistung zu vollführen.
+        Ihre Darstellung algebraischer Kurven ist eine Darstellung
+        einer implicite gegebenen Funktion.  Behandelt man
+        dagegen Gleichungen von der Form <m>y = f(x)</m>, so erhält man
+        eine explicite Darstellung von Funktionen.  Auf diese Art ist
+        die analytische Geometrie die Grundlage geworden, auf der
+        sich die <em>Lehre von den Funktionen</em> und mit dieser die
+        <em>Differential- und Integralrechnung</em> sowie die ganze
+        <em>höhere Analysis</em> entwickelt hat.  Für diese Hauptrichtungen
+        in der Mathematik der neueren Zeit hat demnach die antike
+        analytische Geometrie, welche namentlich durch die griechische
+        Lehre von den Kegelschnitten repräsentiert wird, eine wesentliche,
+        wenn auch nur indirekte Bedeutung als Unterbau für
+        Descartes' analytische Geometrie erhalten.  Wir wollen hervorheben,
+        daß der für die neuen Theorien so wichtige Begriff
+        der <em>Kontinuität</em> sich namentlich auf die griechische geometrische
+        Darstellung der Größen stützt.  Daß die Kontinuität
+        auf arithmetischem Wege schwieriger wirklich zu erreichen ist,
+        muß jedenfalls gegenwärtig klar sein, wo man weiß, daß nicht
+        einmal die algebraisch-irrationalen Zahlen verbunden mit den
+        rationalen ein Kontinuum bilden.
+    </p>
+    <p>
+        Wie wir früher berührt haben, erhielt die antike Geometrie
+        jedoch zugleich einen direkteren Einfluß auf die Bildung der
+        <em>Integralrechnung</em>.  Denn im Anschluß an die von <em>Archimedes</em>
+        gefundenen Resultate unternahmen <em>Keppler</em>, <em>Cavalieri</em>,
+        <em>Fermat</em>, <em>Roberval</em>, <em>Wallis</em> und <em>Pascal</em> neue
+        Quadraturen, Kubaturen und Schwerpunktsbestimmungen, bevor
+        es eine Differentialrechnung gab, welche zum Ausgangspunkt
+        für Integrationen gemacht werden konnte.  Die Darstellungsform
+        war in ihren Schriften geometrisch, wie bei den Schriftstellern
+        des Altertums.  Aber auch das Verfahren selbst hatte
+        sich herausgebildet durch weitere Entwicklung der Betrachtungsarten,
+        welche die Alten kannten, über deren Standpunkt
+        man sich indessen nach und nach bedeutend erhob.
+    </p>
+    <p>
+        So zeigt <em>Cavalieris</em> ursprüngliche Bestimmung<!-- Original: footnote 1 --><fn><pubtitle>Geometria indivisibilibus continuorum nova quadam ratione promota</pubtitle>,
+        <!-- the footnote continues at the foot of PDF 509 -->
+        Buch 2, XXIV, oder <pubtitle>Exercitationes geometricae sex</pubtitle>, exerc. prima,
+        XXIV.</fn> von
+        <!-- page 492 (PDF 509) -->
+        <m>\int_0^x x^2\, dx</m>, an die sich später seine Bestimmungen von <m>\int_0^x x^4\, dx</m>
+        und <m>\int_0^x x^3\, dx</m> anschlossen, eine weitgehende Übereinstimmung
+        mit der von Archimedes.  Jedoch besteht der Unterschied, daß,
+        während Archimedes zuerst die Summe <m>(1^2 + 2^2 + .\,.\,.\,. + n^2)</m><!-- PDF 509 prints four dots. -->
+        aus einer endlichen Anzahl von Gliedern berechnet und erst
+        hinterher den Übergang zur Grenze macht, Cavalieri von
+        vornherein annimmt, daß die Summe, welche berechnet werden
+        soll, aus einer unendlichen Anzahl von Teilen besteht.  Dadurch
+        wurden neue Wege gezeigt, welche bald von außerordentlicher
+        Bedeutung für die Entwicklung der Mathematik werden sollten;
+        aber vorläufig konnte man nicht erwarten auf diesen Wegen
+        eine so sichere Begründung, wie die der Alten war, zu erreichen.
+        Deshalb gab Cavalieri auch später eine neue Bestimmung<!-- Original: footnote 1 --><fn><pubtitle>Geometria</pubtitle>, Buch 7 oder exercitatio secunda.</fn>
+        von <m>\int_0^x x^2\, dx</m>, nämlich die, welche man durch Benutzung
+        des auf anderem Wege gewonnenen Ausdrucks für das
+        Volumen der Pyramide erhält.  Wir haben gesehen, daß ein
+        solches indirektes Verfahren den Alten nicht unbekannt war,
+        wenn auch Archimedes es für angemessener gehalten hat, ein
+        für allemal <m>\int_0^x x^2\, dx</m> direkt zu bestimmen (d. h. eine Regel zu
+        geben für die Berechnung von Größen, welche jetzt von diesem
+        Integral abhängen).
+    </p>
+    <p>
+        <em>Pascal</em> erweiterte Cavalieris zuletzt angeführte stereometrische
+        Behandlungsweise auf solche Art, daß er dabei Integrationsmethoden
+        fand<!-- Original: footnote 2 --><fn>Diese findet man ausführlich dargestellt bei Maximilien Marie, <pubtitle>Histoire
+        des Sciences Mathématiques et Physiques</pubtitle>, T. IV.  Am selben Orte
+        finden sich <em>Fermats</em> und <em>Wallis'</em> Bestimmungen von <m>\int x^m\, dx</m> für
+        alle rationalen und positiven Werte von <m>m</m>.  Von diesen ist die Bestimmung
+        von Fermat durchaus eigentümlich; sie beruht auf einer
+        <!-- the footnote continues at the foot of PDF 510 -->
+        solchen Wahl der Inkremente (<m>dx</m>), daß die Elemente der Summe
+        eine <em>geometrische Reihe</em> bilden.  Dagegen läßt <em>Wallis</em>, ebenso
+        wie Archimedes und Cavalieri, die Inkremente gleich groß sein.</fn>, deren Allgemeinheit die größte Be<!-- page 493 (PDF 510) -->wunderung
+        erwecken muß, wenn man sich vergegenwärtigt,
+        daß dieselben der <em>Differentialrechnung</em> vorangehen.  Als
+        diese erfunden wurde, bekam die Integralrechnung dadurch
+        zwar eine Grundlage, deren Fruchtbarkeit die älteren Integrationen
+        vollkommen in den Schatten stellte; aber die hier erwähnten
+        Vorarbeiten, zu denen der Grund von Archimedes
+        gelegt worden war, hatten die richtige Auffassung eines Integrals
+        sowie die Anwendungen von Integrationen wenigstens
+        vorbereitet.
+    </p>
+    <p>
+        Die griechische höhere Geometrie hat jedoch den größten
+        oder den am leichtesten nachweisbaren Einfluß auf die Mathematik
+        der neueren Zeit durch ihre Umwandlung in die analytische
+        Geometrie erhalten.  Ein Hindernis für einen fortgesetzten
+        direkten Einfluß ergab sich aus dem Umstande, daß
+        die analytische Geometrie, nachdem sie sich einmal gebildet und
+        aus der antiken Geometrie das in sich aufgenommen hatte,
+        wofür sie Verwendung zu haben glaubte, nicht mehr auf diese
+        Quelle zurückging, aus der die Beispiele, denen sie ihre Entwickelung
+        verdankte, entnommen waren.  Wenn man später
+        gelegentlich zu dieser zurückkehrte, so läßt sich schwer entscheiden,
+        wieviel von dem, was dann geleistet wurde, nur als
+        Glied in der gesamten modernen mathematischen Entwickelung
+        zu betrachten, und wieviel dem Einflusse der Alten zuzuschreiben
+        ist.  Jedoch kann es nicht Zufall sein, daß der Mann,
+        welcher die große Bedeutung der Kegelschnitte für die Astronomie<!-- Original: footnote 1 --><fn>Auch <em>Keppler</em> war mit der griechischen Mathematik vertraut.</fn>
+        physikalisch begründete, in der Mitte des Kreises von
+        brittischen Mathematikern stand, welche vor etwa 200 Jahren
+        das Studium der griechischen Geometrie mit dem größten
+        Eifer wiederaufgenommen hatten.  Wir sind mehrfach auf
+        <em>Newtons</em> eifrige Beschäftigung mit der griechischen Lehre
+        von den Kegelschnitten zurückgekommen, und wir haben nicht,
+        wie man es bisweilen thut, in dieser Beschäftigung eine bloße
+        <!-- page 494 (PDF 511) -->
+        Liebhaberei sehen wollen, wenn auch Newton selbst eingeräumt
+        hat, daß es im allgemeinen leichter ist, Beweise in moderner
+        Form aufzustellen als in der antiken.  Wir glauben nämlich,
+        daß jemand, der wirklich über das, was sich in der griechischen
+        Lehre von den Kegelschnitten findet, unterrichtet ist,
+        nicht daran zweifeln kann, daß diese auf Newton, der selbst
+        sie so hoch stellte, in hohem Grade anregend gewirkt und
+        dazu beigetragen hat ihn in die Wege hineinzuführen, auf denen
+        er seine Resultate gefunden hat.  Ein eigentümliches Zeugnis
+        dafür, daß Newton seine Impulse nicht von der damaligen
+        modernen Mathematik empfangen haben kann, liefert der
+        <em>Potenzsatz</em>.  Dieser Hauptsatz, welcher, wie wir gesehen
+        haben, den meisten derjenigen griechischen Untersuchungen
+        über Kegelschnitte, die sich nicht an Durchmesser oder andere
+        besondere Linien oder an feste Punkte anschlossen, zu
+        Grunde lag, derselbe Satz, welcher eine Hauptrolle in Newtons
+        <pubtitle>Principia</pubtitle> spielt, hat später den Namen <q><em>Theorem von Newton</em></q>
+        bekommen.  Dieser wichtige Satz, den Newton selbstverständlich
+        den Alten beilegt, und der von Geometern wie <em>De
+        la Hire</em> nicht unbeachtet geblieben war, wurde also erst durch
+        Newton den Mathematikern allgemein zum Bewußtsein gebracht.
+        Newtons Werke zeigen, daß nicht nur seine Arbeiten auf dem
+        Gebiete der physischen Astronomie von der griechischen Geometrie
+        beeinflußt sind.
+    </p>
+    <p>
+        Bei der Entwickelung der <em>projektivischen Geometrie</em>
+        zeigt sich dasselbe wie bei der Entstehung der analytischen
+        Geometrie: ohne Berücksichtigung antiker Methoden und Beweise
+        benutzte man die aus dem Altertum bekannten Resultate
+        über die Kegelschnitte als Ausgangspunkte oder als Mittel, um
+        die neuen Werkzeuge zu prüfen, zu entwickeln und für weitergehende
+        Benutzung geschickt zu machen.  Descartes' analytische
+        Geometrie hat in dieser Beziehung am meisten Nutzen
+        aus Apollonius' beiden ersten Büchern gezogen; die projektivische
+        Geometrie dagegen beschäftigt sich namentlich mit solchen
+        Fragen, wie sie in Apollonius' drittem Buche behandelt
+        werden, und mit solchen Bestimmungen von Örtern, wie der
+        antike Ort zu vier Geraden ist.  Der Satz von der Polare
+        <!-- page 495 (PDF 512) -->
+        findet sich, wie wir gesehen haben, bereits bei Apollonius und
+        hat sich von ihm aus fortgepflanzt und durch Arbeiten von
+        Männern wie <em>De la Hire</em> weiter entwickelt, bis <em>Poncelet</em>
+        auf ihn die Lehre von den reciproken Polarfiguren gründete.
+        Die Hauptsätze über die Erzeugung der Kegelschnitte durch
+        Tangenten, welche dem Dualitätsprincip zu Grunde liegen,
+        finden sich zum Teil bei <em>Apollonius</em> und sind von <em>Newton</em>
+        weiter entwickelt worden.
+    </p>
+    <p>
+        Ein wesentlicher Unterschied jedoch existiert zwischen dem
+        Verhältnis der analytischen Geometrie und dem der projektivischen
+        Geometrie zu der antiken Lehre von den Kegelschnitten.
+        Diese stellte, in <em>geometrischer</em> Beziehung, die vollständige
+        Grundlage der analytischen Geometrie dar, welche deshalb,
+        solange sie nicht selbst projektivisch-geometrische Momente
+        aufgenommen hatte, nur auf Umwegen <mdash/> z. B. durch Anwendung
+        von Sätzen über allgemeine algebraische Kurven auf
+        solche Kurven, welche aus Kegelschnitten zusammengesetzt
+        sind <mdash/> zu Sätzen über Kegelschnitte geführt hat, die über das
+        hinausgingen, was man im Altertum kannte; die projektivische
+        Geometrie dagegen ist durch Hinzunahme eines <em>neuen</em> geometrischen
+        Moments, nämlich der Lehre von der Centralprojektion,
+        gebildet worden.  Diese, welche Anwendung auf die Lehre von
+        den Kegelschnitten findet, wenn man die Kegelschnitte auf dem
+        Kreiskegel selbst untersucht, wurde, wie wir gesehen haben,
+        von den Alten außerordentlich wenig benutzt: sie begnügten
+        sich im wesentlichen damit, auf diesem Wege eine einzelne
+        planimetrische Eigenschaft abzuleiten, die dann der weiteren
+        Untersuchung zu Grunde gelegt wurde.  Es wurde deshalb eine
+        neue Quelle für die Entdeckung geometrischer Wahrheiten erschlossen,
+        als Descartes' Zeitgenosse <em>Desargues</em> anfing Anwendungen
+        von der Centralprojektion zu machen, und es zeigte
+        sich bald, daß auf diesem Wege der alten Lehre von den
+        Kegelschnitten neue bedeutungsvolle Sätze zuströmen sollten.
+    </p>
+    <p>
+        Für einen neuen Satz halten wir allerdings nicht das
+        sogenannte <em>Theorem von Desargues</em>, das nur eine speciellere
+        Form für die Bestimmung von Kegelschnitten als Örtern
+        zu vier Geraden ist und das auch die Alten, wie die Schrift
+        <!-- page 496 (PDF 513) -->
+        über den bestimmten Schnitt uns gezeigt hat, anzuwenden verstanden.
+        Ein Satz dagegen, der im Altertum nicht bekannt
+        war, ist der von <em>Pascal über das einbeschriebene
+        Sechseck</em>.  Die Form desselben ist nämlich so schön und
+        einfach, daß man mit ziemlich großer Sicherheit annehmen
+        darf, er würde, wenn man ihn gefunden hätte, auch aufbewahrt
+        worden sein.  Das widerstreitet nicht unserer früheren
+        Vermutung, daß die Alten die Erzeugung eines Kegelschnittes
+        als Ortes für eine Ecke eines Dreiecks gekannt haben, dessen
+        beide anderen Ecken auf geraden Linien gleiten, während die
+        Seiten sich um feste Punkte drehen; denn wie nahe diese
+        Erzeugungsart auch Pascals Satz kommen mag, so fehlt ihr
+        doch etwas, worauf es hier ankommt, nämlich die klare und
+        kurze Form.  Wieviel neues sich noch auf demselben Wege
+        zu den umfassenden Resultaten der antiken Lehre von den
+        Kegelschnitten hinzufügen ließ, ersieht man am besten später
+        aus dem projektivisch-geometrischen Hauptwerk: <pubtitle>Traité des
+        Propriétés projectives</pubtitle> von <em>Poncelet</em>.
+    </p>
+    <p>
+        Da Poncelet noch beständig die Projektion selbst als Hauptmethode
+        benutzt, also auf ganz anderen Wegen arbeitet als
+        die alten griechischen Mathematiker, so hat er von diesen
+        keine andere Unterstützung gehabt als dadurch, daß er einen
+        Teil der von ihnen gewonnenen Resultate kannte.  Poncelets
+        Nachfolger dagegen, welche teils unabhängig von der analytischen
+        Geometrie, wie <em>Steiner</em> und <em>Chasles</em>, teils im Anschluß
+        an diese, wie <em>Möbius</em> und <em>Plücker</em>, die projektivische
+        Geometrie in der Weise umformten, daß sie die allgemeineren
+        Formen selbst, zu denen man von den specielleren durch Projektion
+        gelangen kann, zum Ausgangsobjekt nahmen, kamen
+        auch in den Methoden den Alten näher, namentlich weil sie
+        die verschiedenen Eigenschaften der Kegelschnitte aus planimetrischen
+        Grundeigenschaften ableiteten.  In wie hohem Grade
+        man hierin einen der Einflüsse der antiken Geometrie auf die
+        Mathematik der neueren Zeit, denen wir nachspüren, erblicken
+        darf, läßt sich schwer entscheiden.  Die meisten der angeführten
+        Forscher arbeiteten ohne daran zu denken, wie man
+        im Altertum bei ähnlichen Untersuchungen verfuhr.  Es kann
+        <!-- page 497 (PDF 514) -->
+        sich also hauptsächlich nur um einen indirekten Einfluß handeln,
+        der namentlich davon herrühren kann, daß teils die
+        Kenntnis der Resultate des Altertums in die verwandten Methoden
+        hineinführte, teils die analytische Geometrie auch von
+        den antiken Methoden beeinflußt war.  Direkt unter dem Einflusse
+        der alten Geometrie stand wohl nur <em>Chasles</em>.  Wenn
+        er auch erst, nachdem er auf anderem Wege die Eigenschaften
+        und die große Bedeutung projektivischer Punktreihen erkannt
+        hatte, seine Studien über deren Behandlung in Euklids Porismen
+        begann, so darf man doch annehmen, daß diese Studien
+        ihm bei seinen eigenen späteren geometrischen Arbeiten von
+        Nutzen waren, wenn auch nicht gerade durch direkte Belehrung,
+        so doch durch die Impulse, die ihm von daher erteilt
+        waren.
+    </p>
+    <p>
+        Außer der projektivischen Geometrie, deren Hauptquelle
+        die Betrachtung der Kegelschnitte als Centralprojektionen von
+        Kreisen oder als Schnitte an beliebigen Kreiskegeln ist, müssen
+        wir als einen anderweitigen Fortschritt in der Lehre von den
+        Kegelschnitten, welcher ganz der neueren Zeit angehört, die
+        Bestimmung von Brennpunkten und Leitlinien ebener Schnitte
+        an Umdrehungskegeln von <em>Dandelin</em> nennen.  Diese gewinnt,
+        außer durch ihre eigene große Einfachheit, Bedeutung durch
+        ihre Anwendung auf die Bestimmung von Umdrehungskegeln,
+        die durch gegebene Kegelschnitte gehen, und hieran schließt
+        sich wiederum die Lehre von konfokalen Flächen zweiter
+        Ordnung.  Die Lehre von den Brennpunkten dürfte überhaupt
+        einer von den Abschnitten aus der Lehre von den Kegelschnitten
+        sein, in denen die neuere Zeit, abgesehen von den
+        Beiträgen der projektivischen Geometrie, die meisten Sätze zu
+        denen hinzugefügt hat, welche im Altertum bekannt waren.
+        Wir denken nicht nur an solche weitreichende Betrachtungen
+        wie die ist, welche sich an imaginäre Kreispunkte anschließt,
+        sondern auch an solche elementare Sätze, welche die Griechen
+        leicht hätten entdecken können.
+    </p>
+    <p>
+        Hierbei haben wir jedoch nur an die Lehre von den Kegelschnitten
+        selbst gedacht und nicht an die damit verbundene
+        Lehre von den Flächen zweiter Ordnung.  Wenn wir auch bei
+        <!-- page 498 (PDF 515) -->
+        <em>Archimedes</em> eine klare und einfache Grundlage für die analytisch-geometrische
+        Behandlung dieser Lehre gefunden haben,
+        so ist dieselbe doch nur in geringem Umfange in den aus
+        dem Altertum überlieferten Schriften entwickelt worden.  Sie
+        ist also fast ganz in der neueren Zeit ausgearbeitet, sowohl
+        durch analytische Geometrie als durch projektivisch-geometrische
+        und andere rein geometrische Methoden. <mdash/>
+    </p>
+    <p>
+        Daß die antike Geometrie außer durch den Einfluß, den
+        sie nach unserer Schilderung durch Inhalt und Methoden auf
+        die verschiedenen Fortschritte der neueren Mathematik ausgeübt
+        hat, auch durch ihre Form und Stringenz dauernd wirksam
+        gewesen ist, dürfte allgemeiner anerkannt sein.  Man sucht
+        noch heutigen Tages das Nachdenken der Jugend durch die
+        Benutzung von Lehrbüchern zu schärfen, welche sich eng an
+        Euklids Elemente anschließen, ja dies Buch selbst wird in
+        einigen Ländern gebraucht, und in seinen <pubtitle>Éléments de Calcul
+        infinitésimal</pubtitle> sehen wir Duhamel bei der Revision der Principien
+        der Infinitesimalrechnung die Archimedischen Integrationsprincipien
+        als Vorbild benutzen.
     </p>
 </chapter>
