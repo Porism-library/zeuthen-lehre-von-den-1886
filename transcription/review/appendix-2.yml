@@ -1,0 +1,18 @@
+entry: appendix-2
+decisions:
+  - pdf_page: 523
+    pdf_pages: [523, 524]
+    where: "Greek column: ἑκάστῳ (p. 506); τῇ ×3, τομῇ, τετραγώνῳ ×2 (p. 507)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "At 300 dpi zoom the page prints no iota subscript under any of these letters, while the accents and breathings around them are sharp, so the subscripts came from the standard text and not from the page. Now transcribed as printed (ἑκάστω, τῆ, τομῆ, τετραγώνω), with a comment saying so. The sense is unchanged."
+  - pdf_page: 524
+    where: "Greek column, χωρίον γάρ τι παρά τινα γραμμὴν"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The zoom shows παρά with an acute on the final alpha, as transcribed. There is no grave."
+summary: "One finding fixed: the page prints no iota subscripts, so the ones supplied in the Greek (ἑκάστω, τῆ, τομῆ, τετραγώνω) were removed. One finding rejected: παρά has an acute on the page, as transcribed."
