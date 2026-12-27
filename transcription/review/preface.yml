@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 17
+    where: "p. XIV, translator's note, line 4: \"naturwissenschafliche\""
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page really prints the misprint 'naturwissenschafliche' (checked on the zoom), and the transcription keeps it, but there was no XML comment marking it as a misprint kept as printed. Added the comment; the text is unchanged."
+summary: "The reviewer (claude) reported no findings. I spot-checked pp. XII-XIV: no titles printed in quotation marks, and the xrefs point to chapters ch12, ch19, ch20 and ch22, which exist. The one change is an XML comment marking the misprint 'naturwissenschafliche' on p. XIV, which the page really prints."
