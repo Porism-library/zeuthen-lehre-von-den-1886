@@ -12,7 +12,7 @@
     <blockquote>
         <p>
             Ce qui manque aux Mathématiques grecques,
-            ce sont moins les méthodes (les grand géomètres
+            ce sont moins les méthodes (les grands géomètres<fn xml:id="preface-corrected-1">The original prints <q>les grand géomètres</q>, an apparent typo.</fn>
             en possédaient assez pour l'ordre des travaux qu'ils
             poursuivaient) que des formules propres à l'exposition
             des méthodes.
@@ -270,8 +270,7 @@
         Dieses Buch ist aus dem Dänischen übersetzt.  Das Original
         wurde der Königlich dänischen Gesellschaft der Wissenschaften
         am 31sten Oktober 1884 vorgelegt und im 3ten Bande der
-        <!-- Misprint kept as printed: "naturwissenschafliche" for "naturwissenschaftliche". -->
-        Schriften der Gesellschaft, 6te Reihe, naturwissenschafliche und
+        Schriften der Gesellschaft, 6te Reihe, naturwissenschaftliche<fn xml:id="preface-corrected-2">The original prints <q>naturwissenschafliche</q>, an apparent typo.</fn> und
         mathematische Abteilung, abgedruckt.  Die Gesellschaft hat
         die Holzstiche bereitwilligst zur Benutzung in dieser deutschen
         Ausgabe hergegeben, in der einige kleine Zusätze im <xref ref="ch12" text="custom">12ten</xref>

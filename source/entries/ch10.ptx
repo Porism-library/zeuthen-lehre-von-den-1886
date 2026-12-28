@@ -26,7 +26,7 @@
         viele derselben, wenn sie auch bei Apollonius als
         Eigenschaften an den Kegelschnitten ausgesprochen werden und
         nicht umgekehrt nachgewiesen wird, daß Punkte von einer
-        gegebenen Eigenschaften notwendig auf einem Kegelschnitt
+        gegebenen Eigenschaft<fn xml:id="ch10-corrected-1">The original prints <q>gegebenen Eigenschaften</q>, an apparent typo.</fn> notwendig auf einem Kegelschnitt
         liegen, und auf welche Weise dieser sich dadurch bestimmen
         läßt.  So werden alle die Sätze, welche wir als Darstellungen
         des Kegelschnittes durch eine gewisse Gleichung oder als Er<!-- page 203 (PDF 220) -->zeugungsarten
@@ -256,7 +256,7 @@
             worin aber <m>\alpha</m> und <m>b</m> positiv sind, eine gerade Linie darstellt.
         </p>
         <p>
-            Daß man zu Appollonius' Zeit verstand, solchen Darstellungen
+            Daß man zu Apollonius<fn xml:id="ch10-corrected-2">The original prints <q>Appollonius</q>, an apparent typo.</fn>' Zeit verstand, solchen Darstellungen
             eine weitere Anwendung zu geben, wird ferner durch
             einen so allgemeinen Satz wie den folgenden (VII) bezeugt, der
             ausdrückt, daß der geometrische Ort für einen Punkt, der so bestimmt
@@ -447,7 +447,7 @@
         <p>
             Man sieht, daß die genauere Bestimmung des geometrischen
             Orts hier aus der gegebenen Eigenschaft mit derselben Sicherheit
-            und <mdash/> wenn man nur stets seine Afmerksamkeit auf die
+            und <mdash/> wenn man nur stets seine Aufmerksamkeit<fn xml:id="ch10-corrected-3">The original prints <q>Afmerksamkeit</q>, an apparent typo.</fn> auf die
             Figur richtet <mdash/> etwa mit derselben Leichtigkeit abgeleitet wird
             wie durch die analytische Geometrie.
         </p>
@@ -469,9 +469,9 @@
             Aus der letzten Gleichung, welche offenbar die hier behandelte
             Form hat, schließt Pappus <em>unmittelbar</em>, daß der Ort eine
             Hyperbel ist<!-- Original: footnote 1 --><fn>Wenn Pappus sagt, daß die Kurve eine <em>Hyperbel</em> wird, sobald
-            das letzgenannte Verhältnis konstant ist, so hat er offenbar nur vergessen
+            das letztgenannte Verhältnis konstant ist, so hat er offenbar nur vergessen
             anzuführen, daß dieser konstante Wert dann größer als 1
-            sein muß.</fn>.
+            sein muß.</fn><fn xml:id="ch10-corrected-4">The original prints <q>letzgenannte</q>, an apparent typo.</fn>.
         </p>
         <!-- Original: Fig. 38 (set in the text column of p. 212, PDF 229) -->
         <figure xml:id="ch10-figure-38">
@@ -529,7 +529,7 @@
             der hier besprochenen Form angewandt wurden.  Wir werden
             <!-- page 214 (PDF 231) -->
             darum diesen Beweis hier kurz wiedergeben, wobei wir wie
-            gewönlich die <mdash/> nach unserer Auffassung <mdash/> leitenden Gedanken
+            gewöhnlich<fn xml:id="ch10-corrected-5">The original prints <q>gewönlich</q>, an apparent typo.</fn> die <mdash/> nach unserer Auffassung <mdash/> leitenden Gedanken
             besonders hervorheben.
         </p>
         <p>

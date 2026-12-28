@@ -1,3 +1,49 @@
 entry: ch12
-decisions: []
+decisions:
+  - pdf_page: 275
+    where: 'p. 258'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ihm Verlauf'
+    corrected: 'im Verlauf'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 279
+    where: 'p. 262'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'verpflichlet'
+    corrected: 'verpflichtet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 289
+    where: 'p. 272'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Kegleschnitte'
+    corrected: 'Kegelschnitte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 290
+    where: 'p. 273'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Aflösbarkeit'
+    corrected: 'Auflösbarkeit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 292
+    where: 'p. 275'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'behandelt und die Gleichunge'
+    corrected: 'behandelt und die Gleichungen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Neither reviewer (claude, codex) reported a finding for PDF pages 275-300, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

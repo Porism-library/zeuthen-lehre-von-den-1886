@@ -42,4 +42,68 @@ decisions:
     verdict: fixed
     cause: reference
     note: "added <!-- XREF: ch13, Dreizehnter Abschnitt (its closing part) --> after the printed words"
+  - pdf_page: 339
+    where: 'p. 322'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'angeschlosen'
+    corrected: 'angeschlossen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ensprechenden Ordinate'
+    corrected: 'entsprechenden Ordinate'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 326'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bineingeschoben'
+    corrected: 'hineingeschoben'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 327'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Kegelchnitte'
+    corrected: 'Kegelschnitte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 330'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zwisen'
+    corrected: 'zwischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 354
+    where: 'p. 337'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Hyberbel'
+    corrected: 'Hyperbel'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 358
+    where: 'p. 341'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ensprechenden Punkte'
+    corrected: 'entsprechenden Punkte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Six findings, all fixed: five references to chapters 13 and 15 now have XREF comments, and one word that was wrongly marked as emphasis on page 340 is now plain text. Bash was not permitted, so I checked page 340 on the full 150 dpi page image without the zoom tool, and I could not validate the PreTeXt with a build."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

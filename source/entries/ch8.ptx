@@ -16,7 +16,7 @@
         wo die vier Geraden ein Trapez bilden.  Eine solche
         <!-- page 151 (PDF 168) -->
         Erklärung von Apollonius' Vervollständigung der vor seiner Zeit
-        bekannten Lösung dieser Ausgabe<!-- As printed: "Ausgabe" (round s, checked at 600 dpi), for "Aufgabe". --> ist doch nur haltbar unter
+        bekannten Lösung dieser Aufgabe<fn xml:id="ch8-corrected-1">The original prints <q>dieser Ausgabe</q>, an apparent typo.</fn> ist doch nur haltbar unter
         der Voraussetzung, daß wir annehmen dürfen, daß <em>damals
         ein</em> <mdash/> vielleicht aus <em>Aristäus'</em> Büchern über körperliche
         Örter <mdash/> <em>vollkommen bekannter Übergang von der
@@ -260,7 +260,7 @@
 
     <!-- page 156 (PDF 173) -->
     <p>
-        Der Übergang vom einem<!-- As printed: "vom einem" (checked at 500 dpi). --> Viereck zu einem anderen muß
+        Der Übergang von einem<fn xml:id="ch8-corrected-2">The original prints <q>vom einem</q>, an apparent typo.</fn> Viereck zu einem anderen muß
         dann unter der einen oder anderen Form zusammengefallen
         sein mit einer Umformung der aufgestellten Gleichheit anharmonischer
         Verhältnisse in die Gleichheit der anharmonischen
@@ -446,7 +446,7 @@
         im voraus bekannten Satzes über éinen Kegelschnitt [54]
         nur zweier Sätze [55 und 56].  In dem oben über Kegelschnitte
         <!-- page 160 (PDF 177) -->
-        ausgesprochenen Porisma (nmgewandelt<!-- As printed: "nmgewandelt" (a turned u), for "umgewandelt". --> in ein Theorem)
+        ausgesprochenen Porisma (umgewandelt<fn xml:id="ch8-corrected-3">The original prints <q>nmgewandelt</q>, an apparent typo.</fn> in ein Theorem)
         kommen dagegen <mdash/> abgesehen von dem zur Bestimmung von
         Konstanten dienenden Punkte <m>F</m> <mdash/> im ganzen 5 Punkte des
         Kegelschnittes (<m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>M</m>) vor, wodurch die Erweiterung
@@ -1130,7 +1130,7 @@
     </p>
     <p>
         Wenn man diesen Formen nachspüren will, so ist unter
-        den jetzigen Voraussetzungen kein Grund verhanden<!-- As printed: "verhanden" (checked at 325 dpi), for "vorhanden". --> den Erklärungen,
+        den jetzigen Voraussetzungen kein Grund vorhanden<fn xml:id="ch8-corrected-4">The original prints <q>verhanden</q>, an apparent typo.</fn> den Erklärungen,
         welche Pappus unter ganz anderen Voraussetzungen
         vorzieht, irgendwelchen Vorzug zu geben, und namentlich
         werden alle die Erklärungen, welche sich an das Wort Porisma
@@ -1366,7 +1366,7 @@
     </p>
     <p>
         Das hätte recht wohl der Fall sein können, selbst wenn
-        <em>alle</em> die Thoreme<!-- As printed: "Thoreme" (checked at 600 dpi), for "Theoreme". -->, an welche Euklids Porismen auf die angegebene
+        <em>alle</em> die Theoreme<fn xml:id="ch8-corrected-5">The original prints <q>Thoreme</q>, an apparent typo.</fn>, an welche Euklids Porismen auf die angegebene
         <!-- page 182 (PDF 199) -->
         Weise geknüpft waren, Ortstheoreme gewesen wären.
         Da wir indessen bei Pappus keine genaue Aufklärung hierüber
@@ -1402,7 +1402,7 @@
         gehen soll, parallel der Tangente zieht, welche in <m>C</m> an den
         Kegelschnitt gezogen ist, der durch <m>A</m>, <m>C</m> und die Durchschnittspunkte
         <m>a_1c_1</m>, <m>a_2c_2</m> und <m>a_3c_3</m> bestimmt ist, und wenn man die
-        unbekannte Linie, die durch <m>C</m> gehen zoll<!-- As printed: "zoll", for "soll". -->, parallel der Tangente
+        unbekannte Linie, die durch <m>C</m> gehen soll<fn xml:id="ch8-corrected-6">The original prints <q>zoll</q>, an apparent typo.</fn>, parallel der Tangente
         zieht, welche in <m>A</m> an denselben Kegelschnitt gezogen ist.  Diese
         Linien lassen sich<!-- Original: footnote 1, page 182 --><fn xml:id="ch8-fn-20">Man vergl. unseren <xref ref="ch9" text="custom">folgenden Abschnitt</xref>.</fn> ohne Benutzung des Kegelschnittes konstruieren;
         eine Aufgabe, die sich lösen lassen muß, und zu der

@@ -21,4 +21,68 @@ decisions:
     verdict: fixed
     cause: markup
     note: "'Apollonius' is set in normal type here, not letter-spaced, so the <em> is removed"
+  - pdf_page: 23
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'allgemeinn'
+    corrected: 'allgemein'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 24
+    where: 'p. 7'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bestimmer'
+    corrected: 'bestimmter'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'selbsverständlich'
+    corrected: 'selbstverständlich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 28
+    where: 'p. 11'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'durh'
+    corrected: 'durch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 32
+    where: 'p. 15'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Mathetiker'
+    corrected: 'Mathematiker'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 41
+    where: 'p. 24'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'übereinsimmt'
+    corrected: 'übereinstimmt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 55
+    where: 'p. 38'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zn beweisen'
+    corrected: 'zu beweisen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings were confirmed on the scan and fixed: a missing accent, a quoted title marked up as pubtitle, and a wrongly emphasised name. As this is the pilot entry, conventions.md now settles the ſs ligature as ß (no longer flagged) and adds a rule for quoted versus unquoted titles."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

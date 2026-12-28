@@ -16,7 +16,7 @@
         Beitrag geliefert hat, bei Archimedes entgegentritt.  Wir bemühten
         uns klarzustellen, <em>was</em> man wußte, <em>wie</em> man es begründete
         und <em>wozu</em> man es zu benutzen verstand.  Indem
-        wir mit Rüchsicht<!-- As printed: "Rüchsicht" --> auf die Begründung von solchen Darstellungsformen
+        wir mit Rücksicht<fn xml:id="ch21-corrected-1">The original prints <q>Rüchsicht</q>, an apparent typo.</fn> auf die Begründung von solchen Darstellungsformen
         absahen, die nur der schriftlichen Behandlung wegen
         ausgearbeitet zu sein scheinen und in keinem notwendigen
         Zusammenhang mit dem zu Grunde liegenden fruchtbaren Gedankengang
@@ -257,7 +257,7 @@
         die ich hier dem Menächmus zuschreibe, weiche ich nicht wesentlich
         ab von <em>Bretschneider</em>, <pubtitle>Die Geometrie und die Geometer vor Euklid</pubtitle>.</fn>
         gewährt, sind die Parabeln.  Es sei (<xref ref="ch21-figure-78" text="custom">Fig. 78</xref>) <m>TKC</m> ein Axenschnitt
-        eines geraden und rechtwinkligen Kegels mit den<!-- As printed: "den" for "der" --> Spitze <m>T</m> und
+        eines geraden und rechtwinkligen Kegels mit der Spitze<fn xml:id="ch21-corrected-2">The original prints <q>den</q>, an apparent typo.</fn> <m>T</m> und
         <m>AP</m> sei die Spur einer Schnittebene, die senkrecht auf der
         Erzeugenden <m>TK</m> steht.  Zwei Punkte der Kurve, in der diese
         Ebene den Kegel schneidet, sind in <m>P</m> auf die Ebene der Figur

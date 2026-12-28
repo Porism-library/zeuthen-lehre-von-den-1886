@@ -21,4 +21,86 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed at 300 dpi: the first letter in the bracket has the open, up-flicking tail and no stem that conventions.md gives for α; the second has the Latin a's upright stem and foot, matching 'AC = a' on the line above. The sense agrees: α is a proportionality factor, and α·a would be pointless if it meant a·a. The convention's shape description decides it; its 'Latin a by default' clause covers glyphs that have the a shape. The transcription's \\alpha(a - x) and its explanatory comment stay."
+  - pdf_page: 56
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Definiton'
+    corrected: 'Definition'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 62
+    where: 'p. 45'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'stereometrische Untersuchungsmethode'
+    corrected: 'stereometrischen Untersuchungsmethode'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'p. 46'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zn deuten'
+    corrected: 'zu deuten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'p. 46'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Mann kann'
+    corrected: 'Man kann'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 65
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'einzelnes Mannes'
+    corrected: 'einzelnen Mannes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 65
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Uuterschied'
+    corrected: 'Unterschied'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 74
+    where: 'p. 57'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zischen'
+    corrected: 'zwischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 77
+    where: 'p. 60'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mitlere'
+    corrected: 'mittlere'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 54'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{y^2}{x\cdot x}'
+    corrected: '\frac{y^2}{x\cdot x_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three findings were checked on the scan and rejected: 'durchaus' (PDF 56) is not emphasised, 'Uuterschied' (PDF 65) is a real misprint already kept as printed, and the α on PDF 78 really has the Greek shape. The transcription is unchanged."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

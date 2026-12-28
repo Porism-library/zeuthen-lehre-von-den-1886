@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: markup
     note: "This earlier 'Analysis' is the letter-spaced one (A n a l y s i s), but the transcription had no emphasis on it, so <em> was added here. The emphasis had been put on the wrong one of the two occurrences."
+  - pdf_page: 369
+    where: 'p. 352'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Bedindungen'
+    corrected: 'Bedingungen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: the emphasis on 'Analysis' in footnote 1 of p. 352 sat on the unspaced occurrence. It now sits on the earlier, letter-spaced one. No other changes were made; the codex reviewer reported nothing."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

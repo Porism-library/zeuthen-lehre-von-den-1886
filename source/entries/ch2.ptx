@@ -24,7 +24,7 @@
         Unterscheidung zwischen den drei Kegelschnitten
         wurde beibehalten, nachdem man entdeckt hatte,
         daß jeder derselben auch durch Schnitte an einem anderen,
-        als dem in seiner Definiton genannten Kreiskegel, hergestellt
+        als dem in seiner Definition<fn xml:id="ch2-corrected-1">The original prints <q>Definiton</q>, an apparent typo.</fn> genannten Kreiskegel, hergestellt
         werden konnte.  Hierin lag nichts Unnatürliches; denn nicht
         nur trägt man immer Bedenken etwas an überlieferten Definitionen
         zu verändern, an welche sich bereits durchgeführte Systeme
@@ -275,7 +275,7 @@
         Auf diesem Wege hätte die Lehre von den Kegelschnitten
         nicht auf den hohen Standpunkt gebracht werden können, auf
         dem sie sich vor Apollonius befand, wenn die griechischen
-        Geometer nicht ziemlich weit in der stereometrische Untersuchungsmethode
+        Geometer nicht ziemlich weit in der stereometrischen Untersuchungsmethode<fn xml:id="ch2-corrected-2">The original prints <q>stereometrische Untersuchungsmethode</q>, an apparent typo.</fn>
         gekommen gewesen wären, welche sonst erst
         von <em>Desargues</em> und <em>Pascal</em> angewandt und mit voller Konsequenz
         von <em>Poncelet</em> entwickelt ist.  Ich wurde deshalb zu
@@ -295,13 +295,13 @@
         Spuren einer anderen stereometrischen Untersuchung der Kegelschnitte
         annehmen könnte als diejenige ist, welche zu derselben
         planimetrischen Darstellung führt, welche sich bei Apollonius<!-- Original: footnote 1 --><fn>
-        Mann kann nicht sagen, daß es bei Apollonius auf diesem Wege bewiesen
+        Man kann nicht sagen, daß es bei Apollonius auf diesem Wege bewiesen
         ist, daß die Kegelschnitte auf konjugierte Durchmesser durch
         dieselben Gleichungen bezogen werden wie auf die Axen.  Sein Beweis
         dafür, daß die auf diese beiden Arten bestimmten Kegelschnitte identisch
-        sind, ist nämlich planimetrisch.</fn>
+        sind, ist nämlich planimetrisch.</fn><fn xml:id="ch2-corrected-3">The original prints <q>Mann kann</q>, an apparent typo.</fn>
         findet, viel zu selten vorkommen, um auf einen irgendwie ausgedehnten
-        Gebrauch eines solchen Verfahrens zn deuten.  Die
+        Gebrauch eines solchen Verfahrens zu deuten<fn xml:id="ch2-corrected-4">The original prints <q>zn deuten</q>, an apparent typo.</fn>.  Die
         stereometrische Untersuchung <mdash/> und diese zunächst nur in der
         einfacheren Gestalt, welche sie annimmt, wenn eine Ellipse als
         ein Cylinderschnitt, also als Parallelprojektion eines Kreises,
@@ -363,7 +363,7 @@
         Kegelschnitten zurückstand, welche wir am Anfange unseres
         Jahrhunderts besaßen, mit Ausnahme zerstreuter Beobachtungen
         <!-- page 48 (PDF 65) -->
-        aus früherer Zeit das Werk eines einzelnes Mannes sei<!-- Original: footnote 1 --><fn>
+        aus früherer Zeit das Werk eines einzelnen Mannes<fn xml:id="ch2-corrected-5">The original prints <q>einzelnes Mannes</q>, an apparent typo.</fn> sei<!-- Original: footnote 1 --><fn>
         Eine Äußerung in Cantors <pubtitle>Vorlesungen</pubtitle> etc. S. 271 unten, deutet darauf
         hin, daß dieses seine eigene Meinung sei.</fn>.  Der
         hingegen, der aus den Schriften des Archimedes und den Vorreden
@@ -394,7 +394,7 @@
         gehabt haben soll.</fn> nach Beschaffenheit
         und Anwendbarkeit zwischen der von Archimedes und der von
         Apollonius benutzten Grundlage nachweisen können.  Einen
-        solchen Uuterschied habe ich nicht finden können.  Apollonius
+        solchen Unterschied<fn xml:id="ch2-corrected-6">The original prints <q>Uuterschied</q>, an apparent typo.</fn> habe ich nicht finden können.  Apollonius
         versteht allerdings, wie jeder bedeutende Schriftsteller, aus der
         besonderen Art Vorteil zu ziehen, wie er die in allem Wesentlichen
         gemeinsame Grundlage ausdrückt; aber es ist durchaus
@@ -696,8 +696,7 @@
         überall da gethan haben, wo sich eine Veranlassung dazu bot.
         Wenn sie dann zugleich als das eine Glied des Verhältnisses
         die Axe <m>AA_1</m> nahmen, oder sich den konstanten Wert von
-        <!-- As printed: the denominator is "x . x", with no subscript on the second x. -->
-        <m>\frac{y^2}{x\cdot x}</m> als <m>\frac{p}{AA_1}</m> bestimmt dachten, so war das Vorderglied <m>p</m>
+        <m>\frac{y^2}{x\cdot x_1}</m><fn xml:id="ch2-corrected-7">The original prints <m>x \cdot x</m>, an apparent misprint. It is the ratio of equation (2).</fn> als <m>\frac{p}{AA_1}</m> bestimmt dachten, so war das Vorderglied <m>p</m>
         des Verhältnisses eben der <em>Parameter</em> <m>p</m>.  Ob nun Archimedes
         gerade so verfahren ist, ob er also den Parameter der
         <!-- page 55 (PDF 72) -->
@@ -817,7 +816,7 @@
         als Schnitt senkrecht auf einer Erzeugenden eines rechtwinkligen
         Umdrehungskegels.  Der halbe Parameter wird hier
         nämlich das Stück von der Axe der Parabel <mdash/> welche Archimedes
-        ihren Durchmesser nennt <mdash/> welches zischen dem
+        ihren Durchmesser nennt <mdash/> welches zwischen<fn xml:id="ch2-corrected-8">The original prints <q>zischen</q>, an apparent typo.</fn> dem
         Scheitelpunkt und der Axe des Kegels abgeschnitten wird.
     </p>
     <p>
@@ -917,7 +916,7 @@
         <md>
             \frac{BC}{BI} = \frac{BD}{BK} = \frac{CD^2}{EK^2} = \frac{BC^2}{BT^2},
         </md>
-        woraus folgt, daß <m>BT</m> die mitlere Proportionale zwischen <m>BC</m>
+        woraus folgt, daß <m>BT</m> die mittlere<fn xml:id="ch2-corrected-9">The original prints <q>mitlere</q>, an apparent typo.</fn> Proportionale zwischen <m>BC</m>
         und <m>BI</m> ist, folglich
         <!-- The page sets the first and the last ratio, AD/DZ and ZT/TE, in bold type. -->
         <md>

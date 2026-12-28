@@ -1,3 +1,58 @@
 entry: ch8
-decisions: []
+decisions:
+  - pdf_page: 168
+    where: 'p. 151'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dieser Ausgabe'
+    corrected: 'dieser Aufgabe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 173
+    where: 'p. 156'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vom einem'
+    corrected: 'von einem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 177
+    where: 'p. 160'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nmgewandelt'
+    corrected: 'umgewandelt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 193
+    where: 'p. 176'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'verhanden'
+    corrected: 'vorhanden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 198
+    where: 'p. 181'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Thoreme'
+    corrected: 'Theoreme'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 199
+    where: 'p. 182'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'zoll'
+    corrected: 'soll'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for ch8 (PDF 167-201), and I have nothing to add; the transcription is left unchanged. The broken-type reading 'zweiten' on PDF 199 is already recorded in a comment, and the entry has no earlier reading notes."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

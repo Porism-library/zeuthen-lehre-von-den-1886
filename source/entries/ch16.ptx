@@ -90,7 +90,7 @@
         gezogenen Brennstrahlen bildet, ergiebt sich nun
         [48] mit Hülfe von Kreisen, die durch die Punkte <m>M</m>, <m>F</m>, <m>T</m>, <m>R</m>
         und <m>M_1</m>, <m>F_1</m>, <m>T</m>, <m>R</m><!-- The page prints a point, not a comma, after this T ("T. R"); read as the comma of the list. --> gelegt werden, woraus hervorgeht, daß
-        <m>\angle MRF = \angle MTF = \angle F_1TM_1 = F_1RM_1</m>.<!-- As printed: no angle sign before the last member F_1RM_1. -->
+        <m>\angle MRF = \angle MTF = \angle F_1TM_1 = \angle F_1RM_1</m><fn xml:id="ch16-corrected-1">The original prints <m>F_1RM_1</m> without the angle sign, an apparent misprint. The other members are angles.</fn>.
     </p>
     <p>
         Um ferner zu dem Hauptsatze von der Summe der Brennstrahlen
@@ -118,8 +118,8 @@
         mitteilt.  Er macht also keinen Satz über <em>den Brennpunkt
         der Parabel</em> namhaft, und daraus haben moderne Schriftsteller,
         die über diese Sache geschrieben haben, geschlossen,
-        daß man damals garnichts über diesen Punkt gewußt habe.  Das<!-- As printed: "Das" (for "Daß"). -->
-        dies indessen unrichtig ist, haben wir schon S. 213<!-- XREF: ch10, page 213 (PDF 230), Pappus' second lemma to Euclid's surface loci --> Gelegenheit
+        daß man damals garnichts über diesen Punkt gewußt habe.  Daß
+        dies indessen<fn xml:id="ch16-corrected-2">The original prints <q>Das</q>, an apparent typo.</fn> unrichtig ist, haben wir schon S. 213<!-- XREF: ch10, page 213 (PDF 230), Pappus' second lemma to Euclid's surface loci --> Gelegenheit
         gehabt zu sehen, da <em>Pappus'</em> zweiter Hülfssatz zu <em>Euklids</em>
         <!-- page 368 (PDF 385) -->
         <em>Oberflächenörtern</em><!-- Original: footnote 1 --><fn>Pappus, Ausg. v. Hultsch, S. 1004 ff.</fn> zeigt, daß Euklid den Satz benutzt und
@@ -289,7 +289,7 @@
     <p>
         Gegeben ist ein Halbkreis über <m>A_1A</m> als Durchmesser; in
         den Endpunkten <m>A</m> und <m>A_1</m> dieser Strecke werden die Senkrechten
-        <m>AM</m> und <m>A_1M_1</m> erreichtet,<!-- As printed: "erreichtet". -->
+        <m>AM</m> und <m>A_1M_1</m> errichtet<fn xml:id="ch16-corrected-3">The original prints <q>erreichtet</q>, an apparent typo.</fn>,
         und eine beliebige Gerade <m>MM_1</m>
         wird gezogen; in dem Punkte <m>G</m>
         (in dem diese Gerade den Halbkreis
@@ -389,12 +389,12 @@
         aus gezogen, die Tangente unter einem gegebenen Winkel schneidet.</fn> enthalten
         <!-- page 374 (PDF 391) -->
         haben, würde, wie schon bemerkt (S. 168<!-- XREF: ch8, page 168 (PDF 185), the remark that the Porisms may have contained theorems on foci -->), vollkommen zu der
-        Vermutuug<!-- As printed: "Vermutuug" (a turned n). --> über den Ursprung der Porismen stimmen, die ich
+        Vermutung über den Ursprung der Porismen stimmen, die ich
         im <xref ref="ch8" text="custom">achten Abschnitt</xref> aufgestellt habe, und daß Euklid die dazu
         nötigen Kenntnisse besaß, bezeugt Pappus' Hülfssatz.  Untersuchungen
         über <em>Brennpunkte sind also schon vor Apollonius
         bekannt gewesen</em>.  Man hatte also Zeit genug
-        gehabt auch an die <em>Parabel</em> denken.<!-- As printed: no "zu" before "denken". -->
+        gehabt auch an die <em>Parabel</em> zu denken.<fn xml:id="ch16-corrected-4">The original prints <q>denken</q> without <q>zu</q>, an apparent typo.</fn>
     </p>
     <p>
         Sind diese meine Behauptungen richtig, so hat man allerdings

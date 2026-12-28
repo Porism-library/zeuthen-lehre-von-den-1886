@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The page runs one sentence on past Fig. 54 ('Zu Anfang des fünften / Buches [1–3]'). The two p's are joined into one, and the figure now stands just before the paragraph with a comment marking where it was printed."
+  - pdf_page: 318
+    where: 'p. 301'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Weitläfigkeit'
+    corrected: 'Weitläufigkeit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex's two findings were right: in both places a figure printed mid-sentence had split the paragraph in two. Each paragraph is now joined and its figure placed just before it. Claude found nothing, and I found no other errors."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

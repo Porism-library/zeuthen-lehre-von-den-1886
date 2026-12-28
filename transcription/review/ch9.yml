@@ -1,3 +1,49 @@
 entry: ch9
-decisions: []
+decisions:
+  - pdf_page: 204
+    where: 'p. 187'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Kegelschitt'
+    corrected: 'Kegelschnitt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 204
+    where: 'p. 187'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'anderen Stellen hatte'
+    corrected: 'anderen Stelle hatte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 212
+    where: 'p. 195'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vorläufige Behandlung'
+    corrected: 'vorläufigen Behandlung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 217
+    where: 'p. 200'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ihren Punkte'
+    corrected: 'ihrer Punkte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 215
+    where: 'p. 198'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '</m> og <m>'
+    corrected: '</m> und <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 201-219 and reported no findings. The printed slips it lists are kept as printed. I added no decisions of my own and made no changes to source/entries/ch9.ptx."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
