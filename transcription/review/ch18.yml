@@ -13,4 +13,41 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The quotation holds footnote 1, and PreTeXt's q takes only inline text, not fn. That is why the transcription uses lq/rq, and it says so in a comment. These give the same printed quotes „…“, and the page matches: the footnote mark comes after „meh-rere“ and the closing quote before the full stop."
+  - pdf_page: 411
+    where: 'p. 394'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'letzgenannten'
+    corrected: 'letztgenannten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 414
+    where: 'p. 397'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Geichung'
+    corrected: 'Gleichung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 417
+    where: 'p. 400'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'hedeuten'
+    corrected: 'bedeuten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 419
+    where: 'p. 402'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Durchmessr'
+    corrected: 'Durchmesser'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "No changes to the transcription. The worker's check on \\sim (PDF 414) is left as a minor question even after zooming the full-size photograph: the sign is a similarity tilde, probably curled as ∽, but there is nothing nearby to compare it with, and whether the book should write \\sim or \\backsim needs a conventions rule. The lq/rq quotation on PDF 421 was rejected, since a footnote cannot sit inside q. Claude found nothing."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -14,4 +14,68 @@ decisions:
     verdict: fixed
     cause: added
     note: "The transcription had 'er' three times around the as-printed comment. The page prints 'daß er er'. Now 'daß er er' with the comment saying the repetition is printed."
+  - pdf_page: 431
+    where: 'p. 414'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gegebenen Winkel an'
+    corrected: 'gegebenem Winkel an'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 432
+    where: 'p. 415'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'übrigensunmöglich'
+    corrected: 'übrigens unmöglich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 439
+    where: 'p. 422'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'wie hier'
+    corrected: 'wir hier'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 441
+    where: 'p. 424'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Hultch'
+    corrected: 'Hultsch'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 425'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aufstelt'
+    corrected: 'aufstellt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 425'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'er er den'
+    corrected: 'er den'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 443
+    where: 'p. 426'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ein gegebene Richtung'
+    corrected: 'eine gegebene Richtung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed one added word on PDF 442: 'er' had been written three times, and the page prints the doubled 'er er'. Rejected the α/a finding on PDF 438, because the scan clearly shows Greek α for the slope constant. Claude reported no findings."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

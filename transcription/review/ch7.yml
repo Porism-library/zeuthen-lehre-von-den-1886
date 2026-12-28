@@ -1,3 +1,31 @@
 entry: ch7
-decisions: []
+decisions:
+  - pdf_page: 145
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dieserVorzüge'
+    corrected: 'dieser Vorzüge'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 145
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gometrischen'
+    corrected: 'geometrischen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 151
+    where: 'p. 134'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dargestelle'
+    corrected: 'dargestellte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one reviewer (claude) checked all 25 pages (PDF 143-167) and reported no findings, and I have nothing to add, so the transcription stays as it is. The entry has no earlier reading notes to settle."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

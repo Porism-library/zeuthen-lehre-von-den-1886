@@ -15,4 +15,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The text matches the page. [41] cites proposition I.41 of Apollonius' Conics, the primary work, not a numbered place in this book. No passage in ch3 (or ch4) carries the label 41, so there is no target for a link or an XREF comment."
+  - pdf_page: 219
+    where: 'p. 202'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gegebenen Eigenschaften'
+    corrected: 'gegebenen Eigenschaft'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 225
+    where: 'p. 208'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Appollonius'
+    corrected: 'Apollonius'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 212'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Afmerksamkeit'
+    corrected: 'Aufmerksamkeit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 212'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'letzgenannte'
+    corrected: 'letztgenannte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 231
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gewönlich'
+    corrected: 'gewöhnlich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Codex's ten findings are all rejected: in every place they name, the scan prints Greek α (the author's sign for a ratio) beside a clearly different Latin a, and the [41] is a citation of Apollonius' Conics with no target in this book. Claude found nothing, and the transcription is unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page really prints the misprint 'naturwissenschafliche' (checked on the zoom), and the transcription keeps it, but there was no XML comment marking it as a misprint kept as printed. Added the comment; the text is unchanged."
+  - pdf_page: 10
+    where: 'p. VII'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'les grand géomètres'
+    corrected: 'les grands géomètres'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. XIV'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'naturwissenschafliche'
+    corrected: 'naturwissenschaftliche'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer (claude) reported no findings. I spot-checked pp. XII-XIV: no titles printed in quotation marks, and the xrefs point to chapters ch12, ch19, ch20 and ch22, which exist. The one change is an XML comment marking the misprint 'naturwissenschafliche' on p. XIV, which the page really prints."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

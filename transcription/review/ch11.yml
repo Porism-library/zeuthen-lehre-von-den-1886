@@ -1,3 +1,76 @@
 entry: ch11
-decisions: []
+decisions:
+  - pdf_page: 244
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Außerung'
+    corrected: 'Äußerung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 246
+    where: 'p. 229'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'geometrischer Örter'
+    corrected: 'geometrischen Örter'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 238'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'elimineren'
+    corrected: 'eliminieren'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 256
+    where: 'p. 239'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gieichbedeutende'
+    corrected: 'gleichbedeutende'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 245'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Aufgahen'
+    corrected: 'Aufgaben'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 264
+    where: 'p. 247'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Bedindungen'
+    corrected: 'Bedingungen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 265
+    where: 'p. 248'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'eingeschobenen'
+    corrected: 'eingeschoben'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 271
+    where: 'p. 254'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'forfallen'
+    corrected: 'fortfallen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers (claude, codex) checked all of PDF 243-274 and reported no findings; there was nothing to settle, and source/entries/ch11.ptx is unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

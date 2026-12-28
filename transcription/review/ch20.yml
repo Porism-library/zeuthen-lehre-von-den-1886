@@ -1,3 +1,67 @@
 entry: ch20
-decisions: []
+decisions:
+  - pdf_page: 453
+    where: 'p. 436'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'hinterherher'
+    corrected: 'hinterher'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 457
+    where: 'p. 440'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'letzgenannte'
+    corrected: 'letztgenannte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 450'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'hedeutet'
+    corrected: 'bedeutet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 450'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bennutzt'
+    corrected: 'benutzt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 452'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Dürftigheit'
+    corrected: 'Dürftigkeit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 459
+    where: 'p. 442, (4 b)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{n^2}{2}h^2 \end'
+    corrected: '\frac{n^2}{2}h \end'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 460
+    where: 'p. 443, (5 b)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lt \frac{n^3}{3}h^3'
+    corrected: '\lt \frac{n^3}{3}h^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both reviewers (claude, codex) checked PDF pages 449-472 and reported no findings, and there is no findings-checks.yml; nothing to settle, so source/entries/ch20.ptx is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

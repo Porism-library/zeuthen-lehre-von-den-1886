@@ -203,7 +203,7 @@
     </p>
     <!-- page 6 (PDF 23) -->
     <p>
-        Als endlich <mdash/> wie allgemeinn angenommen wird <mdash/> <em>Eudoxus</em>
+        Als endlich <mdash/> wie allgemein<fn xml:id="ch1-corrected-1">The original prints <q>allgemeinn</q>, an apparent typo.</fn> angenommen wird <mdash/> <em>Eudoxus</em>
         von Knidus (408<ndash/>355) die neue und allgemeingültige
         Grundlage für die Proportionslehre fand, welche wir angegeben
         haben, und welche Euklid in seine Geometrie aufgenommen
@@ -253,7 +253,7 @@
         Dieses Hülfsmittel steht an wissenschaftlichem Umfang sowie an praktischer
         Anwendbarkeit auf algebraische Untersuchungen weit über einem
         entsprechenden arithmetischen Hülfsmittel bei <em>Diophantus</em>, der oft
-        allgemeine Rechenoperationen durch Einführung bestimmer statt beliebiger
+        allgemeine Rechenoperationen durch Einführung bestimmter statt beliebiger
         Zahlen darstellt.  Da die eingeführten Zahlen rational sind,
         haben die Operationen mit denselben für die Alten nur Operationen
         mit rationalen Größen dargestellt, und wenn die Rechnungen ausgeführt
@@ -262,7 +262,7 @@
         im Gedächtnis behalten muß.  Wenn dagegen ein Produkt
         durch ein Rechteck dargestellt wird, dessen Seiten die Faktoren sind,
         so bleibt die Entstehungsart eben so klar, als wenn wir ein Produkt
-        <m>a\cdot b</m> schreiben.</fn>.  In der Anwendung
+        <m>a\cdot b</m> schreiben.</fn><fn xml:id="ch1-corrected-2">The original prints <q>bestimmer</q>, an apparent typo.</fn>.  In der Anwendung
         dieses Hülfsmittels konnte man fortfahren, unabhängig von der
         Entdeckung irrationaler Größen.  Diese Entdeckung, welche die
         Benutzung der arithmetischen Hülfsmittel hemmte, mußte eben
@@ -349,7 +349,7 @@
         von derselben Höhe verwandelt, die sich dann
         durch ihre Grundlinien darstellen lassen), und die Strecken
         werden neben einander auf derselben Geraden oder auf einander
-        abgetragen; das ist selbsverständlich, wenn die Operation
+        abgetragen; das ist selbstverständlich<fn xml:id="ch1-corrected-3">The original prints <q>selbsverständlich</q>, an apparent typo.</fn>, wenn die Operation
         wirklich geometrisch ausgeführt werden soll.  Wenn dagegen
         nur von einer theoretischen Untersuchung die Rede ist, oder
         wenn in einer Analysis einige der Linien unbekannt sind, so
@@ -448,7 +448,7 @@
     </p>
     <p>
         Nach diesen Bemerkungen können wir ohne mißverstanden
-        zu werden im Folgenden <em>durh</em> <m>a\cdot b</m> <em>das Rechteck mit den
+        zu werden im Folgenden <em>durch</em><fn xml:id="ch1-corrected-4">The original prints <q>durh</q>, an apparent typo.</fn> <m>a\cdot b</m> <em>das Rechteck mit den
         Seiten</em> <m>a</m> <em>und</em> <m>b</m> <em>bezeichnen</em> und durch <m>a^2</m> das Quadrat mit
         der Seite <m>a</m>.  Diese Bedeutung muß aber in der That festgehalten
         werden, und ich werde oft Grund haben daran zu
@@ -629,7 +629,7 @@
         Wenn Euklid statt 5 den Satz 6 benutzt und den Beweis für diesen
         Hülfssatz in den Beweis für die Konstruktion hineingezogen hätte, so
         würde diese Begründung vollkommen übereinstimmen mit einer Herleitung
-        derselben Konstruktion, welche sich bei dem indischen Mathetiker
+        derselben Konstruktion, welche sich bei dem indischen Mathematiker
         <em>Baudhâyana</em> findet (vergl. Cantor, <pubtitle>Vorlesungen</pubtitle> S. 545).  Ich bin
         deshalb mit <em>Cantor</em> vollkommen darin einig, diese Herleitung für
         übereinstimmend mit der griechischen Geometrie zu halten, während
@@ -640,7 +640,7 @@
         in der elementaren Geometrie der Griechen wie in ihrer Lehre von
         den Kegelschnitten gespielt haben, wenn dieselben auch an beiden
         Orten in das strenge Gewand griechischer Darstellungskunst gekleidet
-        sind.</fn>.
+        sind.</fn><fn xml:id="ch1-corrected-5">The original prints <q>Mathetiker</q>, an apparent typo.</fn>.
     </p>
     <p>
         Um demnächst zu erfahren, wie weit die Bekanntschaft
@@ -1034,7 +1034,7 @@
         zurückgeführt werden, von vornherein geometrisch;
         aber wir haben bereits ausgesprochen, daß die ganze Behandlungsweise
         in dieser Schrift sehr nahe mit einer algebraischen
-        Behandlung derselben Aufgabe übereinsimmt.  Es wird so systematisch
+        Behandlung derselben Aufgabe übereinstimmt<fn xml:id="ch1-corrected-6">The original prints <q>übereinsimmt</q>, an apparent typo.</fn>.  Es wird so systematisch
         zu Werke gegangen, daß es deutlich wird, daß
         Flächenanlegung für die Alten kein Hülfsmittel war, welches
         sich wohl oft aber doch ziemlich zufällig in der Geometrie anwenden
@@ -1704,7 +1704,7 @@
         in diesen Operationen zu gebrauchen<!-- Original: footnote 2 --><fn>
         Will man zur Erlangung größerer Übung etwas schwierigere Beispiele
         haben, so kann ich hierfür empfehlen die Sätze 124 und 125 im 7ten
-        Buch des Pappus durch die geometrische Algebra zn beweisen.</fn>.
+        Buch des Pappus durch die geometrische Algebra zu beweisen.</fn><fn xml:id="ch1-corrected-7">The original prints <q>zn beweisen</q>, an apparent typo.</fn>.
     </p>
     <!-- The chapter ends with a short rule on page 38 (PDF 55); the next chapter begins on page 39 (PDF 56). -->
 </chapter>

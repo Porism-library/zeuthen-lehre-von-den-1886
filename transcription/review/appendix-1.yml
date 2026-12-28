@@ -44,4 +44,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the page really prints 'Übersetznng' (a turned u); it is kept as printed, with a comment saying so"
+  - pdf_page: 517
+    where: 'p. 500'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'θεορήματα'
+    corrected: 'θεωρήματα'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 520
+    where: 'p. 503'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nach von'
+    corrected: 'noch von'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 521
+    where: 'p. 504'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Übersetznng'
+    corrected: 'Übersetzung'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two Greek accents corrected to match the page (αὐτὰ on p. 499, ἐκτεθεικώς on p. 503). The other findings were rejected: φιλοτιμεῖσθαί was already right, 'Übersetznng' is a real misprint already kept with a comment, and pages 502–503 have no displays."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: misread
     note: "At 300 dpi the mark after 'erwähnt' has a short tail below the baseline: a weakly printed comma, not a full stop. The sentence also needs a comma before 'daß'. The transcription's comma is right."
+  - pdf_page: 91
+    where: 'p. 74'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'disen'
+    corrected: 'diesen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'hahe'
+    corrected: 'habe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, rejected: the mark the reviewer took for a full stop after 'erwähnt' on p. 78 is a weakly printed comma. Nothing in the transcription was changed."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

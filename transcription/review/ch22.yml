@@ -28,4 +28,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Zoomed: the letter is a slanted loop running out into an open, upward-flicking tail with no upright stem or foot, which is the α shape conventions.md describes. It pairs with β in the addition formula sin(α ± β)."
+  - pdf_page: 492
+    where: 'p. 475'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Hülfssäten'
+    corrected: 'Hülfssätzen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings checked on the scan, and all were rejected: 'band' and the turned-n misprint 'derjenigeu' are as printed, the line on PDF 496 is not italic, and the footnote on PDF 498 prints sin(α ± β) with a Greek α. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
