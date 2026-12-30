@@ -87,7 +87,7 @@
     <p>
         Es sei <m>AC</m> (<xref ref="ch18-figure-70" text="custom">Fig. 70</xref>) die Axe der Ellipse, <m>BK</m> und <m>ZH</m>
         ein Paar konjugierter Durchmesser.  Es wurde nun im ersten
-        Buche (vergl. S. 95<!-- XREF: ch4, page 95 (PDF 112), the determination of the parameter of a diameter in Apollonius' first book -->) bewiesen, daß der zu dem letztgenannten<fn xml:id="ch18-corrected-1">The original prints <q>letzgenannten</q>, an apparent typo.</fn>
+        Buche (vergl. S. 95<!-- XREF: ch4, page 95 (PDF 112), the determination of the parameter of a diameter in Apollonius' first book -->) bewiesen, daß der zu dem letztgenannten<fn xml:id="ch18-corrected-1">The original prints <q>letzgenannten</q>, an apparent typo for <q>letztgenannten</q>.</fn>
         Durchmesser gehörige Parameter <m>p'</m> bestimmt wird durch
         <md>
             p' = 2\frac{BI}{BN} . BD,
@@ -223,7 +223,7 @@
         13 f. d. Hyperbel].
     </p>
     <p>
-        Apollonius beweist Gleichung<fn xml:id="ch18-corrected-2">The original prints <q>Geichung</q>, an apparent typo.</fn> <xref ref="ch18-eq-1" text="custom">(1)</xref> im Verlaufe des Beweises
+        Apollonius beweist Gleichung<fn xml:id="ch18-corrected-2">The original prints <q>Geichung</q>, an apparent typo for <q>Gleichung</q>.</fn> <xref ref="ch18-eq-1" text="custom">(1)</xref> im Verlaufe des Beweises
         für den augenblicklich gleichgültigen Satz 8 auf dieselbe Weise,
         wie hier geschehen ist, und weist später auf diesen Beweis
         zurück; aber Gleichung <xref ref="ch18-eq-2" text="custom">(2)</xref> <mdash/> die wir nur aufgestellt haben,
@@ -333,7 +333,7 @@
     <p>
         Von den gefundenen Maximis und Minimis würde nur das
         folgende Resultat hervorzuheben sein, daß wenn für die Hyperbel
-        <m>b</m> und <m>b'</m> die Axe und den Durchmesser bedeuten<fn xml:id="ch18-corrected-3">The original prints <q>hedeuten</q>, an apparent typo.</fn>, welche die
+        <m>b</m> und <m>b'</m> die Axe und den Durchmesser bedeuten<fn xml:id="ch18-corrected-3">The original prints <q>hedeuten</q>, an apparent typo for <q>bedeuten</q>.</fn>, welche die
         Kurve <em>nicht</em> schneiden, die Bedingung <m>a \gtreqqless b</m> die andere mit
         sich bringt, daß <m>a' \gtreqqless b'</m> [21<ndash/>23].  Hierin ist der Satz über
         die gleichseitige Hyperbel mit einbegriffen, daß je zwei konjugierte
@@ -430,7 +430,7 @@
         synthetischen Beweise trägt er zunächst <m>XM = YX</m> ab (<xref ref="ch18-figure-71" text="custom">Fig. 71</xref>)
         und zieht Durchmesser parallel den Sehnen, welche von <m>C</m> an
         die Punkte gezogen sind, deren Projektion auf die Axe <m>M</m> ist.
-        Daß diese Durchmesser<fn xml:id="ch18-corrected-4">The original prints <q>Durchmessr</q>, an apparent typo.</fn> die angeführten Eigenschaften haben,
+        Daß diese Durchmesser<fn xml:id="ch18-corrected-4">The original prints <q>Durchmessr</q>, an apparent typo for <q>Durchmesser</q>.</fn> die angeführten Eigenschaften haben,
         beweist er durch die Operationen, welche Euklid auf die Behandlung
         von Gleichungen zweiten Grades anwendet.
     </p>

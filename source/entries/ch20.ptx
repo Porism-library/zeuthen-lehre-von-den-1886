@@ -185,7 +185,7 @@
         Schrift über die <pubtitle>Quadratur der Parabel</pubtitle> [18<ndash/>24] finden.
         Archimedes selbst nennt sie die <em>geometrische</em> im Gegensatz
         zu der sogenannten <em>mechanischen</em>, die, wie er selbst sagt,
-        ihn zuerst zum Ziele führte, die wir aber erst hinterher<fn xml:id="ch20-corrected-1">The original prints <q>hinterherher</q>, an apparent typo.</fn> besprechen
+        ihn zuerst zum Ziele führte, die wir aber erst hinterher<fn xml:id="ch20-corrected-1">The original prints <q>hinterherher</q>, an apparent typo for <q>hinterher</q>.</fn> besprechen
         wollen.
     </p>
     <p>
@@ -368,7 +368,7 @@
         bestimmt ist, wesentlich statischer und algebraischer Natur.
     </p>
     <p>
-        Während die letztgenannte<fn xml:id="ch20-corrected-2">The original prints <q>letzgenannte</q>, an apparent typo.</fn> Untersuchung keine absolute
+        Während die letztgenannte<fn xml:id="ch20-corrected-2">The original prints <q>letzgenannte</q>, an apparent typo for <q>letztgenannte</q>.</fn> Untersuchung keine absolute
         Übereinstimmung mit der modernen Benutzung unendlicher
         Reihen darstellt, stimmen die bei <em>Archimedes</em> vorkommenden
         Bestimmungen von Flächen und Volumina durch Zerlegung in
@@ -466,13 +466,13 @@
         in einem Korollar zu Satz 10 der Schrift über die Spiralen<!-- Original: footnote 3 --><fn>
         Ausg. v. Heiberg, II, S. 40 ff.</fn>,
         und würden in mehr unmittelbarer Übertragung folgende Formen
-        annehmen:<fn xml:id="ch20-corrected-3">The original prints <m>h^2</m>, an apparent misprint. The left-hand side is of the first degree in <m>h</m>.</fn>
+        annehmen:<fn xml:id="ch20-corrected-3">The original prints <m>h^2</m>, an apparent misprint for <m>h</m>. The left-hand side is of the first degree in <m>h</m>.</fn>
         <!-- Original: (4 b), one label for both lines, joined by a brace on the right -->
         <md>
             <mrow xml:id="ch20-eq-4b">\left.\begin{aligned} \amp h + 2h + 3h + \ldots + nh \gt \frac{n^2}{2}h\\ \amp h + 2h + 3h + \ldots + (n - 1)h \lt \frac{n^2}{2}h \end{aligned}\right\} \tag{4b}</mrow>
         </md>
         <!-- page 443 (PDF 460) -->
-        und<fn xml:id="ch20-corrected-4">The original prints <m>h^3</m>, an apparent misprint. The left-hand side is of the second degree in <m>h</m>, as in the first line.</fn>
+        und<fn xml:id="ch20-corrected-4">The original prints <m>h^3</m>, an apparent misprint for <m>h^2</m>. The left-hand side is of the second degree in <m>h</m>, as in the first line.</fn>
         <!-- Original: (5 b), one label for both lines, joined by a brace on the right -->
         <md>
             <mrow xml:id="ch20-eq-5b">\left.\begin{aligned} \amp h^2 + (2h)^2 + (3h)^2 + \ldots + (nh)^2 \gt \frac{n^3}{3}h^2\\ \amp h^2 + (2h)^2 + (3h)^2 + \ldots + ((n - 1)h)^2 \lt \frac{n^3}{3}h^2. \end{aligned}\right\} \tag{5b}</mrow>
@@ -759,7 +759,7 @@
         durch einen Gnomon dar, d. h. durch die Differenz zwischen
         zwei Quadraten, die einen Winkel gemeinsam haben; mit anderen
         Worten: er bedient sich nicht der Scheitelgleichung der Ellipse,
-        <m>y^2 = \varkappa x(a - x)</m>, wo <m>\varkappa</m> eine Konstante bedeutet<fn xml:id="ch20-corrected-5">The original prints <q>hedeutet</q>, an apparent typo.</fn>, sondern ihrer
+        <m>y^2 = \varkappa x(a - x)</m>, wo <m>\varkappa</m> eine Konstante bedeutet<fn xml:id="ch20-corrected-5">The original prints <q>hedeutet</q>, an apparent typo for <q>bedeutet</q>.</fn>, sondern ihrer
         Mittelpunktsgleichung, <m>y^2 = \varkappa\left(\dfrac{a^2}{4} - x^2\right)</m>.  Dieser Umstand giebt
         Archimedes Gelegenheit, das Integral <m>\int_0^c x^2\,dx</m> in einer neuen
         Verbindung zu gebrauchen, nämlich:
@@ -783,7 +783,7 @@
     <p>
         Bei der Berechnung eines von einem halben Ellipsoid verschiedenen
         Segments wird das Integral <xref ref="ch20-eq-6" text="custom">(6)</xref> in einer neuen Verbindung
-        benutzt<fn xml:id="ch20-corrected-6">The original prints <q>bennutzt</q>, an apparent typo.</fn>.  <xref ref="ch20-figure-76" text="custom">Fig. 76</xref> möge eine Meridianebene und <m>AC</m>
+        benutzt<fn xml:id="ch20-corrected-6">The original prints <q>bennutzt</q>, an apparent typo for <q>benutzt</q>.</fn>.  <xref ref="ch20-figure-76" text="custom">Fig. 76</xref> möge eine Meridianebene und <m>AC</m>
         die Spur einer darauf senkrechten Ebene vorstellen, die das
         Ellipsoidsegment <m>(ABC)</m> abschneidet.  Dann werde der durch
         die Mitte <m>D</m> der Sehne <m>AC</m> gezogene Durchmesser zur Abscissenaxe
@@ -832,7 +832,7 @@
         des letzteren scheinbar selbst Schwierigkeiten schafft, muß uns
         allerdings befremden.  Aber bei einem genaueren Eingehen auf
         die Sache müssen wir zugeben, daß ein großer Teil der Unbeholfenheit
-        seinen Grund hat in der Dürftigkeit<fn xml:id="ch20-corrected-7">The original prints <q>Dürftigheit</q>, an apparent typo.</fn> der <em>Darstellungsmittel</em>,
+        seinen Grund hat in der Dürftigkeit<fn xml:id="ch20-corrected-7">The original prints <q>Dürftigheit</q>, an apparent typo for <q>Dürftigkeit</q>.</fn> der <em>Darstellungsmittel</em>,
         die ihm zu Gebote standen, namentlich
         dann, wenn es sich um etwas so neues wie Integrationen handelte,
         und in den im Verhältnis hierzu äußerst strengen Forderungen
