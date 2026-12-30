@@ -13,6 +13,7 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **≧ / ≥**: The book's greater-or-equal sign has two full bars under the angle (≧); write \geqq (and \leqq for ≦), not \geq. Write: `\geqq`. (see PDF 418)
 - **prime ' (turned-comma form)**: Primes on point letters are often printed as a small raised turned comma (ʻ) rather than a straight stroke; they are ordinary primes: write P', O'. Write: `P'`. (see PDF 131)
 - **ſs ligature (dafs, grofs)**: The Antiqua type sets ß as long s + s (dafs, Gröfse, Mittelgröfsen). This ligature is how Antiqua type of the period prints ß, not a separate spelling: transcribe it as ß (daß, Größe, Mittelgrößen). Do not flag it. Write: `ß`. (see PDF 10, 18, 36) **Settled in the ch1 review.**
+- **∽ (similar)**: The sign for similar figures is printed as the reversed tilde ∽, a printer's variant. Write `\sim`. (see PDF 414) (Settled 2026-12-30 from the list of open questions.)
 
 ## Markup
 

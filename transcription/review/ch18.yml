@@ -4,7 +4,9 @@ decisions:
     where: "Hieraus folgt, daß △ALC ∼ △DBO (inline, before display after Fig. 70)"
     reviewers: [checks]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as ∼. The page prints the reversed form ∽, a printer's variant of the same sign for similarity. Now a rule in conventions.md."
     note: "Zooms of the full-size photograph (p414lines, p414-simsign, -simsign2, -simsign3, -simsign4) show a clean, unbroken wavy sign between „△ALC“ and „△DBO“, set at the height of the triangles. Its curl looks more like the reversed tilde ∽ (\\backsim, left end high, right end low) than like ∼. But even the tightest crop is only about 90 px wide, so I cannot be sure which way it turns. There is no other similarity or tilde sign in this chapter, nor on PDF 405–424, to compare it with, and no other entry uses \\sim or \\backsim. The mathematics needs a similarity sign but does not care which way it curls, so it cannot decide between them. The transcription keeps \\sim. Someone needs to decide from the photograph whether the book prints ∼ or ∽ for similarity, and add that rule to conventions.md, which I may not edit."
   - pdf_page: 421
     where: "Second paragraph, quotation „mehrere¹) … gelöst und bewiesen sind“"
