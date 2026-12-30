@@ -67,7 +67,7 @@
                 πολλὰ καὶ παράδοξα θεωρήματα
                 χρήσιμα πρός τε τὰς συνθέσεις τῶν στερεῶν τόπων καὶ τοὺς διορισμούς, ὧν
                 <!-- page 501 (PDF 518) -->
-                τὰ πλεῖστα καλὰ καὶ ξένα</foreign><fn xml:id="appendix-1-corrected-1">The original prints <q>θεορήματα</q>, an apparent typo.</fn><!-- Original: footnote 1, page 501 --><fn xml:id="appendix-1-fn-pappus"><foreign xml:lang="el">ὧν τὰ πλείονα καὶ καλὰ καὶ ξένα κατανοήσαντες εὕρομεν μὴ συντιθέμενον</foreign> etc. Pappus, Ausgabe v. Hultsch, S. 676, 5<ndash/>7.</fn><foreign xml:lang="el">. ἃ καὶ κατανοήσαντες συνείδομεν μὴ συντιθέμενον ὑπὸ
+                τὰ πλεῖστα καλὰ καὶ ξένα</foreign><fn xml:id="appendix-1-corrected-1">The original prints <q>θεορήματα</q>, an apparent typo for <q>θεωρήματα</q>.</fn><!-- Original: footnote 1, page 501 --><fn xml:id="appendix-1-fn-pappus"><foreign xml:lang="el">ὧν τὰ πλείονα καὶ καλὰ καὶ ξένα κατανοήσαντες εὕρομεν μὴ συντιθέμενον</foreign> etc. Pappus, Ausgabe v. Hultsch, S. 676, 5<ndash/>7.</fn><foreign xml:lang="el">. ἃ καὶ κατανοήσαντες συνείδομεν μὴ συντιθέμενον ὑπὸ
                 Εὐκλείδου τὸν ἐπὶ τρεῖς καὶ τέσσαρας γραμμὰς τόπον, ἀλλὰ μόριον τὸ τυχὸν
                 αὐτοῦ, καὶ τοῦτο οὐκ εὐτυχῶς· οὐ γὰρ δυνατὸν ἄνευ τῶν προσευρημένων ἡμῖν
                 τελειωθῆναι τὴν σύνθεσιν. τὸ δὲ τέταρτον ποσαχῶς αἱ τῶν κώνων τομαὶ ἀλλήλαις
@@ -187,7 +187,7 @@
                 indessen die Beweise richtig durchzuführen, weshalb Nikoteles von Kyrene ihn mit
                 Recht angegriffen hat. Den zweiten Gegenstand hat Nikoteles in seiner Schrift gegen
                 Konon nur erwähnt als etwas, das sich beweisen lasse; ich habe es aber weder von
-                ihm noch von<fn xml:id="appendix-1-corrected-2">The original prints <q>nach von</q>, an apparent typo.</fn> jemand anders bewiesen gesehen. Der dritte und die übrigen damit
+                ihm noch von<fn xml:id="appendix-1-corrected-2">The original prints <q>nach von</q>, an apparent typo for <q>noch von</q>.</fn> jemand anders bewiesen gesehen. Der dritte und die übrigen damit
                 verwandten sind, soviel ich gefunden habe, überhaupt niemandem in den Sinn
                 gekommen. Alles das erwähnte, soweit ich es nicht von anderen bewiesen gefunden
                 habe, verlangt viele und verschiedene neue Theoreme; die meisten von diesen habe
@@ -225,7 +225,7 @@
         <title>Besondere Vorrede zum fünften Buche</title>
         <!-- The footnote "1)" is printed on the section heading, where PreTeXt allows none; -->
         <!-- it is hung on the salutation, the first words of the section.                   -->
-        <p><em>Apollonius grüßt den Attalus.</em><!-- Original: footnote 1 on the heading, page 504 --><fn xml:id="appendix-1-fn-arabic">Die letzten drei Vorreden nach der von Halley gegebenen lateinischen Übersetzung des arabischen Textes.</fn><fn xml:id="appendix-1-corrected-3">The original prints <q>Übersetznng</q>, an apparent typo.</fn></p>
+        <p><em>Apollonius grüßt den Attalus.</em><!-- Original: footnote 1 on the heading, page 504 --><fn xml:id="appendix-1-fn-arabic">Die letzten drei Vorreden nach der von Halley gegebenen lateinischen Übersetzung des arabischen Textes.</fn><fn xml:id="appendix-1-corrected-3">The original prints <q>Übersetznng</q>, an apparent typo for <q>Übersetzung</q>.</fn></p>
         <p>
             In diesem fünften Buche habe ich Sätze über <em>Maxima</em> und <em>Minima</em>
             niedergeschrieben. Man muß aber wissen, daß diejenigen welche vor mir oder zu meiner
